@@ -10,8 +10,15 @@ from .sources import LEG, META, Capture, identifier
 HTML = "{http://www.w3.org/1999/xhtml}"
 PROVISIONS = {f"{LEG}P{level}" for level in range(1, 8)} | {f"{LEG}Schedule"}
 NESTED_PROVISIONS = {f"{LEG}P{level}" for level in range(2, 8)}
-CONTAINERS = {LEG + name for name in ("Part", "Chapter", "CrossHeading", "Pblock", "PsubBlock", "Group")}
+CONTAINERS = {LEG + name for name in (
+    "Part", "Chapter", "CrossHeading", "Pblock", "PsubBlock", "Group",
+    "EUPart", "EUTitle", "EUChapter", "EUSection", "EUSubsection",
+)}
 BLOCKS = {f"{LEG}Text", f"{HTML}td"}
+DOCUMENT_PARTS = {LEG + name: LEG + prelims for name, prelims in (
+    ("Primary", "PrimaryPrelims"), ("Secondary", "SecondaryPrelims"), ("EURetained", "EUPrelims"),
+)}
+TEXT_PARTS = {LEG + name for name in ("Body", "EUBody", "Schedules", "Appendices")}
 EXCLUDED = {LEG + name for name in (
     "Contents", "Commentaries", "Commentary", "Footnotes", "Footnote",
     "ExplanatoryNotes", "ExplanatoryNote", "BlockAmendment", "BlockExtract",
@@ -88,6 +95,12 @@ def omitted_stub(node: ET.Element) -> bool:
 def official_path(uri: str) -> str:
     parsed = urlsplit(uri)
     return identifier(uri) if parsed.netloc in {"www.legislation.gov.uk", "legislation.gov.uk"} else ""
+
+
+def operative_roots(root: ET.Element):
+    for collection in root:
+        if collection.tag in DOCUMENT_PARTS:
+            yield from (part for part in collection if part.tag in TEXT_PARTS)
 
 
 def render(node: ET.Element, include_act_citations: bool = False) -> tuple[str, tuple[Link, ...]]:
@@ -181,9 +194,6 @@ def read_document(
         for child in node:
             visit(child, current, heading, locator)
 
-    for collection in (root.find(f"{LEG}Primary"), root.find(f"{LEG}Secondary")):
-        if collection is not None:
-            for body in collection:
-                if body.tag in {f"{LEG}Body", f"{LEG}Schedules", f"{LEG}Appendices"}:
-                    visit(body, root_provision)
+    for body in operative_roots(root):
+        visit(body, root_provision)
     return document

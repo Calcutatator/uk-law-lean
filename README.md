@@ -37,6 +37,17 @@ audit_python -m unittest discover -s tests -v
 
 The dated official documents use the published crawl delay on a fresh cache. Large run products stay under `.audit-cache/uk-bulk-2026-12-06/`. That directory contains the full compressed candidate registers, the proof modules, the input ledger mapping proof positions to provision identifiers, and the queryable DuckDB database. The report and its receipts are tracked in `results/2026-12-10/`.
 
+## Inventory the official XML exports
+
+Place the Archives’ ZIP files or unpacked XML and Atom feeds in a dedicated directory. Use the date chosen for the audit. [Bulk-access request](research/national-archives-request.md) · [Package scope and access](research/uk-bulk-access.md)
+
+```bash
+audit_python -m audit.clml_bulk .audit-cache/national-archives \
+  --as-of 2026-12-10 --output .audit-cache/official-intake-2026-12-10
+```
+
+The intake records each file’s SHA-256, edition, language and extent selector. It distinguishes whole-document XML, fragments and records with only PDF links. Its catalogue ledger reports the received Atom entries, and its effects ledger preserves effective dates, qualifications, savings and editorial application evidence. The summary reconciles the supplied catalogue entries to items with whole-document XML. It leaves the in-force denominator unset pending reconciliation of the Archives’ holdings and provision-level evidence.
+
 ## Original pilot
 
 The first run screened UK Public General Acts enacted from 2020 through 2025. It checked literal citation targets against dated legislation.gov.uk XML and used the government's Lex export to look up targets outside the cohort. Its audit date was 6 December 2026.

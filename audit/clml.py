@@ -1,12 +1,11 @@
 """Read provision identities, status and operative text from CLML."""
 
-from dataclasses import dataclass, field
 import re
+from dataclasses import dataclass, field
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
-from .sources import Capture, LEG, META, identifier
-
+from .sources import LEG, META, Capture, identifier
 
 HTML = "{http://www.w3.org/1999/xhtml}"
 PROVISIONS = {f"{LEG}P{level}" for level in range(1, 8)} | {f"{LEG}Schedule"}
@@ -91,7 +90,7 @@ def official_path(uri: str) -> str:
     return identifier(uri) if parsed.netloc in {"www.legislation.gov.uk", "legislation.gov.uk"} else ""
 
 
-def render(node: ET.Element) -> tuple[str, tuple[Link, ...]]:
+def render(node: ET.Element, include_act_citations: bool = False) -> tuple[str, tuple[Link, ...]]:
     pieces: list[str] = []
     links: list[Link] = []
     length = 0
@@ -113,7 +112,7 @@ def render(node: ET.Element) -> tuple[str, tuple[Link, ...]]:
         target = ""
         if element.tag == f"{LEG}InternalLink":
             target = element.get("Ref", "")
-        elif element.tag == f"{LEG}CitationSubRef":
+        elif element.tag == f"{LEG}CitationSubRef" or include_act_citations and element.tag == f"{LEG}Citation":
             target = official_path(element.get("URI", ""))
         if target:
             links.append(Link(target, official_path(element.get("UpTo", "")), start, length))
@@ -122,7 +121,9 @@ def render(node: ET.Element) -> tuple[str, tuple[Link, ...]]:
     return "".join(pieces), tuple(links)
 
 
-def read_document(capture: Capture, snapshot: str, include_prospective: bool = False) -> Document:
+def read_document(
+    capture: Capture, snapshot: str, include_prospective: bool = False, include_act_citations: bool = False,
+) -> Document:
     root = capture.root
     status = root.find(f"./{META}Metadata//{META}DocumentStatus")
     edition = status.get("Value", "") if status is not None else ""
@@ -173,7 +174,7 @@ def read_document(capture: Capture, snapshot: str, include_prospective: bool = F
             if current.path != document.act and (
                 current.status == "present" or (include_prospective and current.status == "prospective")
             ):
-                text, links = render(node)
+                text, links = render(node, include_act_citations)
                 if text.strip():
                     document.passages.append(Passage(current, text, links, heading))
             return

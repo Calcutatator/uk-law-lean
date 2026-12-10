@@ -1,6 +1,45 @@
-# UK legislation cross-reference audit
+# UK statute book audit
 
-This pilot screens UK Public General Acts enacted from 2020 through 2025. It checks literal citation targets against dated legislation.gov.uk XML and uses the government's Lex export to look up targets outside the cohort. The audit date is 6 December 2026, the day of the selected Lex export.
+The December 2026 run screens UK Acts and instruments, devolved legislation, historical records and EU-origin material in the available bulk datasets. It checks citation target inventories in Lean and verifies selected drafting and publication defects against official texts.
+
+- [Full audit report](results/2026-12-10/REPORT.md)
+- [Coverage and kernel receipts](results/2026-12-10/coverage.json)
+- [Reviewed evidence](results/2026-12-10/reviewed-evidence.json) and [Lean witnesses](results/2026-12-10/Reviewed.lean)
+- [Reference review queue](results/2026-12-10/reference-review-queue.csv) and [text review queue](results/2026-12-10/text-review-queue.csv)
+- [Bulk-access research](research/uk-bulk-access.md)
+
+## Reproduce the bulk audit
+
+Run from the repository root with Python 3.12, uv and Elan. The pinned Lex archive is dated 6 December 2026. Preserve the downloaded inputs to replay this exact run. The public Lex archive retains four weekly snapshots. The gap-recovery command uses the live service, so running it later supplies a newer supplement.
+
+```bash
+audit_python() { uv run --python 3.12 --with 'duckdb==1.4.4' python "$@"; }
+
+audit_python -m audit.sources lex --all-years
+audit_python -m audit.lex_gaps --output .audit-cache/lex-gap-years-2026-12-10
+mkdir -p .audit-cache/legalize-uk .audit-cache/lex-graph
+curl -fL 'https://codeload.github.com/legalize-dev/legalize-uk/tar.gz/aaf22ec8518256cffb72bf0116d185746f0f1634' \
+  -o .audit-cache/legalize-uk/aaf22ec.tar.gz
+curl -fL 'https://huggingface.co/datasets/i-dot-ai/lex-graph/resolve/1b7e68e4837906f4c61844f0fb9983033c1bb400/core.zip' \
+  -o .audit-cache/lex-graph/core.zip
+audit_python -m audit.bulk stage \
+  --live-lex .audit-cache/lex-gap-years-2026-12-10 \
+  --mirror .audit-cache/legalize-uk/aaf22ec.tar.gz \
+  --graph .audit-cache/lex-graph/core.zip
+audit_python -m audit.bulk scan
+audit_python -m audit.bulk_proofs
+audit_python -m audit.tagged
+audit_python -m audit.reviewed
+lean +leanprover/lean4:v4.33.1 results/2026-12-10/Reviewed.lean
+audit_python -m audit.bulk_results
+audit_python -m unittest discover -s tests -v
+```
+
+The dated official documents use the published crawl delay on a fresh cache. Large run products stay under `.audit-cache/uk-bulk-2026-12-06/`. That directory contains the full compressed candidate registers, the proof modules, the input ledger mapping proof positions to provision identifiers, and the queryable DuckDB database. The report and its receipts are tracked in `results/2026-12-10/`.
+
+## Original pilot
+
+The first run screened UK Public General Acts enacted from 2020 through 2025. It checked literal citation targets against dated legislation.gov.uk XML and used the government's Lex export to look up targets outside the cohort. Its audit date was 6 December 2026.
 
 - [Audit report](results/2026-12-06/REPORT.md)
 - [Coverage and counts](results/2026-12-06/coverage.json)
@@ -10,7 +49,7 @@ This pilot screens UK Public General Acts enacted from 2020 through 2025. It che
 - [Source URLs and SHA-256 hashes](results/2026-12-06/sources.json)
 - [Background research and first replay](research/uk-legislation-audit.md)
 
-## Reproduce the audit
+### Reproduce the pilot
 
 Run these commands from the repository root on macOS or Linux with Python 3.12, uv and Elan. The official XML collection uses the service's published crawl delay and reuses cached responses on retry. Older target years are fetched from the bulk export. Raw inputs stay in the local `.audit-cache` directory. Lex keeps its public archive for four weeks, so replaying the data pipeline later requires the saved inputs. The checked Lean file is self-contained.
 
@@ -20,7 +59,7 @@ python3.12 -m audit.sources cohort
 uv run --python 3.12 --with 'duckdb==1.4.4' python -m audit.certificates \
   > results/2026-12-06/Certificates.lean
 uv run --python 3.12 --with 'duckdb==1.4.4' python -m audit.scan --download-targets
-python3.12 -m unittest discover -s tests -v
+uv run --python 3.12 --with 'duckdb==1.4.4' python -m unittest discover -s tests -v
 lean +leanprover/lean4:v4.33.1 results/2026-12-06/Certificates.lean
 ```
 

@@ -1,21 +1,20 @@
 """Dated sources from legislation.gov.uk and the government Lex export."""
 
 import argparse
+import fcntl
+import json
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import date
-import fcntl
 from hashlib import sha256
-import json
 from pathlib import Path
 from shutil import copyfileobj
 from tempfile import NamedTemporaryFile
-import time
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
-
 
 TNA = "https://www.legislation.gov.uk"
 LEX = "https://lexdownloads.blob.core.windows.net/downloads"
@@ -206,10 +205,15 @@ def main() -> None:
     parser.add_argument("--cache", type=Path, default=CACHE)
     parser.add_argument("--snapshot", type=date.fromisoformat, default=SNAPSHOT)
     parser.add_argument("--target-years", type=int, nargs="*", default=[])
+    parser.add_argument("--all-years", action="store_true", help="Download every published Lex text partition.")
     args = parser.parse_args()
     sources = OfficialSources(args.cache / "official")
     if args.source == "lex":
-        fetch_lex(args.cache, args.snapshot, set(YEARS) | set(args.target_years))
+        years = set(YEARS) | set(args.target_years)
+        if args.all_years:
+            manifest = lex_manifest(args.cache, args.snapshot)
+            years.update(row["year"] for row in manifest["collections"]["legislation_section"]["files"])
+        fetch_lex(args.cache, args.snapshot, years)
     elif args.source == "catalogue":
         print(json.dumps(sources.catalogue(), indent=2))
     else:

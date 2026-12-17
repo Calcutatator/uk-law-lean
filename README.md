@@ -245,3 +245,9 @@ lean +leanprover/lean4:v4.33.1 results/2026-12-06/Certificates.lean
 The scanner reads explicit citation markup and numbered citations in the operative text. It checks the written endpoints of citation ranges. It resolves section names with the published legislative titles and a subset of defined aliases. The candidate CSV records the citing passage, the target, the extraction method, the source context, and the available evidence. A Lex amendment record by itself supplies a lead because the bulk record omits the date and conditions for applying the effect.
 
 The certificates check selected facts obtained from the published sources. The report records the legal or editorial context used to assess those facts. The source of legislation is The National Archives. Contains public sector information licensed under the Open Government Licence v3.0. [Legislation API](https://legislation.github.io/data-documentation/api/overview.html) · [Lex download archive](https://lex.lab.i.ai.gov.uk/#bulk-downloads) · [Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+
+## Licence
+
+The code, Lean proofs and generated reports in this repository are licensed under the [Apache License 2.0](LICENSE).
+
+Legislation text, identifiers and metadata reproduced or derived from legislation.gov.uk are Crown copyright and are used under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0. Nothing here is legal advice.

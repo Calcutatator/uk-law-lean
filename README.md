@@ -246,6 +246,20 @@ The scanner reads explicit citation markup and numbered citations in the operati
 
 The certificates check selected facts obtained from the published sources. The report records the legal or editorial context used to assess those facts. The source of legislation is The National Archives. Contains public sector information licensed under the Open Government Licence v3.0. [Legislation API](https://legislation.github.io/data-documentation/api/overview.html) · [Lex download archive](https://lex.lab.i.ai.gov.uk/#bulk-downloads) · [Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
 
+## Share of the published statute book
+
+The screened corpus holds text for **196,967 distinct Acts and instruments**. On 17 December 2026 the [legislation.gov.uk listing](https://www.legislation.gov.uk/all/data.feed) counted 359,556 items, so the corpus covers 54.8% of everything listed and **79.4% of UK-made legislation**.
+
+| | Official listing | Text screened | Share |
+| --- | ---: | ---: | ---: |
+| UK secondary legislation | 156,564 | 141,526 | 90.4% |
+| UK primary legislation, including local and historical Acts | 43,216 | 17,020 | 39.4% |
+| **UK-made total** | **199,780** | **158,546** | **79.4%** |
+| EU-origin regulations, decisions and directives | 159,778 | 38,421 | 24.0% |
+| **Everything listed** | **359,556** | **196,967** | **54.8%** |
+
+The corpus has text for 11,812 of 17,564 Public General Acts, 101,384 of 109,642 UK statutory instruments and 3,079 of 20,171 Local Acts. An item counts as screened when at least some of its text was checked; that does not mean every provision or edition was. The corpus was captured on 6–11 December 2026 and the official totals were read on 17 December. A few small series do not map one-to-one onto the official type names. These are shares of what the publisher lists and say nothing about how much law is in force. [Counts by series](results/2026-12-11/coverage.json)
+
 ## Licence
 
 The code, Lean proofs and generated reports in this repository are licensed under the [Apache License 2.0](LICENSE).

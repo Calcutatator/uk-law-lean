@@ -6,6 +6,20 @@ We ran a Lean-checked audit of UK legislation and formalized selected legal rule
 
 The audit counts text records, including different editions of some instruments. A UK-wide inventory of operative provisions and an account of the binding case law are still incomplete, so the record count cannot establish a percentage of all law in force. [Corpus receipts](../results/2026-12-11/coverage.json) · [Source gaps](semantic-corpus-sources.md)
 
+### Share of the published statute book
+
+The screened corpus holds text for **196,967 distinct Acts and instruments**. On 17 December 2026 the [legislation.gov.uk listing](https://www.legislation.gov.uk/all/data.feed) counted 359,556 items, so the corpus covers 54.8% of everything listed and **79.4% of UK-made legislation**.
+
+| | Official listing | Text screened | Share |
+| --- | ---: | ---: | ---: |
+| UK secondary legislation | 156,564 | 141,526 | 90.4% |
+| UK primary legislation, including local and historical Acts | 43,216 | 17,020 | 39.4% |
+| **UK-made total** | **199,780** | **158,546** | **79.4%** |
+| EU-origin regulations, decisions and directives | 159,778 | 38,421 | 24.0% |
+| **Everything listed** | **359,556** | **196,967** | **54.8%** |
+
+The corpus has text for 11,812 of 17,564 Public General Acts, 101,384 of 109,642 UK statutory instruments and 3,079 of 20,171 Local Acts. An item counts as screened when at least some of its text was checked; that does not mean every provision or edition was. The corpus was captured on 6–11 December 2026 and the official totals were read on 17 December. A few small series do not map one-to-one onto the official type names. These are shares of what the publisher lists and say nothing about how much law is in force. [Counts by series](../results/2026-12-11/coverage.json)
+
 [Search the findings by provision, wording and source](../results/2026-12-11/wording-editions/index.html)
 
 The [source comparison for all 64 occurrences](../results/2026-12-11/wording-editions/REPORT.md) found 54 directly in XML dated 11 December 2026. Three use the as-made text and seven use the official print. Each of those ten has its own commencement and later-change evidence in the comparison. These figures describe the documents checked. They cannot establish how many defects affect cases today.

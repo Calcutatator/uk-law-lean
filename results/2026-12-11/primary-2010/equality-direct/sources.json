@@ -1,0 +1,389 @@
+{
+  "dates": {
+    "appointed": "2010-10-01",
+    "positiveActionFull": "2011-04-06",
+    "marriageChange": "2014-03-13",
+    "civilPartnerChange": "2019-12-02",
+    "maternityChange": "2024-01-01",
+    "reviewed": "2026-12-11"
+  },
+  "judgment": {
+    "docket": "https://supremecourt.uk/cases/uksc-2010-0201",
+    "docket_sha256": "b86b999962757d869a37ebc4399a556ef078abac6dd40b9addc710318b30de6b",
+    "citation": "[2012] UKSC 16",
+    "url": "https://supremecourt.uk/uploads/uksc_2010_0201_judgment_a171983743.pdf",
+    "sha256": "2590f1a8af89c22d36d4d0eda6150bcf9a2284fce2377a25d692f68a4fe4ee04",
+    "day": "2012-04-25",
+    "paragraphs": {
+      "1": {
+        "pdf_pages": [
+          3
+        ],
+        "text_sha256": "104463a91749292431a6978665f1e4f5d7f95d37e3470cb386006e85c8137b0b"
+      },
+      "51": {
+        "pdf_pages": [
+          22
+        ],
+        "text_sha256": "3652681210774301bae423c55e59af3b164942201a0d6ade8a75aa7184776791"
+      },
+      "55": {
+        "pdf_pages": [
+          23
+        ],
+        "text_sha256": "4eb427145c6e3015deb4d71f798ceb55aba14f5c34a2e7ee4c0e1891d34c2ffb"
+      },
+      "59": {
+        "pdf_pages": [
+          24
+        ],
+        "text_sha256": "7d95c63147bcd8555ed210db2dd73ffb3d4be3c38c09034d0a7aacf11cf9c8d4"
+      },
+      "60": {
+        "pdf_pages": [
+          24
+        ],
+        "text_sha256": "ffb4300e41fb63b44dafc4d1bd15f27bbb5dfd7a15913ff89ab67e293903d983"
+      },
+      "61": {
+        "pdf_pages": [
+          24
+        ],
+        "text_sha256": "bd757a1a0c5c8a38d6e522104b899ae1d2e89e093e629a2bbac2f4dff30e2db1"
+      },
+      "62": {
+        "pdf_pages": [
+          24,
+          25
+        ],
+        "text_sha256": "a92be1b886d45123f81ce952c7628d171e73592484839bc1a8d7591b51c39ec1"
+      },
+      "68": {
+        "pdf_pages": [
+          26,
+          27
+        ],
+        "text_sha256": "a34e44963050ed9e7c4a02e7232da7cf55f2c7f2aa43b2e3057c7f773f048211"
+      },
+      "69": {
+        "pdf_pages": [
+          27
+        ],
+        "text_sha256": "6d8b3330cb2d165c7719370ece4ca08af54d3a3b77290a3b8a09191c89e84d8b"
+      },
+      "70": {
+        "pdf_pages": [
+          27
+        ],
+        "text_sha256": "b02781cc0a4d907bb381e58d6a76ee5f4ce3bab02b582f3bbb8fdd6bed05d221"
+      }
+    },
+    "result": "Appeal dismissed. Specific proportionality of age 65 left open on remittal.",
+    "scope": "2006 Regulations. Paragraph 51 expressly relates the approach to s.13(2)."
+  },
+  "instruments": {
+    "uksi/2010/2279": {
+      "self_commencements": 0,
+      "other_effects": []
+    },
+    "uksi/2010/2317": {
+      "self_commencements": 40,
+      "other_effects": [
+        [
+          "art. 10",
+          "excluded",
+          "uksi/2013/425",
+          "reg. 10"
+        ],
+        [
+          "art. 11(5)",
+          "inserted",
+          "uksi/2010/2337",
+          "art. 2"
+        ]
+      ]
+    },
+    "uksi/2011/96": {
+      "self_commencements": 0,
+      "other_effects": []
+    },
+    "uksi/2014/93": {
+      "self_commencements": 0,
+      "other_effects": []
+    },
+    "uksi/2019/1458": {
+      "self_commencements": 164,
+      "other_effects": [
+        [
+          "Sch. 3 para. 58",
+          "revoked",
+          "uksi/2024/869",
+          "Sch. 2"
+        ]
+      ]
+    },
+    "uksi/2023/1425": {
+      "self_commencements": 0,
+      "other_effects": []
+    }
+  },
+  "initial_part_2_clauses": 34,
+  "enacted_clause_sha256": {
+    "section/4": "eea1f15e66fd4be7ebaf1baa1a8414f538869ad78ba731c540f835ba59c59876",
+    "section/13/1": "afa5d8cf9bb39474bc2378fda6882efe0d2854a19a5f7ec59603e5372cdbef49",
+    "section/13/2": "ca588c93ab82a8bc7d4ee75baf71a4ac4443802e5b64234dfd2675b8ca2341cb",
+    "section/13/3": "316d609e6cf59866e73d67071d8751f00c2edc112c3203e36bfd42cd6bc9adeb",
+    "section/13/4": "4c312b67a6be90e733d2dbbff5ceac29f6dc5af681ed2eaa826de0ea1d156f89",
+    "section/13/5": "5c773649b83ed144ff4ca0f6d6765d19aea00a0ce1b6d5da850c6705d920a7f7",
+    "section/13/6": "06946fa0fa91df18b07d378e23f3dbf2cb89c62924ae55513174f4c79f4aae4c",
+    "section/13/6/a": "a68e901eb50f2e55c0a863ba7986e8f4fa57f0adc15d64215b60b0079f6b8861",
+    "section/13/6/b": "5a78d1d6ec2a1337be930f5e54fa7f779bf572a4486e8faf8c299e74a9e8f19b",
+    "section/13/7": "2247b8d7043321320fa9b0acacf43ba7197ce5739967a78da5c915b7400c923e",
+    "section/13/8": "162e28d7889a74f2624e7ff5c2e62658bf6ea916e8362bed69ddb2b6fad80904",
+    "section/18/1": "d1409a9bde48c1724edb82ea461bce1ff0bcaaa6c1eabd8176e25ea1a8e73200",
+    "section/18/2": "2fecc009f488f23e560fe7052ceb9ff62f382cdb2178c5dc1005fcfdf96d91e8",
+    "section/18/2/a": "cd2801130581ff4684c348d28d062bacfd7cfc68b68798940100ff7c09ecf22c",
+    "section/18/2/b": "d67873f1173090f7b5fcd5b6fd1f64590a20398f92340f5e1557a4bace8692d4",
+    "section/18/3": "b018ecc28f590a2054c475017e2477986048ebe910d7646de6c459eae3dbb338",
+    "section/18/4": "32c22f33b131edb50f2ff8e143c7494374f4fdbb1ab685d188293d7f31206e2b",
+    "section/18/5": "d5cdad86b88825a9bfdfdced48845d160f92058cecc010daeb185d76d1958b04",
+    "section/18/6": "fec44d3e01d4f9b00d475873db02427650574dc18323d62bffe3b9113fb90d2e",
+    "section/18/6/a": "5300f1515727af1e6750504f45e8fc1f6249d5787457a1c1d3a63fa6e7bca6b3",
+    "section/18/6/b": "fb24cd2dd547379c78c0c854070563fd9fb2930a5a03524d6472385d67d83cae",
+    "section/18/7": "74ae284b14f7ac5fc5be4513b8a41b5aa4c965935f1190614d5e0fb25f1f4b27",
+    "section/18/7/a": "357743c7478721716cb5807655dfaddbd79a2ded38d4d630e6f20e72cd7e8839",
+    "section/18/7/b": "c3c0374926d6dd8d2063fd252c964c1015539b0f461425780c3dcf8deda405cf",
+    "section/23/1": "990a068003d9982820d247147c6b69d3a8839efbc97708ac45c7c9d14550c0e6",
+    "section/23/2": "21ea8567653d8436d83b00659f4eb8463b756937d35ac5393f6ead6038c2815f",
+    "section/23/2/a": "3a037a3071346f33498004fa05d5ec2357ed84fd88640c1aac8df0339e0910c0",
+    "section/23/2/b": "b22dad970693bc801fc4b95ee28cc5a4d72a59fc5263e6610e15e0f8eacd3906",
+    "section/23/3": "b42f20b241300136a8eb86256d57d53a2d43c43399a922c86fac1cd2c5021f39",
+    "section/24/1": "58188903d9ec87489810b96c089549775883e4244bdf29efb9cb1d9fa40f4bcd",
+    "section/24/2": "5976ea66c8823a304fa266ebcbb60d3953d1aa66285136b4191b25d317e427e6",
+    "section/24/2/a": "8a265091659fb584cfa3e966f60054932c8686bec9a0fb3844eef95140ea6f38",
+    "section/24/2/b": "16f64541ed38860b29cac0cb71cf683ddedd14b463898eca1ed0d41d36748fc3",
+    "section/25/5": "3f751175b48f0f9cc29ede1ae5861322cb5b5c50a8fad8f0bc6ca6e0e04b3c3a",
+    "section/39/1": "9bb55409297aa32f510fd573dbd054ed5c8460843af216daf592cf33e6c7529c",
+    "section/39/1/a": "3b355e208f2f965d48d4ca2e7164e65b44ebb13a6082e548ae0295d412643c83",
+    "section/39/1/b": "1bfc9348cf66c422b3d8b981a35ad01e66600c600ed8702fb3c259c33ad33af4",
+    "section/39/1/c": "32ba2d7afea785f03a1e78527f001efda9afaf93bf0400e7e0edbba90d2afe32",
+    "section/81/1": "6b2d12aba88696dc1f4d1d46e06ca1d12a479de174564acae512693b2f1bd647",
+    "section/81/1/a": "5f20972c91da6dff97e4a3a6a3da34f0b730730ad5dd269b0cdeb2e4828be244",
+    "section/81/1/b": "3c6535a243fc363320a35bdfdca7cba6cc8e6d88372b6108269e5593c9d28e85",
+    "section/81/1/c": "1c2e76d6a86242b0c6d342d292cb825159b684c17adffde25e17adcb3fa7379f",
+    "section/81/2": "ba4e9126d257c67b8f33d5b7f72b2d6729479b1264bd7f68fd9eccf220ccc2d4",
+    "section/81/3": "1b9bd18006a20ac98cfc4430b33c29ccf9469345034691f0cf03a3daa5248aba",
+    "section/81/4": "9c4e5ca5a16544521f9d4014aa0549ed2b7abc6c9e8cce94026ffc04c9ba1806",
+    "section/81/5": "bf58fe1f52ff5ebc2f58828ed8db580ca777c73efbb19ddbd3334718f8a40d98",
+    "section/81/6": "b0d7866d904f5a55a2b15b47c18cf11438210e0abe5139b7f2165cef5a740bda",
+    "section/83/2": "25822c59fe6824a6b45b9330ca9837a8c26593570593b4fd76756478cbe43cb4",
+    "section/83/2/a": "0b01c929547c75f619ee74e3d8bb1e03dc7d4de4505f9b395132e46937740d59",
+    "section/83/2/b": "a2c644df05d3c73ad48886d181deac7712a55639f72de7e825b8a0d9d71ef8a5",
+    "section/83/2/c": "aebfc1a4e3b3f1ed8fe2bc36c860acb8eb8adc7a6ee5096c09d8431297c3a96f",
+    "section/83/2/d": "c7cffbab1ab3ca54f7d3b89b8c8e35eaa92d5b1affa3a7b96c44cc679f7773c1",
+    "section/159/1": "57fe7211b3cf98fc4fda983571a519561b8057ea33c4af3c3b89e34c058a2697",
+    "section/159/1/a": "3c5b3c06b8f3c76ae7f6943d43d88d72f8723363390d322fd4b83fc79c166160",
+    "section/159/1/b": "0e81358ff3cc2a44887d1ca3fea8fe7fb750c1d3ea47cb503b54d601adf29335",
+    "section/159/2": "b52479dcea8bb7e74f589c925f5506a2d0ae627cce9148eab28b56cd8805e4e6",
+    "section/159/2/a": "b5a55262ae36c7d48474593c0a44225baddc7ea8505c1849ba688806d41dfa21",
+    "section/159/2/b": "49f71ea20ec99aa71ba103e55ec290ca2a1a921979da05f0f7f8a7ccc0f1367e",
+    "section/159/3": "092c5510ccacb25c9b48064a8a69586b0f1968b69529ddf79f839cad6eee6e34",
+    "section/159/4": "fb630a935b98746a97e40c31f738ae0d818f262a634f14cc220362341f878e1a",
+    "section/159/4/a": "b1187ca813873ae0db3c84df5a4f7aa13da8a678fe8578959e1661fe1f8850f3",
+    "section/159/4/b": "1c37b68893b401505c4702aac709e417ae8be3c282c81346715c128c0d188ab6",
+    "section/159/4/c": "8178848878f5d287d81ca7207757334712acb191273c1c3d99e65e4e5e0e06f2",
+    "section/159/5": "79f420e1a254df8a8515e10f354409cf4655c8132ebf9750428e8c8f19fafe45",
+    "section/159/5/a": "6bd9cf4c60461b9e36e90cc594f7bec3d8753c0ef26a2c571529d4833c9ac807",
+    "section/159/5/b": "44eda1e447e21964b60437f013c44bd9f30d237ac8f0e7885f7833fd918ac349",
+    "section/159/5/c": "c72647b63acd4a628dbf5dfc506087ec63283d898782a8eb6569a72bfdc5790d",
+    "section/159/5/d": "2b7dda263a22272ae39a46adb1c5fe59577f67dfbe5db80df94c8c2c47a04660",
+    "section/159/5/e": "118539a27a839672d80d4354595d953fbf148561362938e5761177b7af37d9ff",
+    "section/159/5/f": "0834007a478699dc660d208c8fca02646ae8417e01aa40b1432f29419bba7c91",
+    "section/159/5/g": "efa89586252e4925abbe49878e243a8475fa2daf3aa7897718715f90ac78cae7",
+    "section/159/5/h": "1a3f8e5720c45fcea9c041b17777a7b371cd3795405e076b41f431a9c7e2cf6e",
+    "section/159/5/i": "d681e9683a969c061dd4dc28151f998d0c15a3a1c47353dc4c3dbe72ef7bd2a9",
+    "section/159/6": "b26b0ea186bb7687063196926a544611c364f9110db8b00b6671554677338295",
+    "section/217/1": "dd0aa2cdd8d9bb88cc735f1be41353e2070c2af7a35c03ad6334d2b0d270a400",
+    "section/217/2": "8f7bcd820a9ed1626574de9e36cb1562a7fcbc4ab6ccff9750374159fca75fc2",
+    "section/217/3": "e1486afe7a079a47cc0e4fea48d0b8dbfc2855fa60938a9f7268031cf2e8a04a",
+    "section/217/3/a": "2a612fdb220be438aec3621e98362bcdec655fb1711f850fc74431983cf38d0d",
+    "section/217/3/b": "7f9894116052ba70103af8cc0ccbcdb8106d75df7231b6fecbda856fd5fc640a",
+    "section/217/3/c": "7fd50c498e02a50e76f4951a60f2def6de71692a222ecb8e664851110504fe84",
+    "schedule/9/paragraph/1/1": "b44f893974e9dd58a809f7c806db2e6bb85325572d939e031edeabbe2e049169",
+    "schedule/9/paragraph/1/1/a": "2bc3b5f69650c0bc5052813d0df856bb753e28870fac166aa7117800aedd01ae",
+    "schedule/9/paragraph/1/1/b": "345a517ca6dd305dbef427b07d8bfe2c9de12e7cec2c5786993d2cae730cd117",
+    "schedule/9/paragraph/1/1/c": "32909bae27e3d57f2645cb6ec89547b7e5643828f62ea9cc2c6b7cf226e8896f",
+    "schedule/9/paragraph/1/2": "bd3695301ff81e5a0d1c256bf52c7173945ce46690d3277c39ac3ae954168b89",
+    "schedule/9/paragraph/1/2/a": "c36b4a2e41c53e6cca20ead63bc27eff656381db72569199d1ccc647e72e5cba",
+    "schedule/9/paragraph/1/2/b": "ea5a533245c8ef34c09ed92739f32d95cb1fd561009bca7c424149ef7120ad86",
+    "schedule/9/paragraph/1/2/c": "258e4b685744af8ec6b344af4c283faa26a53cddc38762a1d77cdaa251c2ef4c",
+    "schedule/9/paragraph/1/2/d": "6a9036739163a0329b07a957ff53db84dccda170c6431c0d8d233d45abd8895e",
+    "schedule/9/paragraph/1/2/e": "bd4206c6afe7f48b6867a0e6b6e4161906106383c0c00ce8bfed91cb519cacf7",
+    "schedule/9/paragraph/1/2/f": "23fa7e926b9d162d639d4cacde5dec6f31bf41055029ff06cf7f6e78fb927c35",
+    "schedule/9/paragraph/1/2/g": "fbd67c04e3d06b5f7c94044083826b62e160d0223799283bf70e4b7a5f3d03e3",
+    "schedule/9/paragraph/1/3": "129f67aec85c1b6ae4c18e276528ca52a8527e2cf5ad2654f1681e4e3cf29109",
+    "schedule/9/paragraph/1/3/a": "d7c0bc64522150056589664c22d428c208a49d1a5bee85e614d0b4b607012069",
+    "schedule/9/paragraph/1/3/b": "fda789831281163f5f57d779fef56de7a5ea16d863b36895025e68e111e835f9",
+    "schedule/9/paragraph/1/4": "2593b79e7d7cd3671585729823a6b92ad4608a84f95ed68709c6c2c8f4cd0f25"
+  },
+  "reviewed_clause_sha256": {
+    "section/4": "eea1f15e66fd4be7ebaf1baa1a8414f538869ad78ba731c540f835ba59c59876",
+    "section/13/1": "afa5d8cf9bb39474bc2378fda6882efe0d2854a19a5f7ec59603e5372cdbef49",
+    "section/13/2": "ca588c93ab82a8bc7d4ee75baf71a4ac4443802e5b64234dfd2675b8ca2341cb",
+    "section/13/3": "316d609e6cf59866e73d67071d8751f00c2edc112c3203e36bfd42cd6bc9adeb",
+    "section/13/4": "4c312b67a6be90e733d2dbbff5ceac29f6dc5af681ed2eaa826de0ea1d156f89",
+    "section/13/5": "5c773649b83ed144ff4ca0f6d6765d19aea00a0ce1b6d5da850c6705d920a7f7",
+    "section/13/6": "06946fa0fa91df18b07d378e23f3dbf2cb89c62924ae55513174f4c79f4aae4c",
+    "section/13/6/a": "a68e901eb50f2e55c0a863ba7986e8f4fa57f0adc15d64215b60b0079f6b8861",
+    "section/13/6/b": "f576d4eb6cc32815db2792ac6ea1c554aef3438fa47de1efe3767d1a5105ed77",
+    "section/13/8": "162e28d7889a74f2624e7ff5c2e62658bf6ea916e8362bed69ddb2b6fad80904",
+    "section/18/1": "d1409a9bde48c1724edb82ea461bce1ff0bcaaa6c1eabd8176e25ea1a8e73200",
+    "section/18/2": "3788eef91e19a58240b627d47e92796809fce724b1362e504789c1c1cf280734",
+    "section/18/2/a": "cd2801130581ff4684c348d28d062bacfd7cfc68b68798940100ff7c09ecf22c",
+    "section/18/2/b": "9d01f8ec3d3b6d143dd8185d6e6c17c942f5525ef01afe580374e17e5d850e26",
+    "section/18/3": "008c57e28bdc02a4e9f31bb9d637ebae56cb65a37ae8627024b28d6d2584f051",
+    "section/18/4": "cf5f70fc3d3fa99b5e7ea525bfd5c30299c32a7ab6d2e206c83887d29c263fd9",
+    "section/18/6": "fec44d3e01d4f9b00d475873db02427650574dc18323d62bffe3b9113fb90d2e",
+    "section/18/6/a": "5300f1515727af1e6750504f45e8fc1f6249d5787457a1c1d3a63fa6e7bca6b3",
+    "section/18/6/aa": "65f1939044558a41c9cd6e4eb772de756945170d718d25d8c010515fc1e18afa",
+    "section/18/6/b": "e5f8369d8790ef02074dbd3a2c0fc1250c8aa87e93382acf88d7482da9b2d444",
+    "section/18/6A": "07d2d0377e1ad47cef29e038bbeec1569d98b898e7cb484c6d0f7352733e5717",
+    "section/18/7": "74ae284b14f7ac5fc5be4513b8a41b5aa4c965935f1190614d5e0fb25f1f4b27",
+    "section/18/7/a": "0956c0797d549520867f7d8da641ba119ee372800c33b08de053248c816f0254",
+    "section/18/7/b": "c3c0374926d6dd8d2063fd252c964c1015539b0f461425780c3dcf8deda405cf",
+    "section/23/1": "2be45f3ac55cc4b390adf504d5e7fe5a8952c9c93e693115c3091cd319240b0d",
+    "section/23/2": "21ea8567653d8436d83b00659f4eb8463b756937d35ac5393f6ead6038c2815f",
+    "section/23/2/a": "3a037a3071346f33498004fa05d5ec2357ed84fd88640c1aac8df0339e0910c0",
+    "section/23/2/b": "b22dad970693bc801fc4b95ee28cc5a4d72a59fc5263e6610e15e0f8eacd3906",
+    "section/23/3": "b42f20b241300136a8eb86256d57d53a2d43c43399a922c86fac1cd2c5021f39",
+    "section/23/4": "a84397440b6f3ed5fa12adde891fc3eb581042fb44b66755cf18d627179e98b0",
+    "section/24/1": "58188903d9ec87489810b96c089549775883e4244bdf29efb9cb1d9fa40f4bcd",
+    "section/24/2": "5976ea66c8823a304fa266ebcbb60d3953d1aa66285136b4191b25d317e427e6",
+    "section/24/2/a": "8a265091659fb584cfa3e966f60054932c8686bec9a0fb3844eef95140ea6f38",
+    "section/24/2/b": "16f64541ed38860b29cac0cb71cf683ddedd14b463898eca1ed0d41d36748fc3",
+    "section/25/5": "3f751175b48f0f9cc29ede1ae5861322cb5b5c50a8fad8f0bc6ca6e0e04b3c3a",
+    "section/39/1": "9bb55409297aa32f510fd573dbd054ed5c8460843af216daf592cf33e6c7529c",
+    "section/39/1/a": "3b355e208f2f965d48d4ca2e7164e65b44ebb13a6082e548ae0295d412643c83",
+    "section/39/1/b": "1bfc9348cf66c422b3d8b981a35ad01e66600c600ed8702fb3c259c33ad33af4",
+    "section/39/1/c": "32ba2d7afea785f03a1e78527f001efda9afaf93bf0400e7e0edbba90d2afe32",
+    "section/217/1": "dd0aa2cdd8d9bb88cc735f1be41353e2070c2af7a35c03ad6334d2b0d270a400",
+    "section/217/2": "8f7bcd820a9ed1626574de9e36cb1562a7fcbc4ab6ccff9750374159fca75fc2",
+    "section/217/3": "e1486afe7a079a47cc0e4fea48d0b8dbfc2855fa60938a9f7268031cf2e8a04a",
+    "section/217/3/a": "2a612fdb220be438aec3621e98362bcdec655fb1711f850fc74431983cf38d0d",
+    "section/217/3/b": "7f9894116052ba70103af8cc0ccbcdb8106d75df7231b6fecbda856fd5fc640a",
+    "section/217/3/c": "7fd50c498e02a50e76f4951a60f2def6de71692a222ecb8e664851110504fe84",
+    "section/81/1": "6b2d12aba88696dc1f4d1d46e06ca1d12a479de174564acae512693b2f1bd647",
+    "section/81/1/a": "5f20972c91da6dff97e4a3a6a3da34f0b730730ad5dd269b0cdeb2e4828be244",
+    "section/81/1/b": "3c6535a243fc363320a35bdfdca7cba6cc8e6d88372b6108269e5593c9d28e85",
+    "section/81/1/c": "1c2e76d6a86242b0c6d342d292cb825159b684c17adffde25e17adcb3fa7379f",
+    "section/81/2": "ba4e9126d257c67b8f33d5b7f72b2d6729479b1264bd7f68fd9eccf220ccc2d4",
+    "section/81/3": "1b9bd18006a20ac98cfc4430b33c29ccf9469345034691f0cf03a3daa5248aba",
+    "section/81/4": "9c4e5ca5a16544521f9d4014aa0549ed2b7abc6c9e8cce94026ffc04c9ba1806",
+    "section/81/5": "bf58fe1f52ff5ebc2f58828ed8db580ca777c73efbb19ddbd3334718f8a40d98",
+    "section/81/6": "b0d7866d904f5a55a2b15b47c18cf11438210e0abe5139b7f2165cef5a740bda",
+    "section/83/2": "25822c59fe6824a6b45b9330ca9837a8c26593570593b4fd76756478cbe43cb4",
+    "section/83/2/a": "0b01c929547c75f619ee74e3d8bb1e03dc7d4de4505f9b395132e46937740d59",
+    "section/83/2/b": "a2c644df05d3c73ad48886d181deac7712a55639f72de7e825b8a0d9d71ef8a5",
+    "section/83/2/c": "aebfc1a4e3b3f1ed8fe2bc36c860acb8eb8adc7a6ee5096c09d8431297c3a96f",
+    "section/83/2/d": "c7cffbab1ab3ca54f7d3b89b8c8e35eaa92d5b1affa3a7b96c44cc679f7773c1",
+    "section/159/1": "57fe7211b3cf98fc4fda983571a519561b8057ea33c4af3c3b89e34c058a2697",
+    "section/159/1/a": "3c5b3c06b8f3c76ae7f6943d43d88d72f8723363390d322fd4b83fc79c166160",
+    "section/159/1/b": "0e81358ff3cc2a44887d1ca3fea8fe7fb750c1d3ea47cb503b54d601adf29335",
+    "section/159/2": "b52479dcea8bb7e74f589c925f5506a2d0ae627cce9148eab28b56cd8805e4e6",
+    "section/159/2/a": "b5a55262ae36c7d48474593c0a44225baddc7ea8505c1849ba688806d41dfa21",
+    "section/159/2/b": "49f71ea20ec99aa71ba103e55ec290ca2a1a921979da05f0f7f8a7ccc0f1367e",
+    "section/159/3": "092c5510ccacb25c9b48064a8a69586b0f1968b69529ddf79f839cad6eee6e34",
+    "section/159/4": "fb630a935b98746a97e40c31f738ae0d818f262a634f14cc220362341f878e1a",
+    "section/159/4/a": "b1187ca813873ae0db3c84df5a4f7aa13da8a678fe8578959e1661fe1f8850f3",
+    "section/159/4/b": "1c37b68893b401505c4702aac709e417ae8be3c282c81346715c128c0d188ab6",
+    "section/159/4/c": "8178848878f5d287d81ca7207757334712acb191273c1c3d99e65e4e5e0e06f2",
+    "section/159/5": "79f420e1a254df8a8515e10f354409cf4655c8132ebf9750428e8c8f19fafe45",
+    "section/159/5/a": "6bd9cf4c60461b9e36e90cc594f7bec3d8753c0ef26a2c571529d4833c9ac807",
+    "section/159/5/b": "44eda1e447e21964b60437f013c44bd9f30d237ac8f0e7885f7833fd918ac349",
+    "section/159/5/c": "c72647b63acd4a628dbf5dfc506087ec63283d898782a8eb6569a72bfdc5790d",
+    "section/159/5/d": "2b7dda263a22272ae39a46adb1c5fe59577f67dfbe5db80df94c8c2c47a04660",
+    "section/159/5/e": "118539a27a839672d80d4354595d953fbf148561362938e5761177b7af37d9ff",
+    "section/159/5/f": "0834007a478699dc660d208c8fca02646ae8417e01aa40b1432f29419bba7c91",
+    "section/159/5/g": "efa89586252e4925abbe49878e243a8475fa2daf3aa7897718715f90ac78cae7",
+    "section/159/5/h": "1a3f8e5720c45fcea9c041b17777a7b371cd3795405e076b41f431a9c7e2cf6e",
+    "section/159/5/i": "d681e9683a969c061dd4dc28151f998d0c15a3a1c47353dc4c3dbe72ef7bd2a9",
+    "section/159/6": "b26b0ea186bb7687063196926a544611c364f9110db8b00b6671554677338295",
+    "schedule/9/paragraph/1/1": "b44f893974e9dd58a809f7c806db2e6bb85325572d939e031edeabbe2e049169",
+    "schedule/9/paragraph/1/1/a": "2bc3b5f69650c0bc5052813d0df856bb753e28870fac166aa7117800aedd01ae",
+    "schedule/9/paragraph/1/1/b": "345a517ca6dd305dbef427b07d8bfe2c9de12e7cec2c5786993d2cae730cd117",
+    "schedule/9/paragraph/1/1/c": "32909bae27e3d57f2645cb6ec89547b7e5643828f62ea9cc2c6b7cf226e8896f",
+    "schedule/9/paragraph/1/2": "bd3695301ff81e5a0d1c256bf52c7173945ce46690d3277c39ac3ae954168b89",
+    "schedule/9/paragraph/1/2/a": "c36b4a2e41c53e6cca20ead63bc27eff656381db72569199d1ccc647e72e5cba",
+    "schedule/9/paragraph/1/2/b": "ea5a533245c8ef34c09ed92739f32d95cb1fd561009bca7c424149ef7120ad86",
+    "schedule/9/paragraph/1/2/c": "258e4b685744af8ec6b344af4c283faa26a53cddc38762a1d77cdaa251c2ef4c",
+    "schedule/9/paragraph/1/2/d": "6a9036739163a0329b07a957ff53db84dccda170c6431c0d8d233d45abd8895e",
+    "schedule/9/paragraph/1/2/e": "bd4206c6afe7f48b6867a0e6b6e4161906106383c0c00ce8bfed91cb519cacf7",
+    "schedule/9/paragraph/1/2/f": "23fa7e926b9d162d639d4cacde5dec6f31bf41055029ff06cf7f6e78fb927c35",
+    "schedule/9/paragraph/1/2/g": "128b3d4b705883d8e9a23db0123d35ee26d97826705b72b133033d0f1eae8651",
+    "schedule/9/paragraph/1/2/h": "84fa982f36bd7241faabd965fa60ff58bf4e5e2babf45d9627ffb84b96cd0a07",
+    "schedule/9/paragraph/1/3": "129f67aec85c1b6ae4c18e276528ca52a8527e2cf5ad2654f1681e4e3cf29109",
+    "schedule/9/paragraph/1/3/a": "d7c0bc64522150056589664c22d428c208a49d1a5bee85e614d0b4b607012069",
+    "schedule/9/paragraph/1/3/b": "fda789831281163f5f57d779fef56de7a5ea16d863b36895025e68e111e835f9",
+    "schedule/9/paragraph/1/4": "2593b79e7d7cd3671585729823a6b92ad4608a84f95ed68709c6c2c8f4cd0f25"
+  },
+  "changed_addresses": [
+    "schedule/9/paragraph/1/2/g",
+    "schedule/9/paragraph/1/2/h",
+    "section/13/6/b",
+    "section/13/7",
+    "section/18/2",
+    "section/18/2/b",
+    "section/18/3",
+    "section/18/4",
+    "section/18/5",
+    "section/18/6/aa",
+    "section/18/6/b",
+    "section/18/6A",
+    "section/18/7/a",
+    "section/23/1",
+    "section/23/4"
+  ],
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2279/data.feed?results-count=100": "376952e99743e98f9c4eef9c9b3a82c20027c78cd31767267b70b6b879157c7f",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2317/data.feed?results-count=100": "029bbf228fa1dd0aaddb5b49d694a0d6722b07cabc4020fa78cc0f956f916554",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/96/data.feed?results-count=100": "3d4be0dc231bc177ce5a1031d3e7b2bf771c296394717b8d01b3f81c3274e985",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/93/data.feed?results-count=100": "3b8e50d421b0cdae3da9ae76d5b9aedc0320a067561328e3d7343f3901b0bf46",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/1458/data.feed?results-count=100": "ac6fef616d0f8cdfd4caf4b9d1745a103b68ab181c4ad5684187b81ed21bad40",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/1458/data.feed?results-count=100&sort=modified&page=2": "b4252e7fb362485ec411d2d23ab311c105ef26fe0612c20687d9fd7a4fb3d03d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/1425/data.feed?results-count=100": "4915ad1d22db6c78f3003792be87b12ffe3b3dbf137e3c0d7d2ff0334d8ac694",
+    "https://www.legislation.gov.uk/ukpga/2010/15/enacted/data.xml": "618b80a2166949cdb59ed85bfbf8f88f62b8b810253ff954c01a9f2865b170bc",
+    "https://www.legislation.gov.uk/ukpga/2010/15/part/2/2010-10-01/data.xml": "5e8ea73515e4f3a8dd6799231a3bc4691d5b41c59a8bb0e01496e03c1864fbab",
+    "https://www.legislation.gov.uk/ukpga/2010/15/part/2/2026-12-11/data.xml": "209690c87602258b1c5789de61b0cc6e7a2e29312612703cc19f75c1dd89cf0b",
+    "https://www.legislation.gov.uk/ukpga/2010/15/schedule/9/2026-12-11/data.xml": "d59bc30e7022cf0bb3cf03b7ac0265634d691a4ce3a201caa2d37d6a7b0542a8",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/159/2026-12-11/data.xml": "272f1a09c7f37d18816cb34b9bb3fc9339ae7b4b6eff80283261d7ed435c39f1",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/217/2026-12-11/data.xml": "f63b3d6916cd6b00ae70c58d429f0251bbba83c222ff30e15de809980229adac",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/39/2026-12-11/data.xml": "a6efc806745b3a95e8081b8523b9b866828009c7739e2c5dfb61de5444e6ef22",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/81/2026-12-11/data.xml": "dcc8d413ab3cba5cec3bc51cc4d356cd7ea25b95b7cda830f157bd806dd3764d",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/83/2026-12-11/data.xml": "5823f94ab975956360f6b9c587e1aa5a65e3c4de75354ceac7cf36382c2a1d10",
+    "https://www.legislation.gov.uk/ukpga/2013/30/enacted/data.xml": "ebf9e39baf8e543c3548e5e0b2e1b698d19de7d34251db48599108f403a8ef89",
+    "https://www.legislation.gov.uk/uksi/2010/2279/made/data.xml": "d9d05423536f8d5e9d1fc2923720b8252772c3e3b0255416e5e96108aae7383d",
+    "https://www.legislation.gov.uk/uksi/2010/2317/made/data.xml": "5fb1debc403f9f9bdf634bd7bf8846931bb998e5ee77d6a76b248e8e16d7f227",
+    "https://www.legislation.gov.uk/uksi/2011/96/made/data.xml": "06d54eb7229c5b82d1c19f3a71f401be39491cf3a7f991e0c28548d55c88fd1d",
+    "https://www.legislation.gov.uk/uksi/2014/93/made/data.xml": "7b9eb0767da4cb3c2cb5df737ce22a3aac2cacd319dfaaa461adadee98d90958",
+    "https://www.legislation.gov.uk/uksi/2019/1458/made/data.xml": "50382ba4e212970f95e30721d0c8c67575dff6452d2850371a12cdf1809eddee",
+    "https://www.legislation.gov.uk/uksi/2023/1425/made/data.xml": "52e83bf949416f4155bfbbb1cec539aab7740196ee7c6fcc336f693e76949242"
+  },
+  "capture_sha256": "3dea367a47725969d8017f2d3ae6655d725b8f6151bbfefb459ef643fcf5d5e0",
+  "model_and_parser_hashes": {
+    "UKLaw/Legislation/EqualityDirect2010.lean": "760be8e79b704025a2aea5262e2caae0a23593e2bc9ced5e77add6788d9ec2fa",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "audit/equality_direct_2010.py": "ff30947ae611f41eea2db4313946d87c074e2a58e578db3b85ca72270d2f2b57",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/uksc_catalogue.py": "a61aabb1c9f1b93fc9edf250395d87250c847ca754470706855fbdafb6ab93ca",
+    "audit/uksc_judgments.py": "fcf0e0bbf7724e0ade1d89a762b606520abd61a3967c78a7867c6ba3defbc394",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1"
+  },
+  "proof_sha256": "b8a0e6b8ed46f67118c896690fb610df6d98363fdf012277ad6083def4ff51fb",
+  "checks": 60
+}

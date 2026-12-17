@@ -1,0 +1,113 @@
+{
+  "dates": {
+    "fixedTermAssent": "2011-09-15",
+    "dissolutionAssent": "2022-03-24",
+    "defamationAssent": "1996-07-04",
+    "coronersAssent": "2009-11-12",
+    "scottishRepealAppointment": "2011-03-28",
+    "retainedEULawActAssent": "2023-06-29",
+    "firstMeeting2024": "2024-07-09",
+    "reviewDay": "2026-12-11"
+  },
+  "xml_sources": {
+    "https://www.legislation.gov.uk/asp/2010/13/schedule/7/paragraph/64/enacted/data.xml": "de9ea3868ec79608fa0168d614b0b2ee4b8246f6fd8b4da93cccf522c7457972",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/1996/31/data.feed?results-count=100": "84b95c922c692d7273e75bdeefe997b6e986bc339d242c030f5b365f3d5c1b43",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2022/11/data.feed?results-count=100": "6cfe3e814454b4f6d1597888c6ec40dac12fa1c3ec364d6dd8a402205a68017d",
+    "https://www.legislation.gov.uk/ssi/2011/178/made/data.xml": "4b3a0d031240bf01cc55598bb37358059117fad23be8df7db02f0255383cffac",
+    "https://www.legislation.gov.uk/ukpga/1996/31/section/19/enacted/data.xml": "009ff36142a301015845561c1b02a852fd1886e0e95f61e3af8cbadacbd2aaf0",
+    "https://www.legislation.gov.uk/ukpga/1996/31/section/20/2026-12-11/data.xml": "9e53e588d34bff867b21e8252079a439259c34764bd2aabad7a174756db630fd",
+    "https://www.legislation.gov.uk/ukpga/2009/25/schedule/23/part/2/enacted/data.xml": "2d322c69ed95bb6f7d556875b0ff33d5b0fcc0e4b0f44a887062b41f900df6de",
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/182/enacted/data.xml": "7955c6b8d1b186d3886b6027c5d833fedf6512c74d60d4c09304adb6da140a97",
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/73/enacted/data.xml": "3217c6ae2f5dde8ca94c53a8c4a256891d155a2986b3535c60de948415f4b74f",
+    "https://www.legislation.gov.uk/ukpga/2011/14/2022-03-23/data.xml": "1ad9035bc6246cb10008ab0c0a23f8e6915ecce1da1da00943f6f3a5133af39e",
+    "https://www.legislation.gov.uk/ukpga/2011/14/section/7/enacted/data.xml": "79e04275ee693a2b9ed2777963adba3868ee90790e8064b28cfa0822fe44768d",
+    "https://www.legislation.gov.uk/ukpga/2022/11/enacted/data.xml": "e1b731d87a6f66d0cea5fb769f4b5a02c3d56ef3377980b6b0ad6f1961630f1c",
+    "https://www.legislation.gov.uk/ukpga/2023/28/enacted/data.xml": "a91f614def8b40a3d1647c92b91712d066ac332fb2016a2d4a60530671b0d152",
+    "https://www.legislation.gov.uk/ukpga/2023/28/section/18/enacted/data.xml": "aa17070c79128a61f54714a319f44c15f4d0f0d1c93dec4d0fb62104a4fe7489"
+  },
+  "hansard_review": {
+    "url": "https://hansard.parliament.uk/Commons/2024-07-09/debates/A2DFC339-91FC-45F9-B71D-D2D4C78DFB7F/HouseOfCommons",
+    "first_meeting": "2024-07-09"
+  },
+  "effects": {
+    "dissolution": {
+      "path": "/changes/affected/ukpga/2022/11/data.feed",
+      "total_reported": 43,
+      "unique_entries": 43,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2022/11/data.feed?results-count=100",
+          "sha256": "6cfe3e814454b4f6d1597888c6ec40dac12fa1c3ec364d6dd8a402205a68017d",
+          "start": 1,
+          "entries": 43,
+          "updated": "2026-12-11T19:59:56.892325Z",
+          "effect_entries": 43
+        }
+      ]
+    },
+    "criminal_libel_saving": {
+      "path": "/changes/affected/ukpga/1996/31/data.feed",
+      "total_reported": 78,
+      "unique_entries": 78,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/1996/31/data.feed?results-count=100",
+          "sha256": "84b95c922c692d7273e75bdeefe997b6e986bc339d242c030f5b365f3d5c1b43",
+          "start": 1,
+          "entries": 78,
+          "updated": "2026-12-11T20:02:40.274369Z",
+          "effect_entries": 78
+        }
+      ]
+    }
+  },
+  "saving_effects": [
+    {
+      "scope": "s. 20(2)",
+      "type": "repealed",
+      "extent": "E+W",
+      "authority": "http://www.legislation.gov.uk/id/ukpga/2009/25",
+      "stages": [
+        {
+          "Applied": "true",
+          "Date": "2010-01-12",
+          "Qualification": "wholly in force"
+        }
+      ]
+    },
+    {
+      "scope": "s. 20(2)",
+      "type": "repealed",
+      "extent": "S",
+      "authority": "http://www.legislation.gov.uk/id/asp/2010/13",
+      "stages": [
+        {
+          "Applied": "true",
+          "Prospective": "true",
+          "Qualification": ""
+        },
+        {
+          "CommencingURI": "http://www.legislation.gov.uk/id/ssi/2011/178",
+          "CommencingClass": "ScottishStatutoryInstrument",
+          "Date": "2011-03-28",
+          "Qualification": "wholly in force",
+          "CommencingYear": "2011",
+          "CommencingNumber": "178"
+        }
+      ]
+    }
+  ],
+  "retained_repeal_annotations": [
+    [
+      "S",
+      "key-21ef41c99a01e72a3641cafae6a85917"
+    ]
+  ],
+  "lean_sources_sha256": "0440d37745e063594814f737d8d56ad599701a2d15d2e9e9dcc84e4ddf4d265a"
+}

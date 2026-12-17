@@ -1,0 +1,155 @@
+{
+  "act_rows": 587,
+  "as_of": "2026-12-11",
+  "changes_feed_coverage": {
+    "distinct_reported_ids": 950,
+    "effect_occurrences": 1165,
+    "effect_type_counts": {
+      "Sch. 1 para. 7 renumbered as Sch. 1 para. 7(2)": 1,
+      "applied": 4,
+      "applied in part": 1,
+      "coming into force": 162,
+      "disapplied in part": 6,
+      "excluded": 2,
+      "excluded by 1998 c. 41, s. 60A(10) (as inserted)": 1,
+      "excluded by 2006 c. 51, s. 12(3) (as inserted)": 1,
+      "inserted": 14,
+      "omitted": 67,
+      "power to exclude conferred": 1,
+      "repealed": 1,
+      "revoked": 714,
+      "substituted": 5,
+      "substituted for s. 1(f)(ii)(iii)": 1,
+      "substituted for s. 7(2)-(4)": 1,
+      "word inserted": 2,
+      "word substituted": 40,
+      "words inserted": 13,
+      "words omitted": 28,
+      "words revoked": 3,
+      "words substituted": 97
+    },
+    "feeds": [
+      {
+        "complete": true,
+        "error": "",
+        "path": "/changes/affected/ukpga/2023/28/data.feed",
+        "total_reported": 100,
+        "unique_entries": 100
+      },
+      {
+        "complete": true,
+        "error": "",
+        "path": "/changes/affecting/ukpga/2023/28/data.feed",
+        "total_reported": 929,
+        "unique_entries": 929
+      },
+      {
+        "complete": true,
+        "error": "",
+        "path": "/changes/affecting/uksi/2023/1143/data.feed",
+        "total_reported": 136,
+        "unique_entries": 136
+      }
+    ],
+    "ids_with_multiple_variants": 0,
+    "pages": 13,
+    "records_without_id": 0,
+    "unique_record_variants": 950
+  },
+  "disapplications": 7,
+  "effects_sources_sha256": "e992d533edd36e31de8569291cb2e97f6c20d1104863ec5e3a393e2151a98c63",
+  "exception_types": {
+    "needsIdentity": 19,
+    "northernIrelandOnly": 3,
+    "sameExtent": 4,
+    "unmatched": 561
+  },
+  "identities": {
+    "linkedPrintedIdentifier": 542,
+    "printedIdentifier": 26,
+    "unresolvedIdentifier": 19
+  },
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "ledger_sha256": {
+    "regulation-5-ledger.jsonl.gz": "3f3cb8043a53ec2a1bcc491f885b8eeaf64b67f4b0667c9e1c552f889a5583a1",
+    "schedule-ledger.jsonl.gz": "673010fbcc3dfa785adcf703316d1974da08c8538be9240389f532fcddae5b5c"
+  },
+  "making_dates_checked": {
+    "uksi/2023/1143": [
+      "2023-10-25"
+    ],
+    "uksi/2024/976": [
+      "2024-09-17"
+    ]
+  },
+  "model_sha256": "42637a3a34930cff591850ffba1c2484de59d9df250418d54e239e4a00c95907",
+  "outcomes": {
+    "GB": {
+      "disapplied": 4,
+      "needsScopeEvidence": 19,
+      "revoked": 548,
+      "revokedInPart": 16
+    },
+    "NI": {
+      "disapplied": 7,
+      "needsScopeEvidence": 19,
+      "revoked": 545,
+      "revokedInPart": 16
+    }
+  },
+  "proof_batches": [
+    {
+      "file": "Sunset01.lean",
+      "rows": 64,
+      "sha256": "2cb052ab7cf374d39a80396a258d343c3908067a55c307d1ba22eb26fcfc3203"
+    },
+    {
+      "file": "Sunset02.lean",
+      "rows": 64,
+      "sha256": "810a85d7f2c82457bc45c681b095bbf8274e56b90beafbff7b40323504e2a716"
+    },
+    {
+      "file": "Sunset03.lean",
+      "rows": 64,
+      "sha256": "3789b9f0bbec4a64f06d3253cd68a320e2df856ade488992a5b355e4a922a93f"
+    },
+    {
+      "file": "Sunset04.lean",
+      "rows": 64,
+      "sha256": "e858975fef4c0640e6d88870d32116e34e1d5ef99306c006633e38054dbf1ca8"
+    },
+    {
+      "file": "Sunset05.lean",
+      "rows": 64,
+      "sha256": "4f0224c82daaed12e0cfe410806852a3207fd0bbe588f8d1f9925ba8b0df2682"
+    },
+    {
+      "file": "Sunset06.lean",
+      "rows": 64,
+      "sha256": "9c1e972e081da19f8d53d115c92f7191acc7273264d15cd2f14d08f95a0108b2"
+    },
+    {
+      "file": "Sunset07.lean",
+      "rows": 64,
+      "sha256": "01d01af9f43ff62525c008d9d181852a1bf4b833cea83f7cb4b2c9b3c934d787"
+    },
+    {
+      "file": "Sunset08.lean",
+      "rows": 64,
+      "sha256": "f9a4613e655bf078e6bdb1175f848ee6c177f72640efdc8a94ea5b669e12a571"
+    },
+    {
+      "file": "Sunset09.lean",
+      "rows": 64,
+      "sha256": "c793dc9b59a12048b8d520f0f11d1ec2aafc3a94b40ccbcd776a39ffa6834ce1"
+    },
+    {
+      "file": "Sunset10.lean",
+      "rows": 11,
+      "sha256": "e416906670e3fa1d19fbb857650e2a3de87351fdf39840d1a1ed3529f1818ea4"
+    }
+  ],
+  "regulation_5_rows_with_unparsed_scope": 10,
+  "separate_regulation_5_rows": 93,
+  "source_receipts_sha256": "dabada685f45046ae1868a75f11b9d4fe803966e4de8ec29a57f79c386cf54f5"
+}

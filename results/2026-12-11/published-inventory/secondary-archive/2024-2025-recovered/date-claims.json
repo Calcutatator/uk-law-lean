@@ -1,0 +1,990 @@
+[
+  {
+    "index": 0,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-09-01",
+      "offset": 0
+    },
+    "made": "2024-05-16",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-09-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 1,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-11-21",
+      "offset": 0
+    },
+    "made": "2024-10-30",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-11-21",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 2,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-03-31",
+      "offset": 0
+    },
+    "made": "2024-02-26",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-03-31",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 3,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-01-01",
+      "offset": 0
+    },
+    "made": "2024-12-09",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-01-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 4,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2024-12-12",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 5,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-03-22",
+      "offset": 0
+    },
+    "made": "2024-03-21",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-03-22",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 6,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-08",
+      "offset": 0
+    },
+    "made": "2024-03-25",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-08",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 7,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-05-01",
+      "offset": 0
+    },
+    "made": "2024-03-26",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-05-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 8,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2024-04-03",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 9,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-07-11",
+      "offset": 0
+    },
+    "made": "2025-06-19",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-07-11",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 10,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2025-02-14",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 11,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-03-31",
+      "offset": 0
+    },
+    "made": "2025-03-05",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-03-31",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 12,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-04-07",
+      "offset": 0
+    },
+    "made": "2025-03-26",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-04-07",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 13,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-03-21",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 14,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-08",
+      "offset": 0
+    },
+    "made": "2024-01-23",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-08",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 2
+  },
+  {
+    "index": 15,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-02-07",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 16,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-02-21",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 17,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-03-20",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 2
+  },
+  {
+    "index": 18,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-11-17",
+      "offset": 0
+    },
+    "made": "2025-10-21",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-11-17",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 19,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2026-01-01",
+      "offset": 0
+    },
+    "made": "2025-11-04",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2026-01-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 20,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-03-31",
+      "offset": 0
+    },
+    "made": "2025-02-18",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-03-31",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 21,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-11-08",
+      "offset": 0
+    },
+    "made": "2024-10-16",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-11-08",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 22,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-11-27",
+      "offset": 0
+    },
+    "made": "2024-11-06",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-11-27",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 23,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-12-13",
+      "offset": 0
+    },
+    "made": "2024-11-14",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-12-13",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 24,
+    "formula": {
+      "kind": "daysAfterMaking",
+      "day": "",
+      "offset": 21
+    },
+    "made": "2024-11-19",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-12-10",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 25,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-12-18",
+      "offset": 0
+    },
+    "made": "2024-12-17",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-12-18",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 26,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-06",
+      "offset": 0
+    },
+    "made": "2024-02-22",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-06",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 27,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-02-26",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 28,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-03-20",
+      "offset": 0
+    },
+    "made": "2024-02-20",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-03-20",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 29,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-03-11",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 30,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-01",
+      "offset": 0
+    },
+    "made": "2024-03-12",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 31,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-04-08",
+      "offset": 0
+    },
+    "made": "2024-03-15",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-04-08",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 32,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-05-06",
+      "offset": 0
+    },
+    "made": "2024-04-12",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-05-06",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 33,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-05-24",
+      "offset": 0
+    },
+    "made": "2024-05-22",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-05-24",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 34,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-06-03",
+      "offset": 0
+    },
+    "made": "2024-05-29",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-06-03",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 35,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-01-01",
+      "offset": 0
+    },
+    "made": "2024-07-08",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-01-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 36,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2024-08-21",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 37,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-10-01",
+      "offset": 0
+    },
+    "made": "2024-09-03",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-10-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 38,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2026-04-01",
+      "offset": 0
+    },
+    "made": "2025-12-15",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2026-04-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 39,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2025-07-10",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 40,
+    "formula": {
+      "kind": "daysAfterMaking",
+      "day": "",
+      "offset": 1
+    },
+    "made": "2025-07-16",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-07-17",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 41,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-11-29",
+      "offset": 0
+    },
+    "made": "2024-11-06",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-11-29",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 42,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2024-01-30",
+      "offset": 0
+    },
+    "made": "2024-01-08",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2024-01-30",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 43,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-11-21",
+      "offset": 0
+    },
+    "made": "2025-11-19",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-11-21",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 2
+  },
+  {
+    "index": 44,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-12-25",
+      "offset": 0
+    },
+    "made": "2025-11-25",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-12-25",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 45,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-12-25",
+      "offset": 0
+    },
+    "made": "2025-11-28",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-12-25",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 46,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2026-01-01",
+      "offset": 0
+    },
+    "made": "2025-12-03",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2026-01-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 47,
+    "formula": {
+      "kind": "unresolved",
+      "day": "",
+      "offset": 0
+    },
+    "made": "2025-12-03",
+    "cessation": "",
+    "reading": {
+      "kind": "unresolvedWording",
+      "day": "",
+      "position": null,
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 48,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2026-01-01",
+      "offset": 0
+    },
+    "made": "2025-12-09",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2026-01-01",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 49,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2026-10-31",
+      "offset": 0
+    },
+    "made": "2025-12-12",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2026-10-31",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 50,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-12-31",
+      "offset": 0
+    },
+    "made": "2025-12-17",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-12-31",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  },
+  {
+    "index": 51,
+    "formula": {
+      "kind": "namedDay",
+      "day": "2025-03-28",
+      "offset": 0
+    },
+    "made": "2025-03-04",
+    "cessation": "",
+    "reading": {
+      "kind": "calendarDay",
+      "day": "2025-03-28",
+      "position": "beforeAuditDay",
+      "precedes_making_day": false,
+      "cessation_day_on_or_before_audit_day": false,
+      "cessation_precedes_start_day": false
+    },
+    "uses": 1
+  }
+]

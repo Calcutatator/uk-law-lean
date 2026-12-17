@@ -1,0 +1,226 @@
+{
+  "as_of": "2026-12-11",
+  "current_order": {
+    "url": "https://www.legislation.gov.uk/uksi/2024/997/made/data.xml",
+    "sha256": "bda69576bccebc6065043d2d6f0305898c68b0b68e7951cf94d7a508057ed9d5",
+    "checked_clauses": [
+      "article/1",
+      "article/2/2",
+      "article/3",
+      "schedule/paragraph/1",
+      "schedule/paragraph/2/1",
+      "schedule/paragraph/4/2",
+      "schedule/paragraph/4/3",
+      "schedule/paragraph/6/1",
+      "schedule/paragraph/6",
+      "schedule/paragraph/6/3",
+      "schedule/paragraph/6/4/a",
+      "schedule/paragraph/6/4/b",
+      "schedule/paragraph/7/2",
+      "schedule/paragraph/7/4",
+      "schedule/paragraph/13/1",
+      "schedule/paragraph/13/8",
+      "schedule/paragraph/19/1",
+      "schedule/paragraph/19/1/a",
+      "schedule/paragraph/19/1/b",
+      "schedule/paragraph/19/1/c",
+      "schedule/paragraph/19/2",
+      "schedule/paragraph/19/3",
+      "schedule/paragraph/20/1",
+      "schedule/paragraph/20/2",
+      "schedule/paragraph/63",
+      "schedule/paragraph/63/a",
+      "schedule/paragraph/63/b"
+    ],
+    "changes": {
+      "path": "/changes/affected/uksi/2024/997/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024/997/data.feed?results-count=100",
+          "sha256": "cbe71021aba677d54b90a8751a2a5f3b9e04fb30ab1202bb7763c871a557d958",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T09:31:12.210325Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "former_order": {
+    "url": "https://www.legislation.gov.uk/uksi/2009/224/made/data.xml",
+    "sha256": "bea53589d767e891ebfb29cc7778773611d87823e641dfe42ae282c635576f1f",
+    "checked_clauses": [
+      "article/1",
+      "schedule/paragraph/11/1",
+      "schedule/paragraph/18/1"
+    ],
+    "changes": {
+      "path": "/changes/affected/uksi/2009/224/data.feed",
+      "total_reported": 18,
+      "unique_entries": 18,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2009/224/data.feed?results-count=100",
+          "sha256": "d9ba0db52c8d772a90d8818dbbfeca5e1f85bbfe486cc471a8fc4b4920fd41e4",
+          "start": 1,
+          "entries": 18,
+          "updated": "2026-12-12T09:32:02.350132Z",
+          "effect_entries": 18
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "revocation": {
+      "type": "revoked",
+      "attributes": {
+        "AffectingNumber": "997",
+        "AffectedYear": "2009",
+        "AffectingYear": "2024",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2024/997",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "RequiresApplied": "true",
+        "Row": "5",
+        "Applied": "false",
+        "AffectedNumber": "224",
+        "EffectId": "key-f9907dcbac9302a0c5e1ed99ea4d4fe3",
+        "Type": "revoked",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "Created": "2024-10-08T15:10:05Z",
+        "URI": "http://www.legislation.gov.uk/id/effect/uksi-2024-997-jmvyyy75-5",
+        "AffectedClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedURI": "http://www.legislation.gov.uk/id/uksi/2009/224",
+        "AffectingProvisions": "art. 3",
+        "AffectedProvisions": "Order"
+      },
+      "id": "key-f9907dcbac9302a0c5e1ed99ea4d4fe3",
+      "affected_act": "uksi/2009/224",
+      "affecting_act": "uksi/2024/997",
+      "affected_label": "Order",
+      "affecting_label": "art. 3",
+      "affected_refs": [],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 3",
+          "path": "uksi/2024/997/article/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/997/article/3"
+          }
+        }
+      ],
+      "affected_path": null,
+      "affecting_path": "uksi/2024/997/article/3",
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "Sch.",
+          "path": "uksi/2024/997/schedule",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/997/schedule"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "rule 63",
+          "path": "uksi/2024/997/schedule/rule/63",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-rule-63",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/997/schedule/rule/63",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch.",
+          "path": "uksi/2024/997/schedule",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/997/schedule"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "rule 1",
+          "path": "uksi/2024/997/schedule/rule/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-rule-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2024/997/schedule/rule/1",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2024-12-02",
+            "Qualification": "wholly in force"
+          },
+          "day": "2024-12-02",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "dockets": {
+    "bermuda_2024_0094": {
+      "url": "https://jcpc.uk/cases/jcpc-2024-0094",
+      "sha256": "a16e3be2a64c03c2e0e86ee6e2ac9336932951d28195cbd8972de1c107abd198",
+      "title": "A and 6 others (Appellants) v C and 13 others (Respondents)",
+      "published_fields": {
+        "date-of-issue": "19 November 2024",
+        "judgment-date": "19 March 2026",
+        "neutral-citation-number": "[2026] UKPC 11"
+      }
+    },
+    "sinclair_2025_0066": {
+      "url": "https://jcpc.uk/cases/jcpc-2025-0066",
+      "sha256": "16a32cd4a62b7da2255179e6fb51121dae1cac40d067b6b4092c00223381a7ea",
+      "title": "Robert Archbald Gilchrist Sinclair (Appellant) v Ian Charles Domaille and 3 others (Respondents) (Guernsey)",
+      "published_fields": {
+        "date-of-issue": "14 July 2025",
+        "pta-decision-date": "10 December 2025",
+        "pta-outcome": "Granted"
+      }
+    }
+  },
+  "dates": {
+    "rule_2009_start": "2009-04-21",
+    "made": "2024-10-02",
+    "order_ordinary_start": "2024-10-03",
+    "rule_2024_start": "2024-12-02",
+    "bermuda_issue": "2024-11-19",
+    "bermuda_judgment": "2026-03-19",
+    "sinclair_lower_decision": "2025-04-10",
+    "sinclair_issue": "2025-07-14",
+    "sinclair_grant": "2025-12-10"
+  },
+  "model_sha256": "3469812d737f5e454008461b8b3048713c1cf8eb63e9dd7728d97b94a9a70661",
+  "generated_proof_sha256": "335e294f9e7ce3f7d85c89b5b7a7e36d21fdf436c0e62c99a7122512aa1e1287"
+}

@@ -1,0 +1,231 @@
+{
+  "as_of": "2026-12-11",
+  "scottish_renting": {
+    "old_item": "ssi/2026/113",
+    "replacement_item": "ssi/2026/125",
+    "old": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/113/made/data.xml",
+      "sha256": "e2ebde58552fc2f2cf0d7b637f116c7b53d52910dfce7f99716218e28b36a6e0"
+    },
+    "new": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/125/made/data.xml",
+      "sha256": "4969f05ff2ea34e00c01723d7d7f5d91ca6031a4c1feafdb0cf305683f4d0ff2"
+    },
+    "revised_old": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/113/2026-12-11/data.xml",
+      "sha256": "d74ca7ba97a40a7a35cf43fa25ad503104f7e7b91b5e2326d27ae4a21390e659"
+    },
+    "revocation_wording": "The Renters’ Rights Act 2025 (Commencement) (Scotland) Regulations 2026 are revoked.",
+    "revocation_day": "2026-04-30",
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/ssi/2026/113/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/113/data.feed?results-count=100",
+            "sha256": "d72d1491b289e96e04bd872bb3d7c790488993d7b2de53235447488263f1d4ea",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-11T16:45:59.529396Z",
+            "effect_entries": 1
+          }
+        ]
+      },
+      "effects": [
+        {
+          "target": "Regulations",
+          "type": "revoked",
+          "day": "2026-04-30",
+          "effect_id": "key-65139f9a8bd6c9fdf26dade0c89cca96",
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/113/data.feed?results-count=100",
+          "sha256": "d72d1491b289e96e04bd872bb3d7c790488993d7b2de53235447488263f1d4ea"
+        }
+      ]
+    },
+    "parent": {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/enacted/data.xml",
+      "sha256": "f7180e31b6c3465f3a6b42a0d61bde11efcb6f3080ae50fc98d8e9996b1eef00"
+    },
+    "original_statutory_start": "2026-05-01",
+    "successor_self_start": "2026-04-30",
+    "successor_statutory_start": "2026-05-01",
+    "appointed": [
+      "section/50",
+      "section/51",
+      "section/52",
+      "section/53",
+      "section/54",
+      "section/55"
+    ],
+    "conduct_clause": "Sections 6A and 6B of the 2016 Act (as inserted by section 50(2) of the Act) apply only in relation to conduct occurring on or after 1 May 2026.",
+    "continuing_conduct_clause": "For the purposes of paragraph (1), conduct which began prior to 1 May 2026 and continues on or after 1 May 2026 is taken to have occurred on 1 May 2026."
+  },
+  "sentencing": {
+    "old_item": "uksi/2026/609",
+    "replacement_item": "uksi/2026/953",
+    "old": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/609/made/data.xml",
+      "sha256": "0551200e7ecc165e8d6e9eea61cbb10e8796b76866f7c8c464b8dd2e0c0d0114"
+    },
+    "new": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/953/made/data.xml",
+      "sha256": "233de3270bc6842c705a792d44af748e51cdc01c18aeab6308400ebbfda70c12"
+    },
+    "revised_old": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/609/2026-12-11/data.xml",
+      "sha256": "c791f117c413e8a1c119b3211f0381930e58f75c44050e2f40a4227fd8a58eaa"
+    },
+    "revocation_wording": "The Sentencing Act 2026 (Commencement No. 4) Regulations 2026 are revoked.",
+    "revocation_day": "2026-09-01",
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/uksi/2026/609/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/609/data.feed?results-count=100",
+            "sha256": "55181d386780619dd64a2c648dbb0260e03079102b5dca5958e915f0d1ea0769",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-11T16:47:04.160769Z",
+            "effect_entries": 6
+          }
+        ]
+      },
+      "effects": [
+        {
+          "target": "Regulations",
+          "type": "revoked",
+          "day": "2026-09-01",
+          "effect_id": "key-84779a0fe18b80f3f4684c92def4df21",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/609/data.feed?results-count=100",
+          "sha256": "55181d386780619dd64a2c648dbb0260e03079102b5dca5958e915f0d1ea0769"
+        }
+      ]
+    },
+    "parent": {
+      "url": "https://www.legislation.gov.uk/ukpga/2026/2/enacted/data.xml",
+      "sha256": "d306047f4924118df4bfb97453f4d978253093576d5af7246aef1098ae3ede17"
+    },
+    "first_old_appointment": "2026-09-02",
+    "first_new_appointment": "2026-10-01",
+    "curfew_day": "2027-10-12",
+    "fixed_provisions": [
+      "section/23/1",
+      "section/23/2",
+      "section/23/6",
+      "section/23/8",
+      "section/23/11/b",
+      "section/23/11/c",
+      "section/23/12",
+      "section/23/13",
+      "section/23/14",
+      "section/23/15",
+      "section/24/1/a",
+      "section/24/2",
+      "section/24/3/a",
+      "section/24/5/a",
+      "section/24/6"
+    ],
+    "phased_provisions": [
+      "section/23/3",
+      "section/23/4",
+      "section/23/5",
+      "section/23/7",
+      "section/23/10",
+      "section/23/11/a",
+      "section/23/11/d"
+    ],
+    "phases": [
+      {
+        "clause": "regulation/3/2/a",
+        "lower_inclusive": 0,
+        "upper_exclusive": 575,
+        "day": "2026-10-01",
+        "wording": "1st October 2026, where the relevant sentence is less than 575 days;"
+      },
+      {
+        "clause": "regulation/3/2/b",
+        "lower_inclusive": 575,
+        "upper_exclusive": 883,
+        "day": "2026-10-13",
+        "wording": "13th October 2026, where the relevant sentence is greater than 574 days and less than 883 days;"
+      },
+      {
+        "clause": "regulation/3/2/c",
+        "lower_inclusive": 883,
+        "upper_exclusive": 1163,
+        "day": "2026-11-10",
+        "wording": "10th November 2026, where the relevant sentence is greater than 882 days and less than 1163 days;"
+      },
+      {
+        "clause": "regulation/3/2/d",
+        "lower_inclusive": 1163,
+        "upper_exclusive": 1562,
+        "day": "2026-12-08",
+        "wording": "8th December 2026, where the relevant sentence is greater than 1162 days and less than 1562 days;"
+      },
+      {
+        "clause": "regulation/3/2/e",
+        "lower_inclusive": 1562,
+        "upper_exclusive": 2122,
+        "day": "2027-01-12",
+        "wording": "12th January 2027, where the relevant sentence is greater than 1561 days and less than 2122 days;"
+      },
+      {
+        "clause": "regulation/3/2/f",
+        "lower_inclusive": 2122,
+        "upper_exclusive": 2759,
+        "day": "2027-02-09",
+        "wording": "9th February 2027, where the relevant sentence is greater than 2121 days and less than 2759 days;"
+      },
+      {
+        "clause": "regulation/3/2/g",
+        "lower_inclusive": 2759,
+        "upper_exclusive": 3284,
+        "day": "2027-03-09",
+        "wording": "9th March 2027, where the relevant sentence is greater than 2758 days and less than 3284 days;"
+      },
+      {
+        "clause": "regulation/3/2/h",
+        "lower_inclusive": 3284,
+        "upper_exclusive": 3655,
+        "day": "2027-04-13",
+        "wording": "13th April 2027, where the relevant sentence is greater than 3283 days and less than 3655 days;"
+      },
+      {
+        "clause": "regulation/3/2/i",
+        "lower_inclusive": 3655,
+        "upper_exclusive": 4397,
+        "day": "2027-05-11",
+        "wording": "11th May 2027, where the relevant sentence is greater than 3654 days and less than 4397 days;"
+      },
+      {
+        "clause": "regulation/3/2/j",
+        "lower_inclusive": 4397,
+        "upper_exclusive": null,
+        "day": "2027-06-08",
+        "wording": "8th June 2027, where the relevant sentence is greater than 4396 days."
+      }
+    ],
+    "model_clauses": {
+      "regulation/1/2": "These Regulations extend to England and Wales.",
+      "regulation/3/1": "Subject to regulations 5 and 6, in relation to a person who is serving a sentence of imprisonment or detention imposed before 1st October 2026 and who, immediately before that date, is in custody or detention pursuant to the sentence, the provisions in regulation 2(b) come into force on the relevant day.",
+      "regulation/3/3/a": "where the person is serving two or more concurrent sentences of imprisonment or detention immediately before 1st October 2026, the longest of those sentences at that time;",
+      "regulation/3/4/b": "where a person is serving two or more consecutive sentences immediately before 1st October 2026, the aggregate length of those sentences.",
+      "regulation/4": "Subject to regulations 5 and 6, in relation to a person who is serving a sentence of imprisonment or detention imposed before 1st October 2026 and who, immediately before that date, is on licence subject to a curfew condition within the meaning of section 253 of the Criminal Justice Act 2003, the provisions in regulation 2(b) come into force on 12th October 2027.",
+      "regulation/5": "The provisions listed in regulation 2 do not come into force in relation to a sentence for an offence listed in the Schedule to these Regulations.",
+      "regulation/6": "Section 23(10) of the Act (release) does not come into force in relation to a sentence under section 91 of the Powers of Criminal Courts (Sentencing) Act 2000 or section 250 of the Sentencing Code."
+    }
+  },
+  "lean_facts_sha256": "6d8f7c36d91dbd73b1973fc8c2a794664c2918076adeace7143ed9ff12d800a1"
+}

@@ -1,0 +1,601 @@
+{
+  "documents": {
+    "wsi/2015/1679/made": {
+      "url": "https://www.legislation.gov.uk/wsi/2015/1679/made/data.xml",
+      "sha256": "f61f97150a64f5ecacde3206b1bf0ec43c40f8b76f94953c084f1a07f047edd5"
+    },
+    "wsi/2015/1679/made/welsh": {
+      "url": "https://www.legislation.gov.uk/wsi/2015/1679/made/welsh/data.xml",
+      "sha256": "db78e082271d567792d26f54aee62b48a4482f65222e2b7df267ac3ffe0184c0"
+    },
+    "ukpga/2004/30/section/43/2026-12-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/section/43/2026-12-11/data.xml",
+      "sha256": "6fd311dd70e37e708cd574afe684e1fc29ea7529cb8f723e02ab0f633917501d"
+    },
+    "ukpga/2009/25/schedule/21/paragraph/50/2026-12-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/schedule/21/paragraph/50/2026-12-11/data.xml",
+      "sha256": "253269477bd2594c49965e2f2448faa192855c6356f969a9114dab38b1d32114"
+    },
+    "ukpga/2009/25/schedule/21/paragraph/50/enacted": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/schedule/21/paragraph/50/enacted/data.xml",
+      "sha256": "ad888ea01428a2b240a0579aba13f4dd1d8a211e5ff6cb340930c221d53e769e"
+    },
+    "ukpga/2009/25/section/182/enacted": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/182/enacted/data.xml",
+      "sha256": "7955c6b8d1b186d3886b6027c5d833fedf6512c74d60d4c09304adb6da140a97"
+    },
+    "ukpga/2004/30/section/43/enacted": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/section/43/enacted/data.xml",
+      "sha256": "2d9edf6a648a9bceec063455cff9540c3eda2d680e5f07706eda620f1f2d2b2e"
+    },
+    "ukpga/2004/30/2026-12-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/2026-12-11/data.xml",
+      "sha256": "fcc6aa08cc04e5cd6d87acb170d281368ee574603f04b9db4ee01d64b9a07a8e"
+    },
+    "ukpga/2009/25/2026-12-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/2026-12-11/data.xml",
+      "sha256": "b81276a304b7fd574cf89d4a49885f81449d8e9eb08cd59175ffd5eba160b9dd"
+    },
+    "uksi/2013/1869/made": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1869/made/data.xml",
+      "sha256": "91011186a69de6f13552b14d3a924aabf29b57735a99a37a957c541f386de63e"
+    },
+    "uksi/2024/516/made": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/516/made/data.xml",
+      "sha256": "b0b7e1894fe816e9d4652378545606822c621b1c357ceb66d8c60b5ef49c7750"
+    },
+    "ukpga/2004/30/enacted": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/enacted/data.xml",
+      "sha256": "d3b00377b500097b79bb0e0c55ece6edbb43fd2a8d4b64d050b72543195ae4f4"
+    },
+    "ukpga/2004/30/section/27/2015-09-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/section/27/2015-09-11/data.xml",
+      "sha256": "35dcb8aafb14e8d97289fd96d59b171e1ecde4c82a72b4019e58b5c67a3c89b7"
+    },
+    "ukpga/2004/30/section/27/2015-09-12": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/section/27/2015-09-12/data.xml",
+      "sha256": "91843cd4f96278223e92cbca37aaa94cb337608d3598388424ddf398a6796256"
+    },
+    "ukpga/2004/30/section/27/enacted": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/section/27/enacted/data.xml",
+      "sha256": "e0f3df4152a449f69f957d0c0923312446858c680c8b786687915919f9fe19fb"
+    },
+    "anaw/2013/4/section/8/2021-05-01/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-05-01/welsh/data.xml",
+      "sha256": "15f2fc14e126d66987c69cfef40e1b0ca88fb3a18e488b176c9e9571642112ae"
+    },
+    "anaw/2013/4/section/8/2021-05-01": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-05-01/data.xml",
+      "sha256": "50f72b08e469322c14ed8356637b0302880d50068f5f4b150dcf225e4f83af65"
+    },
+    "anaw/2013/4/section/8/2021-04-30/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-30/welsh/data.xml",
+      "sha256": "55bd5a242b4a05858b5e0ce8a5f122e3f800345d82e86ccff3f9491e351f4816"
+    },
+    "anaw/2013/4/section/8/2021-04-01/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-01/welsh/data.xml",
+      "sha256": "e5e6d4fb24d7c6be2b9b6121967c8e7cc9ff8d02e7c0c7a97099a879d0eafb40"
+    },
+    "anaw/2013/4/section/8/2026-12-11/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2026-12-11/welsh/data.xml",
+      "sha256": "b9ddf5a60a2fac8d1bb2b5e80c8df57d2493d0a7ce428a6101d78029e02f57de"
+    },
+    "anaw/2013/4/section/8/2024-01-01/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2024-01-01/welsh/data.xml",
+      "sha256": "95c1695c664fcede1f3c2220635f7f95a7219f4c2e41f55982e5c201d4c9c356"
+    },
+    "anaw/2013/4/section/8/2021-04-01": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-01/data.xml",
+      "sha256": "470a649203517cef79673b025d5c03249707399c5bec87d42de927dbb50507a7"
+    },
+    "wsi/2021/231/made": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/231/made/data.xml",
+      "sha256": "54d0c402906e3f1d609c569564a70c349a35ab64e3d2c6a39ef270e6a52ce4d7"
+    },
+    "wsi/2021/231/made/welsh": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/231/made/welsh/data.xml",
+      "sha256": "b17509acd974e3b3da33facd0ec0cd130a89d2ff2b5a33d65f5bd625fef71727"
+    },
+    "asc/2021/1/enacted": {
+      "url": "https://www.legislation.gov.uk/asc/2021/1/enacted/data.xml",
+      "sha256": "d230dd3ef2421cb7dfb6343e24854e3cc7d96fb8031651cff20710a5dc273212"
+    },
+    "asc/2021/1/enacted/welsh": {
+      "url": "https://www.legislation.gov.uk/asc/2021/1/enacted/welsh/data.xml",
+      "sha256": "01924035d188d209a8063a5f5e9b8fb7e82614b422310b5ceda1b81e199378f5"
+    },
+    "asc/2024/4/enacted": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/enacted/data.xml",
+      "sha256": "3aab3ccba91f4fb14b785e709cb415705d61ba595fe6918c86d2a7c87b3b4b4f"
+    },
+    "asc/2024/4/enacted/welsh": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/enacted/welsh/data.xml",
+      "sha256": "cedd5fc97f0b947dc74666e5b38099f14e4a701c565f961bfe9af9b931c8deff"
+    },
+    "asc/2024/5/enacted": {
+      "url": "https://www.legislation.gov.uk/asc/2024/5/enacted/data.xml",
+      "sha256": "da5342ab816a0496bbbb98c32fed3bb33140dd263bb8fec7542ba4faf201a5ee"
+    },
+    "asc/2024/5/enacted/welsh": {
+      "url": "https://www.legislation.gov.uk/asc/2024/5/enacted/welsh/data.xml",
+      "sha256": "88a42532a31a0f9153c406bdb42f39c5bfdf5d2c292ff000960d0c7a34be78dc"
+    }
+  },
+  "changes": {
+    "wsi/2015/1679": {
+      "path": "/changes/affected/wsi/2015/1679/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2015/1679/data.feed?results-count=100",
+          "sha256": "efe1d6ca3540c0a6134f101a2d1c399469a30416dea6e23f3e1628eca1a5fbdb",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T15:49:47.598166Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "ukpga/2004/30": {
+      "path": "/changes/affected/ukpga/2004/30/data.feed",
+      "total_reported": 531,
+      "unique_entries": 531,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100",
+          "sha256": "6dbb41e810f74f50dcb256406112504c411686447259e7b84a1e9f2590e29115",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T15:49:57.628049Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "ad5ca6c42651bcc77d3ae9fc1bf549b24e3f76da1177b884533c522fde88cdf3",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T15:50:07.642902Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "d2e937cc008b217420283ef1b660ebec53f670716ffdd73bb1f328c5e886d30f",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-12T15:50:17.641811Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "9299673b037f9f6883259003a218a64609a2d8fb0146677d1101b823b972a81f",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-12T15:50:27.858422Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "4ca9cd62faecc23795c295d54a5409161b69aedc7336fab4909449c8c424eceb",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-12T15:50:42.683338Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "e30662f4cc7f2ce703a72f561f9097274ec44fa59fa770551d8a6c5eb56ea849",
+          "start": 501,
+          "entries": 31,
+          "updated": "2026-12-12T15:50:57.727087Z",
+          "effect_entries": 31
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "ukpga/2009/25": {
+      "path": "/changes/affected/ukpga/2009/25/data.feed",
+      "total_reported": 744,
+      "unique_entries": 744,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100",
+          "sha256": "a57c24e06531d5f7210e049757741a8400e303778fd6c7ec5dda1d4050d223bd",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T15:51:12.734082Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "f95bd1bde72819567e4ffee66afb762ac8fdd4fc8e89c41bc8a8daa88463e66c",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T15:51:27.764038Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "96d685e2489ec831802b8b5fd1b428f0a08c84804fb89876407c101a6cfbf0d6",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-12T15:51:42.788383Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "2f93eb38733ea1925495f5766c21ba1e4ff57ccee846389a7c884b2b04c023d9",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-12T15:51:52.796183Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "17e1be9f6bbb52b13ad740c149b4dfdd31c2dfdf383c9b02ea561670a10234ca",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-12T15:52:02.822514Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "62174e7aa2376cf33933a81df31e4353256df5d1d3f96a74de6513158e0cc4aa",
+          "start": 501,
+          "entries": 100,
+          "updated": "2026-12-12T15:52:12.822585Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=7",
+          "sha256": "4617c3e27c93837ff55933b4240fcc4dcb9cf963f926f6450bc5536df63105b4",
+          "start": 601,
+          "entries": 100,
+          "updated": "2026-12-12T15:52:22.845427Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=8",
+          "sha256": "3ad999820c79c76524372cdcc612f0666b17c2a6e60d3729fd5494d98257797d",
+          "start": 701,
+          "entries": 44,
+          "updated": "2026-12-12T15:52:32.865986Z",
+          "effect_entries": 44
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2013/1869": {
+      "path": "/changes/affected/uksi/2013/1869/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/1869/data.feed?results-count=100",
+          "sha256": "b1c5d6dc74730e6fc0ca0bbab3a9148549e2c36905f99c04c03b6e3588abd21b",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T15:53:52.999048Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2024/516": {
+      "path": "/changes/affected/uksi/2024/516/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024/516/data.feed?results-count=100",
+          "sha256": "289a8c964d585d842913e010d3da2f2d7d9154d4059420c0eab1902abceecf09",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T15:54:13.005721Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "anaw/2013/5": {
+      "path": "/changes/affected/anaw/2013/5/data.feed",
+      "total_reported": 43,
+      "unique_entries": 43,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/anaw/2013/5/data.feed?results-count=100",
+          "sha256": "718d8d2771143229e7208ed841d0b97b0243d0bd42d060385c8ce2501b622cef",
+          "start": 1,
+          "entries": 43,
+          "updated": "2026-12-12T15:23:50.900881Z",
+          "effect_entries": 43
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "anaw/2013/4": {
+      "path": "/changes/affected/anaw/2013/4/data.feed",
+      "total_reported": 240,
+      "unique_entries": 240,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100",
+          "sha256": "86e14e8f6a1426b33b3185054cdd361a1790cb82be314e2c0b59108b65032ce4",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T15:23:36.065965Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "e4217ea19ef770d2514eeef4e558b202e36bd55714c9e66399c65fad8a3f41e0",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T15:23:40.513101Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "7fd5ef3f6cfb6ada0bbfa1be78e189702691dd583dad74c41f6947b92d33ac1e",
+          "start": 201,
+          "entries": 40,
+          "updated": "2026-12-12T15:23:45.513495Z",
+          "effect_entries": 40
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "wsi/2021/231": {
+      "path": "/changes/affected/wsi/2021/231/data.feed",
+      "total_reported": 8,
+      "unique_entries": 8,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2021/231/data.feed?results-count=100",
+          "sha256": "f11490272ec7a01c0b571102ee39c4659848b7b9bb3d461b0f84de5e5467d483",
+          "start": 1,
+          "entries": 8,
+          "updated": "2026-12-12T04:43:40.426894Z",
+          "effect_entries": 8
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "welsh": {
+    "as_of": "2026-12-11",
+    "acts": {
+      "anaw/2013/1": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/1/enacted/welsh/data.xml",
+          "sha256": "a729cdc6f8e6b894e1b0e801b37b52a16c6e0edddac56d6f01ab4d0f827b14f0"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/1/2026-12-11/welsh/data.xml",
+          "sha256": "631b1d9beda874f01cb5f67e4da96a4a91b88ccb14621d12a8ba31590915fb60"
+        }
+      },
+      "anaw/2013/2": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/2/enacted/welsh/data.xml",
+          "sha256": "1697ddd46f1f60b652b98f634b443faed1af2f1ea3eed2550e0fa805aec83f77"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/welsh/data.xml",
+          "sha256": "78b96dd166af77cfbc35e495858cac0b88cff554db7f175c5a46097dda364d49"
+        }
+      },
+      "anaw/2013/3": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/3/enacted/welsh/data.xml",
+          "sha256": "ac4196a8105857ab3a10aeb72d2af8ddb4bcb5f265279222b442fb0e758ddd6f"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/3/2026-12-11/welsh/data.xml",
+          "sha256": "4e5b268c2c138ef0c05bb35fb877daf4553e78da7409f35d8bd74c57ff1c64a0"
+        }
+      },
+      "anaw/2013/4": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/4/enacted/welsh/data.xml",
+          "sha256": "daa05eb93371cb55b239bd35bd856a0811a7eab47ee02496e0b1288119d113f3"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/4/2026-12-11/welsh/data.xml",
+          "sha256": "166129a7fdffe52a973ca5d1a133c7591ffd8cb228865bcb087fc182499b2906"
+        }
+      },
+      "anaw/2013/5": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/5/enacted/welsh/data.xml",
+          "sha256": "6f2d1b4f5ad1b0b503b1dbf0f32087747975bc5fb96c98eb9a51bf75cb4c9421"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/5/2026-12-11/welsh/data.xml",
+          "sha256": "ebac0bc0b5aa1a75bcddb12ce4f49eaca19c7e055022ebe66b74cdcf905a8a1c"
+        }
+      },
+      "anaw/2013/6": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/6/enacted/welsh/data.xml",
+          "sha256": "dd96deb2cd7ff2dbe5880ed1dded0ed4af3ef4e0b32eb7393a0eef589f72c31c"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/6/2026-12-11/welsh/data.xml",
+          "sha256": "c0d18400a907da22147a7fa6dc372006cf00cbb39c6c52198b3537661db6782f"
+        }
+      },
+      "anaw/2013/7": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/7/enacted/welsh/data.xml",
+          "sha256": "32138fcf18dab36b1438b133d66c86471ba245b109b1660362a76537d27de8b5"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/anaw/2013/7/2026-12-11/welsh/data.xml",
+          "sha256": "eadbdb85fc433e88f60bdc885993f9e558e159900971403a5d43b66c79562ba8"
+        }
+      }
+    }
+  },
+  "prints": {
+    "anaw_20130005_en.pdf": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_en.pdf",
+      "sha256": "fd3a820155e27254045f79b7ac8aaf1299aee26bea28c7b0fab3535fbadbc1c8"
+    },
+    "anaw_20130005_mi.pdf": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_mi.pdf",
+      "sha256": "e2cd8eebf7bbb0999e97b4bb8bddaa679b7e4ba118dc51befb6b404d7223843c"
+    },
+    "anaw_20130005_we.pdf": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_we.pdf",
+      "sha256": "c5d542bd7d100ca479a3cba3381069c26a0aec997d00332bf9e94a9aa6d0c57e"
+    },
+    "anawcs_20130005_mi.pdf": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anawcs_20130005_mi.pdf",
+      "sha256": "020895f1e5c916eb0fa848296da90e6d6a1ec4a8c6efceaac76f1d2fcfc8e5ba"
+    },
+    "ukpga_20040030_en.pdf": {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/30/pdfs/ukpga_20040030_en.pdf",
+      "sha256": "c9ba3b530e60bd1dee70ab868c5e701f28a6870f0cddb69fc68e649bb6682e84"
+    }
+  },
+  "clauses": {
+    "en_original": {
+      "section/14/1": "Nothing in this Act applies to anything done for the purposes of functions of a coroner or under the authority of a coroner.",
+      "section/14/2": "Subsection (3) applies where a person (“P”) knows, or has reason to believe, that— is, or may be, required for purposes of functions of a coroner.",
+      "section/14/2/a": "the body of a deceased person, or",
+      "section/14/2/b": "relevant material which has come from the body of a deceased person,",
+      "section/14/3": "The consent of the coroner is required before P may act on authority under— in relation to the body or material.",
+      "section/14/3/a": "section 3 (authorisation of transplantation activities), or",
+      "section/14/3/b": "section 13 (preservation for transplantation),",
+      "section/15/3/a": "in subsection (1) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “a provision listed in subsection (1A)”;",
+      "section/15/3/c": "in subsection (4) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “a provision listed in subsection (1A)”;",
+      "section/15/4/e": "after subsection (6) insert—",
+      "section/20/5": "Subsections (3) and (4) do not apply to orders under section 21 (commencement).",
+      "section/21/1": "This Act comes into force in accordance with provision made by the Welsh Ministers by order.",
+      "section/21/2": "An order made under subsection (1) may not provide for any provision of this Act to come into force before the end of the period of two years beginning with the day on which this Act receives Royal Assent.",
+      "section/21/3": "An order made under subsection (1) may not commence the provision made in section 14(3)(b) until section 43(5A) of the Human Tissue Act 2004 has come into force.",
+      "section/21/4": "Subsection (1) does not apply to— which are to come into force on the day this Act receives Royal Assent.",
+      "section/21/4/a": "section 1,",
+      "section/21/4/b": "section 2,",
+      "section/21/4/c": "this section, and",
+      "section/21/4/d": "section 22;",
+      "section/21/5": "An order made under subsection (1) may appoint different days for different purposes."
+    },
+    "cy_original": {
+      "section/14/1": "Nid oes dim yn y Ddeddf hon sy’n gymwys i unrhyw beth a wneir at ddibenion swyddogaethau crwner neu o dan awdurdod crwner.",
+      "section/14/2": "Mae is-adran (3) yn gymwys pan fo person (“P”) yn gwybod, neu pan fo ganddo reswm dros gredu, bod angen neu y gall fod angen— at ddibenion swyddogaethau crwner.",
+      "section/14/2/a": "corff person ymadawedig, neu",
+      "section/14/2/b": "deunydd perthnasol sydd wedi dod o gorff person ymadawedig,",
+      "section/14/3": "Mae’n ofynnol cael cydsyniad y crwner cyn y caiff P weithredu yn ôl awdurdod o dan— mewn perthynas â’r corff neu’r deunydd.",
+      "section/14/3/a": "adran 3 (awdurdodi gweithgareddau trawsblannu), neu",
+      "section/14/3/b": "adran 13 (preserfio deunydd at ei drawsblannu),",
+      "section/15/3/a": "yn is-adran (1) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "section/15/3/c": "yn is-adran (4) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "section/15/4/e": "ar ôl is-adran (6) mewnosoder—",
+      "section/20/5": "Nid yw is-adrannau (3) a (4) yn gymwys i orchmynion o dan adran 21 (cychwyn).",
+      "section/21/1": "Daw’r Ddeddf hon i rym yn unol â darpariaeth a wneir gan Weinidogion Cymru drwy orchymyn.",
+      "section/21/2": "Ni chaiff gorchymyn a wneir o dan is-adran (1) ddarparu bod unrhyw ddarpariaeth yn y Ddeddf hon i ddod i rym cyn diwedd y cyfnod o ddwy flynedd gan ddechrau ar y diwrnod y mae’r Ddeddf yn cael Cydsyniad Brenhinol.",
+      "section/21/3": "Ni chaniateir i orchymyn a wneir o dan is-adran (1) gychwyn y ddarpariaeth a wnaed yn adran 14(3)(b) hyd oni fydd adran 43(5A) o Ddeddf Meinweoedd Dynol 2004 wedi dod i rym.",
+      "section/21/4": "Nid yw is-adran (1) yn gymwys i— sydd i ddod i rym ar y diwrnod y mae’r Ddeddf hon yn cael Cydsyniad Brenhinol.",
+      "section/21/4/a": "adran 1,",
+      "section/21/4/b": "adran 2,",
+      "section/21/4/c": "yr adran hon, a",
+      "section/21/4/d": "adran 22;",
+      "section/21/5": "Caiff gorchymyn a wneir o dan is-adran (1) bennu diwrnodau gwahanol at ddibenion gwahanol."
+    },
+    "en_dated": {
+      "section/14/1": "Nothing in this Act applies to anything done for the purposes of functions of a coroner or under the authority of a coroner.",
+      "section/14/2": "Subsection (3) applies where a person (“P”) knows, or has reason to believe, that— is, or may be, required for purposes of functions of a coroner.",
+      "section/14/2/a": "the body of a deceased person, or",
+      "section/14/2/b": "relevant material which has come from the body of a deceased person,",
+      "section/14/3": "The consent of the coroner is required before P may act on authority under— in relation to the body or material.",
+      "section/14/3/a": "section 3 (authorisation of transplantation activities), or",
+      "section/14/3/b": "section 13 (preservation for transplantation),",
+      "section/15/3/a": "in subsection (1) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “ a provision listed in subsection (1A) ”;",
+      "section/15/3/c": "in subsection (4) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “ a provision listed in subsection (1A) ”;",
+      "section/15/4/e": "after subsection (6) insert—",
+      "section/20/5": "Subsections (3) and (4) do not apply to orders under section 21 (commencement).",
+      "section/21/1": "This Act comes into force in accordance with provision made by the Welsh Ministers by order.",
+      "section/21/2": "An order made under subsection (1) may not provide for any provision of this Act to come into force before the end of the period of two years beginning with the day on which this Act receives Royal Assent.",
+      "section/21/3": "An order made under subsection (1) may not commence the provision made in section 14(3)(b) until section 43(5A) of the Human Tissue Act 2004 has come into force.",
+      "section/21/4": "Subsection (1) does not apply to— which are to come into force on the day this Act receives Royal Assent.",
+      "section/21/4/a": "section 1,",
+      "section/21/4/b": "section 2,",
+      "section/21/4/c": "this section, and",
+      "section/21/4/d": "section 22;",
+      "section/21/5": "An order made under subsection (1) may appoint different days for different purposes."
+    },
+    "cy_dated": {
+      "section/14/1": "Nid oes dim yn y Ddeddf hon sy’n gymwys i unrhyw beth a wneir at ddibenion swyddogaethau crwner neu o dan awdurdod crwner.",
+      "section/14/2": "Mae is-adran (3) yn gymwys pan fo person (“P”) yn gwybod, neu pan fo ganddo reswm dros gredu, bod angen neu y gall fod angen— at ddibenion swyddogaethau crwner.",
+      "section/14/2/a": "corff person ymadawedig, neu",
+      "section/14/2/b": "deunydd perthnasol sydd wedi dod o gorff person ymadawedig,",
+      "section/14/3": "Mae’n ofynnol cael cydsyniad y crwner cyn y caiff P weithredu yn ôl awdurdod o dan— mewn perthynas â’r corff neu’r deunydd.",
+      "section/14/3/a": "adran 3 (awdurdodi gweithgareddau trawsblannu), neu",
+      "section/14/3/b": "adran 13 (preserfio deunydd at ei drawsblannu),",
+      "section/15/3/a": "yn is-adran (1) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "section/15/3/c": "yn is-adran (4) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "section/15/4/e": "ar ôl is-adran (6) mewnosoder—",
+      "section/20/5": "Nid yw is-adrannau (3) a (4) yn gymwys i orchmynion o dan adran 21 (cychwyn).",
+      "section/21/1": "Daw’r Ddeddf hon i rym yn unol â darpariaeth a wneir gan Weinidogion Cymru drwy orchymyn.",
+      "section/21/2": "Ni chaiff gorchymyn a wneir o dan is-adran (1) ddarparu bod unrhyw ddarpariaeth yn y Ddeddf hon i ddod i rym cyn diwedd y cyfnod o ddwy flynedd gan ddechrau ar y diwrnod y mae’r Ddeddf yn cael Cydsyniad Brenhinol.",
+      "section/21/3": "Ni chaniateir i orchymyn a wneir o dan is-adran (1) gychwyn y ddarpariaeth a wnaed yn adran 14(3)(b) hyd oni fydd adran 43(5A) o Ddeddf Meinweoedd Dynol 2004 wedi dod i rym.",
+      "section/21/4": "Nid yw is-adran (1) yn gymwys i— sydd i ddod i rym ar y diwrnod y mae’r Ddeddf hon yn cael Cydsyniad Brenhinol.",
+      "section/21/4/a": "adran 1,",
+      "section/21/4/b": "adran 2,",
+      "section/21/4/c": "yr adran hon, a",
+      "section/21/4/d": "adran 22;",
+      "section/21/5": "Caiff gorchymyn a wneir o dan is-adran (1) bennu diwrnodau gwahanol at ddibenion gwahanol."
+    },
+    "order_en": {
+      "article/2": "The appointed day for the following provisions of the Act coming in to force is 12 September 2015—",
+      "article/2/a": "sections 7 to 9 for the purpose of making regulations;",
+      "article/2/b": "section 15, except for paragraph (e) of subsection (4); and",
+      "article/2/c": "section 20.",
+      "article/3": "The appointed day for the following provisions of the Act coming in to force is 1 December 2015—",
+      "article/3/a": "sections 3 to 6;",
+      "article/3/b": "sections 7 to 9 (in so far as they are not in force);",
+      "article/3/c": "sections 10 to 13;",
+      "article/3/d": "section 14, except for paragraph (b) of subsection (3); and",
+      "article/3/e": "sections 16 to 19."
+    },
+    "order_cy": {
+      "article/2": "Y diwrnod penodedig i’r darpariaethau a ganlyn o’r Ddeddf ddod i rym yw 12 Medi 2015—",
+      "article/2/a": "adrannau 7 i 9 at ddiben gwneud rheoliadau;",
+      "article/2/b": "adran 15, ac eithrio paragraff (e) o is-adran (4); ac",
+      "article/2/c": "adran 20.",
+      "article/3": "Y diwrnod penodedig i’r darpariaethau a ganlyn o’r Ddeddf ddod i rym yw 1 Rhagfyr 2015—",
+      "article/3/a": "adrannau 3 i 6;",
+      "article/3/b": "adrannau 7 i 9 (i’r graddau nad ydynt eisoes mewn grym);",
+      "article/3/c": "adrannau 10 i 13;",
+      "article/3/d": "adran 14, ac eithrio paragraff (b) o is-adran (3); ac",
+      "article/3/e": "adrannau 16 i 19."
+    }
+  }
+}

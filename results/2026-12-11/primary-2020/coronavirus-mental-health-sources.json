@@ -1,0 +1,216 @@
+{
+  "as_of": "2026-12-11",
+  "original": {
+    "url": "https://www.legislation.gov.uk/ukpga/2020/7/enacted/data.xml",
+    "sha256": "fa98b58c077d6c676eeee1eaafdc89d3c7b773cf933885b2021dc5e31d4280dd"
+  },
+  "dated": {
+    "url": "https://www.legislation.gov.uk/ukpga/2020/7/2026-12-11/data.xml",
+    "sha256": "c51abbb5d6da8f1bf26f4002e27e0116b398dad1b9857b3ec46c75f530992df1"
+  },
+  "act_changes": {
+    "path": "/changes/affected/ukpga/2020/7/data.feed",
+    "total_reported": 590,
+    "unique_entries": 590,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100",
+        "sha256": "bef5f96f2f02f2eb7952484eb8aaae6cc782d7bb19bfb1f77dc2fd4d4ef022ff",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:32.692632Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "e421a5fa4516fe65401f6b5352dd1f09c614a629c590fb8ac82541d8a7ea7a90",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:37.734846Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "5362b49405e53bdad684cfdc105f7644c81555da1f8f80ca4bde9474e912456b",
+        "start": 201,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:42.735353Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=4",
+        "sha256": "06d828bd217971b7cf44d3ca21973ac26ad89e7ab84c8e491066cb6bb515468c",
+        "start": 301,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:47.743038Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=5",
+        "sha256": "64cd484795aa8c7ff959324cee27545dcd29071cb083ffea7fad73b566475633",
+        "start": 401,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:52.747004Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=6",
+        "sha256": "8e38dcdc42295fe1b43f49a3ca4c20f4b342971ef6a5642d081446dbff7e1114",
+        "start": 501,
+        "entries": 90,
+        "updated": "2026-12-12T04:56:57.755323Z",
+        "effect_entries": 90
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "assent": {
+    "day": "2020-03-25",
+    "printed_dates": [
+      "2020-03-25"
+    ]
+  },
+  "authority_passages": {
+    "section/10/3": "Schedule 10 contains temporary modifications of the Mental Health (Northern Ireland) Order 1986 (S.I. 1986/595 (N.I. 4)), and related provision.",
+    "section/87/4": "If the condition in subsection (5) is met, the Welsh Ministers may by regulations provide that a provision of this Act to which subsection (2) applies comes into force, so far as it extends to England and Wales and applies in relation to Wales, on a day appointed by the regulations.",
+    "section/87/5": "The condition is that, so far as it extends to England and Wales and applies in relation to Wales, the provision would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of that Assembly (including any provision that could only be made with the consent of a Minister of the Crown within the meaning of the Ministers of the Crown Act 1975).",
+    "section/87/8": "If the condition in subsection (9) is met, a Northern Ireland department may by order provide that a provision of this Act to which subsection (2) applies comes into force so far as it extends to Northern Ireland on a day appointed by the order.",
+    "section/87/9/a": "would be within the legislative competence of the Northern Ireland Assembly, and",
+    "section/87/9/b": "would not require the consent of the Secretary of State,",
+    "section/87/10": "Different days may be appointed under subsection (2), (4), (6) or (8) for different purposes or areas."
+  },
+  "appointments": {
+    "wsi/2020/366": {
+      "url": "https://www.legislation.gov.uk/wsi/2020/366/made/data.xml",
+      "sha256": "c5729d890e19d0dcfc407050937592a7ffcbd0e6ee6f498beb7166e8ee50ca67",
+      "preamble": "The Welsh Ministers make these Regulations in exercise of the powers conferred by section 87(4) of the Coronavirus Act 2020. The Welsh Ministers are satisfied that the condition specified in section 87(5) of that Act, is satisfied in relation to the provisions commenced by these Regulations.",
+      "passages": {
+        "regulation/2": "The following provisions of the Act come into force at 9 a.m. on 27 March 2020—",
+        "regulation/2/a": "section 10 (temporary modification of mental health and mental capacity legislation);"
+      },
+      "day": "2020-03-27",
+      "territorial_application": "wales",
+      "hour": 9,
+      "changes": {
+        "path": "/changes/affected/wsi/2020/366/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2020/366/data.feed?results-count=100",
+            "sha256": "0d9740f69c75cbb852d333644d59f1104a04889ceb992c91f7142934ec109a95",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:21:19.59687Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nisr/2020/58": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/58/made/data.xml",
+      "sha256": "f24c04b091751fc592aa3b8a8446bc66ed3e07df88586b51b32ec728245eda43",
+      "preamble": "The Department of Health, in exercise of the powers conferred by section 87(8) of the Coronavirus Act 2020, makes the following Order. The Department of Health is satisfied that the condition specified in section 87(9) of that Act, is satisfied in relation to the provisions commenced by this Order.",
+      "passages": {
+        "article/2": "The day appointed for the coming into force of the following provisions of the Act is 2nd April 2020—",
+        "article/2/a": "section 10(3) (temporary modification of mental health and mental capacity legislation);"
+      },
+      "day": "2020-04-02",
+      "territorial_application": "northernIreland",
+      "hour": 0,
+      "changes": {
+        "path": "/changes/affected/nisr/2020/58/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2020/58/data.feed?results-count=100",
+            "sha256": "0d64a287ae708348e0bfda8d29a58cc8205c9a30658a4e3e9195909e074a2951",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:15:08.684151Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  },
+  "later_instruments": {
+    "nisr/2020/141": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/141/made/data.xml",
+      "sha256": "558f816d8403c358ae7f949dd715c2cb14baa220d9bc6f87190f9be48f512e68",
+      "day": "2020-08-10",
+      "passages": {
+        "article/1/1": "This Order may be cited as the Coronavirus Act 2020 (Suspension) Order (Northern Ireland) 2020 and comes into force on 10th August 2020.",
+        "article/2/a": "Part 2 of Schedule 10 (modifications of the Mental Health (Northern Ireland) Order 1986);",
+        "article/2/b": "section 10(3) (temporary modification of mental health and mental capacity legislation) so far as relating to Part 2 of Schedule 10;",
+        "schedule/paragraph/3": "The suspension of paragraphs 3 and 4 of Schedule 10 to the 2020 Act does not affect the continuing validity of an application for assessment made during the operative period in reliance on any provision of those paragraphs (whether the application was an application under paragraph 3(1) of Schedule 10 or an application under the 1986 Order).",
+        "schedule/paragraph/12": "In this Schedule— “the 1986 Order” means the Mental Health (Northern Ireland) Order 1986; “the operative period” means the period beginning when the provisions suspended by Article 2 came into force and ending immediately before Article 2 comes into force."
+      }
+    },
+    "nisr/2021/7": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/7/made/data.xml",
+      "sha256": "7e1dbd3e8af4a403744b4287f3104ddd346dc59046c60ffefe4ae23969ee853c",
+      "day": "2021-01-18",
+      "passages": {
+        "article/2": "The following provisions of the Coronavirus Act 2020, so far as not already in operation, come into operation again on 18th January 2021–",
+        "article/2/a": "Part 2 of Schedule 10 (modifications of the Mental Health (Northern Ireland) Order 1986);",
+        "article/2/b": "section 10(3) (temporary modification of mental health and mental capacity legislation) so far as relating to Part 2 of Schedule 10;"
+      }
+    },
+    "nisr/2021/98": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/98/made/data.xml",
+      "sha256": "bbcdf1d94a10c9e9aee971c4d638fa0c3903e60626a6f5664814d315c740b45f",
+      "day": "2021-05-10",
+      "passages": {
+        "article/1/1": "This Order may be cited as the Coronavirus Act 2020 (Suspension) Order (Northern Ireland) 2021 and comes into force on 10th May 2021.",
+        "article/2/1/a": "Part 2 of Schedule 10 (modifications of the Mental Health (Northern Ireland) Order 1986);",
+        "article/2/1/b": "section 10(3) (temporary modification of mental health and mental capacity legislation) so far as relating to Part 2 of Schedule 10;",
+        "schedule/paragraph/3": "The suspension by this Order of paragraphs 3 and 4 of Schedule 10 to the 2020 Act does not affect the continuing validity of an application for assessment made during the operative period in reliance on any provision of those paragraphs (whether the application was an application under paragraph 3(1) of Schedule 10 or an application under the 1986 Order).",
+        "schedule/paragraph/12": "In this Schedule— “the 1986 Order” means the Mental Health (Northern Ireland) Order 1986; “the operative period” means the period— beginning when the provisions suspended by Article 2 came into operation under the Coronavirus Act 2020 (Revival) Order (Northern Ireland) 2021; and ending immediately before Article 2 comes into force."
+      }
+    }
+  },
+  "expiry_passages": {
+    "section/89/1": "This Act expires at the end of the period of 2 years beginning with the day on which it is passed, subject to subsection (2) and section 90.",
+    "section/89/2/p": "Parts 3 and 4 of Schedule 10, and section 10(3) and Part 1 of that Schedule so far as relating to those Parts;"
+  },
+  "expiry_day": "2022-03-25",
+  "effects_checked": {
+    "nisr/2021/98": [
+      "suspended",
+      "2021-05-10"
+    ],
+    "nisr/2021/7": [
+      "revived",
+      "2021-01-18"
+    ],
+    "nisr/2020/141": [
+      "suspended",
+      "2020-08-10"
+    ],
+    "ukpga/2020/7": [
+      "expires",
+      "2022-03-25"
+    ]
+  },
+  "proof": {
+    "file": "CoronavirusMentalHealthCases.lean",
+    "sha256": "bf70692b5336d12478649eb6d66a50fcdf3a684b81d35cbe57d3c46c962a9e2e"
+  },
+  "model": {
+    "file": "UKLaw/Legislation/CoronavirusMentalHealth.lean",
+    "sha256": "4a60aafc1904993653f2862970db9820e29d86baa1bb5153c8118240ff4f7652"
+  }
+}

@@ -1,0 +1,1949 @@
+{
+  "act": {
+    "url": "https://www.legislation.gov.uk/ukpga/2011/19/enacted/data.xml",
+    "sha256": "2e4a902ba3aa5da2e854e5f5536d5b7b2224060726dd29f5354a19a088e49986"
+  },
+  "earlier": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2008/30/enacted/data.xml",
+      "sha256": "58cae440c35a3ec0a1d9d09306c9ec49b14161e5ba5f73281da8ea630805f96f"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2004/35/enacted/data.xml",
+      "sha256": "de36e024a2816dfb2f0b9c4f49b53f6a7787c2c7b1add32fd359663104359cab"
+    }
+  ],
+  "power_only": {
+    "clause": "ukpga/2011/19/section/38/1",
+    "day": "2011-11-03",
+    "included": [
+      "ukpga/2011/19/section/4/1",
+      "ukpga/2011/19/section/4/3",
+      "ukpga/2011/19/section/4/4",
+      "ukpga/2011/19/section/4/5",
+      "ukpga/2011/19/section/4/6/a",
+      "ukpga/2011/19/section/4/6/b",
+      "ukpga/2011/19/section/6/2",
+      "ukpga/2011/19/section/6/4/a",
+      "ukpga/2011/19/section/7",
+      "ukpga/2011/19/section/8/1",
+      "ukpga/2011/19/section/9",
+      "ukpga/2011/19/section/10/2",
+      "ukpga/2011/19/section/11/2",
+      "ukpga/2011/19/section/12/5/c",
+      "ukpga/2011/19/section/12/6",
+      "ukpga/2011/19/section/12/7",
+      "ukpga/2011/19/section/13/2",
+      "ukpga/2011/19/section/13/3",
+      "ukpga/2011/19/section/13/4",
+      "ukpga/2011/19/section/14/2",
+      "ukpga/2011/19/section/14/4",
+      "ukpga/2011/19/section/15/2",
+      "ukpga/2011/19/section/18"
+    ],
+    "excluded": [],
+    "territories": null,
+    "quality": "qualified"
+  },
+  "orders": {
+    "uksi/2011/3034": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/3034/made/data.xml",
+      "sha256": "188a63b441c4523aa13b82fe9979e1705e2933ac6a327f78a5677088203acd01"
+    },
+    "uksi/2012/682": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/682/made/data.xml",
+      "sha256": "5277502bb197ec285459159cbc40a25a6e065ecf86691f76d8f3eadac76629b5"
+    },
+    "uksi/2012/1681": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1681/made/data.xml",
+      "sha256": "4daebbfac240703f29b09df139cfa42a57a906a33195438c187f3594c616484c"
+    },
+    "uksi/2013/585": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/585/made/data.xml",
+      "sha256": "5a38911f95be5899232fcda2ca0f9a11f788031f996ff9ca2a482f1060723b46"
+    },
+    "uksi/2014/1683": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1683/made/data.xml",
+      "sha256": "db6e0a33297c85ce40e1f75ceff7bf81048be95669e40017b2271795d57d0b0b"
+    },
+    "uksi/2015/676": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/676/made/data.xml",
+      "sha256": "e6601097454ac62b56404ee80b4468fad3c202f6936ab68eb0a4df370aaac9f3"
+    }
+  },
+  "later_changes": {
+    "uksi/2011/3034": {
+      "path": "/changes/affected/uksi/2011/3034/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/3034/data.feed?results-count=100",
+          "sha256": "49f6accb4ceeb0bd4c2b1dc9c55f26cb6d167dcbacd666a880cf53f187b191cc",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:08:55.988757Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2012/682": {
+      "path": "/changes/affected/uksi/2012/682/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/682/data.feed?results-count=100",
+          "sha256": "e27681b9b45e278aa658c3a9631815b4b15f6a0b9c52d440530b8f96dcf67b87",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:09:21.059536Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2012/1681": {
+      "path": "/changes/affected/uksi/2012/1681/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1681/data.feed?results-count=100",
+          "sha256": "0bee484ad70e245d13bbdeabea6695b6b1a88ec34fe0c5d3a873cf2298e1a6fb",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:09:00.978406Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2013/585": {
+      "path": "/changes/affected/uksi/2013/585/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/585/data.feed?results-count=100",
+          "sha256": "cda10909add273364600bd2231a2196ea35487ee2ff654cb54d9a8c918bf92ce",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:09:41.03918Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2014/1683": {
+      "path": "/changes/affected/uksi/2014/1683/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/1683/data.feed?results-count=100",
+          "sha256": "8648458249788113674ac96bfb4b5f9a385536058b90df973ecfda9c97854a8d",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T17:16:46.310678Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2015/676": {
+      "path": "/changes/affected/uksi/2015/676/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2015/676/data.feed?results-count=100",
+          "sha256": "8cece5f4b0fefaa0167b96146aa5a9b8face8c72f21784f5ef78c386b30f712f",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:10:06.954567Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "transition_as_made": {
+    "url": "https://www.legislation.gov.uk/uksi/2014/1711/made/data.xml",
+    "sha256": "05d0a70a9eb94dcfda90f8f1247ee973f474f30e2a3dae07b6d3482504aba134",
+    "terms": {
+      "regulation/1/1": "These Regulations may be cited as the Pensions Act 2011 (Transitional, Consequential and Supplementary Provisions) Regulations 2014 and come into force immediately after section 29 of the Pensions Act 2011 (definition of money purchase benefits) comes into force.",
+      "regulation/6": "No provision of Part 4 of the Act (money purchase benefits) or of these Regulations applies to or in relation to the Imperial Home Decor Scheme.",
+      "regulation/41/2": "Where this regulation applies, no provision of Part 4 of the Act or of these Regulations affects the validity of scheme accounts prepared in relation to any period before the appointed day.",
+      "regulation/44/1": "Where the conditions specified in paragraph (2) are met, no provision of Part 4 of the Act or of these Regulations affects the validity, in relation to any period before the appointed day, of—",
+      "regulation/47/1": "For the purposes of the initial levy and the pension protection levies, where the conditions specified in paragraph (2) are met, and subject to paragraph (4), no provision of Part 4 of the Act or of these Regulations—",
+      "regulation/69/2": "Where the conditions specified in regulation 64(2) are met in relation to an occupational pension scheme, no provision of section 29 of the Act (definition of money purchase benefits) or of these Regulations affects the validity of—",
+      "regulation/72/1": "Where the conditions specified in paragraph (2) are met, no provision of Part 4 of the Act or of these Regulations—",
+      "regulation/76/1": "Where, before the appointed day, for the purposes of pension sharing or attachment on divorce or dissolution of a civil partnership, a person responsible for a pension arrangement has provided a valuation of the benefits accrued under a pension arrangement, no provision of Part 4 of the Act or of these Regulations—"
+    }
+  },
+  "bindings": [
+    {
+      "clause": "uksi/2011/3034/article/2",
+      "day": "2012-01-01",
+      "included": [
+        "ukpga/2011/19/section/20"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/a",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/8"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/b",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/19"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/c",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/21"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/e",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/23",
+        "ukpga/2011/19/section/24"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/f",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/26"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/g",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/34"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/h",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/35"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/d",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/section/22"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/i/i",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/i/ii",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/17"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/i/iii",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/18"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/i/iv",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/19",
+        "ukpga/2011/19/schedule/4/paragraph/20"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/i/v",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/37"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/3/j",
+      "day": "2012-01-03",
+      "included": [
+        "ukpga/2011/19/schedule/5"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/a",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/section/2/1",
+        "ukpga/2011/19/section/2/2",
+        "ukpga/2011/19/section/2/3",
+        "ukpga/2011/19/section/2/4",
+        "ukpga/2011/19/section/2/9",
+        "ukpga/2011/19/section/2/10"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/b",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/section/2/5"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/c",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/section/2/6"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/d",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/section/2/7"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/e",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/section/2/8"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/f/i",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/schedule/2/paragraph/1"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/f/ii",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/schedule/2/paragraph/3/1"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/f/iii",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/schedule/2/paragraph/3/7",
+        "ukpga/2011/19/schedule/2/paragraph/3/8"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/3034/article/4/f/iv",
+      "day": "2012-04-06",
+      "included": [
+        "ukpga/2011/19/schedule/2/paragraph/4/a",
+        "ukpga/2011/19/schedule/2/paragraph/4/d"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/1/a",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/4"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/1/b",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/6"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/1/c",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/11"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/1/d",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/14"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/1/e",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/15"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/2/a",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/5"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/2/b",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/16"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/2/c",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/17"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/2/2/d",
+      "day": "2012-06-30",
+      "included": [
+        "ukpga/2011/19/section/36"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/3/a",
+      "day": "2012-07-23",
+      "included": [
+        "ukpga/2011/19/section/22"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2012/1681/article/3/b/i",
+      "day": "2012-07-23",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "qualified"
+    },
+    {
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "day": "2012-07-23",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/2",
+        "ukpga/2011/19/schedule/4/paragraph/3",
+        "ukpga/2011/19/schedule/4/paragraph/4",
+        "ukpga/2011/19/schedule/4/paragraph/5",
+        "ukpga/2011/19/schedule/4/paragraph/6",
+        "ukpga/2011/19/schedule/4/paragraph/7",
+        "ukpga/2011/19/schedule/4/paragraph/8",
+        "ukpga/2011/19/schedule/4/paragraph/9",
+        "ukpga/2011/19/schedule/4/paragraph/10",
+        "ukpga/2011/19/schedule/4/paragraph/11",
+        "ukpga/2011/19/schedule/4/paragraph/12",
+        "ukpga/2011/19/schedule/4/paragraph/13"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/1681/article/3/b/iii",
+      "day": "2012-07-23",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/14",
+        "ukpga/2011/19/schedule/4/paragraph/15",
+        "ukpga/2011/19/schedule/4/paragraph/16"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2012/682/article/2/a",
+      "day": "2012-03-06",
+      "included": [
+        "ukpga/2011/19/section/9"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/682/article/2/b",
+      "day": "2012-03-06",
+      "included": [
+        "ukpga/2011/19/section/12"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2012/682/article/2/c",
+      "day": "2012-03-06",
+      "included": [
+        "ukpga/2011/19/section/13"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2013/585/article/2/a",
+      "day": "2013-03-13",
+      "included": [
+        "ukpga/2011/19/section/22"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2013/585/article/2/b/i",
+      "day": "2013-03-13",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    },
+    {
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "day": "2013-03-13",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/21",
+        "ukpga/2011/19/schedule/4/paragraph/22",
+        "ukpga/2011/19/schedule/4/paragraph/23",
+        "ukpga/2011/19/schedule/4/paragraph/24",
+        "ukpga/2011/19/schedule/4/paragraph/25",
+        "ukpga/2011/19/schedule/4/paragraph/26",
+        "ukpga/2011/19/schedule/4/paragraph/27",
+        "ukpga/2011/19/schedule/4/paragraph/28"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "day": "2013-03-13",
+      "included": [
+        "ukpga/2011/19/schedule/4/paragraph/29",
+        "ukpga/2011/19/schedule/4/paragraph/30",
+        "ukpga/2011/19/schedule/4/paragraph/31",
+        "ukpga/2011/19/schedule/4/paragraph/32",
+        "ukpga/2011/19/schedule/4/paragraph/33",
+        "ukpga/2011/19/schedule/4/paragraph/34",
+        "ukpga/2011/19/schedule/4/paragraph/35",
+        "ukpga/2011/19/schedule/4/paragraph/36"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2014/1683/article/2",
+      "day": "2014-07-24",
+      "included": [
+        "ukpga/2011/19/section/29"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2015/676/article/2",
+      "day": "2015-04-01",
+      "included": [
+        "ukpga/2011/19/section/7"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "remainder"
+    }
+  ],
+  "counts": {
+    "whole": 24,
+    "remainder": 12,
+    "qualified": 10
+  },
+  "addresses_before_extent": {
+    "outside_orders": 142,
+    "qualified": 8,
+    "remainder": 68,
+    "whole": 301
+  },
+  "later_commencement_table": [
+    [
+      "Section 4 (for all remaining purposes)",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 5",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 6 (for all remaining purposes)",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 11 (for all remaining purposes)",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 14 (for all remaining purposes)",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 15 (for all remaining purposes)",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 16",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 17",
+      "30th June 2012",
+      "2012/1681"
+    ],
+    [
+      "Section 36",
+      "30th June 2012",
+      "2012/1681"
+    ]
+  ],
+  "act_changes": {
+    "path": "/changes/affected/ukpga/2011/19/data.feed",
+    "total_reported": 94,
+    "unique_entries": 94,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2011/19/data.feed?results-count=100",
+        "sha256": "b1f26f7abe42ee21e8fe49c8bd7985bdeeb4940d2baf6c3e2aee319766f2f726",
+        "start": 1,
+        "entries": 94,
+        "updated": "2026-12-12T17:25:02.919943Z",
+        "effect_entries": 94
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "comparisons": [
+    {
+      "effect_id": "key-ae04bd9adc90f1a81d0cdf880d8ce665",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2015-676-p9mwu931-5",
+      "label": "s. 7",
+      "clause": "uksi/2015/676/article/2",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/7"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/7"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-6967ddc0e24e71209cf2571f16a0fcd8",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-6967ddc0e24e71209cf2571f16a0fcd8",
+      "label": "s. 4",
+      "clause": "uksi/2012/1681/article/2/1/a",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/4"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/4"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-cf016714eb1ac78358192a41a22e8eb2",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-cf016714eb1ac78358192a41a22e8eb2",
+      "label": "s. 5",
+      "clause": "uksi/2012/1681/article/2/2/a",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/5"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/5"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-3acba1c2db994f5300ef93e68425324e",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-3acba1c2db994f5300ef93e68425324e",
+      "label": "s. 6",
+      "clause": "uksi/2012/1681/article/2/1/b",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/6"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/6"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-c56a62783221d8f19bfe90d95439f7a5",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-c56a62783221d8f19bfe90d95439f7a5",
+      "label": "s. 11",
+      "clause": "uksi/2012/1681/article/2/1/c",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/11"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/11"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-c80d7796961593cd180302c86dc07d24",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-c80d7796961593cd180302c86dc07d24",
+      "label": "s. 14",
+      "clause": "uksi/2012/1681/article/2/1/d",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/14"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/14"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-d3cf093dba253288f734be22cba5cd94",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-d3cf093dba253288f734be22cba5cd94",
+      "label": "s. 15",
+      "clause": "uksi/2012/1681/article/2/1/e",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/15"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/15"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-3802fa54db624d80c48e96ab712b44f6",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-3802fa54db624d80c48e96ab712b44f6",
+      "label": "s. 16",
+      "clause": "uksi/2012/1681/article/2/2/b",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/16"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/16"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f8599e759c71d3ada039275c4b4f2915",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-f8599e759c71d3ada039275c4b4f2915",
+      "label": "s. 17",
+      "clause": "uksi/2012/1681/article/2/2/c",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/17"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/17"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-0256405a19c782c9298af2f1ed07ca27",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-0256405a19c782c9298af2f1ed07ca27",
+      "label": "s. 22",
+      "clause": "uksi/2012/1681/article/3/a",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/22"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/22"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-05ae34450cff89a7165689062fa8289b",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-05ae34450cff89a7165689062fa8289b",
+      "label": "s. 36",
+      "clause": "uksi/2012/1681/article/2/2/d",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/36"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/36"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-34a174823d9b0ec141b87a209a7d3134",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-34a174823d9b0ec141b87a209a7d3134",
+      "label": "Sch. 4 para. 1",
+      "clause": "uksi/2012/1681/article/3/b/i",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-d5ef93956c09d4108c73b0e427100b4e",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-d5ef93956c09d4108c73b0e427100b4e",
+      "label": "Sch. 4 para. 2",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/2"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/2"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-ac244d19efb62becfdf65b7827bb0078",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-ac244d19efb62becfdf65b7827bb0078",
+      "label": "Sch. 4 para. 3",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/3"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/3"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f051337e5ff0c21e7dcc6cd7b596f0d5",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-f051337e5ff0c21e7dcc6cd7b596f0d5",
+      "label": "Sch. 4 para. 4",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/4"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/4"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-adbccbb3e74ce18e1bc0b988d73ac9b7",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-adbccbb3e74ce18e1bc0b988d73ac9b7",
+      "label": "Sch. 4 para. 5",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/5"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/5"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-c6bdd003492e66b4e040c55c8b701876",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-c6bdd003492e66b4e040c55c8b701876",
+      "label": "Sch. 4 para. 6",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/6"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/6"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-306c86990b463c0ab078a05c7fd7c22b",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-306c86990b463c0ab078a05c7fd7c22b",
+      "label": "Sch. 4 para. 7",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/7"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/7"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-a5003e1eb7039945bd113e177f0e563c",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-a5003e1eb7039945bd113e177f0e563c",
+      "label": "Sch. 4 para. 8",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/8"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/8"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-c218ce48236b3b1af3678430048169cf",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-c218ce48236b3b1af3678430048169cf",
+      "label": "Sch. 4 para. 9",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/9"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/9"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-7509994ccfe24e8f255dfa7d01ef5426",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-7509994ccfe24e8f255dfa7d01ef5426",
+      "label": "Sch. 4 para. 10",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/10"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/10"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-266b180e8eca0e82fa9f1a9eb6daacbd",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-266b180e8eca0e82fa9f1a9eb6daacbd",
+      "label": "Sch. 4 para. 11",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/11"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/11"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-e4f368ee335c8824404c2065ea57cba0",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-e4f368ee335c8824404c2065ea57cba0",
+      "label": "Sch. 4 para. 12",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/12"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/12"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-6c1eedd833d296a033a9a5703944378a",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-6c1eedd833d296a033a9a5703944378a",
+      "label": "Sch. 4 para. 13",
+      "clause": "uksi/2012/1681/article/3/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/13"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/13"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-b3801970d88bd10423d5f45723ab3acb",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-b3801970d88bd10423d5f45723ab3acb",
+      "label": "Sch. 4 para. 14",
+      "clause": "uksi/2012/1681/article/3/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/14"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/14"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-c3d19f294f26393e9ad2e114bbb809ca",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-c3d19f294f26393e9ad2e114bbb809ca",
+      "label": "Sch. 4 para. 15",
+      "clause": "uksi/2012/1681/article/3/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/15"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/15"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-07675fb5796c85d803e6f4924d2fdc66",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-07675fb5796c85d803e6f4924d2fdc66",
+      "label": "Sch. 4 para. 16",
+      "clause": "uksi/2012/1681/article/3/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/16"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/16"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f366f3f79aca2eb5d6097194b6c54a48",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2014-1683-fi9j3ht1-4",
+      "label": "s. 29",
+      "clause": "uksi/2014/1683/article/2",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/29"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/29"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-93f30b73f62e751ef3044b7b999432a9",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-4",
+      "label": "s. 22",
+      "clause": "uksi/2013/585/article/2/a",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/22"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/22"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-d797a140fc43d0b9c4124268d1053f14",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-5",
+      "label": "Sch. 4 para. 1",
+      "clause": "uksi/2013/585/article/2/b/i",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-b021bf04d333c2f13413091a9ca8c941",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-6",
+      "label": "Sch. 4 para. 21",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/21"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/21"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-1471635dda5ab0746128da6bf57ab6b0",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-7",
+      "label": "Sch. 4 para. 22",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/22"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/22"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-34d2c41b4e7e696d7b4a6b20f2202380",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-8",
+      "label": "Sch. 4 para. 23",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/23"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/23"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-825dc5078e9b5da4b45b33505d4c4ef8",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-9",
+      "label": "Sch. 4 para. 24",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/24"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/24"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-6133bf7a4b0aeddfd496f63ae296934c",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-10",
+      "label": "Sch. 4 para. 25",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/25"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/25"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f62e9bdc872e1932b91361736c23b6f2",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-11",
+      "label": "Sch. 4 para. 26",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/26"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/26"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-cb26c159f738b4c6148f058bcb24b74c",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-12",
+      "label": "Sch. 4 para. 27",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/27"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/27"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-da2c6da4a8b92906b16370adbbaf5c6b",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-13",
+      "label": "Sch. 4 para. 28",
+      "clause": "uksi/2013/585/article/2/b/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/28"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/28"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-947ddc43ce534b5ee055374124abdd2d",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-14",
+      "label": "Sch. 4 para. 29",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/29"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/29"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-9f79673803848dfa1b44584633c99576",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-15",
+      "label": "Sch. 4 para. 30",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/30"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/30"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-fe44f4785c7096a1e7c1a619b6153d93",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-16",
+      "label": "Sch. 4 para. 31",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/31"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/31"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-7fc7a9a6b6a6889293ba96aa854bb3ba",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-17",
+      "label": "Sch. 4 para. 32",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/32"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/32"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-ebd60e58e9706bdeac569571f5f1ecff",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-18",
+      "label": "Sch. 4 para. 33",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/33"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/33"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f2e356b7391902ff7308615447b26031",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-19",
+      "label": "Sch. 4 para. 34",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/34"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/34"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-4656e9e40826fa8f16ba533d9738e444",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-20",
+      "label": "Sch. 4 para. 35",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/35"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/35"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-9b2584b7f086dc3166c87a4d123f0b87",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2013-585-7ddaxac1-21",
+      "label": "Sch. 4 para. 36",
+      "clause": "uksi/2013/585/article/2/b/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/36"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/36"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-fca1f036cfd08aba342dcdcfb977f470",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2012-682-7dcqilj1-4",
+      "label": "s. 9",
+      "clause": "uksi/2012/682/article/2/a",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/9"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/9"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-7e67f999c3d53282aff86b4f2581c63a",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2012-682-7dcqilj1-5",
+      "label": "s. 12",
+      "clause": "uksi/2012/682/article/2/b",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/12"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/12"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-1461653f219e4ae85c6d6dac828a21c7",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2012-682-7dcqilj1-6",
+      "label": "s. 13",
+      "clause": "uksi/2012/682/article/2/c",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/13"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/13"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-f31dcd1da33870269aa83805c4e3387e",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-39",
+      "label": "s. 2(1)-(4)(9)(10)",
+      "clause": "uksi/2011/3034/article/4/a",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/2/1",
+        "ukpga/2011/19/section/2/2",
+        "ukpga/2011/19/section/2/3",
+        "ukpga/2011/19/section/2/4",
+        "ukpga/2011/19/section/2/9",
+        "ukpga/2011/19/section/2/10"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/2/1",
+        "ukpga/2011/19/section/2/1",
+        "ukpga/2011/19/section/2/4",
+        "ukpga/2011/19/section/2/9",
+        "ukpga/2011/19/section/2/10"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-8960eac1b238e8e771b2daf0a88fb294",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-40",
+      "label": "s. 2(5)",
+      "clause": "uksi/2011/3034/article/4/b",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/2/5"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/2/5"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-db3b3eb927d9645ed8a988414447c8fd",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-41",
+      "label": "s. 2(6)",
+      "clause": "uksi/2011/3034/article/4/c",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/2/6"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/2/6"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-6370351356219851f58c809b823359a1",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-42",
+      "label": "s. 2(7)",
+      "clause": "uksi/2011/3034/article/4/d",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/2/7"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/2/7"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-c7068ddc96bf03ab964ca2aabc27ab29",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-43",
+      "label": "s. 2(8)",
+      "clause": "uksi/2011/3034/article/4/e",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/2/8"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/2/8"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-43539e4ca9336f863b3ab06378b04f6c",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-19",
+      "label": "s. 8",
+      "clause": "uksi/2011/3034/article/3/a",
+      "recorded": "remainder",
+      "targets": [
+        "ukpga/2011/19/section/8"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/8"
+      ],
+      "reviewed": "remainder"
+    },
+    {
+      "effect_id": "key-3d8cda28ace3a5a843ca58e64af392de",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-20",
+      "label": "s. 19",
+      "clause": "uksi/2011/3034/article/3/b",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/19"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/19"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-ea53fed8ea6be3d59d8f74ffec7438e5",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-18",
+      "label": "s. 20",
+      "clause": "uksi/2011/3034/article/2",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/20"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/20"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-c8bf770969ec3c8dd3f9437e9d29f18e",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-21",
+      "label": "s. 21",
+      "clause": "uksi/2011/3034/article/3/c",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/21"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/21"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-a03a85cbbd42c246a856525f4886eb4e",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-22",
+      "label": "s. 22",
+      "clause": "uksi/2011/3034/article/3/d",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/section/22"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/22"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-8204dca75e549e3429b640f61485c548",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-23",
+      "label": "s. 23",
+      "clause": "uksi/2011/3034/article/3/e",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/23"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/23"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-e69f622729b42246838989790b5b4904",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-24",
+      "label": "s. 24",
+      "clause": "uksi/2011/3034/article/3/e",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/24"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/24"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-72c232f4ca49a5ffc9510fb31917ee0a",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-25",
+      "label": "s. 26",
+      "clause": "uksi/2011/3034/article/3/f",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/26"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/26"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-065784bfab854354e9e9133048f8c78f",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-26",
+      "label": "s. 34",
+      "clause": "uksi/2011/3034/article/3/g",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/34"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/34"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-eee2f6693027f66ac5ccfc7fa2a42041",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-27",
+      "label": "s. 35",
+      "clause": "uksi/2011/3034/article/3/h",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/section/35"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/section/35"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-0f75ee4216f1ebd1f6f360807efff4dc",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-44",
+      "label": "Sch. 2 para. 1",
+      "clause": "uksi/2011/3034/article/4/f/i",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/schedule/2/paragraph/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/2",
+        "ukpga/2011/19/schedule/2/paragraph/1"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-db5f7e696fe168a62892268bc56bef0f",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-45",
+      "label": "Sch. 2 para. 3(1)",
+      "clause": "uksi/2011/3034/article/4/f/ii",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/schedule/2/paragraph/3/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/2",
+        "ukpga/2011/19/schedule/2/paragraph/3/1"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-3c130b9ae88a7a5e97ffea3f83b32e8f",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-46",
+      "label": "Sch. 2 para. 3(7)(8)",
+      "clause": "uksi/2011/3034/article/4/f/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/2/paragraph/3/7",
+        "ukpga/2011/19/schedule/2/paragraph/3/8"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/2",
+        "ukpga/2011/19/schedule/2/paragraph/3/7",
+        "ukpga/2011/19/schedule/2/paragraph/3/8"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-b747287e07ca2e06719b081867780389",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-47",
+      "label": "Sch. 2 para. 4(a)(d)",
+      "clause": "uksi/2011/3034/article/4/f/iv",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/2/paragraph/4/a",
+        "ukpga/2011/19/schedule/2/paragraph/4/d"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/2",
+        "ukpga/2011/19/schedule/2/paragraph/4/a/d"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-0e13f98526a004180d11ce66be9277f7",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-28",
+      "label": "Sch. 4 para. 1",
+      "clause": "uksi/2011/3034/article/3/i/i",
+      "recorded": "qualified",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/1"
+      ],
+      "reviewed": "qualified"
+    },
+    {
+      "effect_id": "key-5613d51a1ffee47eab45328c624c6d31",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-29",
+      "label": "Sch. 4 para. 17",
+      "clause": "uksi/2011/3034/article/3/i/ii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/17"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/17"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-b3a717d75d36ff3cf772be7f5dbda153",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-30",
+      "label": "Sch. 4 para. 18",
+      "clause": "uksi/2011/3034/article/3/i/iii",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/18"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/18"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-0e831c48357a44292a02ebc7a0e6b8e2",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-31",
+      "label": "Sch. 4 para. 19",
+      "clause": "uksi/2011/3034/article/3/i/iv",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/19"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/19"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-f8d8465d1c92b23f77bdadf6e3070ede",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-32",
+      "label": "Sch. 4 para. 20",
+      "clause": "uksi/2011/3034/article/3/i/iv",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/20"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/20"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-57df594949d5ad067cd2449cf7bd7450",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-33",
+      "label": "Sch. 4 para. 37",
+      "clause": "uksi/2011/3034/article/3/i/v",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/4/paragraph/37"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/4",
+        "ukpga/2011/19/schedule/4/paragraph/37"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-cccffc2af00e1694f7e726a685d267fb",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-34",
+      "label": "Sch. 5 para. 1",
+      "clause": "uksi/2011/3034/article/3/j",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/5/paragraph/1"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/5",
+        "ukpga/2011/19/schedule/5/paragraph/1"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-36a52a4257ed570d9364631998f331fa",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-35",
+      "label": "Sch. 5 para. 2",
+      "clause": "uksi/2011/3034/article/3/j",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/5/paragraph/2"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/5",
+        "ukpga/2011/19/schedule/5/paragraph/2"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-7c60bccc06f16ea06d981b7792675ddb",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-36",
+      "label": "Sch. 5 para. 3",
+      "clause": "uksi/2011/3034/article/3/j",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/5/paragraph/3"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/5",
+        "ukpga/2011/19/schedule/5/paragraph/3"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-ebdec97e51f2a69c2a592c528cacdaa9",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-37",
+      "label": "Sch. 5 para. 4",
+      "clause": "uksi/2011/3034/article/3/j",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/5/paragraph/4"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/5",
+        "ukpga/2011/19/schedule/5/paragraph/4"
+      ],
+      "reviewed": "whole"
+    },
+    {
+      "effect_id": "key-7ca8cfe36615f982f5c9b7491d4fa3bd",
+      "uri": "http://www.legislation.gov.uk/id/effect/uksi-2011-3034-7dcjtiq1-38",
+      "label": "Sch. 5 para. 5",
+      "clause": "uksi/2011/3034/article/3/j",
+      "recorded": "whole",
+      "targets": [
+        "ukpga/2011/19/schedule/5/paragraph/5"
+      ],
+      "linked_paths": [
+        "ukpga/2011/19/schedule/5",
+        "ukpga/2011/19/schedule/5/paragraph/5"
+      ],
+      "reviewed": "whole"
+    }
+  ],
+  "proof_sha256": "2540deaf40132f56096cbcb84325ee44c6ae5218a49df55bcd5d99cbdf930d57",
+  "report_sha256": "12044234270d3a1bf1303e7bdfdb4e8ca83839cba97123b7321f9a06f342b71c"
+}

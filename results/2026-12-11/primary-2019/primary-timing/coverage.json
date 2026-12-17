@@ -1,0 +1,3336 @@
+{
+  "as_of": "2026-12-11",
+  "year": 2019,
+  "registrations": 53,
+  "counts": {
+    "dated:commencement": 53,
+    "delegatedAppointment": 28,
+    "unresolvedWording": 9,
+    "dated:deemedCommencement": 3
+  },
+  "default_readings": 0,
+  "acts": {
+    "anaw/2019/1": {
+      "act": "anaw/2019/1",
+      "maker": "welshPrimaryUnder1978",
+      "assent": {
+        "day": "2019-01-30",
+        "printed_dates": [
+          "2019-01-30"
+        ]
+      },
+      "headings": {
+        "section/13": "Coming into force"
+      },
+      "authority_text": {
+        "section/13/1": "This section and section 14 come into force on the day after the day on which this Act receives Royal Assent.",
+        "section/13/2": "The other provisions of this Act come into force on a day appointed by the Welsh Ministers in an order made by statutory instrument.",
+        "section/13/3": "An order under subsection (2) may—",
+        "section/13/3/a": "appoint different days for different purposes or areas;",
+        "section/13/3/b": "make transitory, transitional or saving provision in connection with the coming into force of a provision of this Act."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/13/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-01-31"
+          ],
+          "included": [
+            "section/13",
+            "section/14"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/13/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "anaw/2019/2": {
+      "act": "anaw/2019/2",
+      "maker": "welshPrimaryUnder1978",
+      "assent": {
+        "day": "2019-05-15",
+        "printed_dates": [
+          "2019-05-15"
+        ]
+      },
+      "headings": {
+        "section/30": "Coming into force"
+      },
+      "authority_text": {
+        "section/30/1": "This section and section 31 come into force on the day after the day this Act receives Royal Assent.",
+        "section/30/2": "The other provisions of this Act come into force on a day appointed by the Welsh Ministers in an order made by statutory instrument.",
+        "section/30/3": "An order under this section may—",
+        "section/30/3/a": "appoint different days for different purposes;",
+        "section/30/3/b": "make transitory, transitional or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/30/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-16"
+          ],
+          "included": [
+            "section/30",
+            "section/31"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/30/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "anaw/2019/3": {
+      "act": "anaw/2019/3",
+      "maker": "welshPrimaryUnder1978",
+      "assent": {
+        "day": "2019-05-22",
+        "printed_dates": [
+          "2019-05-22"
+        ]
+      },
+      "headings": {
+        "section/77": "Commencement"
+      },
+      "authority_text": {
+        "section/77/1": "The preceding provisions of this Act, and the Schedules to this Act, come into force in accordance with provision made by the Welsh Ministers by regulations.",
+        "section/77/2": "This section and sections 78 to 82 come into force on the day this Act receives Royal Assent.",
+        "section/77/3": "Regulations under subsection (1) may—",
+        "section/77/3/a": "appoint different days for different purposes;",
+        "section/77/3/b": "make transitional, transitory or saving provision in connection with the coming into force of a provision of this Act."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/77/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/77/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-22"
+          ],
+          "included": [
+            "section/77",
+            "section/78",
+            "section/79",
+            "section/80",
+            "section/81",
+            "section/82"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "anaw/2019/4": {
+      "act": "anaw/2019/4",
+      "maker": "welshAct",
+      "assent": {
+        "day": "2019-09-10",
+        "printed_dates": [
+          "2019-09-10"
+        ]
+      },
+      "headings": {
+        "section/44": "Coming into force of this Act"
+      },
+      "authority_text": {
+        "section/44/1": "The following provisions come into force on the day after the day on which this Act receives Royal Assent—",
+        "section/44/1/a": "Part 1;",
+        "section/44/1/b": "section 6(2) and (3);",
+        "section/44/1/c": "the other provisions in Part 2, so far as they apply to this Act;",
+        "section/44/1/d": "Part 3;",
+        "section/44/1/e": "this Part.",
+        "section/44/2": "So far as it is not brought into force by subsection (1), Part 2 comes into force on a day appointed by an order made by the Welsh Ministers.",
+        "section/44/3": "An order under subsection (2)—",
+        "section/44/3/a": "must be made by statutory instrument;",
+        "section/44/3/b": "may include transitory, transitional or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/44/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-09-11"
+          ],
+          "included": [
+            "part/1",
+            "section/1",
+            "section/2",
+            "section/6/2",
+            "section/6/3",
+            "part/3",
+            "section/38",
+            "section/39",
+            "section/40",
+            "part/4",
+            "section/41",
+            "section/42",
+            "section/43",
+            "section/44",
+            "section/45"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/44/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/1": {
+      "act": "asp/2019/1",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-01-15",
+        "printed_dates": [
+          "2019-01-15"
+        ]
+      },
+      "headings": {
+        "section/46": "Commencement"
+      },
+      "authority_text": {
+        "section/46/1": "This Part, other than section 44, comes into force on the day after Royal Assent.",
+        "section/46/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/46/3": "Regulations under subsection (2) may—",
+        "section/46/3/a": "include transitional, transitory or saving provision,",
+        "section/46/3/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/46/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-01-16"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/46/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/2": {
+      "act": "asp/2019/2",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-01-17",
+        "printed_dates": [
+          "2019-01-17"
+        ]
+      },
+      "headings": {
+        "section/28": "Commencement"
+      },
+      "authority_text": {
+        "section/28/1": "This Act, except for section 2, comes into force on the day after Royal Assent.",
+        "section/28/2": "Section 2 comes into force at the end of the period of three months beginning with the day of Royal Assent."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/28/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-01-18"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/28/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 3,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-17"
+          ],
+          "included": [
+            "section/2"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/3": {
+      "act": "asp/2019/3",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-03-29",
+        "printed_dates": [
+          "2019-03-29"
+        ]
+      },
+      "headings": {
+        "section/10": "Commencement"
+      },
+      "authority_text": {
+        "section/10": "This Act comes into force on the day after Royal Assent."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/10",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-30"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/4": {
+      "act": "asp/2019/4",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-04-24",
+        "printed_dates": [
+          "2019-04-24"
+        ]
+      },
+      "headings": {
+        "section/9": "Commencement"
+      },
+      "authority_text": {
+        "section/9/1": "These provisions come into force on the day after Royal Assent—",
+        "section/9/1/a": "section 8,",
+        "section/9/1/b": "this section and section 10.",
+        "section/9/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/9/3": "Regulations under subsection (2) bringing into force any provisions containing any text referring to the day on which the provisions come into force may amend the text so that the text specifies the date on which the provisions actually come into force.",
+        "section/9/4": "Regulations under subsection (2) may—",
+        "section/9/4/a": "include transitional, transitory or saving provision,",
+        "section/9/4/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/9/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-25"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/9/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/9/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/5": {
+      "act": "asp/2019/5",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-05-31",
+        "printed_dates": [
+          "2019-05-31"
+        ]
+      },
+      "headings": {
+        "section/4": "Commencement"
+      },
+      "authority_text": {
+        "section/4": "This Act comes into force at the end of the period of four weeks beginning with the date of Royal Assent."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/4",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "at the end of the period of four weeks beginning with the date of Royal Assent.",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/6": {
+      "act": "asp/2019/6",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-06-06",
+        "printed_dates": [
+          "2019-06-06"
+        ]
+      },
+      "headings": {
+        "section/15": "Commencement"
+      },
+      "authority_text": {
+        "section/15/1": "This section and sections 14 and 16 come into force on the day after Royal Assent.",
+        "section/15/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/15/3": "Regulations under this section may—",
+        "section/15/3/a": "include transitional, transitory or saving provision,",
+        "section/15/3/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/15/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-06-07"
+          ],
+          "included": [
+            "section/15",
+            "section/14",
+            "section/16"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/15/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/7": {
+      "act": "asp/2019/7",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-06-11",
+        "printed_dates": [
+          "2019-06-11"
+        ]
+      },
+      "headings": {
+        "section/84": "Commencement"
+      },
+      "authority_text": {
+        "section/84/1": "This section and section 85 come into force on the day after Royal Assent.",
+        "section/84/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may appoint by regulations.",
+        "section/84/3": "Regulations under subsection (2) may—",
+        "section/84/3/a": "include transitional, transitory or saving provision,",
+        "section/84/3/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/84/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-06-12"
+          ],
+          "included": [
+            "section/84",
+            "section/85"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/84/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/8": {
+      "act": "asp/2019/8",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-06-13",
+        "printed_dates": [
+          "2019-06-13"
+        ]
+      },
+      "headings": {
+        "section/12": "Commencement"
+      },
+      "authority_text": {
+        "section/12/1": "This section and sections 11 and 13 come into force on the day after Royal Assent.",
+        "section/12/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/12/3": "Regulations under this section may—",
+        "section/12/3/a": "appoint different days for—",
+        "section/12/3/a/i": "different courts or descriptions of court,",
+        "section/12/3/a/ii": "witnesses of different types,",
+        "section/12/3/a/iii": "witnesses of different ages,",
+        "section/12/3/a/iv": "other different purposes,",
+        "section/12/3/b": "include transitional, transitory or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/12/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-06-14"
+          ],
+          "included": [
+            "section/12",
+            "section/11",
+            "section/13"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/12/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/9": {
+      "act": "asp/2019/9",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-12",
+        "printed_dates": [
+          "2019-07-12"
+        ]
+      },
+      "headings": {
+        "section/24": "Commencement"
+      },
+      "authority_text": {
+        "section/24/1": "The following provisions come into force on the day after Royal Assent: this section and sections 22, 23 and 25.",
+        "section/24/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/24/3": "Regulations under this section may include transitional, transitory or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/24/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-13"
+          ],
+          "included": [
+            "section/24",
+            "section/22",
+            "section/23",
+            "section/25"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/24/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/10": {
+      "act": "asp/2019/10",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-18",
+        "printed_dates": [
+          "2019-07-18"
+        ]
+      },
+      "headings": {
+        "section/20": "Commencement"
+      },
+      "authority_text": {
+        "section/20/1": "Section 19, this section and section 21 come into force on the day after Royal Assent.",
+        "section/20/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/20/3": "Regulations under subsection (2) may—",
+        "section/20/3/a": "make different provision for different purposes,",
+        "section/20/3/b": "include transitional, transitory or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/20/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-19"
+          ],
+          "included": [
+            "section/19",
+            "section/20",
+            "section/21"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/20/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/11": {
+      "act": "asp/2019/11",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-18",
+        "printed_dates": [
+          "2019-07-18"
+        ]
+      },
+      "headings": {
+        "section/29": "Commencement"
+      },
+      "authority_text": {
+        "section/29/1": "This section and sections 25, 26 and 30 come into force on the day after Royal Assent.",
+        "section/29/2": "The rest of this Act comes into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/29/3": "Regulations under this section may appoint different days for different purposes.",
+        "section/29/4": "Regulations under this section may—",
+        "section/29/4/a": "include transitional, transitory or saving provision,",
+        "section/29/4/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/29/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-19"
+          ],
+          "included": [
+            "section/29",
+            "section/25",
+            "section/26",
+            "section/30"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/29/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/12": {
+      "act": "asp/2019/12",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-18",
+        "printed_dates": [
+          "2019-07-18"
+        ]
+      },
+      "headings": {
+        "section/2": "Commencement"
+      },
+      "authority_text": {
+        "section/2/1": "This section and section 3 come into force on the day after Royal Assent.",
+        "section/2/2": "The other provisions of this Act come into force at the end of the period of 2 months beginning with the day of Royal Assent."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-19"
+          ],
+          "included": [
+            "section/2",
+            "section/3"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-09-18"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/13": {
+      "act": "asp/2019/13",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-25",
+        "printed_dates": [
+          "2019-07-25"
+        ]
+      },
+      "headings": {
+        "section/63": "Commencement"
+      },
+      "authority_text": {
+        "section/63/1": "This section and sections 58, 59, 60, 61 and 64 come into force on the day after Royal Assent.",
+        "section/63/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/63/3": "Regulations under subsection (2) may—",
+        "section/63/3/a": "appoint different days for different purposes,",
+        "section/63/3/b": "contain transitional, transitory or saving provision."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/63/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-26"
+          ],
+          "included": [
+            "section/63",
+            "section/58",
+            "section/59",
+            "section/60",
+            "section/61",
+            "section/64"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/63/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/14": {
+      "act": "asp/2019/14",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-07-30",
+        "printed_dates": [
+          "2019-07-30"
+        ]
+      },
+      "headings": {
+        "section/63": "Commencement"
+      },
+      "authority_text": {
+        "section/63/1": "The following provisions come into force on the day after Royal Assent—",
+        "section/63/1/a": "section 62,",
+        "section/63/1/b": "this section and section 64.",
+        "section/63/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/63/3": "Regulations under subsection (2) may—",
+        "section/63/3/a": "include transitional, transitory or saving provision,",
+        "section/63/3/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/63/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-31"
+          ],
+          "included": [
+            "section/62",
+            "section/63",
+            "section/64"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/63/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/15": {
+      "act": "asp/2019/15",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-10-31",
+        "printed_dates": [
+          "2019-10-31"
+        ]
+      },
+      "headings": {
+        "section/32": "Commencement"
+      },
+      "authority_text": {
+        "section/32/1": "This section and sections 30, 31 and 33 come into force on the day after Royal Assent.",
+        "section/32/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/32/3": "Regulations under subsection (2) may—",
+        "section/32/3/a": "include transitional, transitory or saving provision,",
+        "section/32/3/b": "make different provision for different purposes."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/32/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-11-01"
+          ],
+          "included": [
+            "section/32",
+            "section/30",
+            "section/31",
+            "section/33"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/32/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "asp/2019/16": {
+      "act": "asp/2019/16",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-11-07",
+        "printed_dates": [
+          "2019-11-07"
+        ]
+      },
+      "headings": {
+        "section/4": "Commencement"
+      },
+      "authority_text": {
+        "section/3/1": "Section 1 does not apply to anything done before the day on which that section comes into force.",
+        "section/4/1": "This section and sections 2, 3(3) and (4) and 5 come into force on the day after Royal Assent.",
+        "section/4/2": "The other provisions of this Act come into force on the expiry of the period of 12 months beginning with the day of Royal Assent."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/4/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-11-08"
+          ],
+          "included": [
+            "section/4",
+            "section/2",
+            "section/3/3",
+            "section/3/4",
+            "section/5"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/4/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "on the expiry of the period of 12 months beginning with the day of Royal Assent.",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": [
+        "section/3/1"
+      ]
+    },
+    "asp/2019/17": {
+      "act": "asp/2019/17",
+      "maker": "scottishParliamentAct",
+      "assent": {
+        "day": "2019-11-15",
+        "printed_dates": [
+          "2019-11-15"
+        ]
+      },
+      "headings": {
+        "section/117": "Commencement and completion notices",
+        "section/130": "Commencement"
+      },
+      "authority_text": {
+        "section/117/1": "The New Roads and Street Works Act 1991 is amended as follows.",
+        "section/117/2": "In section 112B (duty to enter information in the Scottish Road Works Register)—",
+        "section/117/2/a": "after subsection (2) insert—",
+        "section/117/2/b": "after subsection (5) insert—",
+        "section/117/2/c": "in subsection (6)—",
+        "section/117/2/c/i": "after “shall” insert “, within such period as may be prescribed,”,",
+        "section/117/2/c/ii": "after “completion” where it second occurs insert “(including the date on which the works were completed)”,",
+        "section/117/2/d": "after subsection (8) insert—",
+        "section/117/3": "After section 114 insert—",
+        "section/117/4": "In section 129 (duty of undertaker to reinstate)—",
+        "section/117/4/a": "in subsection (3), for the words from “before” to “completed” substitute “within such period after the reinstatement is completed as may be prescribed”,",
+        "section/117/4/b": "in subsection (4), after “so” insert “within such period as may be prescribed”,",
+        "section/117/4/c": "after subsection (5A) insert—",
+        "section/130/1": "This section and sections 128, 129 and 131 come into force on the day after Royal Assent.",
+        "section/130/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint.",
+        "section/130/3": "Regulations under subsection (2) may—",
+        "section/130/3/a": "include transitional, transitory or saving provision,",
+        "section/130/3/b": "make different provision for—",
+        "section/130/3/b/i": "different purposes,",
+        "section/130/3/b/ii": "different areas."
+      },
+      "current_authority_differences": [
+        "section/117/2/c/i",
+        "section/117/2/c/ii",
+        "section/117/4/a",
+        "section/117/4/b"
+      ],
+      "readings": [
+        {
+          "clause": "section/130/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-11-16"
+          ],
+          "included": [
+            "section/130",
+            "section/128",
+            "section/129",
+            "section/131"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/130/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukcm/2019/1": {
+      "act": "ukcm/2019/1",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-04",
+        "printed_dates": [
+          "2019-07-04"
+        ]
+      },
+      "headings": {
+        "section/3": "Short title, commencement and extent"
+      },
+      "authority_text": {
+        "section/3/1": "This Measure may be cited as the Church Representation and Ministers Measure 2019.",
+        "section/3/2": "This section comes into force on the day on which this Measure is passed.",
+        "section/3/3": "The preceding provisions of this Measure come into force on such day as the Archbishops of Canterbury and York may by order jointly appoint; and different days may be appointed for different purposes.",
+        "section/3/4": "The Archbishops of Canterbury and York may by order jointly make transitional, transitory or saving provision in connection with the commencement of a provision of this Measure.",
+        "section/3/5": "The power to make an order under subsection (3) or (4) is exercisable by statutory instrument; and the Statutory Instruments Act 1946 applies as if the order had been made by a Minister of the Crown and as if this Measure were an Act of Parliament.",
+        "section/3/6": "This Measure extends to the whole of the provinces of Canterbury and York, but extends to the Channel Islands and the Isle of Man only in accordance with the following provisions of this section.",
+        "section/3/7": "This Measure may be applied to the Channel Islands, or either of them, in accordance with the Channel Islands (Church Legislation) Measures 1931 and 1957; and a reference in this section to the Channel Islands or either of them has the same meaning as a reference in those Measures to the Islands or either of them.",
+        "section/3/8": "If an Act of Tynwald or an instrument made under an Act of Tynwald so provides, the provisions of this Measure extend to the Isle of Man subject to such exceptions, adaptations or modifications as are specified in the Act or instrument."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/3/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-04"
+          ],
+          "included": [
+            "section/3"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/3/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Archbishops of Canterbury and York",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/1": {
+      "act": "ukpga/2019/1",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-02-12",
+        "printed_dates": [
+          "2019-02-12"
+        ]
+      },
+      "headings": {
+        "section/79": "Commencement and transitional provision"
+      },
+      "authority_text": {
+        "section/54/4": "The amendments made by this section are treated as having come into force on 1 February 2019.",
+        "section/55/4": "The amendments made by this section are to be treated as having come into force on 1 February 2019.",
+        "section/56/3": "The amendment made by this section is treated as having come into force at 6pm on 29 October 2018.",
+        "section/57/7": "The amendments made by subsections (2) and (4) come into force on such day as the Treasury may by regulations made by statutory instrument appoint.",
+        "section/68/6": "This section comes into force on 1 April 2019.",
+        "section/79/1": "This Part comes into force on such day as the Commissioners may by regulations appoint.",
+        "section/79/2": "Regulations under subsection (1) may—",
+        "section/79/2/a": "appoint different days for different purposes;",
+        "section/79/2/b": "include transitional or transitory provision.",
+        "section/79/3": "Section 72(2) (reporting period) is subject to subsection (4).",
+        "section/79/4": "For the purposes of the application of this Part in relation to the scheme year 2019, the “reporting period”, in relation to a regulated installation, means—",
+        "section/79/4/a": "the period beginning with 1 April 2019 and ending with 31 December 2019, or",
+        "section/79/4/b": "such shorter period beginning on or after 1 April 2019 for which an emissions report is required by a notice of surrender or a revocation notice.",
+        "section/79/5": "For the purposes of the scheme year 2019, the provisions of the Emissions Regulations, the Monitoring and Reporting Regulation and the Verification Regulation apply, and anything done under those provisions has effect—",
+        "section/79/5/a": "as if, for the purposes of reporting or determining emissions from an installation, references to a period corresponding to a scheme year were references to the reporting period for 2019 (and accordingly as if references to a period beginning with 1 January were references to a period beginning with 1 April 2019), and",
+        "section/79/5/b": "with such other modifications as are necessary for the purposes of the charge to carbon emissions tax for a reporting period beginning in 2019.",
+        "schedule/19/paragraph/7": "The amendments made by this Schedule come into force on 1 October 2019."
+      },
+      "current_authority_differences": [
+        "section/79/1",
+        "section/79/2",
+        "section/79/2/a",
+        "section/79/2/b",
+        "section/79/3",
+        "section/79/4",
+        "section/79/4/a",
+        "section/79/4/b",
+        "section/79/5",
+        "section/79/5/a",
+        "section/79/5/b"
+      ],
+      "readings": [
+        {
+          "clause": "section/54/4",
+          "rule": {
+            "role": "deemedCommencement",
+            "timing": "namedDay",
+            "value": "2019-02-01",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "deemedCommencement",
+            "2019-02-01"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/55/4",
+          "rule": {
+            "role": "deemedCommencement",
+            "timing": "namedDay",
+            "value": "2019-02-01",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "deemedCommencement",
+            "2019-02-01"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/56/3",
+          "rule": {
+            "role": "deemedCommencement",
+            "timing": "namedDay",
+            "value": "2018-10-29",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "deemedCommencement",
+            "2018-10-29"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/57/7",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Treasury",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/68/6",
+          "rule": {
+            "role": "commencement",
+            "timing": "namedDay",
+            "value": "2019-04-01",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-01"
+          ],
+          "included": [
+            "section/68"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/79/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "schedule/19/paragraph/7",
+          "rule": {
+            "role": "commencement",
+            "timing": "namedDay",
+            "value": "2019-10-01",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-10-01"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/2": {
+      "act": "ukpga/2019/2",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-02-12",
+        "printed_dates": [
+          "2019-02-12"
+        ]
+      },
+      "headings": {
+        "section/2": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act extends to England and Wales only.",
+        "section/2/2": "This Act comes into force at the end of the period of two months beginning with the day on which this Act is passed.",
+        "section/2/3": "This Act may be cited as the Voyeurism (Offences) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-12"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/3": {
+      "act": "ukpga/2019/3",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-02-12",
+        "printed_dates": [
+          "2019-02-12"
+        ]
+      },
+      "headings": {
+        "section/27": "Commencement"
+      },
+      "authority_text": {
+        "section/24/7": "The amendment made by paragraph 51 of Schedule 4 does not apply in relation to a person whose intended date of departure is before the end of the period of 7 days beginning with the day on which the amendment comes into force.",
+        "section/25/4": "The amendments made by section 9 and Part 1 of Schedule 4, so far as they have effect for the purposes of the following provisions, apply only in relation to a person sentenced for an offence committed on or after the day on which they come into force—",
+        "section/27/1": "The following provisions come into force on the day on which this Act is passed—",
+        "section/27/1/a": "section 21;",
+        "section/27/1/b": "section 23(2) to (7);",
+        "section/27/1/c": "section 26;",
+        "section/27/1/d": "this section;",
+        "section/27/1/e": "section 28;",
+        "section/27/1/f": "paragraph 19 of Schedule 4 and section 23(1) so far as relating to that paragraph;",
+        "section/27/1/g": "any other provision of this Act so far as necessary for enabling the exercise on or after the day on which this Act is passed of any power under Schedule 3 to make regulations or to issue codes of practice.",
+        "section/27/2": "The following provisions come into force on such day or days as the Secretary of State may by regulations appoint—",
+        "section/27/2/a": "sections 16, 17 and 18;",
+        "section/27/2/b": "section 19 and Schedule 2;",
+        "section/27/2/c": "section 22 and Schedule 3 (so far as not brought into force by subsection (1)(g) of this section);",
+        "section/27/2/d": "paragraphs 17 and 18, 20 to 26 and 28 to 33 of Schedule 4 and section 23(1) so far as relating to those paragraphs.",
+        "section/27/3": "The other provisions of this Act come into force at the end of the period of two months beginning with the day on which this Act is passed.",
+        "section/27/4": "The Secretary of State may by regulations make transitional or saving provision in connection with the coming into force of any provision of this Act.",
+        "section/27/5": "Regulations under this section are to be made by statutory instrument."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/27/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-02-12"
+          ],
+          "included": [
+            "section/21",
+            "section/23/2",
+            "section/23/3",
+            "section/23/4",
+            "section/23/5",
+            "section/23/6",
+            "section/23/7",
+            "section/26",
+            "section/27",
+            "section/28"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/27/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "schedule/2"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/27/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-12"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": [
+        "section/24/7",
+        "section/25/4"
+      ]
+    },
+    "ukpga/2019/4": {
+      "act": "ukpga/2019/4",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-02-12",
+        "printed_dates": [
+          "2019-02-12"
+        ]
+      },
+      "headings": {
+        "section/34": "Commencement"
+      },
+      "authority_text": {
+        "section/34/1": "This Act comes into force on such day as the Secretary of State appoints by regulations made by statutory instrument, subject to subsection (3).",
+        "section/34/2": "Regulations under subsection (1) may appoint different days for different purposes.",
+        "section/34/3": "The following provisions come into force on the day on which this Act is passed—",
+        "section/34/3/a": "section 3(2) to (7);",
+        "section/34/3/b": "section 9;",
+        "section/34/3/c": "section 24(4) and (5);",
+        "section/34/3/d": "section 28(1);",
+        "section/34/3/e": "section 30(12);",
+        "section/34/3/f": "section 31;",
+        "section/34/3/g": "section 33;",
+        "section/34/3/h": "this section;",
+        "section/34/3/i": "section 35."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/34/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/34/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-02-12"
+          ],
+          "included": [
+            "section/3/2",
+            "section/3/3",
+            "section/3/4",
+            "section/3/5",
+            "section/3/6",
+            "section/3/7",
+            "section/9",
+            "section/24/4",
+            "section/24/5",
+            "section/28/1",
+            "section/30/12",
+            "section/31",
+            "section/33",
+            "section/34",
+            "section/35"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/5": {
+      "act": "ukpga/2019/5",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-02-12",
+        "printed_dates": [
+          "2019-02-12"
+        ]
+      },
+      "headings": {
+        "section/20": "Commencement"
+      },
+      "authority_text": {
+        "section/20/1": "Except as provided by subsection (3), this Act comes into force on such day as the Secretary of State may by regulations appoint.",
+        "section/20/2": "Regulations under subsection (1) may appoint different days for different purposes or different areas.",
+        "section/20/3": "The following provisions come into force on the day on which this Act is passed—",
+        "section/20/3/a": "sections 17 to 19;",
+        "section/20/3/b": "this section;",
+        "section/20/3/c": "section 21.",
+        "section/20/4": "The Secretary of State may by regulations make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/20/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/20/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-02-12"
+          ],
+          "included": [
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/20",
+            "section/21"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/6": {
+      "act": "ukpga/2019/6",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {},
+      "authority_text": {},
+      "current_authority_differences": [],
+      "readings": [],
+      "unparsed": []
+    },
+    "ukpga/2019/7": {
+      "act": "ukpga/2019/7",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {
+        "section/3": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/3/1": "This Act extends to England and Wales and Northern Ireland only.",
+        "section/3/2": "This section comes into force on the day on which this Act is passed.",
+        "section/3/3": "The remaining provisions of this Act come into force on such day or days as the Secretary of State may by regulations made by statutory instrument appoint.",
+        "section/3/4": "This Act may be cited as the Organ Donation (Deemed Consent) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/3/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-15"
+          ],
+          "included": [
+            "section/3"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/3/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/8": {
+      "act": "ukpga/2019/8",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {
+        "section/12": "Commencement, extent and short title"
+      },
+      "authority_text": {
+        "section/12/1": "The following provisions of this Act come into force on the day on which this Act is passed—",
+        "section/12/1/a": "section 9 and this section;",
+        "section/12/1/b": "any power to make regulations under this Act.",
+        "section/12/2": "The remaining provisions of this Act come into force on such day as the Secretary of State may by regulations appoint.",
+        "section/12/3": "Regulations under subsection (2) may—",
+        "section/12/3/a": "appoint different days for different purposes;",
+        "section/12/3/b": "contain incidental, supplemental, consequential or transitional provision or savings.",
+        "section/12/4": "This Act extends to England and Wales and Scotland.",
+        "section/12/5": "This Act may be cited as the Parking (Code of Practice) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/12/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-15"
+          ],
+          "included": [
+            "section/9",
+            "section/12"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/12/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/9": {
+      "act": "ukpga/2019/9",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {
+        "section/15": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/15/1": "This Act extends to England and Wales only.",
+        "section/15/2": "This section comes into force on the day on which this Act is passed.",
+        "section/15/3": "The other provisions of this Act come into force on such day as the Secretary of State may by regulations made by statutory instrument appoint.",
+        "section/15/4": "This Act may be cited as the Stalking Protection Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/15/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-15"
+          ],
+          "included": [
+            "section/15"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/15/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/10": {
+      "act": "ukpga/2019/10",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {
+        "section/2": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act extends to England and Wales only.",
+        "section/2/2": "This Act comes into force on the day on which it is passed.",
+        "section/2/3": "This Act may be cited as the Children Act 1989 (Amendment) (Female Genital Mutilation) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-15"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/11": {
+      "act": "ukpga/2019/11",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-15",
+        "printed_dates": [
+          "2019-03-15"
+        ]
+      },
+      "headings": {},
+      "authority_text": {},
+      "current_authority_differences": [],
+      "readings": [],
+      "unparsed": []
+    },
+    "ukpga/2019/12": {
+      "act": "ukpga/2019/12",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-26",
+        "printed_dates": [
+          "2019-03-26"
+        ]
+      },
+      "headings": {
+        "section/6": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/6/1": "This Act extends to England and Wales only, subject to subsection (2).",
+        "section/6/2": "Section 5 and this section extend to England and Wales, Scotland and Northern Ireland.",
+        "section/6/3": "This Act comes into force at the end of the period of two months beginning with the day on which it is passed.",
+        "section/6/4": "This Act may be cited as the Civil Partnerships, Marriages and Deaths (Registration etc) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/6/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-26"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/13": {
+      "act": "ukpga/2019/13",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-26",
+        "printed_dates": [
+          "2019-03-26"
+        ]
+      },
+      "headings": {
+        "section/6": "Commencement"
+      },
+      "authority_text": {
+        "section/6/1": "This section and sections 1 and 7 come into force on the day on which this Act is passed.",
+        "section/6/2": "Sections 2 and 3 and the Schedule come into force on 1 April 2019.",
+        "section/6/3": "Sections 4 and 5 come into force at the end of the period of 2 months beginning with the day on which this Act is passed."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/6/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-26"
+          ],
+          "included": [
+            "section/6",
+            "section/1",
+            "section/7"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/6/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "namedDay",
+            "value": "2019-04-01",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-01"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/6/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-26"
+          ],
+          "included": [
+            "section/4",
+            "section/5"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/14": {
+      "act": "ukpga/2019/14",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-03-26",
+        "printed_dates": [
+          "2019-03-26"
+        ]
+      },
+      "headings": {
+        "section/8": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/8/1": "This Act extends to England and Wales, Scotland and Northern Ireland.",
+        "section/8/2": "This Act comes into force on the day it is passed.",
+        "section/8/3": "This Act may be cited as the Healthcare (European Economic Area and Switzerland Arrangements) Act 2019."
+      },
+      "current_authority_differences": [
+        "section/8/3"
+      ],
+      "readings": [
+        {
+          "clause": "section/8/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-03-26"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/15": {
+      "act": "ukpga/2019/15",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-04-08",
+        "printed_dates": [
+          "2019-04-08"
+        ]
+      },
+      "headings": {
+        "section/2": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act extends to England and Wales only.",
+        "section/2/2": "This Act comes into force at the end of the period of two months beginning with the day on which it is passed.",
+        "section/2/3": "This Act may be cited as the Animal Welfare (Service Animals) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-06-08"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/16": {
+      "act": "ukpga/2019/16",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-04-08",
+        "printed_dates": [
+          "2019-04-08"
+        ]
+      },
+      "headings": {
+        "section/3": "Interpretation, commencement, extent and short title"
+      },
+      "authority_text": {
+        "section/3/1": "Any term used in this Act which is also defined in section 20 of the European Union (Withdrawal) Act 2018 has the same meaning in this Act as in that Act.",
+        "section/3/2": "This Act comes into force on the day on which this Act is passed.",
+        "section/3/3": "This Act extends to England and Wales, Scotland and Northern Ireland.",
+        "section/3/4": "This Act may be cited as the European Union (Withdrawal) Act 2019."
+      },
+      "current_authority_differences": [
+        "section/3/1",
+        "section/3/2",
+        "section/3/3",
+        "section/3/4"
+      ],
+      "readings": [
+        {
+          "clause": "section/3/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-04-08"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/17": {
+      "act": "ukpga/2019/17",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-05-16",
+        "printed_dates": [
+          "2019-05-16"
+        ]
+      },
+      "headings": {
+        "section/70": "Commencement"
+      },
+      "authority_text": {
+        "section/70/1": "Subject to section 31 and subsections (2), (3) and (5), this Act comes into force on such day as the Secretary of State may by regulations appoint.",
+        "section/70/2": "The following provisions come into force, so far as extending to Scotland, on such day as the Scottish Ministers may by regulations appoint—",
+        "section/70/2/a": "sections 5 to 7;",
+        "section/70/2/b": "section 11;",
+        "section/70/2/c": "section 13(5);",
+        "section/70/2/d": "section 34(1);",
+        "section/70/2/e": "section 36;",
+        "section/70/2/f": "sections 38 to 42;",
+        "section/70/2/g": "section 44 except so far as it makes provision in relation to an offence under section 50(2) or (3) of the Customs and Excise Management Act 1979;",
+        "section/70/2/h": "sections 46 and 47;",
+        "section/70/2/i": "section 66 so far as it confers functions on the Scottish Ministers.",
+        "section/70/3": "The following provisions come into force, so far as extending to Northern Ireland, on such day as the Department of Justice in Northern Ireland may by order appoint—",
+        "section/70/3/a": "sections 1 to 4;",
+        "section/70/3/b": "section 6;",
+        "section/70/3/c": "section 12;",
+        "section/70/3/d": "section 34(2);",
+        "section/70/3/e": "sections 37 to 42;",
+        "section/70/3/f": "section 43(2);",
+        "section/70/3/g": "section 44(5) to (7);",
+        "section/70/3/h": "sections 45 and 46;",
+        "section/70/3/i": "section 47 except so far as it makes provision in relation to a defence for a person charged with an offence under section 50(2) or (3) of the Customs and Excise Management Act 1979;",
+        "section/70/3/j": "sections 48 and 49 so far as they confer functions on the Department of Justice in Northern Ireland or the Chief Constable of the Police Service of Northern Ireland;",
+        "section/70/3/k": "section 62;",
+        "section/70/3/l": "section 66 so far as it confers functions on the Department of Justice in Northern Ireland;",
+        "section/70/3/m": "Schedule 1.",
+        "section/70/4": "Different days may be appointed under subsection (1), (2) or (3) for different purposes or areas.",
+        "section/70/5": "The following provisions of this Act come into force on the day on which this Act is passed—",
+        "section/70/5/a": "sections 30 and 31;",
+        "section/70/5/b": "sections 48 and 49 except so far as they confer functions on the Department of Justice in Northern Ireland or the Chief Constable of the Police Service of Northern Ireland;",
+        "section/70/5/c": "section 54(1);",
+        "section/70/5/d": "subsection (2) of section 54 so far as it has the effect of prohibiting—",
+        "section/70/5/d/i": "the purchase or acquisition of a weapon of a kind referred to in that subsection, or",
+        "section/70/5/d/ii": "the manufacture, sale or transfer, or purchase or acquisition for sale or transfer, of such a weapon;",
+        "section/70/5/e": "subsection (3) of section 54 so far as it has the effect of prohibiting—",
+        "section/70/5/e/i": "the purchase or acquisition of a device of a kind referred to in that subsection, or",
+        "section/70/5/e/ii": "the manufacture, sale or transfer, or purchase or acquisition for sale or transfer, of such a device;",
+        "section/70/5/f": "subsection (4) of section 54 so far as it has the effect of prohibiting the manufacture, sale or transfer, or purchase or acquisition for sale or transfer, of a device of a kind referred to in that subsection;",
+        "section/70/5/g": "section 54(5) and (7)(a);",
+        "section/70/5/h": "section 55(1);",
+        "section/70/5/i": "subsection (2) of section 55 so far as it has the effect of prohibiting the purchase or acquisition, or manufacture, sale or transfer, of a weapon of a kind referred to in that subsection;",
+        "section/70/5/j": "subsection (3) of section 55 so far as it has the effect of prohibiting the purchase or acquisition, or manufacture, sale or transfer, of a device of a kind referred to in that subsection;",
+        "section/70/5/k": "section 55(6)(a);",
+        "section/70/5/l": "sections 57 to 61;",
+        "section/70/5/m": "section 63;",
+        "section/70/5/n": "section 68;",
+        "section/70/5/o": "section 69;",
+        "section/70/5/p": "this section;",
+        "section/70/5/q": "section 71.",
+        "section/70/6": "The Secretary of State may by regulations make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act other than—",
+        "section/70/6/a": "a provision mentioned in subsection (2) so far as the provision extends to Scotland, or",
+        "section/70/6/b": "a provision mentioned in subsection (3) so far as the provision extends to Northern Ireland.",
+        "section/70/7": "The Scottish Ministers may by regulations make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act mentioned in subsection (2) so far as the provision extends to Scotland.",
+        "section/70/8": "The Department of Justice in Northern Ireland may by order make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act mentioned in subsection (3) so far as the provision extends to Northern Ireland."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/70/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Secretary of State",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/70/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Scottish Ministers",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/70/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Department",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/70/5",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-16"
+          ],
+          "included": [
+            "section/30",
+            "section/31",
+            "section/54/1",
+            "section/54/5",
+            "section/54/7/a",
+            "section/55/1",
+            "section/55/6/a",
+            "section/57",
+            "section/58",
+            "section/59",
+            "section/60",
+            "section/61",
+            "section/63",
+            "section/68",
+            "section/69",
+            "section/70",
+            "section/71"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/18": {
+      "act": "ukpga/2019/18",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-05-16",
+        "printed_dates": [
+          "2019-05-16"
+        ]
+      },
+      "headings": {
+        "section/6": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/6/1": "This Act extends to England and Wales only.",
+        "section/6/2": "This section, and section 5 except subsection (6), come into force on the day this Act is passed.",
+        "section/6/3": "The other provisions of this Act come into force—",
+        "section/6/3/a": "for the purpose only of enabling the exercise of any power to make regulations, on the day this Act is passed;",
+        "section/6/3/b": "for all other purposes, on whatever day the Secretary of State appoints by regulations.",
+        "section/6/4": "Different days may be appointed for different purposes or different areas.",
+        "section/6/5": "The Secretary of State may by regulations make transitional or saving provision in connection with the coming into force of any provision of this Act.",
+        "section/6/6": "Regulations under subsection (5) may make different provision for different purposes or different areas.",
+        "section/6/7": "The power to make regulations under this section is exercisable by statutory instrument.",
+        "section/6/8": "This Act may be cited as the Mental Capacity (Amendment) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/6/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-05-16"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": [
+        "section/6/3"
+      ]
+    },
+    "ukpga/2019/19": {
+      "act": "ukpga/2019/19",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-04",
+        "printed_dates": [
+          "2019-07-04"
+        ]
+      },
+      "headings": {},
+      "authority_text": {},
+      "current_authority_differences": [],
+      "readings": [],
+      "unparsed": []
+    },
+    "ukpga/2019/20": {
+      "act": "ukpga/2019/20",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-04",
+        "printed_dates": [
+          "2019-07-04"
+        ]
+      },
+      "headings": {
+        "section/2": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act extends to—",
+        "section/2/1/a": "England and Wales, and",
+        "section/2/1/b": "Scotland.",
+        "section/2/2": "This Act comes into force on the day on which it is passed.",
+        "section/2/3": "This Act may be cited as the Holocaust (Return of Cultural Objects) (Amendment) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-04"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/21": {
+      "act": "ukpga/2019/21",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-17",
+        "printed_dates": [
+          "2019-07-17"
+        ]
+      },
+      "headings": {},
+      "authority_text": {},
+      "current_authority_differences": [],
+      "readings": [],
+      "unparsed": []
+    },
+    "ukpga/2019/22": {
+      "act": "ukpga/2019/22",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-24",
+        "printed_dates": [
+          "2019-07-24"
+        ]
+      },
+      "headings": {
+        "section/13": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/13/1": "Except as mentioned in subsection (2), this Act extends to England and Wales, Scotland and Northern Ireland.",
+        "section/13/2": "Section 9 extends to Northern Ireland only.",
+        "section/13/3": "Except as mentioned in subsection (4), this Act comes into force on the day on which it is passed.",
+        "section/13/4": "Sections 8 to 12 come into force on 22 October 2019, unless an Executive in Northern Ireland is formed on or before 21 October 2019 (in which case they do not come into force at all).",
+        "section/13/5": "For the purposes of this section an Executive is formed once the offices of the First Minister, deputy First Minister and the Northern Ireland Ministers are all filled.",
+        "section/13/6": "This Act may be cited as the Northern Ireland (Executive Formation etc) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/13/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-24"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/13/4",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "on 22 October 2019, unless an Executive in Northern Ireland is formed on or before 21 October 2019 (in which case they do not come into force at all).",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/23": {
+      "act": "ukpga/2019/23",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-24",
+        "printed_dates": [
+          "2019-07-24"
+        ]
+      },
+      "headings": {
+        "section/5": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/5/1": "In this Act—",
+        "section/5/1/a": "sections 1 and 3 extend to England and Wales and Scotland;",
+        "section/5/1/b": "sections 2 and 4 extend to Northern Ireland;",
+        "section/5/1/c": "this section extends to England and Wales, Scotland and Northern Ireland.",
+        "section/5/2": "This section comes into force on the day this Act is passed.",
+        "section/5/3": "The other provisions of this Act come into force on such day as the Treasury may appoint by regulations made by statutory instrument.",
+        "section/5/4": "Regulations—",
+        "section/5/4/a": "may appoint different days for different purposes or different areas;",
+        "section/5/4/b": "may include transitional, transitory or saving provision.",
+        "section/5/5": "This Act may be cited as the National Insurance Contributions (Termination Awards and Sporting Testimonials) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/5/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-07-24"
+          ],
+          "included": [
+            "section/5"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/5/3",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Treasury",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/24": {
+      "act": "ukpga/2019/24",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-07-24",
+        "printed_dates": [
+          "2019-07-24"
+        ]
+      },
+      "headings": {
+        "section/4": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/4/1": "This Act extends to England and Wales only, except that the amendment made by section 3 also extends to Scotland.",
+        "section/4/2": "This Act comes into force on 20 January 2020.",
+        "section/4/3": "This Act may be cited as the Wild Animals in Circuses Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/4/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "namedDay",
+            "value": "2020-01-20",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2020-01-20"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/25": {
+      "act": "ukpga/2019/25",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-09-09",
+        "printed_dates": [
+          "2019-09-09"
+        ]
+      },
+      "headings": {
+        "section/2": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act extends to England and Wales only.",
+        "section/2/2": "This Act comes into force at the end of the period of two months beginning with the day on which it is passed.",
+        "section/2/3": "This Act may be cited as the Kew Gardens (Leases) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/2/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "monthsFromAssent",
+            "value": 2,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-11-09"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/26": {
+      "act": "ukpga/2019/26",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-09-09",
+        "printed_dates": [
+          "2019-09-09"
+        ]
+      },
+      "headings": {
+        "section/5": "Interpretation, commencement, extent and short title"
+      },
+      "authority_text": {
+        "section/5/1": "Any term used in this Act which is also defined in section 20 of the European Union (Withdrawal) Act 2018 has the same meaning in this Act as in that Act.",
+        "section/5/2": "“European Council” means the European Council acting for the purposes of Article 50 of the Treaty on European Union.",
+        "section/5/3": "The provisions of this Act override any statutory or other provision which would otherwise require the UK to leave the European Union on any specified date.",
+        "section/5/4": "This Act extends to England and Wales, Scotland and Northern Ireland.",
+        "section/5/5": "This Act comes into force on the day on which this Act is passed.",
+        "section/5/6": "This Act may be cited as the European Union (Withdrawal) (No. 2) Act 2019."
+      },
+      "current_authority_differences": [
+        "section/5/1",
+        "section/5/2",
+        "section/5/3",
+        "section/5/4",
+        "section/5/5",
+        "section/5/6"
+      ],
+      "readings": [
+        {
+          "clause": "section/5/5",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-09-09"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/27": {
+      "act": "ukpga/2019/27",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-10-08",
+        "printed_dates": [
+          "2019-10-08"
+        ]
+      },
+      "headings": {
+        "section/14": "Commencement"
+      },
+      "authority_text": {
+        "section/14/1": "Section 13, this section and section 15 come into force on the day on which this Act is passed.",
+        "section/14/2": "The other provisions of this Act come into force at the end of the period of 6 months beginning with the day on which this Act is passed (subject to subsection (3)).",
+        "section/14/3": "The Leader of the House of Commons may by regulations made by statutory instrument appoint a day, falling before the end of the period mentioned in subsection (2), on which— and different days may be appointed for different purposes.",
+        "section/14/3/a": "the provisions of this Act (other than section 13, this section and section 15) are to come into force, or",
+        "section/14/3/b": "those provisions of this Act that are specified in the regulations are to come into force;",
+        "section/14/4": "Before making regulations under subsection (3), the Leader of the House of Commons must obtain the consent of the Leader of the House of Lords."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/14/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-10-08"
+          ],
+          "included": [
+            "section/13",
+            "section/14",
+            "section/15"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/14/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "at the end of the period of 6 months beginning with the day on which this Act is passed (subject to subsection (3)).",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/14/3/a",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        },
+        {
+          "clause": "section/14/3/b",
+          "rule": {
+            "role": "commencement",
+            "timing": "unresolved",
+            "value": "",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "unresolvedWording"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/28": {
+      "act": "ukpga/2019/28",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-10-08",
+        "printed_dates": [
+          "2019-10-08"
+        ]
+      },
+      "headings": {
+        "section/3": "Extent, commencement and short title"
+      },
+      "authority_text": {
+        "section/3/1": "Section 1 extends to England and Wales.",
+        "section/3/2": "Section 2 extends to Northern Ireland.",
+        "section/3/3": "This section extends to England and Wales and to Northern Ireland.",
+        "section/3/4": "This Act comes into force on the day on which it is passed.",
+        "section/3/5": "This Act may be cited as the Census (Return Particulars and Removal of Penalties) Act 2019."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/3/4",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-10-08"
+          ],
+          "included": [
+            ""
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/29": {
+      "act": "ukpga/2019/29",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-10-31",
+        "printed_dates": [
+          "2019-10-31"
+        ]
+      },
+      "headings": {
+        "section/2": "Commencement and short title"
+      },
+      "authority_text": {
+        "section/2/1": "This Act comes into force on the day it is passed.",
+        "section/2/2": "This Act may be cited as the Early Parliamentary General Election Act 2019."
+      },
+      "current_authority_differences": [
+        "section/2/1",
+        "section/2/2"
+      ],
+      "readings": [
+        {
+          "clause": "section/2/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-10-31"
+          ],
+          "included": [],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    },
+    "ukpga/2019/30": {
+      "act": "ukpga/2019/30",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-10-31",
+        "printed_dates": [
+          "2019-10-31"
+        ]
+      },
+      "headings": {},
+      "authority_text": {},
+      "current_authority_differences": [],
+      "readings": [],
+      "unparsed": []
+    },
+    "ukpga/2019/31": {
+      "act": "ukpga/2019/31",
+      "maker": "parliamentAct",
+      "assent": {
+        "day": "2019-11-05",
+        "printed_dates": [
+          "2019-11-05"
+        ]
+      },
+      "headings": {
+        "section/33": "Commencement"
+      },
+      "authority_text": {
+        "section/33/1": "This Part comes into force on the day on which this Act is passed.",
+        "section/33/2": "Parts 1 and 2 come into force on such day as the Executive Office may by order appoint; and different days may be appointed for different purposes.",
+        "section/33/3": "The power to make an order under this section is exercisable by statutory rule for the purposes of the Statutory Rules (Northern Ireland) Order 1979."
+      },
+      "current_authority_differences": [],
+      "readings": [
+        {
+          "clause": "section/33/1",
+          "rule": {
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0,
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "dated",
+            "commencement",
+            "2019-11-05"
+          ],
+          "included": [
+            "part/3",
+            "section/31",
+            "section/32",
+            "section/33",
+            "section/34"
+          ],
+          "excluded": []
+        },
+        {
+          "clause": "section/33/2",
+          "rule": {
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Executive Office",
+            "day_evidence": "",
+            "assent_condition": "unconditional",
+            "assent_boundary": ""
+          },
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "included": [
+            "part/1",
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/20",
+            "part/2",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/30"
+          ],
+          "excluded": []
+        }
+      ],
+      "unparsed": []
+    }
+  },
+  "proofs": [
+    {
+      "file": "Verified000.lean",
+      "sha256": "158c94c1105a5b38032fb4c47020d8e010f688dabac042f92c3ac90b7fdc4a8a",
+      "checks": 32
+    },
+    {
+      "file": "Verified001.lean",
+      "sha256": "366163055cb41a0742dccb9e26e9f8738b66f9771aedbe8aa68b8653f85af0ea",
+      "checks": 32
+    },
+    {
+      "file": "Verified002.lean",
+      "sha256": "8f5d85c61d4c1f7c365936e9fdfe3f52eec73a0f937790574219057f0a5ab6d1",
+      "checks": 29
+    }
+  ],
+  "source_capture_sha256": "13a2d9f72581a5fb27fa72140f0654a5d618090d7233a6bbd8c85e8b9da7e8c6",
+  "source_hashes": {
+    "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2026-12-11/data.xml": "bcce6919370829702a08166deb562c32c8f362efb33ddedede9328e6a913d137",
+    "https://www.legislation.gov.uk/apni/1954/33/section/14/2026-12-11/data.xml": "f5e99631c72a415f3cbd242c9a1d6945ad930fdc1ce2f81eee84cec654f1d256",
+    "https://www.legislation.gov.uk/apni/1954/33/section/13/2026-12-11/data.xml": "581ddd0c42d9ce4277036d7f98d4e275a325a65124366f46e4c1f77881f04fd8",
+    "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+    "https://www.legislation.gov.uk/anaw/2019/1/enacted/data.xml": "42e36173a39b946671f880df27fd34b0a8e4075a8367f51856dce622c44f4fd9",
+    "https://www.legislation.gov.uk/anaw/2019/1/2026-12-11/data.xml": "937c0b472d5dd7a3d210520bf22efe66bc51118f815a63c32b8149c9849f64c7",
+    "https://www.legislation.gov.uk/anaw/2019/2/enacted/data.xml": "8ad8c6946302a90ca1a5e3b7bc40c2a791cf9eda9ddaf3a7daf44880f7d32f4d",
+    "https://www.legislation.gov.uk/anaw/2019/2/2026-12-11/data.xml": "2cb97f964811da3651bdf7c3385d211261997259a0c7f51cbdcc298b65beeb09",
+    "https://www.legislation.gov.uk/anaw/2019/3/enacted/data.xml": "18e1b75459acf60d86789d153103dcfbf64c1f0b0a8e97b8370a9ceea5927947",
+    "https://www.legislation.gov.uk/anaw/2019/3/2026-12-11/data.xml": "e45ef18d6ec48b3d6f054091bf4a1ea4eda2e9e2a4f095133a8b39505dd86bc4",
+    "https://www.legislation.gov.uk/anaw/2019/4/enacted/data.xml": "7bda8e366790527f6bd9c72879dda498d5078b34b254ce652ba6519b470950a6",
+    "https://www.legislation.gov.uk/anaw/2019/4/2026-12-11/data.xml": "abacdab08eca16a0a48ccb10d61bd432c33ef7df2397a0d254d59e0a35436da0",
+    "https://www.legislation.gov.uk/asp/2019/1/enacted/data.xml": "799dc975217e46d0b42d6e74071584a6e2fcb3765ab2b88650e6304f7f71c52e",
+    "https://www.legislation.gov.uk/asp/2019/1/2026-12-11/data.xml": "7e3d769b9c04397b690f7a5e8ae03f0db9ab5d1fc599e44956b98c9fd7ebca48",
+    "https://www.legislation.gov.uk/asp/2019/2/enacted/data.xml": "1ff95dd699cb228834b116482796b433a25a7b5e546e81dbc5e81aa4d9de1fa5",
+    "https://www.legislation.gov.uk/asp/2019/2/2026-12-11/data.xml": "2c5e2eeb5622ace21eae0a8db02a8f831cebb53abd19a559467017af92578e36",
+    "https://www.legislation.gov.uk/asp/2019/3/enacted/data.xml": "6d7ed1dcf5e255b7b2d2d3e16f6d923bee33ae1b77a8ffd42d9264aebbed785f",
+    "https://www.legislation.gov.uk/asp/2019/3/2026-12-11/data.xml": "d29801e32bd147724e2a92cad4fc18a85d7d3d840159eb66a621504d302607dd",
+    "https://www.legislation.gov.uk/asp/2019/4/enacted/data.xml": "fe8fed4eb755712d8c2bcebf8d38220eaaf5482190cfcb39b85bd5fc6e90b148",
+    "https://www.legislation.gov.uk/asp/2019/4/2026-12-11/data.xml": "3121bd63f7fb7a4473b6a1ed814a1a19ac97fc4e5fa9af3f178c5327d0cb6f28",
+    "https://www.legislation.gov.uk/asp/2019/5/enacted/data.xml": "3feb02f2534780e7afebb4bc76e6ecfd92a2511471e43f18736220c896705628",
+    "https://www.legislation.gov.uk/asp/2019/5/2026-12-11/data.xml": "3109f721e96e85bbeb314f1d9a1604883ff5f05e1adceab81eca57e409f8f8b3",
+    "https://www.legislation.gov.uk/asp/2019/6/enacted/data.xml": "64db5f245f8002f90d46e0f0a4740bf1a3ddb439dd57572312dacf3c0005526c",
+    "https://www.legislation.gov.uk/asp/2019/6/2026-12-11/data.xml": "690143ce1690eff7c9522d323eceda9895e4a8bc226bea0a6220ac8eee9bec88",
+    "https://www.legislation.gov.uk/asp/2019/7/enacted/data.xml": "46f1c297c3da5735af604c4947f2467520c1646e11999c595a11c861c3face6b",
+    "https://www.legislation.gov.uk/asp/2019/7/2026-12-11/data.xml": "29468018b01768f5624ff16359dcc9db11ef8efea14639870e3faed4572d5cd1",
+    "https://www.legislation.gov.uk/asp/2019/8/enacted/data.xml": "65a046d3e1a5fa76120ce2ed07987953c22322c11735d9ef410228d8e4946d41",
+    "https://www.legislation.gov.uk/asp/2019/8/2026-12-11/data.xml": "c2a519e0d05e06f9bf495ecb04bb62315c3e5e6ccbb0be0b0a9e91a4a01d766c",
+    "https://www.legislation.gov.uk/asp/2019/9/enacted/data.xml": "f81e6a0479945b080ac15000c9da2573ba11c4542018d484df90189071d5cfb8",
+    "https://www.legislation.gov.uk/asp/2019/9/2026-12-11/data.xml": "7573633d33ba75f44105f0b914805d7a9d71cd0a519e69325d0e24cf0df44eb8",
+    "https://www.legislation.gov.uk/asp/2019/10/enacted/data.xml": "1fdfea6a75eab3feb167ee5efa3db70e694a7bfafa3cb01a977403f6c3944f7d",
+    "https://www.legislation.gov.uk/asp/2019/10/2026-12-11/data.xml": "22d9db95b057425941f862104921d65c4754ad7fa9e4836b7c066d394b79cc76",
+    "https://www.legislation.gov.uk/asp/2019/11/enacted/data.xml": "41f47e34dd564afd0d88fa2f32308a3483c04be0219095d9526b7b785e18bdab",
+    "https://www.legislation.gov.uk/asp/2019/11/2026-12-11/data.xml": "7f3fef7742e171f480c00f3178e25156531951aa1254dc1b447b5d347e18e027",
+    "https://www.legislation.gov.uk/asp/2019/12/enacted/data.xml": "dc83930ecae71ab020f78bbd024e12a2872a0bbf7efe9a39cc798437aba8ed89",
+    "https://www.legislation.gov.uk/asp/2019/12/2026-12-11/data.xml": "5b4ea3d478e554234bc5091a392cea3759ff66deb114a1b3394c0aebebe7f15b",
+    "https://www.legislation.gov.uk/asp/2019/13/enacted/data.xml": "4d239a3ccdade0574bf991289848a10cb1b8e4a87b3afba5788196ab68747119",
+    "https://www.legislation.gov.uk/asp/2019/13/2026-12-11/data.xml": "5afa706dea15666332d1999cf842920a569048ba94e414f7e655231728f58816",
+    "https://www.legislation.gov.uk/asp/2019/14/enacted/data.xml": "01e176c2e07d9665f652da4fc5535e1f3b4894d04acf6a103a782d1924e95bee",
+    "https://www.legislation.gov.uk/asp/2019/14/2026-12-11/data.xml": "a0a410a35280cd0807db84de19048348c4be0a848f62435655c831016db09ceb",
+    "https://www.legislation.gov.uk/asp/2019/15/enacted/data.xml": "a2773618f214ce222b549c501ed4c6850ea40e07d80c7de1bea2d19f34fd838c",
+    "https://www.legislation.gov.uk/asp/2019/15/2026-12-11/data.xml": "350b18c12128691583cd784ac562d61c8d028dac2ea51466e6809395d9f76059",
+    "https://www.legislation.gov.uk/asp/2019/16/enacted/data.xml": "972d7ea387f2a5e3daa2e3d8b90d85a1ab7a820a5c0448d915280427269fb42f",
+    "https://www.legislation.gov.uk/asp/2019/16/2026-12-11/data.xml": "54ec67f7f2c8a50fa32d7e090db21a4bd74e7ba9261b83b0bb346d0562df73a1",
+    "https://www.legislation.gov.uk/asp/2019/17/enacted/data.xml": "ddc006a4d96e55b2309d4d52d739d443f34f2ceda61091e23506a509fe207244",
+    "https://www.legislation.gov.uk/asp/2019/17/2026-12-11/data.xml": "16e7feaa783e23e8f4dd2fd68a844f76c9f881fbd662794701d605b3102099e0",
+    "https://www.legislation.gov.uk/ukcm/2019/1/enacted/data.xml": "f45d0b8fba84e5db656148866d172b9a97ffbf4e3c2b7329e4393f217807a958",
+    "https://www.legislation.gov.uk/ukcm/2019/1/2026-12-11/data.xml": "cef54de7e63f1f8276fcf67898b3db3d4dc9780d2cf121e775af29977b89a0f8",
+    "https://www.legislation.gov.uk/ukpga/2019/1/enacted/data.xml": "23e1dfafa53165df3bcdabf26bbccc896af8bd43c8be5cfd336ce3f67029336e",
+    "https://www.legislation.gov.uk/ukpga/2019/1/2026-12-11/data.xml": "04a5896395d026620e3834b597df961b5505cafa02b373f68ed89c788959769d",
+    "https://www.legislation.gov.uk/ukpga/2019/2/enacted/data.xml": "9528fff2413643feaebc7104755f0ba04613bacf96faf4319a90cc67cb4b802d",
+    "https://www.legislation.gov.uk/ukpga/2019/2/2026-12-11/data.xml": "a70c05e7574c712becfc0f0d233d68dd9d21875249a1a3a28710950ea7583851",
+    "https://www.legislation.gov.uk/ukpga/2019/3/enacted/data.xml": "fa1825f5ae3a1030aa4de93369bd4da2b017050c642a44c67e9af90258aa13e2",
+    "https://www.legislation.gov.uk/ukpga/2019/3/2026-12-11/data.xml": "4c2ac83961187aecac9bcaa7320a2d7ef5baa6cb06572928d4b51f1533b4c562",
+    "https://www.legislation.gov.uk/ukpga/2019/4/enacted/data.xml": "4ae5ac5b4fbc429d7e8bcdb79c7a5187bb5a150c94e5de2b1abc77f390a4fdbf",
+    "https://www.legislation.gov.uk/ukpga/2019/4/2026-12-11/data.xml": "a0ff4ef6b2f989b764511f5cc505a69bb0c79f36dfc9914836194d83cbb0f684",
+    "https://www.legislation.gov.uk/ukpga/2019/5/enacted/data.xml": "92d2ce1fa9cf56c737153c36ca82d2d8bf9e4a53a957b0392a2ebaa44ed288b9",
+    "https://www.legislation.gov.uk/ukpga/2019/5/2026-12-11/data.xml": "573df49bde3e278d98decdceeb95f76e6e3aa67f5a3974f34d2a4d5ec8af926b",
+    "https://www.legislation.gov.uk/ukpga/2019/6/enacted/data.xml": "9c6bdd9984958721cb8ab7e004f5a85158d9a3b1043fc73e7503b3eecfcb11cf",
+    "https://www.legislation.gov.uk/ukpga/2019/6/2026-12-11/data.xml": "ae6bb8ff0defd1d5ddad30945c9b1712894e916ca057ec17a1b6ce130a7f3cb4",
+    "https://www.legislation.gov.uk/ukpga/2019/7/enacted/data.xml": "fb377172dbee7bf50b8c2f0a42f3ae55d04a4242776125e43f5e85c6f57344a0",
+    "https://www.legislation.gov.uk/ukpga/2019/7/2026-12-11/data.xml": "64d47b466dedd8be2f0191356685d125f9ddb585120eaa3cfbbc423f19b3da0e",
+    "https://www.legislation.gov.uk/ukpga/2019/8/enacted/data.xml": "bec90f175bd634856551edeeb18cf65913b177bec6e33c1244e55095f2b62a7b",
+    "https://www.legislation.gov.uk/ukpga/2019/8/2026-12-11/data.xml": "41d2cea3114535c6da13895e8676a33fd3258505fd62a2bd8ce43f8e533328af",
+    "https://www.legislation.gov.uk/ukpga/2019/9/enacted/data.xml": "1cf81cae0041f02e921d035a2c4d6125aae4cca947d699414029f461c5abcaf0",
+    "https://www.legislation.gov.uk/ukpga/2019/9/2026-12-11/data.xml": "e9dd596a5c0518dcd5a2b249a418c8f116a6048395e5624abd60f8087fb40749",
+    "https://www.legislation.gov.uk/ukpga/2019/10/enacted/data.xml": "bebb84d5d23aff765644e39eff54449cd5f2d172996815f97575895e7a4c8522",
+    "https://www.legislation.gov.uk/ukpga/2019/10/2026-12-11/data.xml": "4c9e7b6ed0ce04b3d70b0eb37eb68cf3cbeafe9176466d147dfc02eefdeb60f9",
+    "https://www.legislation.gov.uk/ukpga/2019/11/enacted/data.xml": "3cfa4e23e2501242094eed2414535ae30ad9d574493068ccba97c18b5fb9ded4",
+    "https://www.legislation.gov.uk/ukpga/2019/11/2026-12-11/data.xml": "ea37c6b1e535e92601e63244b0e6329c981085856068522b79aa5c51f4d15204",
+    "https://www.legislation.gov.uk/ukpga/2019/12/enacted/data.xml": "fdf6ac07f2afbe7be04548bc83db12a76f88332a651439b6bea8e2e9d93f88af",
+    "https://www.legislation.gov.uk/ukpga/2019/12/2026-12-11/data.xml": "9d8cc0541e52d9c15078aba29f59dd70081068c09a3e6ae7a9b844eb4d30ffa6",
+    "https://www.legislation.gov.uk/ukpga/2019/13/enacted/data.xml": "67167c188ecc86d3413af2f16dc5213032c6d6a649d1b4c62912d156ca696a84",
+    "https://www.legislation.gov.uk/ukpga/2019/13/2026-12-11/data.xml": "1225e7224a14d92cdc2759dafde050eba70920d40c0f0e36f49ba75db3a62ce1",
+    "https://www.legislation.gov.uk/ukpga/2019/14/enacted/data.xml": "3579c9c8a1896555157edee17fa73cfd1492766150fab2d178ccc7f6097b97be",
+    "https://www.legislation.gov.uk/ukpga/2019/14/2026-12-11/data.xml": "11179a61e8864ef95e24ab2bc61fbec6125c5cf6415450b0855c00f53078a7d6",
+    "https://www.legislation.gov.uk/ukpga/2019/15/enacted/data.xml": "9f9060fcef90de5e74fb18c1a720fa71fd9ac0f4b7bd27bbc5a79e6eb034e5a1",
+    "https://www.legislation.gov.uk/ukpga/2019/15/2026-12-11/data.xml": "fcdb6d2ff7a10720e21c3cb3268ec962e3986dd5082eb936ffb1a64cb1bf9404",
+    "https://www.legislation.gov.uk/ukpga/2019/16/enacted/data.xml": "6b53f3c5a5eb85f1d0663a63e25201237abf04e92ae5f95e1d106e0afb3261f6",
+    "https://www.legislation.gov.uk/ukpga/2019/16/2026-12-11/data.xml": "8f0f4484b43fd45d6433531529c10aaa918efb485ebd3e8a17a75405d688d2d8",
+    "https://www.legislation.gov.uk/ukpga/2019/17/enacted/data.xml": "c975e1cbe8bf8396ac6ad6a00f6d66066d48425302db4b553bcde0b92b7191fd",
+    "https://www.legislation.gov.uk/ukpga/2019/17/2026-12-11/data.xml": "fc6737c4d0f2990574fc6b57076d417b2af76fc6b1432dda5279bafc22728d17",
+    "https://www.legislation.gov.uk/ukpga/2019/18/enacted/data.xml": "cf924dbe6d8d79b0e647de286e09582576dac3cd351c7a9272a16842238f6dab",
+    "https://www.legislation.gov.uk/ukpga/2019/18/2026-12-11/data.xml": "7e30fc2f5c7cae4cf324b1b0743698c9d74f8edef7a276e83dd2da4a68cab376",
+    "https://www.legislation.gov.uk/ukpga/2019/19/enacted/data.xml": "9216e61263608807baf46a4dee4059d6f1c668b3742d0f9ae5cc3958769473a9",
+    "https://www.legislation.gov.uk/ukpga/2019/19/2026-12-11/data.xml": "d69102b04d769ddb41dfbf5f60019e422a0987612a22a0ae9b82ad471a38baab",
+    "https://www.legislation.gov.uk/ukpga/2019/20/enacted/data.xml": "13f3938e5252ba0c2f735200bc67039792af6e3c58264c7bffb9c3d907924a0a",
+    "https://www.legislation.gov.uk/ukpga/2019/20/2026-12-11/data.xml": "8ebc51b167f7c937b1a1d36c498da6a475a05b3dac96dc6e9201ba44cb2522d2",
+    "https://www.legislation.gov.uk/ukpga/2019/21/enacted/data.xml": "e0fdfe11b21f24d4d010c609dd443fac4cd93f22dcf566267ce07e5836835e30",
+    "https://www.legislation.gov.uk/ukpga/2019/21/2026-12-11/data.xml": "069b0e417af25db71c1dd0858c28846c54ebc15d3f9311e75a2289fc60a3d180",
+    "https://www.legislation.gov.uk/ukpga/2019/22/enacted/data.xml": "3c46adfd6f8956f4aecc2e03b1309ae3bf5277ab53f3dfd7b70fd016d490ce13",
+    "https://www.legislation.gov.uk/ukpga/2019/22/2026-12-11/data.xml": "3d1ac25e62f8f414685c0940962c256ed4af1945d6cda22b9eac1459c62a9909",
+    "https://www.legislation.gov.uk/ukpga/2019/23/enacted/data.xml": "8bf46ff22dbc0a3f460e3faf99062c988fce0d98222e761b62a7affb460dca50",
+    "https://www.legislation.gov.uk/ukpga/2019/23/2026-12-11/data.xml": "ed56b09b000edb37135c91ef03e4e5caf967e896ea7d32801c06f79401217b2d",
+    "https://www.legislation.gov.uk/ukpga/2019/24/enacted/data.xml": "04e75537831730e5cf2c6feabfa64ded3ad1afaad9942c93ad6824b50407bcb4",
+    "https://www.legislation.gov.uk/ukpga/2019/24/2026-12-11/data.xml": "c72d4c79349eade4ec7c7792730d1275a244880cb7a72752aa26e4472463f13c",
+    "https://www.legislation.gov.uk/ukpga/2019/25/enacted/data.xml": "6f0fc3db225e466db889304c7704ac98faa25ac0d3935f286341423b54864e6a",
+    "https://www.legislation.gov.uk/ukpga/2019/25/2026-12-11/data.xml": "6e86d7e459b98dccbc47eb4aa7a6025ea11421015a2442bfbbce303c1b6f78dd",
+    "https://www.legislation.gov.uk/ukpga/2019/26/enacted/data.xml": "ea8462d5ed4145357017d1d5ae6eb3d51a738e3ce6504e2ebc7561e8c5482cde",
+    "https://www.legislation.gov.uk/ukpga/2019/26/2026-12-11/data.xml": "f352b17cc9415e365c138ae39476c950718daec1f3c0d9a6caffe29a22f8631d",
+    "https://www.legislation.gov.uk/ukpga/2019/27/enacted/data.xml": "db9e39b1dfcc8b047ac33e4c13ebbe933217092daae94c07330281642ea76666",
+    "https://www.legislation.gov.uk/ukpga/2019/27/2026-12-11/data.xml": "744484c1ffdbd65027e63201962b29ff68dbcc01c7ab3590d6a03cf4d36b7af3",
+    "https://www.legislation.gov.uk/ukpga/2019/28/enacted/data.xml": "990aecd75cd5edc83b33c8a6a209f7fb511af070f1889fcce9a87dc6133585a5",
+    "https://www.legislation.gov.uk/ukpga/2019/28/2026-12-11/data.xml": "f7112926432d8e7e3fc7b5e76f9872f371c08bb01ab31004456fd36b244db65a",
+    "https://www.legislation.gov.uk/ukpga/2019/29/enacted/data.xml": "6f13402bdcd5f9c8e248a9eab3aa2921e0d1799059598ffbc4a9c9ff0739b251",
+    "https://www.legislation.gov.uk/ukpga/2019/29/2026-12-11/data.xml": "dbed10ab85180c21fb8ad3b40db2820fe1d06ae12cbf2157a0096a5efd50ab48",
+    "https://www.legislation.gov.uk/ukpga/2019/30/enacted/data.xml": "63ee82d10e0d3e407f6ec2e2ce777cab69880d101387cd49d56844d284c9283a",
+    "https://www.legislation.gov.uk/ukpga/2019/30/2026-12-11/data.xml": "17145ad15486e4ff97918c156521c0cc729a10c5fec83f06de83ddd8f2b4d145",
+    "https://www.legislation.gov.uk/ukpga/2019/31/enacted/data.xml": "2a1a8096446eed77099f68ad99ca31244b53f744308a0fee7445a2ed7820e1e0",
+    "https://www.legislation.gov.uk/ukpga/2019/31/2026-12-11/data.xml": "f925a688f6b83f250d66a56142fb2e4faf48bff2888d3b969130386eb23b5506"
+  },
+  "parser_sha256": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+  "timing_source_hashes": {
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0"
+  }
+}

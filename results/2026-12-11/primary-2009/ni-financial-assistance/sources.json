@@ -1,0 +1,422 @@
+{
+  "as_of": "2026-12-11",
+  "assent": "2009-02-04",
+  "changed_addresses": [
+    "section/5"
+  ],
+  "clause_hashes": {
+    "section/1/1": "98b0cbb89a9a8e9666ae0b49bfe67fd0036d235d9c733ddaeac4d27180bd2a0d",
+    "section/1/1/a": "c4ac44aa04edaa97baba52e4f754659ee0ac02770a5f717f42e445fc93d252d3",
+    "section/1/1/b": "8b1e947fc9b0b0f729e50da8c61b3ae67640d447c7702bf25565952c1ae71843",
+    "section/1/1/c": "98284ebd0a6f3c7333c79eff76bcded2cc938ac77c5edde4d6cb154415ce3072",
+    "section/1/2": "081d47cb03d26a9b1c1616f0cec4367a65f39283d201f1b55db0bbe3bebc8c28",
+    "section/1/3": "095adb26cec66bec8e4fc34f22096610632061ea1d4b04a47a3040800bf027ba",
+    "section/1/3/a": "18d8ab4e12dc7cf05af617e714722439fd47bdaf3de1148021387227d059e883",
+    "section/1/3/b": "eab51071324d777e411f734b4e3e77a55bdf3d6d29fd0f01d8dea75a6d6cbbe7",
+    "section/1/4": "5ee8f4cd7ae1cc909511292e14935c0a522377ff182c5a3e0df2af9b926305cd",
+    "section/1/5": "2cfa3271d7ed167c0375b4a4a61906cb704d449813a4dd116b7225ae052e5d18",
+    "section/1/6": "0abfa6748f762c8a1d69741f4e7e5f1175cfb9488772d9a0c1b4c3c93401cdc0",
+    "section/1/7": "5efd1c89da3fc92d7a9b32c59ee8ae0243f13d4a4dba88b8c5de624d0b909107",
+    "section/2/1": "98b0cbb89a9a8e9666ae0b49bfe67fd0036d235d9c733ddaeac4d27180bd2a0d",
+    "section/2/1/a": "e4083f299ceed9ea6acf9af2f04dcf3eb3c4032423c2c0f918def3d7448ccd3e",
+    "section/2/1/b": "cf2fd68d40c6e03bb27c68c68abcc33fe3e3e3b710103d855e05482d22180020",
+    "section/2/1/c": "98284ebd0a6f3c7333c79eff76bcded2cc938ac77c5edde4d6cb154415ce3072",
+    "section/2/2": "c94fd3a02fe50d75c1ddd08eb620064837ae6dda8e371320f7282708695ed7bb",
+    "section/2/3": "095adb26cec66bec8e4fc34f22096610632061ea1d4b04a47a3040800bf027ba",
+    "section/2/3/a": "18d8ab4e12dc7cf05af617e714722439fd47bdaf3de1148021387227d059e883",
+    "section/2/3/b": "eab51071324d777e411f734b4e3e77a55bdf3d6d29fd0f01d8dea75a6d6cbbe7",
+    "section/2/4": "5ee8f4cd7ae1cc909511292e14935c0a522377ff182c5a3e0df2af9b926305cd",
+    "section/2/5": "bdb12379520750320e66b3096fd27444ba89be60091f821ff0f618882e285f36",
+    "section/2/6": "0abfa6748f762c8a1d69741f4e7e5f1175cfb9488772d9a0c1b4c3c93401cdc0",
+    "section/2/7": "5efd1c89da3fc92d7a9b32c59ee8ae0243f13d4a4dba88b8c5de624d0b909107",
+    "section/3/1": "3c8edcd9f66adea5866d5e72f316a4a656c2017d8dfc96316a8d8ee727cd10a3",
+    "section/3/1/a": "4ee7c79bb1547232c8e218f17c0acac2080fea0c3fe7dc5df16cd2567b9059d7",
+    "section/3/1/b": "28b2b1992a7d4f8b674688dba3df55f54d27ce8a8d0701ac6a9aece36279a780",
+    "section/3/1/c": "757a419dbe98cce24aacf5681e2bd489951ab297486a65e2745d28bf4557a77f",
+    "section/3/1/d": "1bc4e5ff8a0649591589f126d41adf4ce9d09102bb35830f310d97d9f3b79c68",
+    "section/3/1/d/i": "b22d378acf27ddee7fd593d84fa5082753b45144a59e3b596c813c3d38890e89",
+    "section/3/1/d/ii": "cb12ff3880e8ea2f20ac6a5bcd6e30cabe7df5395384fc043994624aa274f18f",
+    "section/3/1/d/iii": "a68173339201387e1d74dc82e66179f6d5c6ef4709dfa4e76789a03fa611f72f",
+    "section/3/1/e": "a3737b8b0e31087cfad027a2584e2114e5aadae84b66c75b18ef31858f25ce58",
+    "section/3/1/f": "6683770788aad176fe97339fb2c0dbcac9089d81edc88b0391795163e75a01c4",
+    "section/3/1/g": "48317ca60daa5c4b035950cb03e8d5750829b47134ec7cadb55a79cd769dcf05",
+    "section/3/1/h": "88f6256012248cd07c0ab1bba62e8234aff413525c34f89aeac2195da210dcd5",
+    "section/3/1/i": "c933a5f9fa4d55da3a1b42de86918f35b84f9dd23502bf4bf76d4cd9b250c020",
+    "section/3/2": "d1ea14d4957b1f9b7e31ba27062608ebbb47ba015c261c480aabec3d39ddc3d1",
+    "section/4/1": "4eb28c8f1c44686e2728b883745be99882fb7cdf2312fb1f1683db66588e20b8",
+    "section/4/2": "1810d9781959916fc8c0a111996d8f73b238244dfbd0a0a3cccd6d3fcd5abf39",
+    "section/4/3": "9a0de90c9e9db8c10ada143b14441ef825b46e156fd1f502e3c2ec172ece60d1",
+    "section/4/4": "ef17be766be3f8fc2088f6acf96f9fa7094c5ed2b90521bcb40461a4432872d8",
+    "section/4/4/a": "d9816ed751041106484a23d911bb43aff33e40635e0f93348577b77116bc9dc2",
+    "section/4/4/b": "a79b22e6b84c482aefa4927b64b8901220887de1230a1c4f267f5f9ff03a8843",
+    "section/4/5": "7cd18a2daf389aab099d298d728d7d4744c8b95795d979a47496064d4e656550",
+    "section/5": "3ae49e611d63f661204b51a00a15e4760b57ad1361d59740edf6d7913fd5b053",
+    "section/6/1": "217ba84dde66a80ac3e905fe51d0ee49ec93d709724855c87acf4d1647569387",
+    "section/6/2": "cd1a7679cd2024129b536488ff4730f27beb4d96300111eb6e93eff5a1329a29"
+  },
+  "controls": {
+    "feeds": {
+      "nia/2009/2": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 2,
+            "entries": 2,
+            "sha256": "217022c7c80b09cf5f694ab12862e458579680276479d1e9f7e90fec643175a3",
+            "start": 1,
+            "updated": "2026-12-12T20:11:50.66432Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2009/2/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nia/2009/2/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2
+      },
+      "nia/2011/25": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "5e87a669a19e511e301183431bb0f082af03ae294b65fd513097ae62f04ebb47",
+            "start": 1,
+            "updated": "2026-12-12T17:19:36.627006Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "db50420b182df719cfe36a051b9c60cbe640eaff9eaba856f9306255ac404fd4",
+            "start": 101,
+            "updated": "2026-12-12T17:19:41.46115Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=2"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "fe2c08f8ce1954aa4975d886d752c4c515440a15d59a0ed18340d88cfc1cb3ea",
+            "start": 201,
+            "updated": "2026-12-12T17:19:46.485601Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=3"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "da5b0a7e02974717f1212c8f4935f3762df47944c955060fe7634f2b2e65d500",
+            "start": 301,
+            "updated": "2026-12-12T17:19:51.756312Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=4"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "72914c1324432115a4ca33f4ed3d852e40a927fe2cf1fa5562afc25ff81e45f8",
+            "start": 401,
+            "updated": "2026-12-12T17:19:56.525005Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=5"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "955bdaee013d0c784f9081309ad7c8b3dfde51d781f0fc82aa6e8ca20309a104",
+            "start": 501,
+            "updated": "2026-12-12T17:20:01.484497Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=6"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "9201a34cb975e20d359a8aaedce65a6073a5b5b9d1abada379f9ada45e2af40d",
+            "start": 601,
+            "updated": "2026-12-12T17:20:06.706364Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=7"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "0e2f46603aea0879cd74a2fc6fe52a859e90666667a90f11da07112998785dd8",
+            "start": 701,
+            "updated": "2026-12-12T17:20:11.50453Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=8"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "3890aad03b15f86180b02a0ba47c41080d6b67ed642cdf52bef16aab76ffb702",
+            "start": 801,
+            "updated": "2026-12-12T17:20:16.481594Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=9"
+          },
+          {
+            "effect_entries": 10,
+            "entries": 10,
+            "sha256": "44e4181787befe0e2db1638a02396d33cce1cc8b9708f647a4294d5c3991632c",
+            "start": 901,
+            "updated": "2026-12-12T17:20:21.503286Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2011/25/data.feed?results-count=100&sort=modified&page=10"
+          }
+        ],
+        "path": "/changes/affected/nia/2011/25/data.feed",
+        "total_reported": 910,
+        "unique_entries": 910
+      },
+      "nia/2016/5": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 4,
+            "entries": 4,
+            "sha256": "46075915805c73fcaaaafeaebbd651abf09707b34e33dc5f16ac9b4744c3bcb4",
+            "start": 1,
+            "updated": "2026-12-12T07:29:38.999698Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/5/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nia/2016/5/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4
+      },
+      "nisr/2015/49": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 1,
+            "entries": 1,
+            "sha256": "0c287ccdf7ab68cca29d2c9dd7b382e3a1fc83b2220ec403295b2c039fe08777",
+            "start": 1,
+            "updated": "2026-12-12T17:52:52.550246Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2015/49/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nisr/2015/49/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1
+      },
+      "nisr/2016/159": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 0,
+            "entries": 0,
+            "sha256": "ba215e09a284ea10537b8a082cf0f5bed50b4f91f4913778d991946c5c19fe6a",
+            "start": 1,
+            "updated": "2026-12-12T20:12:10.672091Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2016/159/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nisr/2016/159/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0
+      },
+      "nisr/2016/89": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 0,
+            "entries": 0,
+            "sha256": "5facc2c2b70a30ff892689c3ed457d48d34cde98878461aa63ba38fe245bc200",
+            "start": 1,
+            "updated": "2026-12-12T08:46:27.493848Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2016/89/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nisr/2016/89/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0
+      },
+      "nisr/2025/23": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 16,
+            "entries": 16,
+            "sha256": "fdc8f2ee959c1325308f4d948ff70113bed5f04429912802745e6b0fcba515bf",
+            "start": 1,
+            "updated": "2026-12-12T20:12:25.690688Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2025/23/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nisr/2025/23/data.feed",
+        "total_reported": 16,
+        "unique_entries": 16
+      },
+      "nisr/2025/45": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 2,
+            "entries": 2,
+            "sha256": "b58ef470ae3eeea6cefa0cc76441f3ab1e230bb02ff9276afe4d750135b5f756",
+            "start": 1,
+            "updated": "2026-12-12T20:12:56.282979Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2025/45/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/nisr/2025/45/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2
+      }
+    },
+    "payment_changes": {
+      "2(2)(b)": "key-8394b8c3e452c4d4069a7a11456a383f",
+      "2(3)(b)(iv)": "key-35ce4bd582d37d22afe684c6a611e212",
+      "2(3)(c)": "key-4d7ede734b8abde0a1ca1100ec339f85",
+      "2(3)(d)": "key-b3046c30e21f0d9ccb81ff7dee1ab463"
+    },
+    "regulation_starts": {
+      "nisr/2025/23": [
+        "key-eb57b591f171946245a12e0fe709a19b",
+        "key-bfd574eba9e0cd4c02e50e33393be066",
+        "key-aa19a2d0ee2e05ff23da888934ac4fff",
+        "key-817cf7747e6c02c17c9d8698c385d5cb",
+        "key-40f636c6a60dbde58c1e515c05c2f5b7",
+        "key-8829091bc48fa58721afb66949009856",
+        "key-c1fc0ec60796f9c86d07716fc659f8a8",
+        "key-9d47de5388824da9c3b800a703989598",
+        "key-bd6ee6a7e1fc2e14376727f74d743013",
+        "key-409c2b1345ca953c4cd7733e1797d8dd",
+        "key-9e86651547e2eefc77423b3c7271dfbc",
+        "key-fd4f735208cca22ce434dbe9a017b860"
+      ],
+      "nisr/2025/45": [
+        "key-9e3c8ad05550ae3cce794f6f89e2ce7e",
+        "key-9dd606a1452ff9f1ade7c17a4d637502"
+      ]
+    },
+    "selected_controls": [
+      "key-f5e62ae582a03a43ce6e4eeee562916c",
+      "key-91e3136b5d818517c76bdb545606d5be",
+      "key-cf442ab24b3554839da3991e1bd15f28",
+      "key-05c9781e833bff1d0c6c576d0d4535f6",
+      "key-e22468a211a24ab3985b9cb7d8b24eae",
+      "key-3cafd4179071a861a6960eb1560853f7"
+    ]
+  },
+  "instruments": {
+    "nisr/2025/23": {
+      "determination": "2024-12-17",
+      "made": "2025-02-10",
+      "operation": "2025-03-03",
+      "preamble": "The First Minister and deputy First Minister, acting jointly, made on 17th December 2024 a determination under section 1(1) of the Financial Assistance Act (Northern Ireland) 2009; and, acting jointly, they have designated the Department for Communities as the relevant department under section 1(3)(a) of that Act. Accordingly, the Department for Communities, makes the following Regulations in exercise of the powers conferred by sections 1(2), 3 and 4 of that Act. In accordance with section 1(4) of that Act, the Executive Office approves the making of these Regulations."
+    },
+    "nisr/2025/45": {
+      "determination": "2024-12-17",
+      "made": "2025-03-07",
+      "operation": "2025-03-18",
+      "preamble": "The First Minister and deputy First Minister, acting jointly, made on 17th December 2024 a determination under section 1(1) of the Financial Assistance Act (Northern Ireland) 2009; and, acting jointly, they have designated the Department for Communities as the relevant department under section 1(3)(a) of that Act. Accordingly, the Department for Communities, makes the following Regulations in exercise of the powers conferred by sections 1(2), 3 and 4 of that Act. In accordance with section 1(4) of that Act, the Executive Office approves the making of these Regulations."
+    }
+  },
+  "interpretation": {
+    "1-a": "1cde322e8a716e34ba7bb1f11904b106a1a055b0146a3dcc7845fff154fd622a",
+    "1-b": "1765d7ccf4180feb3ecf1de7279e7b0a58d7d98ce05d1d2c4b6dc7a66807c19b",
+    "14-2": "8b18c664da5c54c3abb86b247b93889c7e1ae7493527d5d607b8d767aaf26dbd",
+    "2-1": "019f6b26005c45116f97af8bb78d414287a84c96cadb036046f55ee4a275efa5",
+    "28-2-c": "6c81e5147d91a868e1be272abe12c9145ad2288a7435a651185cfda28ed7333b",
+    "28-2-e": "de881941f5fbc64c745f3f53ead413e97f7da0d569d012df5580db0a266ab528",
+    "28-3": "24e2c617dfd72ffa5dc885225728b1aa12eff5dd14e6f5b3beef39a3ac842e69",
+    "28-4": "f2640660fbf1c699549c90b6825e1065f536af36179b63aba22be0efc7335aa5",
+    "39-2": "4a534c1f4aec1392f11b79745f2bcee7ca4c49660bbce2dc3f512b4b697cfce9",
+    "39-4": "bc97f1d70f3c301b45b232b42c9b6976787108d32eb53fed978ea6ce2e8a0205",
+    "39-6-c": "eff509b9da2bc2375506e8b80abd24616c24b89d0025e12e14fe277adf90d4c3",
+    "39-8": "803d1894793352052d9fd960c88c32e8e2f81c4d139d9154c24830f4f3243a84",
+    "41-2": "aff0a8a8108d44fe64b3680869883d1e3d0a8a1d111991fceb04b2208ac72eaa",
+    "41-2-a": "4c3c0f83b5c040b608d0a11f85d2afc2557b7464ed53ef477ce0ec6237e0e546",
+    "41-2-c": "84d6d491e4130fffe68a7bfc18da7bcf980649770474c11be4bfd03909f1f585",
+    "41-6": "044a25abe7986c9a6adf3edc5b6b5a598e93ccf31092b08fe65482d7c1eeb157"
+  },
+  "later": {
+    "general": "2015-04-01",
+    "limited": "2015-02-13",
+    "renamed": "2016-05-08"
+  },
+  "operation": "2009-02-05",
+  "routes": {
+    "exceptional": {
+      "months": 3,
+      "purpose": "b",
+      "scrutiny": "Regulations under this section are subject to negative resolution.",
+      "section": 1
+    },
+    "objectiveNeed": {
+      "months": 6,
+      "purpose": "a",
+      "scrutiny": "No regulations shall be made under this section unless a draft of the regulations has been laid before, and approved by a resolution of, the Assembly.",
+      "section": 2
+    }
+  },
+  "wording": {
+    "address": "nisr/2025/23/schedule/1/paragraph/2/3/c",
+    "after": "c able to demonstrate a genuine and sufficient link to the Northern Ireland, with an applicable Northern Ireland postal address as determined by official government pension records; and .",
+    "amending_print": {
+      "pdf_page": 1,
+      "printed_page": 1,
+      "sha256": "491f30fb3d34a432dacaaa7c5b6756aa7c6ed6efa26078b5a0168a15ff5c4671",
+      "url": "https://www.legislation.gov.uk/nisr/2025/45/pdfs/nisr_20250045_en.pdf"
+    },
+    "application_cutoff": "2025-04-11",
+    "before": "c able to demonstrate a genuine and sufficient link to the United Kingdom.",
+    "dated_day": "2026-12-11",
+    "day": "2025-03-18",
+    "direction": "4 In paragraph 2(3)(c) of Schedule 1, for “United Kingdom” substitute “Northern Ireland, with an applicable Northern Ireland postal address as determined by official government pension records; and” .",
+    "explicit_sunset": false,
+    "last_receipt": "2025-06-30",
+    "literal": "c able to demonstrate a genuine and sufficient link to the Northern Ireland, with an applicable Northern Ireland postal address as determined by official government pension records; and.",
+    "print": {
+      "pdf_page": 4,
+      "printed_page": 4,
+      "sha256": "93a67d431d649fe33cbf2644be836c3f20149a19fcd0b966e01b963939f70de2",
+      "url": "https://www.legislation.gov.uk/nisr/2025/23/pdfs/nisr_20250023_en.pdf"
+    },
+    "qualification": "historicalPaymentWindow",
+    "replaced": "United Kingdom",
+    "replacement": "Northern Ireland, with an applicable Northern Ireland postal address as determined by official government pension records; and",
+    "revocations": [],
+    "timing_passages": [
+      "c has not made an application for a delayed Emergency Fuel Payment under paragraph 6 on or before 11th April following the qualifying week in respect of the winter following that week.",
+      "1 A person who is eligible for an Emergency Fuel Payment, and has not received it by 11th April 2025, may apply for a payment.",
+      "b be received by the Department by 30th June 2025; and",
+      "3 If the Department is satisfied that a person making an application under sub-paragraph (1) is eligible for an Emergency Fuel Payment and has not already received such a payment, the Department shall make that payment."
+    ],
+    "timing_status": "reservedInterpretation"
+  },
+  "xml": {
+    "https://www.legislation.gov.uk/apni/1954/33/2026-12-11/data.xml": "939aec1ef305c2bb8a515fb44e216c2ac64361f9dd684ed582536fc79d5197ca",
+    "https://www.legislation.gov.uk/nia/2009/2/2026-12-11/data.xml": "7963106ef2d149e45583ea88792825174fd9b2f5977b24db7cbbc2f49f2267f2",
+    "https://www.legislation.gov.uk/nia/2009/2/enacted/data.xml": "2ed10c96c4275c22c1e5c2ebedc600035c17b31ec0c3188752381f4ffe9d64aa",
+    "https://www.legislation.gov.uk/nia/2011/25/enacted/data.xml": "e242fab56a4df91468318bdbc2da0e37599f8f2f190dbbc66d6a5cf1b2980706",
+    "https://www.legislation.gov.uk/nia/2016/5/enacted/data.xml": "24593510869b47cff3171a198e61f9832b01969e92d6f18642ccd103595078bd",
+    "https://www.legislation.gov.uk/nisr/2015/49/made/data.xml": "563f7586f325d4527ea7976d2ee7fc8699087da7ba385b6e4b95a1a4be26ee33",
+    "https://www.legislation.gov.uk/nisr/2016/159/made/data.xml": "fe9c08316f31474f09537bbd83154c8830477f9b9adf86805d3462a47aeacf59",
+    "https://www.legislation.gov.uk/nisr/2016/89/made/data.xml": "0dc7c6391ac746b30d2402d825d232683646900c01773da0b7ecb257dc0a788a",
+    "https://www.legislation.gov.uk/nisr/2025/23/2025-03-17/data.xml": "684d80ca1e52f39b922a4edff3041f30cb8d4526d52e3bc1912847955c165450",
+    "https://www.legislation.gov.uk/nisr/2025/23/2025-03-18/data.xml": "e1f2dd8ab7e42817a5a334b75732c30818aa372605eb24b0f906b26cf9b5885e",
+    "https://www.legislation.gov.uk/nisr/2025/23/2026-12-11/data.xml": "11a4346847f7315587b485c756852f1a7e42959f3c4c46bb6347f24ad46b2c59",
+    "https://www.legislation.gov.uk/nisr/2025/23/made/data.xml": "742d0811577d72bbbf6c67f527b6c60f30c9a30c60d6d25c334942164f7037ac",
+    "https://www.legislation.gov.uk/nisr/2025/45/2026-12-11/data.xml": "ee32661adf28eeee4a5b77d2a9dbca7c07747829388392f2707c1ac4970e3e00",
+    "https://www.legislation.gov.uk/nisr/2025/45/made/data.xml": "6944bfb40c94b0ee43cccd24702551a712bd5a6daec2b6f79ad824d78d7197b6"
+  }
+}

@@ -1,0 +1,150 @@
+import UKLaw.Interpretation.ProvisionAssessment
+
+open Std.Time UKLaw.Interpretation.AppointedCommencement UKLaw.Interpretation.ProvisionAssessment
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def cases0 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/0/428/308/369"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/308/1"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/308/18"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/322"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/335"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/352"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/18"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/32"), (some "443/157/388/392/152/450/408"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/64/257"), (some "443/157/388/392/152/450/409"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/0/322"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/0/335"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/152/369"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases0.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases0.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases1 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/0/428/152/1"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/287/308"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/287/322"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/308/369"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/308/1"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/308/18"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/18"), (some "443/156/229/392/152/0/450"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/0/428/257/287"), (some "443/156/229/392/152/152"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/152/428/0"), (some "443/157/388/392/152/421"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/152/428/152"), (some "443/157/388/392/152/421"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/152/428/257"), (some "443/157/388/392/152/421"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/152/428/287"), (some "443/157/388/392/152/421"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases1.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases1.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases2 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/257/428/0"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨none, (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .targetUnresolved, [], 2),
+  (⟨(some "442/156/204/435/257/428/152/308/394"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/257"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/287/322"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/308"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/322"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/335"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/352"), (some "443/157/388/392/152/434"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/152/308/394"), (some "443/156/229/392/152/0/464"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/287/322"), (some "443/156/229/392/152/0/464"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/257/428/322"), (some "443/156/229/392/152/0/464"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases2.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases2.map (fun (_, _, _, _, n) => n)).sum = 13 := by decide +kernel
+
+private def cases3 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/257/428/352"), (some "443/156/229/392/152/0/464"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/429/152"), (some "443/158/302/392/152/398"), (some ⟨2016, 4, 6, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/0"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/152"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/257"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/287"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/308"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/322"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/335"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/352"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/369"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/1"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases3.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases3.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases4 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/287/428/0/18"), (some "443/157/388/392/335/0/394"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/1"), (some "443/156/229/392/152/0/465"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/287/428/0/18"), (some "443/156/229/392/152/0/465"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/0"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/152/0"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/152/152"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/152/257"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/257"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/287"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/308"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/322"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/335"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases4.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases4.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases5 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/308/428/352"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/369"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/1"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/18"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/32"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/52"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/64"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/78"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/90"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/105"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/122"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/137"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases5.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases5.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases6 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/308/428/153"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/179"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/192"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/204"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/217"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/232"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/240"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/245"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/250"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/254"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/258"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/261"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases6.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases6.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases7 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "442/156/204/435/308/428/265"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/266"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/271"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/272"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/152/0"), (some "443/156/229/392/287/0/402"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/152/152"), (some "443/156/229/392/287/0/402"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/232"), (some "443/156/229/392/287/0/402"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/308/428/240"), (some "443/156/229/392/287/0/402"), (some ⟨2014, 10, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/322/428/0"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨none, (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .targetUnresolved, [], 1),
+  (⟨(some "442/156/204/435/322/428/152/352"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "442/156/204/435/322/428/257"), (some "443/156/264/392/152/402"), (some ⟨2015, 4, 1, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [], .authorityUnreviewed, [], 1)
+]
+
+example : cases7.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases7.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel

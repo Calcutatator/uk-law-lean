@@ -1,0 +1,1596 @@
+{
+  "orders": [
+    {
+      "item": "wsi/2015/2046",
+      "parent": "anaw/2014/7",
+      "made": "2015-12-15",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Welsh Ministers make the following Order in exercise of the powers conferred on them by section 145(3) and (4) of the Housing (Wales) Act 2014.",
+      "supplemental": false,
+      "appointments": [
+        {
+          "clause": "article/2/1/a",
+          "date_clause": "article/2/1",
+          "expression": "dayAfterMaking",
+          "day": "2015-12-16",
+          "provision_citations": [
+            "section 139"
+          ],
+          "included": [
+            "section/139"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "section 139 relating to section 12A for the purpose of section 12A(12)",
+              "holds": false,
+              "clauses": [
+                "article/2/2"
+              ]
+            }
+          ],
+          "territories": null,
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/1/b",
+          "date_clause": "article/2/1",
+          "expression": "dayAfterMaking",
+          "day": "2015-12-16",
+          "provision_citations": [
+            "Part 4 of Schedule 3"
+          ],
+          "included": [
+            "schedule/3/part/4",
+            "schedule/3/paragraph/29"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": null,
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/2",
+          "date_clause": "article/2/2",
+          "expression": "namedDay",
+          "day": "2016-04-01",
+          "provision_citations": [
+            "section 139"
+          ],
+          "included": [
+            "section/139"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "section 139 relating to section 12A for the purpose of section 12A(12)",
+              "holds": true,
+              "clauses": [
+                "article/2/2"
+              ]
+            }
+          ],
+          "territories": null,
+          "remainder": false,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-7af491b3a507d3480233d7005a64a028",
+          "target": "s. 139",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2015-12-16",
+              "qualified"
+            ],
+            [
+              "2016-04-01",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-efc768120dea0f07b6567488f439f410",
+          "target": "Sch. 3 para. 29",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2015-12-16",
+              "qualified"
+            ],
+            [
+              "2016-04-01",
+              "remainder"
+            ]
+          ]
+        }
+      ],
+      "comparison": "paragraph29SecondStageNeedsReview"
+    },
+    {
+      "item": "ssi/2020/237",
+      "parent": "asp/2014/1",
+      "made": "2020-08-07",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Scottish Ministers make the following Order in exercise of the powers conferred by section 34(2) of the Victims and Witnesses (Scotland) Act 2014.",
+      "supplemental": false,
+      "appointments": [
+        {
+          "clause": "article/2/1",
+          "date_clause": "article/2/1",
+          "expression": "namedDay",
+          "day": "2020-08-25",
+          "provision_citations": [
+            "section 25"
+          ],
+          "included": [
+            "section/25"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "inserting section 253B to enable orders under subsection (5) or (6)",
+              "holds": true,
+              "clauses": [
+                "article/2/2"
+              ]
+            }
+          ],
+          "territories": [
+            "scotland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-41fa72f08acb36f859490f8be18f9249",
+          "target": "s. 25",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2020-08-25",
+              "qualified"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "nisr/2016/101",
+      "parent": "nia/2014/4",
+      "made": "2016-03-02",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Department of Health, Social Services and Public Safety in exercise of the powers conferred by section 25(2) of the Tobacco Retailers Act (Northern Ireland) 2014, makes the following Order.",
+      "supplemental": false,
+      "appointments": [
+        {
+          "clause": "schedule/1/row/1/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 1"
+          ],
+          "included": [
+            "section/1"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/2/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 2"
+          ],
+          "included": [
+            "section/2"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/3/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 3"
+          ],
+          "included": [
+            "section/3"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/4/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 4"
+          ],
+          "included": [
+            "section/4"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/5/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 11"
+          ],
+          "included": [
+            "section/11"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/6/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 15"
+          ],
+          "included": [
+            "section/15"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/7/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 16"
+          ],
+          "included": [
+            "section/16"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/8/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 17"
+          ],
+          "included": [
+            "section/17"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/9/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 18"
+          ],
+          "included": [
+            "section/18"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/10/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 21"
+          ],
+          "included": [
+            "section/21"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/1/row/11/column/1",
+          "date_clause": "article/2/a",
+          "expression": "namedDay",
+          "day": "2016-04-06",
+          "provision_citations": [
+            "section 23"
+          ],
+          "included": [
+            "section/23"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/1/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 5"
+          ],
+          "included": [
+            "section/5"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/2/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 6"
+          ],
+          "included": [
+            "section/6"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/3/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 7"
+          ],
+          "included": [
+            "section/7"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/4/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 8"
+          ],
+          "included": [
+            "section/8"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/5/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 9"
+          ],
+          "included": [
+            "section/9"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/6/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 10"
+          ],
+          "included": [
+            "section/10"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/7/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 12"
+          ],
+          "included": [
+            "section/12"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/8/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 13"
+          ],
+          "included": [
+            "section/13"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/9/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 14"
+          ],
+          "included": [
+            "section/14"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        },
+        {
+          "clause": "schedule/2/row/10/column/1",
+          "date_clause": "article/2/b",
+          "expression": "namedDay",
+          "day": "2016-07-01",
+          "provision_citations": [
+            "section 19"
+          ],
+          "included": [
+            "section/19"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/2"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-191988f3f60dc57479592a7e8289eca9",
+          "target": "s. 1",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-c2d459827828f8366774c25c5aee586b",
+          "target": "s. 2",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-4ee6f041e97c7673a589ceb59efcc2b7",
+          "target": "s. 3",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-bf726ab8490a95f9c909e9651d5cf3a4",
+          "target": "s. 4",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-47cf6ed85c5fa66c1c41eb2b4ff8c7a1",
+          "target": "s. 5",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-2d18534f4a9181ca2ea01ee20bdab772",
+          "target": "s. 6",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-9e39cfc0bb1ae6830042ab953dac2955",
+          "target": "s. 7",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-50eeff1c9a79cbc1fa13a28a3853a636",
+          "target": "s. 8",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-77095adf3285ee84cdb072fcd2f411b0",
+          "target": "s. 9",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-84c4b59df5ed25aa91d3975d00518758",
+          "target": "s. 10",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-09434cd176c62637f2e99329177fa7b0",
+          "target": "s. 11",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-7672855db10096821fe06253c11c2d2d",
+          "target": "s. 12",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-fd814e69df984fb6c5dbaf6214cbfcbf",
+          "target": "s. 13",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-90faf1027d57fcbfd29638cdbc77aac5",
+          "target": "s. 14",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-97b589bd40d46b6eb0334fbf8e628235",
+          "target": "s. 15",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-451aa6d38582ee95df1a78563417263e",
+          "target": "s. 16",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-101024fb1c4b3e9f2bb8256073b923c7",
+          "target": "s. 17",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-cba7b26f6c4b050ce145c0a89ef743db",
+          "target": "s. 18",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-31dd2540a4fbf9931b7dde725dee60ee",
+          "target": "s. 19",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-07-01",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "effect": "key-23a78fa566b3732daacd86ec5f72ce59",
+          "target": "s. 21",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "remainder"
+            ]
+          ]
+        },
+        {
+          "effect": "key-760a3a0c5a7478604f936d61e7ace064",
+          "target": "s. 23",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2016-04-06",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree",
+      "tables": [
+        [
+          [
+            "Section 1",
+            "Register of tobacco retailers"
+          ],
+          [
+            "Section 2",
+            "Application for registration"
+          ],
+          [
+            "Section 3",
+            "Duty to notify changes"
+          ],
+          [
+            "Section 4",
+            "Changes to and removal from the register"
+          ],
+          [
+            "Section 11",
+            "Powers of entry"
+          ],
+          [
+            "Section 15",
+            "Obstruction, etc of authorised officers"
+          ],
+          [
+            "Section 16",
+            "Council’s duty to share information about enforcement"
+          ],
+          [
+            "Section 17",
+            "Offences by bodies corporate"
+          ],
+          [
+            "Section 18",
+            "Amendment of the Order of 1978"
+          ],
+          [
+            "Section 21",
+            "Service of notices in electronic form"
+          ],
+          [
+            "Section 23",
+            "Transitional provision"
+          ]
+        ],
+        [
+          [
+            "Section 5",
+            "Restricted premises orders"
+          ],
+          [
+            "Section 6",
+            "Restricted sale orders"
+          ],
+          [
+            "Section 7",
+            "Appeal against the making of a restricted sale or a restricted premises order"
+          ],
+          [
+            "Section 8",
+            "Restricted premises orders: display of notices"
+          ],
+          [
+            "Section 9",
+            "Restricted premises orders: no tobacco in retail area"
+          ],
+          [
+            "Section 10",
+            "Offences"
+          ],
+          [
+            "Section 12",
+            "Fixed penalties"
+          ],
+          [
+            "Section 13",
+            "Use of fixed penalty receipts"
+          ],
+          [
+            "Section 14",
+            "Withdrawal of fixed penalty notices"
+          ],
+          [
+            "Section 19",
+            "Statutory charges"
+          ]
+        ]
+      ]
+    },
+    {
+      "item": "uksi/2021/1006",
+      "parent": "ukpga/2014/12",
+      "made": "2021-09-06",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Secretary of State makes the following Order in exercise of the powers conferred by section 185(1) of the Anti-social Behaviour, Crime and Policing Act 2014.",
+      "supplemental": false,
+      "appointments": [
+        {
+          "clause": "article/3/a",
+          "date_clause": "article/3",
+          "expression": "namedDay",
+          "day": "2021-09-17",
+          "provision_citations": [
+            "section 181(1)"
+          ],
+          "included": [
+            "section/181/1"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "only as related to Schedule 11 paragraph 113(3) to (6)",
+              "holds": true,
+              "clauses": [
+                "article/3/a",
+                "article/3/b"
+              ]
+            }
+          ],
+          "territories": [
+            "scotland"
+          ],
+          "remainder": true,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/3/b",
+          "date_clause": "article/3",
+          "expression": "namedDay",
+          "day": "2021-09-17",
+          "provision_citations": [
+            "paragraph 113(3) to (6) of Schedule 11"
+          ],
+          "included": [
+            "schedule/11/paragraph/113/3",
+            "schedule/11/paragraph/113/4",
+            "schedule/11/paragraph/113/5",
+            "schedule/11/paragraph/113/6"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "scotland"
+          ],
+          "remainder": true,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-c59f30e81920dc5289601ef02e965b41",
+          "target": "s. 181(1)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2021-09-17",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-37cf9ea24f6668acea655259ad078d9d",
+          "target": "Sch. 11 para. 113(3)-(6)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2021-09-17",
+              "remainder"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "uksi/2014/1943",
+      "parent": "ukpga/2014/22",
+      "made": "2014-07-22",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Secretary of State, in exercise of the powers conferred by section 75(3) of the Immigration Act 2014, makes the following Order:",
+      "supplemental": false,
+      "appointments": [
+        {
+          "clause": "article/2",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-12-12",
+          "provision_citations": [
+            "section 40"
+          ],
+          "included": [
+            "section/40"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": null,
+          "remainder": false,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-dd94146e04678b11743efddde29f0ca8",
+          "target": "s. 40",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2014-12-12",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "uksi/2014/2880",
+      "parent": "ukpga/2014/26",
+      "made": "2014-10-29",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Treasury makes the following Order in exercise of the powers conferred by section 32(4) and (6) of the Finance Act 2014.",
+      "supplemental": false,
+      "appointments": [],
+      "application": {
+        "day": "2014-04-01",
+        "clause": "article/2",
+        "targets": [
+          "section/32/2",
+          "section/32/3"
+        ],
+        "condition": "principalPhotographyNotCompletedBefore"
+      },
+      "effects": [
+        {
+          "effect": "key-f6c297ccc80be3c61c616121dbfc29c4",
+          "target": "s. 32(2)(3)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2014-04-01",
+              "qualified"
+            ]
+          ]
+        }
+      ],
+      "comparison": "applicationDayAgrees"
+    },
+    {
+      "item": "uksi/2015/931",
+      "parent": "ukpga/2014/26",
+      "made": "2015-03-26",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Treasury, in exercise of the powers conferred by section 18(5) of the Finance Act 2014, makes the following Order:",
+      "supplemental": false,
+      "appointments": [],
+      "application": {
+        "day": "2015-04-06",
+        "clause": "article/2",
+        "targets": [
+          "section/18/2",
+          "section/18/3",
+          "section/18/4"
+        ],
+        "condition": "fromDay"
+      },
+      "effects": [
+        {
+          "effect": "key-a352b0a6a4087b670550b3410c03036b",
+          "target": "s. 18(2)-(4)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2015-04-06",
+              "qualified"
+            ]
+          ]
+        }
+      ],
+      "comparison": "applicationDayAgrees"
+    },
+    {
+      "item": "nisr/2014/125",
+      "parent": "nia/2014/4",
+      "made": "2014-04-29",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Department of Health, Social Services and Public Safety in exercise of the powers conferred by section 25(2) of the Tobacco Retailers Act (Northern Ireland) 2014, makes the following Order.",
+      "supplemental": true,
+      "appointments": [
+        {
+          "clause": "article/2/a",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 1"
+          ],
+          "included": [
+            "section/1"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/b",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 2"
+          ],
+          "included": [
+            "section/2"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/c",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 8"
+          ],
+          "included": [
+            "section/8"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/d",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 12"
+          ],
+          "included": [
+            "section/12"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/e",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 13"
+          ],
+          "included": [
+            "section/13"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/f",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 20"
+          ],
+          "included": [
+            "section/20"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/2/g",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2014-05-01",
+          "provision_citations": [
+            "section 21"
+          ],
+          "included": [
+            "section/21"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "enable the Department to make Regulations",
+              "holds": true,
+              "clauses": [
+                "article/2"
+              ]
+            }
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-6ddc7c633feebd0023870cd071d74515",
+          "target": "s. 1",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-6f4e937bc77c48e51b938a103d8eff11",
+          "target": "s. 2",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-35d112a8e7f654ef29ae9ac88a52dba4",
+          "target": "s. 8",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-33d243f1b457e77c3aa92909c2202668",
+          "target": "s. 12",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-efcbc9302a84c1966881e0f6c084eab3",
+          "target": "s. 13",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-e955fea6b83a3590be4ab8a20c30b730",
+          "target": "s. 20",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-f027875c534d5e13cd350492a1350b95",
+          "target": "s. 21",
+          "type": "coming into operation",
+          "stages": [
+            [
+              "2014-05-01",
+              "qualified"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "ssi/2020/405",
+      "parent": "asp/2014/1",
+      "made": "2020-11-30",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Scottish Ministers make the following Order in exercise of the powers conferred by section 34(2) and (3) of the Victims and Witnesses (Scotland) Act 2014.",
+      "supplemental": true,
+      "appointments": [
+        {
+          "clause": "article/2/b",
+          "date_clause": "article/2",
+          "expression": "namedDay",
+          "day": "2021-02-10",
+          "provision_citations": [
+            "section 25"
+          ],
+          "included": [
+            "section/25"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "scotland"
+          ],
+          "remainder": true,
+          "other_source_clauses": [
+            "article/3/1",
+            "article/3/2"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-86227a45b3d73e2c0e9599e8414776a6",
+          "target": "s. 25",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2021-02-10",
+              "remainder"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "uksi/2015/987",
+      "parent": "ukpga/2014/12",
+      "made": "2015-03-25",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Secretary of State, in exercise of the power conferred by section 185(1) and (7) of the Anti-social Behaviour, Crime and Policing Act 2014, makes the following Order.",
+      "supplemental": true,
+      "appointments": [
+        {
+          "clause": "article/3/a",
+          "date_clause": "article/3",
+          "expression": "namedDay",
+          "day": "2015-04-15",
+          "provision_citations": [
+            "section 181(1)"
+          ],
+          "included": [
+            "section/181/1"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "only as related to Schedule 11 paragraph 113(3) to (6)",
+              "holds": true,
+              "clauses": [
+                "article/3/a",
+                "article/3/b"
+              ]
+            }
+          ],
+          "territories": [
+            "england",
+            "wales",
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        },
+        {
+          "clause": "article/3/b",
+          "date_clause": "article/3",
+          "expression": "namedDay",
+          "day": "2015-04-15",
+          "provision_citations": [
+            "paragraph 113(3) to (6) of Schedule 11"
+          ],
+          "included": [
+            "schedule/11/paragraph/113/3",
+            "schedule/11/paragraph/113/4",
+            "schedule/11/paragraph/113/5",
+            "schedule/11/paragraph/113/6"
+          ],
+          "excluded": [],
+          "requirements": [],
+          "territories": [
+            "england",
+            "wales",
+            "northernIreland"
+          ],
+          "remainder": false,
+          "other_source_clauses": []
+        }
+      ],
+      "effects": [
+        {
+          "effect": "key-7935f0563eaed4ff126ab9a4be08809a",
+          "target": "s. 181(1)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2015-04-15",
+              "qualified"
+            ]
+          ]
+        },
+        {
+          "effect": "key-940b10e714f382f028b9db1278c8c927",
+          "target": "Sch. 11 para. 113(3)-(6)",
+          "type": "coming into force",
+          "stages": [
+            [
+              "2015-04-15",
+              "qualified"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "uksi/2014/3074",
+      "parent": "ukpga/2014/22",
+      "made": "2014-11-19",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Treasury, in exercise of the powers conferred by sections 43(1) and 43(2) of the Immigration Act 2014, make the following Order. In accordance with section 74(2) of that Act, a draft of this instrument was laid before Parliament and approved by a resolution of each House of Parliament.",
+      "supplemental": true,
+      "appointments": [],
+      "inserted": {
+        "path": "section/40/7",
+        "day": "2014-12-12"
+      },
+      "effects": [
+        {
+          "effect": "key-002baf5da2fd711926a855b64fcc3acd",
+          "target": "s. 40(7)",
+          "type": "inserted",
+          "stages": [
+            [
+              "2014-12-12",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "comparison": "stageDaysAgree"
+    },
+    {
+      "item": "uksi/2015/1741",
+      "parent": "ukpga/2015/11",
+      "made": "2015-10-02",
+      "made_basis": "metadata_and_printed_preliminaries",
+      "power": "The Treasury make the following Regulations in exercise of the power conferred by section 29(8) of the Finance Act 2015.",
+      "supplemental": true,
+      "appointments": [],
+      "application": {
+        "day": "2015-04-01",
+        "clause": "regulation/2",
+        "targets": [
+          "section/29"
+        ],
+        "condition": "principalPhotographyNotCompletedBefore"
+      },
+      "consequential_edits": [
+        "key-eb5f6a075569fe566a9db30ac528b473",
+        "key-8fe7b48cfa91bb49b5dfe28652737a43",
+        "key-f36c4b7529112a3bf3a1b0c6f65f1269",
+        "key-9cee9054adffa3d0423150cee245b70d"
+      ]
+    }
+  ]
+}

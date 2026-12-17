@@ -1,0 +1,144 @@
+{
+  "address": "ukpga/2010/28/schedule/2/paragraph/32",
+  "start": "2010-04-08",
+  "review_day": "2026-12-11",
+  "extent": "E+W+S+N.I.",
+  "phrase": "or if does not have one",
+  "listed_correction_slips": 0,
+  "classification": "missingSubjectInAmendingWords",
+  "print": {
+    "url": "https://www.legislation.gov.uk/ukpga/2010/28/pdfs/ukpga_20100028_en.pdf",
+    "sha256": "7d0292d9a77437a50c52dea3defccfb9318a20f2160329c8d5f5d7892ef028c4",
+    "printed_page": 58,
+    "pdf_page": 60
+  },
+  "original": {
+    "sections": [
+      "425A",
+      "425B"
+    ],
+    "wording": "if it had its registered office (or if does not have one, its head office) in an EEA State;"
+  },
+  "dated": {
+    "sections": [
+      "425A"
+    ],
+    "wording": "if it had its registered office (or if does not have one, its head office) in an EEA State;"
+  },
+  "receiving": {
+    "425A_7": [
+      {
+        "day": "2010-04-08",
+        "contains_phrase": true,
+        "directive_in_a": "banking consolidation directive"
+      },
+      {
+        "day": "2013-12-31",
+        "contains_phrase": true,
+        "directive_in_a": "banking consolidation directive"
+      },
+      {
+        "day": "2014-01-01",
+        "contains_phrase": true,
+        "directive_in_a": "capital requirements directive"
+      },
+      {
+        "day": "2020-12-30",
+        "contains_phrase": true,
+        "directive_in_a": "capital requirements directive"
+      },
+      {
+        "day": "2021-01-01",
+        "contains_phrase": false,
+        "directive_in_a": null
+      },
+      {
+        "day": "2026-12-11",
+        "contains_phrase": false,
+        "directive_in_a": null
+      }
+    ],
+    "425B_text_matches_insert": [
+      "2010-04-08",
+      "2026-12-11"
+    ],
+    "unapplied_xml_entries": 37,
+    "act_wide_application_powers": 2,
+    "phrase_in_reviewed_receiving_text": false
+  },
+  "timing": {
+    "first_limb_substitution": "2014-01-01",
+    "omission": "2020-12-31",
+    "uk_second": 82800,
+    "made_before_exit": "2019-03-22",
+    "exit_day": "2020-01-31",
+    "conditional_on_no_applicable_exception": true
+  },
+  "changes": {
+    "entries": {
+      "ukpga/2010/28": 25,
+      "uksi/2019/632": 297,
+      "uksi/2020/75": 0
+    },
+    "other_2010_changes": [
+      "s. 8",
+      "Sch. 2 para. 29(2)(b)",
+      "Sch. 2 para. 29(3)(b)",
+      "s. 2(1)(6)",
+      "Sch. 1",
+      "s. 1",
+      "s. 2(2)-(5)",
+      "s. 3(2)-(4)",
+      "s. 6",
+      "s. 7",
+      "Sch. 2 para. 2-6",
+      "Sch. 2 para. 11-14",
+      "Sch. 2 para. 27",
+      "Sch. 2 para. 34"
+    ],
+    "regulation_91_commencement": "key-04243754ca0c7edab023210748aa23dd",
+    "prospective_revocation": "key-488285e41407e046353a12cfb209f2b4"
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/28/data.feed?results-count=100": "83e4ba17ead1d65841925bd532b6c13c61ef57ca0e0ef4668a962b72b8c7c6e0",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/632/data.feed?results-count=100": "d54a1cd56215e2b7855272fcc753fa23aebe893a6a7a3bafb533c6b1304d4f55",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/632/data.feed?results-count=100&sort=modified&page=2": "22e413038ba2e903f7eeab7f9f90862405df36230b666b10397b3a945f8c4714",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/632/data.feed?results-count=100&sort=modified&page=3": "13ebdf8a0b542c7f3425123a395f4964e38f11c51e7b0ac57183ce897cb26f38",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2020/75/data.feed?results-count=100": "c4118d117bec05122b0858bfdaddd8e6a417e73e506d0cbb72ac288e6a633e09",
+    "https://www.legislation.gov.uk/ukpga/2000/8/resources": "07dc9cba23bb0d239ee01502b483102088690d299e602c3a90772dcb7c2c34b8",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2010-04-08/data.xml": "b60b31845e544f9d9f27ff99934e22aff8370031daa8720e78d02e3a0803a289",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2013-12-31/data.xml": "a4f9fcc1b3ac10909acf362d2925642e773a7525cac0f675a599272b16f643de",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2014-01-01/data.xml": "0a00556421cca7469292c22f962ac09af308dedd8f2c42d71d038b07da619760",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2020-12-30/data.xml": "bcb2f50cddd93e4cede3ae632b0c27ce083f79b8c1602058a8408d25a3368a16",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2021-01-01/data.xml": "7d76c522f46ed793f2d7389c3a73805a975031d1adef72e4477b19268daf6b51",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425A/2026-12-11/data.xml": "beca2adbb1afdc229ff1a8ccf409e0b71cdbba2c9ce2a0ac1cb01d3f83454e34",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425B/2010-04-08/data.xml": "ac5af75c93044612c8ac940c5d71da1c57877e8ad8084dd4446e9ee82e6398e1",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/425B/2026-12-11/data.xml": "e8f4ba8c1636853dde0fc11124b33b6204bd2d7f14c37dc40f92892d13dca87d",
+    "https://www.legislation.gov.uk/ukpga/2010/28/2026-12-11/data.xml": "61db9434d22426c858d539b21e29fa7866e1f65d1214506f8066a2038231c5b8",
+    "https://www.legislation.gov.uk/ukpga/2010/28/enacted/data.xml": "604f6cd4d692774d3f2961f05b0fa4e4e7a9f81acb48bf79d41621eaf67bcb6f",
+    "https://www.legislation.gov.uk/ukpga/2010/28/resources": "bf36769f1a8915de49fb8eb4d3f9a0e30ef8e829dd709000bfcf428bc738067a",
+    "https://www.legislation.gov.uk/ukpga/2018/16/2026-12-11/data.xml": "ffba524369164a9539c48f21224a3112a86e40782e4c22d22a111e2d13161d5e",
+    "https://www.legislation.gov.uk/ukpga/2020/1/enacted/data.xml": "936b29cfdbc1761029f32545d0894ace21658687514f5201f0a79e6f1e9911c0",
+    "https://www.legislation.gov.uk/uksi/2013/3115/made/data.xml": "6d93cf8c105bc584067ea8c52e844e2a37800d7d1f305c3dab2dc74336c3c8d4",
+    "https://www.legislation.gov.uk/uksi/2019/632/2026-12-11/data.xml": "21dc52b0849995753f0a091ad1cfbf3692caedd4f57f4f08ccb4a67944266cc8",
+    "https://www.legislation.gov.uk/uksi/2019/632/made/data.xml": "3d3bd84eeca3dc28423e375f211f516f3081cd81ab939dac2170edac7d62dd91",
+    "https://www.legislation.gov.uk/uksi/2020/56/made/data.xml": "f9a6b4247cbfb6716f11d53613f8f7ff46591713850b6f0bb22d6d6f1a6a8e1b",
+    "https://www.legislation.gov.uk/uksi/2020/75/made/data.xml": "b277cb22143279e6f28dfe421622a9300b525bf129512220d203cb2f6d3a8872"
+  },
+  "dependencies": {
+    "audit/consumer_insert_2010.py": "169cadf66242b817d0f3a4b19b487bf84e494b346aca6064019649932935bf2d",
+    "audit/local_act_prints.py": "6449b032c9a85798efbbd0e57d443de08955c51cac0afb31c81bb64372bbe4dd",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "UKLaw/Legislation/ConsumerInsert2010.lean": "7563cbe0ae3b16aa3ff4ad507ceabbe3a0aef8995d65d3d5dc56310d50b2de4b"
+  }
+}

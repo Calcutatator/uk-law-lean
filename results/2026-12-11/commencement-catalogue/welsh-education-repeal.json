@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/62/made/data.xml",
+    "sha256": "da8f077049a966dddfb18faa3bdd98cc30d0bef5bce0721164a292fd11ab9246"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asc/2022/1/enacted/data.xml",
+    "sha256": "868356b680e518aa782d15ad6a08de68853e21ac18bb68d840733c503d545ae1"
+  },
+  "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order.",
+  "clause_wording": {
+    "article/26/1": "Paragraph 6(3)(a) of Schedule 4 to the Act comes into force on 1 April 2027 subject to the savings in paragraphs (2) and (3).",
+    "article/26/2": "The repeal of section 57 (intervention: Wales) of the 1992 Act does not affect the continued operation of any orders made by the Welsh Ministers before 1 April 2027 pursuant to section 57(4) of that Act.",
+    "article/26/3": "Section 57 of the 1992 Act continues to apply on and after 1 April 2027 as it had effect immediately before that date in relation to orders made by the Welsh Ministers before 1 April 2027 pursuant to section 57(4) of that Act."
+  },
+  "repealing_provision": "schedule/4/paragraph/6/3/a",
+  "dated_repealing_provision": {
+    "url": "https://www.legislation.gov.uk/asc/2022/1/schedule/4/paragraph/6/3/a/2026-12-11/data.xml",
+    "sha256": "625f5536527a7aa114ee929be351c2d7e0b845db38ac97638647aeecbc0245d8"
+  },
+  "dated_section_57": {
+    "url": "https://www.legislation.gov.uk/ukpga/1992/13/section/57/2026-12-11/data.xml",
+    "sha256": "488db288d5ec269f7f3e39f873c6f2f117733526d98ae05a79fb72c7df22a39a"
+  },
+  "saved_order_power": {
+    "provision": "ukpga/1992/13/section/57/4",
+    "wording": [
+      "If this section applies the Welsh Ministers may by order—"
+    ]
+  },
+  "order_changes": {
+    "path": "/changes/affected/wsi/2026/62/data.feed",
+    "total_reported": 0,
+    "unique_entries": 0,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/62/data.feed?results-count=100",
+        "sha256": "e33bed7573274bf272c08a0c66617f8ece34b8f1683ddcf025424fb9c7725138",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-11T17:15:07.649108Z",
+        "effect_entries": 0
+      }
+    ]
+  },
+  "parent_effects": {
+    "feed": {
+      "path": "/changes/affected/asc/2022/1/data.feed",
+      "total_reported": 380,
+      "unique_entries": 380,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100",
+          "sha256": "ac95dd14e48e6985bf28c358904ccd2f3349ce7cfdd9db8a0dc50539477a2716",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:34.932502Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "a77cee35fe3b3619210b2ccf5669e7fa5514fec3670de7e9986c5d886e0119f1",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:39.919996Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "33e4bacee533c0fa87a9300116b77c6f368b4f906bd5da46390ceb5abf68f693",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:44.924051Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "9851e45467aa32db0ea07993987eea95c328eb088a833c6d454dc621f441e6d7",
+          "start": 301,
+          "entries": 80,
+          "updated": "2026-12-11T17:16:49.931137Z",
+          "effect_entries": 80
+        }
+      ]
+    },
+    "effects": [
+      {
+        "target": "Sch. 4 para. 6(3)(a)",
+        "type": "coming into force",
+        "day": "2027-01-01",
+        "effect_id": "key-9e6f95b255fa8fbde4860da59ba58bde",
+        "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=4",
+        "sha256": "9851e45467aa32db0ea07993987eea95c328eb088a833c6d454dc621f441e6d7"
+      }
+    ]
+  },
+  "appointment_day": "2027-04-01",
+  "indexed_day": "2027-01-01",
+  "saved_orders_before": "2027-04-01",
+  "lean_facts_sha256": "0345d1d2d04b21b762d9d9dd4e77683683963ec77c9c6f8ac8c65985d063514d"
+}

@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-11",
+  "act": {
+    "url": "https://www.legislation.gov.uk/ukla/2018/2/enacted/data.xml",
+    "sha256": "9cb45a3efd116e5bdec482a90fd62c089f7d9a3bb77f73d5dd276cfa1011f984",
+    "assent": {
+      "day": "2018-11-01",
+      "printed_dates": [
+        "2018-11-01"
+      ]
+    },
+    "clauses": {
+      "section/1": "This Act may be cited as the Middle Level Act 2018, and comes into force at the end of 28 days beginning with the day on which it is passed.",
+      "section/5/1": "The Commissioners may fix and recover reasonable charges for—",
+      "section/6/1": "The Commissioners may enter into arrangements with any other authority which is authorised to require registration of vessels navigating any waterway under the jurisdiction of that authority for the purpose of co-ordinating—",
+      "section/11/3": "Different byelaws may be made under this section in relation to different waterways and to different classes of vessels using any such waterway and any byelaws made under this section may come into force on such different dates as the Commissioners may determine.",
+      "section/11/4": "A byelaw made by the Commissioners in exercise of the power conferred upon them by this section shall be made under the common seal of the Commissioners and may revoke or vary a byelaw made by them either pursuant to section 51 of the Middle Level Act 1874 or in the exercise of that power.",
+      "section/11/9": "Byelaws made by the Commissioners under this section, section 12, or under section 51 of the Middle Level Act 1874, do not have effect until they are confirmed by the Secretary of State, and section 236 of the Local Government Act 1972 (procedure for byelaws) applies to their confirmation, as if the Commissioners were a local authority.",
+      "section/12/1": "Without prejudice to section 11, byelaws under that section may also make provision for the purpose of providing for the registration of vessels on the waterways.",
+      "section/12/2": "Where such byelaws are in force, the Commissioners must set up and maintain the register of vessels."
+    }
+  },
+  "confirmation_procedure": {
+    "2021-05-28": {
+      "url": "https://www.legislation.gov.uk/ukpga/1972/70/section/236/2021-05-28/data.xml",
+      "sha256": "53aece979e883a08d964a10508c3453d6c0788994e86c80d9bfb0671a0ee85c5",
+      "clauses": {
+        "section/236/7": "The confirming authority may confirm, or refuse to confirm, any byelaw submitted under this section for confirmation, and may fix the date on which the byelaw is to come into operation and if no date is so fixed the byelaw shall come into operation at the expiration of one month from the date of its confirmation."
+      }
+    },
+    "2026-12-11": {
+      "url": "https://www.legislation.gov.uk/ukpga/1972/70/section/236/2026-12-11/data.xml",
+      "sha256": "3e09fb1127623404eb1f4c7ee3eaa3977bfb1094e4d6f8f98ad75c9d2098bb8f",
+      "clauses": {
+        "section/236/7": "The confirming authority may confirm, or refuse to confirm, any byelaw submitted under this section for confirmation, and may fix the date on which the byelaw is to come into operation and if no date is so fixed the byelaw shall come into operation at the expiration of one month from the date of its confirmation."
+      }
+    }
+  },
+  "documents": {
+    "navigation-byelaws.pdf": {
+      "url": "https://middlelevel.gov.uk/wp-content/uploads/2021/05/Byelaws-and-Appended-Boat-Removal-Protocol-1.pdf",
+      "sha256": "421b12060182ed051a16e552788b307301e13f561027e878cbf6445beb2b81a4"
+    },
+    "board-report.pdf": {
+      "url": "https://middlelevel.gov.uk/wp-content/uploads/2025/08/Chairmans-Report-2022.pdf",
+      "sha256": "b3897fb56dd788005ec5abb497b9d7b7815e2fceda1b23dcfff97fedf54a6e31"
+    },
+    "registration.html": {
+      "url": "https://middlelevel.gov.uk/navigation/registration/",
+      "sha256": "e891738b388d44503b2a98b142e0194f18a52ef597a0284b520004e91b7a4a8d"
+    }
+  },
+  "byelaw_pdf_pages": [
+    2,
+    3,
+    10,
+    31
+  ],
+  "board_report_pdf_page": 6,
+  "reported_registration_launch": "2020-09-01",
+  "reported_byelaw_start": "2021-05-28",
+  "confirmed_operation_dates": null,
+  "missing_evidence": [
+    "secretary_of_state_confirmation_terms",
+    "byelaw_1_ii_directions"
+  ],
+  "proof": {
+    "file": "MiddleLevelNavigationCases.lean",
+    "sha256": "7e2c368f5c2ae39ea74d83cb3996523e1549c3b73079b5334d2d7f4c73712c3a"
+  },
+  "models": {
+    "UKLaw/Legislation/MiddleLevelNavigation.lean": "e5201c8a581dde04eb52d85c250f03dce7985c0a6fa6e3922ad06a3ba3bcd7d0",
+    "UKLaw/Legislation/PrimaryCohortEvents.lean": "d4eb7305ab809dc2e6063a9bbac4a653642026d6d9d86293cf764ba05ca40b80"
+  }
+}

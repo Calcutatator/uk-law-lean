@@ -1,0 +1,972 @@
+{
+  "as_of": "2026-12-11",
+  "original_capture_sha256": "0f351e2aaa953acb5dd5a40608e4c596a821865f9f5742958a8403d813dd8608",
+  "reader_sha256": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+  "by_act": {
+    "anaw/2012/1": {
+      "url": "https://www.legislation.gov.uk/anaw/2012/1/2026-12-11/data.xml",
+      "sha256": "fa52ebf254c9c47af01b4c363cac2af3c2482b7bc583ccb6ba79301c62c902ad",
+      "edition": {
+        "act": "anaw/2012/1",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/anaw/2012/1/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/anaw/2012/1/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "anaw/2012/2": {
+      "url": "https://www.legislation.gov.uk/anaw/2012/2/2026-12-11/data.xml",
+      "sha256": "74014eedb0c7c3a7d769924516a3b61ed86bd4cf7cf2523c0b344794ef88e606",
+      "edition": {
+        "act": "anaw/2012/2",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/anaw/2012/2/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/anaw/2012/2/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/1": {
+      "url": "https://www.legislation.gov.uk/asp/2012/1/2026-12-11/data.xml",
+      "sha256": "eb2064a716507935ce6c912465e88d6e57ced7f5589b5ab0948f48d8c0ed8c63",
+      "edition": {
+        "act": "asp/2012/1",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/1/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/1/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/2": {
+      "url": "https://www.legislation.gov.uk/asp/2012/2/2026-12-11/data.xml",
+      "sha256": "838b7a937326f7baf772bab4c9d7a1c31e572ba3cf8131aa0cf5027628d86d18",
+      "edition": {
+        "act": "asp/2012/2",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/2/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/2/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/3": {
+      "url": "https://www.legislation.gov.uk/asp/2012/3/2026-12-11/data.xml",
+      "sha256": "1703a9f886d28d5634231e1541acdfa2635379b38d23e46663cce904d7faf77b",
+      "edition": {
+        "act": "asp/2012/3",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/3/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/3/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/4": {
+      "url": "https://www.legislation.gov.uk/asp/2012/4/2026-12-11/data.xml",
+      "sha256": "b64bfb9a5df887f3b479a1164896e4cdd65398312a5c5e31929ccabc53743082",
+      "edition": {
+        "act": "asp/2012/4",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/4/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/4/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/5": {
+      "url": "https://www.legislation.gov.uk/asp/2012/5/2026-12-11/data.xml",
+      "sha256": "cba1f410729e916056d227a8e9cfbc7428d2e625fa1c2b1634b35a627757b195",
+      "edition": {
+        "act": "asp/2012/5",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/5/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/5/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/6": {
+      "url": "https://www.legislation.gov.uk/asp/2012/6/2026-12-11/data.xml",
+      "sha256": "c0967044e4c0ab9813c635e9cd71a16201cb181685620af3645962a62c915d13",
+      "edition": {
+        "act": "asp/2012/6",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/6/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/6/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/7": {
+      "url": "https://www.legislation.gov.uk/asp/2012/7/2026-12-11/data.xml",
+      "sha256": "ad2c4cb9cc53866be96723bb347c9bf2594c091ae141b0852183f375e381a461",
+      "edition": {
+        "act": "asp/2012/7",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/7/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/7/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/8": {
+      "url": "https://www.legislation.gov.uk/asp/2012/8/2026-12-11/data.xml",
+      "sha256": "adef5ec322bf43a337c26aacc199a6170ade101943089006b57b22a5de5aac86",
+      "edition": {
+        "act": "asp/2012/8",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/8/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/8/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/9": {
+      "url": "https://www.legislation.gov.uk/asp/2012/9/2026-12-11/data.xml",
+      "sha256": "4878a60d2bd4036b2d2c8f463e35f0e8c9967c026def6b380d8dd5929c33ab1b",
+      "edition": {
+        "act": "asp/2012/9",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/9/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/9/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/10": {
+      "url": "https://www.legislation.gov.uk/asp/2012/10/2026-12-11/data.xml",
+      "sha256": "6384fa8752e989b838603eacd883c65f128e7c5e7bf9a5ef06479621f0ff43d9",
+      "edition": {
+        "act": "asp/2012/10",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/10/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/10/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "asp/2012/11": {
+      "url": "https://www.legislation.gov.uk/asp/2012/11/2026-12-11/data.xml",
+      "sha256": "33c17746caba5f18ce3c82cba4f3097e93909b660ffb8a72eae7be3c559bde99",
+      "edition": {
+        "act": "asp/2012/11",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/asp/2012/11/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/asp/2012/11/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "nia/2012/1": {
+      "url": "https://www.legislation.gov.uk/nia/2012/1/2026-12-11/data.xml",
+      "sha256": "5fde3891a83f1d41aa27655a6ff016f05c3527c10586355f964975b0fcc7b10d",
+      "edition": {
+        "act": "nia/2012/1",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/nia/2012/1/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/nia/2012/1/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "nia/2012/2": {
+      "url": "https://www.legislation.gov.uk/nia/2012/2/2026-12-11/data.xml",
+      "sha256": "29287ddce91231aafdc8637a60093f10b5d4edda72d1abb91864089f27eb0ff5",
+      "edition": {
+        "act": "nia/2012/2",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/nia/2012/2/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/nia/2012/2/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "nia/2012/3": {
+      "url": "https://www.legislation.gov.uk/nia/2012/3/2026-12-11/data.xml",
+      "sha256": "1aa99e1df9765d3407d0a920e277b481a31bd55e73338907c0c00688b37a498f",
+      "edition": {
+        "act": "nia/2012/3",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/nia/2012/3/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/nia/2012/3/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "nia/2012/4": {
+      "url": "https://www.legislation.gov.uk/nia/2012/4/2026-12-11/data.xml",
+      "sha256": "874a370c3eda65c75826196b3cc3a7e642533656c94eeb36fce0ca504044453c",
+      "edition": {
+        "act": "nia/2012/4",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/nia/2012/4/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/nia/2012/4/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "nia/2012/5": {
+      "url": "https://www.legislation.gov.uk/nia/2012/5/2026-12-11/data.xml",
+      "sha256": "25b246a27cb169a7af00f9b273e2bfe4c8c7fbbbc619fe6f75e62a31ce5cbb39",
+      "edition": {
+        "act": "nia/2012/5",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/nia/2012/5/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/nia/2012/5/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukcm/2012/1": {
+      "url": "https://www.legislation.gov.uk/ukcm/2012/1/2026-12-11/data.xml",
+      "sha256": "bd249f387b7d97e6b9f968cb9ec8d8ce9a270e09747efb8ada77de7161edbfc4",
+      "edition": {
+        "act": "ukcm/2012/1",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukcm/2012/1/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukcm/2012/1/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukla/2012/1": {
+      "url": "https://www.legislation.gov.uk/ukla/2012/1/2026-12-11/data.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukla/2012/2": {
+      "url": "https://www.legislation.gov.uk/ukla/2012/2/2026-12-11/data.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukpga/2012/1": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/1/2026-12-11/data.xml",
+      "sha256": "79ec5ebd932b185fffad81551c2c915dd6b7403c2b62bc6e86eb25988268a288",
+      "edition": {
+        "act": "ukpga/2012/1",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/1/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/1/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/2": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/2/2026-12-11/data.xml",
+      "sha256": "a1d3f75d7986eda9e7600a8cb7a37c0cacb2329522a25e0cb4cd37a29a63583a",
+      "edition": {
+        "act": "ukpga/2012/2",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/2/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/2/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/3": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/3/2026-12-11/data.xml",
+      "sha256": "6dbe32b8435349e3fc7c0c8dc8094b3d37de62d4659074c3c3cdce07ac9ce665",
+      "edition": {
+        "act": "ukpga/2012/3",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/3/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/3/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/4": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/4/2026-12-11/data.xml",
+      "sha256": "d6797b43a775e9af007033caf2818463e6836af3272a85379c744bb994329e54",
+      "edition": {
+        "act": "ukpga/2012/4",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/4/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/4/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/5": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/5/2026-12-11/data.xml",
+      "sha256": "65360a02b649a626bb855332eade83691c6f490422ee243ca59e1794111bb78f",
+      "edition": {
+        "act": "ukpga/2012/5",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/5/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/5/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/6": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/6/2026-12-11/data.xml",
+      "sha256": "7d999050783508d65f3ef83bdd49774f78cd646a0e763af1351487f60fc362f6",
+      "edition": {
+        "act": "ukpga/2012/6",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/6/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/6/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/7": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/7/2026-12-11/data.xml",
+      "sha256": "359fe65f4d648334acbbe68573f1f72f97ffe91fca6f86a40294b3c8839192cc",
+      "edition": {
+        "act": "ukpga/2012/7",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/7/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/7/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/8": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/8/2026-12-11/data.xml",
+      "sha256": "edc8bdfd9fd247a1ded6c8c9448b56c773724b816f24e07b5e39e915d64554fa",
+      "edition": {
+        "act": "ukpga/2012/8",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/8/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/8/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/9": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/9/2026-12-11/data.xml",
+      "sha256": "4343664390c77dac6356eadba80d2e05cef030c304715b52047a807e26ff82ec",
+      "edition": {
+        "act": "ukpga/2012/9",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/9/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/9/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/10": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/10/2026-12-11/data.xml",
+      "sha256": "05c3572e12f9a2c5329ab8ee1e6810b35142e11605894d3dbba404e868e61cc9",
+      "edition": {
+        "act": "ukpga/2012/10",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/10/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/10/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/11": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/11/2026-12-11/data.xml",
+      "sha256": "c08700d7fa27df837242b64869639b035dc3088b7a1a2ad90bd416b42ca73955",
+      "edition": {
+        "act": "ukpga/2012/11",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/11/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/11/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/12": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/12/2026-12-11/data.xml",
+      "sha256": "7664a5dd269a3f1f6d3aa2358651c9d27e9310a3cff7fc430ecabfb8845ece81",
+      "edition": {
+        "act": "ukpga/2012/12",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/12/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/12/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/13": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/13/2026-12-11/data.xml",
+      "sha256": "ca5c060695e94bc37ab989a4283e4eac5ecf24092dbcddb319a3bbf4412fb7c4",
+      "edition": {
+        "act": "ukpga/2012/13",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/13/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/13/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/14": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/14/2026-12-11/data.xml",
+      "sha256": "3c0650d2a9bd902a8d51338732dabc9fab45ad01bf7c26ccfe66c165376d25d6",
+      "edition": {
+        "act": "ukpga/2012/14",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/14/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/14/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/15": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/15/2026-12-11/data.xml",
+      "sha256": "57d6fb44e3e09c55b6a458fcd9c28f3ce22bff018ed780cebe6e2b7a7252e1b5",
+      "edition": {
+        "act": "ukpga/2012/15",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/15/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/15/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/16": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/16/2026-12-11/data.xml",
+      "sha256": "33a2579755812e619dea0f52fed014ae682988d9d147b71ee8a3eceaa2688a13",
+      "edition": {
+        "act": "ukpga/2012/16",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/16/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/16/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/17": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/17/2026-12-11/data.xml",
+      "sha256": "3c9776383751455cb1737a79adcb0459a19a99f46abf2d06c606f14d9bef3230",
+      "edition": {
+        "act": "ukpga/2012/17",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/17/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/17/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/18": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/18/2026-12-11/data.xml",
+      "sha256": "6aaeca73ad20f89389801520fbe948ec10175ada1d61e7d1a54b8d819f6d3b1d",
+      "edition": {
+        "act": "ukpga/2012/18",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/18/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/18/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/19": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/19/2026-12-11/data.xml",
+      "sha256": "86041dfc2a850e324196e503193722f80d32723db16bf55da42a09f8f55e791d",
+      "edition": {
+        "act": "ukpga/2012/19",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/19/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/19/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/20": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/20/2026-12-11/data.xml",
+      "sha256": "a1ea42fe0dd6759fe9a690778ce0589c64d6771f607c33af315ce47a4b379d88",
+      "edition": {
+        "act": "ukpga/2012/20",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/20/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/20/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/21": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/21/2026-12-11/data.xml",
+      "sha256": "a08629a60511cc789b233c4aadba0480c2f3ed47d0e1b9109fc7749393fc8444",
+      "edition": {
+        "act": "ukpga/2012/21",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/21/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/21/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/22": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/22/2026-12-11/data.xml",
+      "sha256": "5e1a3da1cbee976db38c6fb71168fade90d4c09f903720d6162570650f145440",
+      "edition": {
+        "act": "ukpga/2012/22",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/22/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/22/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    },
+    "ukpga/2012/23": {
+      "url": "https://www.legislation.gov.uk/ukpga/2012/23/2026-12-11/data.xml",
+      "sha256": "cffc11930685ba616cf8a7a453a6e6fa73a84d6bb4ddb2303c97ce73270603d5",
+      "edition": {
+        "act": "ukpga/2012/23",
+        "scope": "whole",
+        "document_uri": "http://www.legislation.gov.uk/ukpga/2012/23/2026-12-11",
+        "self_uri": "http://www.legislation.gov.uk/ukpga/2012/23/2026-12-11/data.xml",
+        "language": "en",
+        "extent_selector": "",
+        "edition_selector": "2026-12-11"
+      }
+    }
+  },
+  "comparison_sha256": "c7033d2640553a4ec426b2afc6ef0f4d672263757090b67ff4a7bd4bc94f635a",
+  "proof_sha256": "908083878faa9f19db1dae4cf841053606306594c32173597614f1630edee5a8",
+  "publication_sha256": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+  "address_counts": {
+    "anaw/2012/1": {
+      "original": 9,
+      "dated": 9,
+      "shared": 9,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 9
+    },
+    "anaw/2012/2": {
+      "original": 300,
+      "dated": 295,
+      "shared": 295,
+      "only_original": 5,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 300
+    },
+    "asp/2012/1": {
+      "original": 167,
+      "dated": 13,
+      "shared": 13,
+      "only_original": 154,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 167
+    },
+    "asp/2012/2": {
+      "original": 59,
+      "dated": 50,
+      "shared": 50,
+      "only_original": 9,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 59
+    },
+    "asp/2012/3": {
+      "original": 245,
+      "dated": 245,
+      "shared": 245,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 245
+    },
+    "asp/2012/4": {
+      "original": 46,
+      "dated": 46,
+      "shared": 46,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 46
+    },
+    "asp/2012/5": {
+      "original": 1822,
+      "dated": 1948,
+      "shared": 1811,
+      "only_original": 11,
+      "only_dated": 137,
+      "no_comparison": 0,
+      "distinct": 1959
+    },
+    "asp/2012/6": {
+      "original": 11,
+      "dated": 11,
+      "shared": 11,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 11
+    },
+    "asp/2012/7": {
+      "original": 32,
+      "dated": 32,
+      "shared": 32,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 32
+    },
+    "asp/2012/8": {
+      "original": 1966,
+      "dated": 2236,
+      "shared": 1921,
+      "only_original": 45,
+      "only_dated": 315,
+      "no_comparison": 0,
+      "distinct": 2281
+    },
+    "asp/2012/9": {
+      "original": 916,
+      "dated": 916,
+      "shared": 916,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 916
+    },
+    "asp/2012/10": {
+      "original": 47,
+      "dated": 47,
+      "shared": 47,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 47
+    },
+    "asp/2012/11": {
+      "original": 48,
+      "dated": 48,
+      "shared": 48,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 48
+    },
+    "nia/2012/1": {
+      "original": 18,
+      "dated": 18,
+      "shared": 18,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 18
+    },
+    "nia/2012/2": {
+      "original": 44,
+      "dated": 11,
+      "shared": 11,
+      "only_original": 33,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 44
+    },
+    "nia/2012/3": {
+      "original": 464,
+      "dated": 420,
+      "shared": 418,
+      "only_original": 46,
+      "only_dated": 2,
+      "no_comparison": 0,
+      "distinct": 466
+    },
+    "nia/2012/4": {
+      "original": 31,
+      "dated": 12,
+      "shared": 12,
+      "only_original": 19,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 31
+    },
+    "nia/2012/5": {
+      "original": 15,
+      "dated": 15,
+      "shared": 15,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 15
+    },
+    "ukcm/2012/1": {
+      "original": 17,
+      "dated": 17,
+      "shared": 17,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 17
+    },
+    "ukla/2012/1": {
+      "original": 27,
+      "dated": 0,
+      "shared": 0,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 27,
+      "distinct": 27
+    },
+    "ukla/2012/2": {
+      "original": 194,
+      "dated": 0,
+      "shared": 0,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 194,
+      "distinct": 194
+    },
+    "ukpga/2012/1": {
+      "original": 37,
+      "dated": 37,
+      "shared": 37,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 37
+    },
+    "ukpga/2012/2": {
+      "original": 40,
+      "dated": 40,
+      "shared": 40,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 40
+    },
+    "ukpga/2012/3": {
+      "original": 39,
+      "dated": 48,
+      "shared": 39,
+      "only_original": 0,
+      "only_dated": 9,
+      "no_comparison": 0,
+      "distinct": 48
+    },
+    "ukpga/2012/4": {
+      "original": 39,
+      "dated": 39,
+      "shared": 39,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 39
+    },
+    "ukpga/2012/5": {
+      "original": 1976,
+      "dated": 1985,
+      "shared": 1954,
+      "only_original": 22,
+      "only_dated": 31,
+      "no_comparison": 0,
+      "distinct": 2007
+    },
+    "ukpga/2012/6": {
+      "original": 150,
+      "dated": 142,
+      "shared": 142,
+      "only_original": 8,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 150
+    },
+    "ukpga/2012/7": {
+      "original": 6622,
+      "dated": 5781,
+      "shared": 5409,
+      "only_original": 1213,
+      "only_dated": 372,
+      "no_comparison": 0,
+      "distinct": 6994
+    },
+    "ukpga/2012/8": {
+      "original": 7,
+      "dated": 7,
+      "shared": 7,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 7
+    },
+    "ukpga/2012/9": {
+      "original": 2246,
+      "dated": 2352,
+      "shared": 2201,
+      "only_original": 45,
+      "only_dated": 151,
+      "no_comparison": 0,
+      "distinct": 2397
+    },
+    "ukpga/2012/10": {
+      "original": 3903,
+      "dated": 3746,
+      "shared": 3265,
+      "only_original": 638,
+      "only_dated": 481,
+      "no_comparison": 0,
+      "distinct": 4384
+    },
+    "ukpga/2012/11": {
+      "original": 545,
+      "dated": 502,
+      "shared": 502,
+      "only_original": 43,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 545
+    },
+    "ukpga/2012/12": {
+      "original": 26,
+      "dated": 10,
+      "shared": 10,
+      "only_original": 16,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 26
+    },
+    "ukpga/2012/13": {
+      "original": 57,
+      "dated": 57,
+      "shared": 57,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 57
+    },
+    "ukpga/2012/14": {
+      "original": 6435,
+      "dated": 6416,
+      "shared": 6185,
+      "only_original": 250,
+      "only_dated": 231,
+      "no_comparison": 0,
+      "distinct": 6666
+    },
+    "ukpga/2012/15": {
+      "original": 8,
+      "dated": 2,
+      "shared": 2,
+      "only_original": 6,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 8
+    },
+    "ukpga/2012/16": {
+      "original": 45,
+      "dated": 45,
+      "shared": 45,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 45
+    },
+    "ukpga/2012/17": {
+      "original": 448,
+      "dated": 446,
+      "shared": 446,
+      "only_original": 2,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 448
+    },
+    "ukpga/2012/18": {
+      "original": 9,
+      "dated": 9,
+      "shared": 9,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 9
+    },
+    "ukpga/2012/19": {
+      "original": 2323,
+      "dated": 2314,
+      "shared": 2304,
+      "only_original": 19,
+      "only_dated": 10,
+      "no_comparison": 0,
+      "distinct": 2333
+    },
+    "ukpga/2012/20": {
+      "original": 80,
+      "dated": 81,
+      "shared": 80,
+      "only_original": 0,
+      "only_dated": 1,
+      "no_comparison": 0,
+      "distinct": 81
+    },
+    "ukpga/2012/21": {
+      "original": 3253,
+      "dated": 3315,
+      "shared": 3207,
+      "only_original": 46,
+      "only_dated": 108,
+      "no_comparison": 0,
+      "distinct": 3361
+    },
+    "ukpga/2012/22": {
+      "original": 17,
+      "dated": 17,
+      "shared": 17,
+      "only_original": 0,
+      "only_dated": 0,
+      "no_comparison": 0,
+      "distinct": 17
+    },
+    "ukpga/2012/23": {
+      "original": 272,
+      "dated": 238,
+      "shared": 214,
+      "only_original": 58,
+      "only_dated": 24,
+      "no_comparison": 0,
+      "distinct": 296
+    }
+  },
+  "totals": {
+    "original": 35055,
+    "dated": 34018,
+    "shared": 32146,
+    "only_original": 2688,
+    "only_dated": 1872,
+    "no_comparison": 221,
+    "distinct": 36927
+  },
+  "in_force_denominator": null
+}

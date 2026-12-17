@@ -1,0 +1,67 @@
+{
+  "review_day": "2026-12-11",
+  "scheduled_rows": 89,
+  "reviewed_rows": 89,
+  "official_effects": 7298,
+  "readings": {
+    "needsStartAuthority": 21,
+    "endedUnderReviewedAuthority": 1,
+    "startedWithNoWholeEndingLocated": 67
+  },
+  "editions": {
+    "dated": 89
+  },
+  "complete_changes_feeds": 89,
+  "effect_leads": {
+    "other": 7182,
+    "futureOrProspectiveEnding": 89,
+    "omittedBeforeStart": 2,
+    "confersPower": 2,
+    "possibleWholeEnding": 1,
+    "possiblePartialEnding": 22
+  },
+  "repeated_effect_uri_rows": 15,
+  "gibraltar_expiry_proof": {
+    "file": "GibraltarExpiryHistory.lean",
+    "amendments": 7,
+    "sha256": "ecc705bc49ab5672872e8fc37430c2c8216050bcde47fcfec1d42cdfa520c69b"
+  },
+  "proofs": [
+    {
+      "file": "FinancialStatus01.lean",
+      "records": 16,
+      "proofs": 16,
+      "sha256": "767d6dba8847c5445deff3e7e6549ee651a6eef09ba4699f2efc498d3cbed734"
+    },
+    {
+      "file": "FinancialStatus02.lean",
+      "records": 16,
+      "proofs": 32,
+      "sha256": "f0d7c690d687d2be4fc7a7c9a77de11f3489ddde89abd4c45b6f74136c01f49a"
+    },
+    {
+      "file": "FinancialStatus03.lean",
+      "records": 16,
+      "proofs": 27,
+      "sha256": "f6bc470b83aefc7cd7a0dcf9f75e376376da7153e8360fe85d5f0c55ee87af63"
+    },
+    {
+      "file": "FinancialStatus04.lean",
+      "records": 16,
+      "proofs": 31,
+      "sha256": "a05dbc417ac485e9cf42de2af0aaff8f9748ae156cd91f42fa6608bb93d71c68"
+    },
+    {
+      "file": "FinancialStatus05.lean",
+      "records": 16,
+      "proofs": 32,
+      "sha256": "027861e77842f25ad99a7d49dccf6608876d9e879e6f05d3aca24f4c83e43294"
+    },
+    {
+      "file": "FinancialStatus06.lean",
+      "records": 9,
+      "proofs": 18,
+      "sha256": "7ab4cf0084e6a458a8aae9e81740053cc1ab23bee553753a83e6b6e470a02416"
+    }
+  ]
+}

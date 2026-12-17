@@ -21,6 +21,7 @@ from .bulk_inputs import (
     stage_mirror,
 )
 from .bulk_text import load_titles, screen_partition
+from .lawcodex import stage_lawcodex
 from .sources import CACHE, SNAPSHOT
 
 
@@ -36,6 +37,7 @@ def records(con, sql, parameters=None) -> list[dict]:
 
 def run_stage(
     cache: Path, output: Path, snapshot: date, archive: Path | None, graph: Path | None, live_lex: Path | None,
+    lawcodex: Path | None = None,
 ) -> None:
     output.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix="stage-", dir=output) as temp:
@@ -54,6 +56,9 @@ def run_stage(
             if graph:
                 sources.update(stage_graph(con, graph, scratch))
                 print("Historical Lex Graph supplement staged", flush=True)
+            if lawcodex:
+                sources.update(stage_lawcodex(con, lawcodex, scratch))
+                print("LawCodex primary-legislation editions staged", flush=True)
             prepare(con, scratch)
             con.execute("checkpoint")
         # Publish one coherent stage and invalidate results of any previous stage.
@@ -279,11 +284,13 @@ def main() -> None:
     parser.add_argument("--mirror", type=Path)
     parser.add_argument("--graph", type=Path)
     parser.add_argument("--live-lex", type=Path)
+    parser.add_argument("--lawcodex", type=Path, help="Pinned LawCodex/gb archive for additional editions.")
     parser.add_argument("--jobs", type=int, default=6)
     options = parser.parse_args()
     output = options.output or options.cache / f"uk-bulk-{options.snapshot}"
     if options.step == "stage":
-        run_stage(options.cache.resolve(), output, options.snapshot, options.mirror, options.graph, options.live_lex)
+        run_stage(options.cache.resolve(), output, options.snapshot, options.mirror, options.graph, options.live_lex,
+                  options.lawcodex)
     else:
         run_scan(output, options.jobs)
 

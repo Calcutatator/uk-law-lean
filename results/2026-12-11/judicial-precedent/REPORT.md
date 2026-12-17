@@ -1,0 +1,23 @@
+# Selected rules on binding precedent
+
+This follow-up models how courts in England and Wales, Scotland, and Northern Ireland treat certain earlier decisions. It checks 13 Lean theorems, with examples drawn from 14 individually reviewed judgments and seven dated legislation extracts. The work adds no confirmed defects to the statute book audit.
+
+## What the model checks
+
+| Source | Example tested in Lean |
+| --- | --- |
+| [*Jwanczuk*, paras 58–66 and 92–101](https://supremecourt.uk/cases/judgments/uksc-2023-0152) and [*O’Donnell*, paras 101–103](https://www.judiciaryni.uk/files/judiciaryni/decisions/Michael%20O%27Donnell%20v%20Department%20for%20Communities.pdf#page=35) | A Northern Ireland Court of Appeal ruling can bind a lower Northern Ireland court on the same point and have persuasive weight in England and Wales. The two pension contribution rules are tested separately, with the controlling statutory scheme supplied as an input. |
+| [Constitutional Reform Act 2005, s 41](https://www.legislation.gov.uk/ukpga/2005/4/section/41/2026-12-11) and [the Scottish independence reference, para 92](https://supremecourt.uk/uploads/uksc_2022_0098_judgment_5ca161fc9b.pdf#page=35) | A Supreme Court decision on a devolution matter binds the other proceedings in the example. The Court can reconsider it when making another such decision. |
+| [*Daly and Keir*, paras 1–2](https://supremecourt.uk/cases/judgments/uksc-2023-0123) and [Criminal Procedure (Scotland) Act 1995, s 288AA](https://www.legislation.gov.uk/ukpga/1995/46/section/288AA/2026-12-11) | On the statutory compatibility appeal, the Supreme Court determines the compatibility issue and remits proceedings to the High Court of Justiciary. The ordinary Scottish criminal appeal remains a separate route. |
+| [*Willers*, paras 17 and 19–21](https://supremecourt.uk/uploads/uksc_2015_0154a_judgment_41d44310af.pdf#page=7), [*Sian*, paras 99 and 124–126](https://jcpc.uk/cases/judgments/jcpc-2023-0055), and [*Jardine*, para 113](https://jcpc.uk/cases/judgments/jcpc-2024-0077) | The examples distinguish an ordinary overseas Privy Council opinion and an express direction for a particular point of English law. The tests cover the effect of a general arbitration clause on a winding-up petition and of shareholder status on a request to disclose privileged company advice. |
+| [*Ivey*, para 74](https://supremecourt.uk/uploads/uksc_2016_0213_judgment_0e789d3e68.pdf#page=28) and [*Barton and Booth*, paras 104–108](https://caselaw.nationalarchives.gov.uk/ewca/crim/2020/575#para_104) | The dishonesty test uses the individual's actual knowledge or belief about the facts and the ordinary standard of dishonesty. The model tests the narrow effect of the unanimous direction treated as controlling by the Criminal Division. |
+| [Lord Advocate’s Reference No 1 of 2023, paras 235–240](https://www.scotcourts.gov.uk/media/xasp0cjf/reference-by-hma-against-clb.pdf#page=125) and [Criminal Procedure (Scotland) Act 1995, s 123(5)](https://www.legislation.gov.uk/ukpga/1995/46/section/123/2026-12-11) | A third party's observation of genuine, sufficiently recent distress can support testimony. The reference leaves the original verdict unchanged. Each conclusion has separate inputs. |
+
+The [source receipts](source-receipts.json) identify the versions, date readings, hashes and source passages. The replay verifies the cached byte hashes, checks date and text anchors in the captured court copies, checks the listed phrases in the statutes and compares the resulting dates with the Lean module. The two individually reviewed Find Case Law records use human-checked quotations and byte receipts. The replay makes no network requests. [The Scotland and Northern Ireland note](../../../research/precedent-scotland-northern-ireland.md) distinguishes the rules implemented here from other routes and exceptions identified during research.
+
+```bash
+uv run --python 3.12 python -m audit.judgment_sources
+lake build
+```
+
+The replay uses the cached files named in the receipt and `pdftotext`. The [authority model](../../../UKLaw/Judgments/Authority.lean) takes the particular proposition, its relevance and later treatment as reviewed inputs. The [Lean tests](../../../UKLaw/Judgments/AuthorityTests.lean) check the consequences of those inputs. Deciding which parts of a judgment bind later courts and whether intervening law changed them still requires source review. No complete inventory of controlling UK judgments or common-law rules has been established. [Find Case Law](https://caselaw.nationalarchives.gov.uk/permissions-and-licensing) allows individual research and publishes separate licensing terms for computational analysis in bulk.

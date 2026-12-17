@@ -1,0 +1,790 @@
+{
+  "review_day": "2026-12-11",
+  "official_xml": [
+    {
+      "item": "uksi/2026/954",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2026/954/made/data.xml",
+      "sha256": "0e54829b2e6ba4e3de2a317eb7951124630a4c354207c37fef022b8b357d328f",
+      "pins": [
+        {
+          "id": "regulation-3",
+          "phrase": "come into force on 1st October 2026",
+          "name": "deadlineChange"
+        },
+        {
+          "id": "regulation-4-1",
+          "phrase": "do not apply in any case where the relevant date occurs before 1st October 2026"
+        },
+        {
+          "id": "regulation-4-2-a",
+          "phrase": "the date provided for in the entry in the corresponding second column of that table"
+        }
+      ],
+      "table_pins": [
+        {
+          "table": 1,
+          "heading": "Section 23 (1) of the 1996 Act",
+          "phrase": "the last deduction or payment in the series"
+        },
+        {
+          "table": 2,
+          "heading": "Regulation 30 (1) of the Working Time Regulations 1998",
+          "phrase": "or that the payment should have been made"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/2025/36/schedule/12",
+      "edition": "enacted",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/12/enacted/data.xml",
+      "sha256": "61618e400be46bc86aca850f266a5ac6a847befb937f51a7cc50013c52b9c9d4",
+      "pins": [
+        {
+          "id": "schedule-12-paragraph-4-3",
+          "phrase": "In section 23 (protection of wages)"
+        },
+        {
+          "id": "schedule-12-paragraph-6",
+          "phrase": "In regulation 30 of the Working Time Regulations 1998"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1996/18/section/23",
+      "edition": "2026-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/23/2026-09-30/data.xml",
+      "sha256": "327a4383b7360c9a9682d14a35abf1a142f1c8e4e6b4d48dfe8a1907f975bf0f",
+      "pins": [
+        {
+          "id": "section-23-2",
+          "phrase": "period of three months beginning with",
+          "name": "shortLimit"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1996/18/section/23",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/23/2026-12-11/data.xml",
+      "sha256": "5d33339aa0676ecf30a3630612e7779fd3147647b84295f95c089edf66d4d55d",
+      "pins": [
+        {
+          "id": "section-23-2",
+          "phrase": "period of six months beginning with",
+          "name": "longLimit"
+        },
+        {
+          "id": "section-23-3",
+          "phrase": "the last deduction or payment in the series"
+        },
+        {
+          "id": "section-23-4",
+          "phrase": "within such further period as the tribunal considers reasonable"
+        },
+        {
+          "id": "section-23-4A",
+          "phrase": "the period of two years ending with the date of presentation of the complaint"
+        },
+        {
+          "id": "section-23-4B",
+          "phrase": "section 27(1)(b) to (j)"
+        }
+      ]
+    },
+    {
+      "item": "nisi/1996/1919/article/55",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55/2026-12-11/data.xml",
+      "sha256": "b7ed79f10e66a94abffce7d1b12ba6a5c7ede3a2576ab03577c06f820bf9de7d",
+      "pins": [
+        {
+          "id": "article-55-2",
+          "phrase": "period of three months beginning with"
+        },
+        {
+          "id": "article-55-3",
+          "phrase": "the last deduction or payment in the series"
+        },
+        {
+          "id": "article-55-4",
+          "phrase": "within such further period as the tribunal considers reasonable"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1996/18/section/207B",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/207B/2026-12-11/data.xml",
+      "sha256": "f06f60e762ed4d7ac504534a1fa4d814d80384ab8abbee5090d3bf864d42378b",
+      "pins": [
+        {
+          "id": "section-207B-3",
+          "phrase": "day after Day A and ending with Day B is not to be counted"
+        },
+        {
+          "id": "section-207B-4",
+          "phrase": "ending one month after Day B"
+        }
+      ]
+    },
+    {
+      "item": "nisi/1996/1919/article/249B",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/249B/2026-12-11/data.xml",
+      "sha256": "b0019bd46030c6c79e32ee19c43d8ba3b556f6a613bf9877d18cafc833dbd5d2",
+      "pins": [
+        {
+          "id": "article-249B-3",
+          "phrase": "day after Day A and ending with Day B is not to be counted"
+        },
+        {
+          "id": "article-249B-4",
+          "phrase": "ending one month after Day B"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2014/3322",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2014/3322/made/data.xml",
+      "sha256": "6eb9e459dc39769992df60fe8eb2d6df0a2241c4f38dd64428ad869bf518a9df",
+      "pins": [
+        {
+          "id": "regulation-4",
+          "phrase": "complaints presented to an employment tribunal on or after 1st July 2015",
+          "name": "backstop"
+        }
+      ]
+    },
+    {
+      "item": "uksi/1998/1833",
+      "edition": "2013-04-01",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/2013-04-01/data.xml",
+      "sha256": "40700dbb68925cb4c712c71c9bd3b6c1507b25c032c5e12dbf6aed87ab0ef0eb",
+      "pins": [
+        {
+          "id": "regulation-16-3-c",
+          "phrase": "the calculation date were the first day of the period of leave in question"
+        },
+        {
+          "id": "regulation-13-1",
+          "phrase": "four weeks",
+          "name": "baseLeave"
+        },
+        {
+          "id": "regulation-13A-2-e",
+          "phrase": "1.6 weeks",
+          "name": "extraLeave"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1996/18/section/224",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/224/2026-12-11/data.xml",
+      "sha256": "39ed5ea1da37045bb4b30cd98b0afef8671f85e2f33740762799dc3f7e5156d8",
+      "pins": [
+        {
+          "id": "section-224-2",
+          "phrase": "in the period of twelve weeks",
+          "name": "legacyReference"
+        },
+        {
+          "id": "section-224-3",
+          "phrase": "no account shall be taken of a week in which no remuneration was payable"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2018/1378",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2018/1378/made/data.xml",
+      "sha256": "ceba7e70817bdfc810889fc2a4247185502e7f6d9592076470e37f07010bd92d",
+      "pins": [
+        {
+          "id": "regulation-1",
+          "phrase": "come into force on 6th April 2020",
+          "name": "referenceChange"
+        },
+        {
+          "id": "regulation-10-3-b",
+          "phrase": "the period of 104 weeks"
+        }
+      ]
+    },
+    {
+      "item": "uksi/1998/1833/regulation/30",
+      "edition": "2026-09-30",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/30/2026-09-30/data.xml",
+      "sha256": "ed0d1f52a8f15e1dcae8a9970ccab8e19e666be420914be2529da8c9812a08cf",
+      "pins": [
+        {
+          "id": "regulation-30-2-a",
+          "phrase": "regulation 38(2) applies, six months"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2023/1426",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2023/1426/made/data.xml",
+      "sha256": "0f3a4a12106aa65226a6d0a90589ecaaf26c8326760085ce5e674f82dd41bd2a",
+      "pins": [
+        {
+          "id": "regulation-1-2",
+          "phrase": "come into force on 1st January 2024",
+          "name": "normalStart"
+        },
+        {
+          "id": "regulation-3-7",
+          "phrase": "in respect of any leave years beginning on or after 1st April 2024"
+        }
+      ]
+    },
+    {
+      "item": "uksi/1998/1833",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/2026-12-11/data.xml",
+      "sha256": "6f321232feba377a264fde2a553db827f60b52159f32a12c23e199c84bd914f5",
+      "pins": [
+        {
+          "id": "regulation-15B-1",
+          "phrase": "on or after 1st April 2024",
+          "name": "leaveYearChange"
+        },
+        {
+          "id": "regulation-15B-3-b",
+          "phrase": "at the rate of 12.07%",
+          "name": "accrual"
+        },
+        {
+          "id": "regulation-15B-4",
+          "phrase": "more than 28 days of annual leave"
+        },
+        {
+          "id": "regulation-15B-5",
+          "phrase": "zero if it is less than 30 minutes and one hour if it is 30 minutes or more"
+        },
+        {
+          "id": "regulation-15C-4-b",
+          "phrase": "including weeks during which the worker did not work any hours"
+        },
+        {
+          "id": "regulation-15C-6",
+          "phrase": "the period of 104 weeks"
+        },
+        {
+          "id": "regulation-15F-1-a",
+          "phrase": "wholly or mostly variable"
+        },
+        {
+          "id": "regulation-15F-1-b",
+          "phrase": "at least a week which they are not required to work and for which they are not paid"
+        },
+        {
+          "id": "regulation-15F-3",
+          "phrase": "any period of sick leave or statutory leave taken by the worker in that leave year is to be ignored"
+        },
+        {
+          "id": "regulation-16-3-e-ii",
+          "phrase": "in any other case, 52",
+          "name": "referenceWeeks"
+        },
+        {
+          "id": "regulation-16-3-f-i",
+          "phrase": "the period of 104 weeks",
+          "name": "referenceHorizon"
+        },
+        {
+          "id": "regulation-16-3ZA",
+          "phrase": "In the case of entitlement under regulations 13 and 15B"
+        },
+        {
+          "id": "regulation-16A-2",
+          "phrase": "a 12.07% uplift to the worker’s remuneration for work done"
+        },
+        {
+          "id": "regulation-16A-3",
+          "phrase": "at the same time as the worker’s remuneration"
+        },
+        {
+          "id": "regulation-16A-5",
+          "phrase": "equal to the average amount of holiday pay"
+        },
+        {
+          "id": "regulation-16A-7",
+          "phrase": "must indicate the amount of holiday pay"
+        },
+        {
+          "id": "regulation-16B-1-a",
+          "phrase": "regulations 13(1), 13A(1), 15B(2) and 16(1)"
+        },
+        {
+          "id": "regulation-16B-1-b",
+          "phrase": "retain such records for six years",
+          "name": "retention"
+        },
+        {
+          "id": "regulation-29-1",
+          "phrase": "with regulation 16B(1) shall be guilty of an offence"
+        },
+        {
+          "id": "regulation-30-2-a",
+          "phrase": "before the end of the period of six months"
+        },
+        {
+          "id": "regulation-30B-2",
+          "phrase": "day after Day A and ending with Day B is not to be counted"
+        },
+        {
+          "id": "regulation-30B-3",
+          "phrase": "ending one month after Day B"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/2025/36/section/35",
+      "edition": "enacted",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/35/enacted/data.xml",
+      "sha256": "1469ce5e7a9b007d250f848b59bc63c06e16b397177482437a4be2a91dfb5811",
+      "pins": [
+        {
+          "id": "section-35-3",
+          "phrase": "regulation 16B(1)"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2026/323",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2026/323/made/data.xml",
+      "sha256": "0ea4b56a445aa6af6ed842074880bdbd959827d25ceabb62bd8c7632f92ee373",
+      "pins": [
+        {
+          "id": "regulation-3-1",
+          "phrase": "come into force on 6th April 2026",
+          "name": "recordsBegin"
+        },
+        {
+          "id": "regulation-3-8",
+          "phrase": "Section 35 (duty to keep records relating to annual leave)"
+        }
+      ]
+    },
+    {
+      "item": "nisr/2016/49",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/nisr/2016/49/2026-12-11/data.xml",
+      "sha256": "da32026c99be2e19f71363ca0e3871aa254ddc0f03d9c71cf11fc4888d150289",
+      "pins": [
+        {
+          "id": "regulation-13-1",
+          "phrase": "uninterrupted rest period of not less than 24 hours"
+        },
+        {
+          "id": "regulation-15-1",
+          "phrase": "four weeks"
+        },
+        {
+          "id": "regulation-16-1",
+          "phrase": "1.6 weeks"
+        },
+        {
+          "id": "regulation-20-1",
+          "phrase": "under regulation 15 and regulation 16",
+          "name": "niPaidScope"
+        },
+        {
+          "id": "regulation-20-3-e",
+          "phrase": "entitlement under regulation 13, Articles 5 and 19(3) did not apply",
+          "name": "niPrintedReference"
+        },
+        {
+          "id": "regulation-20-3A",
+          "phrase": "In the case of entitlement under regulation 15"
+        },
+        {
+          "id": "regulation-20-3D",
+          "phrase": "period of 12 weeks ending",
+          "name": "niSupplementWeeks"
+        },
+        {
+          "id": "regulation-20-3E-a",
+          "phrase": "no remuneration was payable"
+        },
+        {
+          "id": "regulation-20-3G",
+          "phrase": "period of 24 weeks ending",
+          "name": "niHorizon"
+        },
+        {
+          "id": "regulation-43-2-a",
+          "phrase": "regulation 49(2) applies, six months"
+        },
+        {
+          "id": "regulation-44A-2",
+          "phrase": "day after Day A and ending with Day B is not to be counted"
+        },
+        {
+          "id": "regulation-44A-3",
+          "phrase": "ending one month after Day B"
+        }
+      ]
+    },
+    {
+      "item": "nisr/2023/223",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/nisr/2023/223/made/data.xml",
+      "sha256": "29632566aa68a23f032660ea0b7798848ded8e57d6fab4e5ab93de4bb34b82d8",
+      "pins": [
+        {
+          "id": "regulation-1-2",
+          "phrase": "come into operation on 1st January 2024"
+        },
+        {
+          "id": "regulation-2-6-b-iii",
+          "phrase": "entitlement under regulation 13, Articles 5 and 19(3) did not apply"
+        },
+        {
+          "id": "regulation-2-6-c",
+          "phrase": "In the case of entitlement under regulation 15"
+        }
+      ]
+    },
+    {
+      "item": "nisr/2024/153",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/nisr/2024/153/made/data.xml",
+      "sha256": "0f2ee0e89335b65c7c8d5d9b74e4d48c7c42a42e0270462bbd86c137935239b7",
+      "pins": [
+        {
+          "id": "regulation-2-3",
+          "phrase": "regulation 16(6) or (7)"
+        }
+      ]
+    },
+    {
+      "item": "nisi/1996/1919/article/5",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/5/2026-12-11/data.xml",
+      "sha256": "be93093e6338f5e7ce314a6fc2c2b2bf07b6446fb5d6a72a7f2afcef187bf1ff",
+      "pins": [
+        {
+          "id": "article-5-1",
+          "phrase": "normal working hours in his case"
+        }
+      ]
+    },
+    {
+      "item": "nisi/1996/1919/article/19",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/19/2026-12-11/data.xml",
+      "sha256": "4214f5002228faf1587f920705acddbdc6f94a8a774381ba83cd7f6dc7fcd47f",
+      "pins": [
+        {
+          "id": "article-19-3",
+          "phrase": "work done in hours other than normal working hours"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "file": "harpur.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2019_0209_judgment_17dd837fba.pdf",
+      "sha256": "815951aedb468f6f24f58a28f36d5a238087bc68c53eae7908f1014ff10eb2c7",
+      "citation": "[2022] UKSC 21",
+      "printed_date": "20 July 2022",
+      "pins": [
+        {
+          "page": 7,
+          "location": "[12]",
+          "phrase": "£4,410.25"
+        },
+        {
+          "page": 31,
+          "location": "[78]",
+          "phrase": "Calendar Week Method represents the correct implementation"
+        }
+      ]
+    },
+    {
+      "file": "agnew.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2019_0204_judgment_e6595484e2.pdf",
+      "sha256": "f3b060b103218be763297a718395983436539fe9cf14e3696bde006e5cf23557",
+      "citation": "[2023] UKSC 33",
+      "printed_date": "4 October 2023",
+      "pins": [
+        {
+          "page": 38,
+          "location": "[127]",
+          "phrase": "whether a claim in respect of two or more deductions"
+        },
+        {
+          "page": 39,
+          "location": "[130(iii)]",
+          "phrase": "did not, in and of themselves and as a matter of law, break the series"
+        },
+        {
+          "page": 39,
+          "location": "[130(iv)]",
+          "phrase": "any correct and lawful payment of holiday pay"
+        }
+      ]
+    },
+    {
+      "file": "demello.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/662247d849d7b8813ba7e4fb/British_Airways_PLC_v_Ms_T_De_Mello_and_Others__2024__EAT_53.pdf",
+      "sha256": "9d1d221c3f53ebd01283798ccc6944b98b76316e60b69b660790228747df970c",
+      "citation": "[2024] EAT 53",
+      "printed_date": "19 April 2024",
+      "pins": [
+        {
+          "page": 30,
+          "location": "[81]",
+          "phrase": "question of fact for the employment tribunal"
+        }
+      ]
+    },
+    {
+      "file": "deksne.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/673b0a98fc572967fe66a919/Ms_A_Deksne_v_Ambitions_Ltd__2024__EAT_171.pdf",
+      "sha256": "927866187ce307fe8b2f6a43701a740202da10e48e9763abc301970076a60d93",
+      "citation": "[2024] EAT 171",
+      "printed_date": "15 October 2024",
+      "pins": [
+        {
+          "page": 8,
+          "location": "[15]",
+          "phrase": "earliest deduction within the jurisdiction of the Tribunal is 11 August 2019"
+        }
+      ]
+    },
+    {
+      "file": "haque.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/5acf3df4e5274a76c13df948/Luton_Borough_Council_v_Mr_M_Haque_UKEAT_0180_17_JOJ.pdf",
+      "sha256": "33f1b35f19b39a38c70d53a9bc372155242a2cf253fd8ebeb81c3f4671575d5c",
+      "citation": "UKEAT/0180/17/JOJ",
+      "printed_date": "12 April 2018",
+      "pins": [
+        {
+          "page": 11,
+          "location": "[18]",
+          "phrase": "to be applied sequentially"
+        }
+      ]
+    },
+    {
+      "file": "pearce.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/5d710ed2ed915d08fcc0b0b3/Mr_Ian_Pearce_v_1_Bank_of_America_Merrill_Lynch_2__Bank_of_America_Merrill_Lynch_International_Ltd_3__Merrill_Lynch_UKEAT_0067_19_LA.pdf",
+      "sha256": "f3c62d1b34366fbea67ca8893f0f5094ad15e66c307ed49c8976ca1a909f075a",
+      "citation": "UKEAT/0067/19/LA",
+      "printed_date": "17 June 2019",
+      "pins": [
+        {
+          "page": 10,
+          "location": "[23]",
+          "phrase": "during the primary limitation period"
+        }
+      ]
+    },
+    {
+      "file": "drafting.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/660407d091a320001a82b06b/2024.03.19.Drafting-guidance.pdf",
+      "sha256": "5e195e3b6dbd66a72d82a26a28ed7928b0b0349205824e6283c437c7e082df45",
+      "citation": "Drafting Guidance",
+      "printed_date": "March 2024",
+      "pins": [
+        {
+          "page": 77,
+          "location": "8.1.19–8.1.20",
+          "phrase": "the final day of the final month"
+        },
+        {
+          "page": 77,
+          "location": "8.1.19",
+          "phrase": "on the eve of"
+        }
+      ]
+    },
+    {
+      "file": "niamendment.pdf",
+      "url": "https://www.legislation.gov.uk/nisr/2023/223/pdfs/nisr_20230223_en.pdf",
+      "sha256": "83e0de4e9e02803485ae87a36ca0b8aafa0fb4d6f6f8f1fae62de6ebed652147",
+      "citation": "2023 No. 223",
+      "printed_date": "1st January 2024",
+      "pins": [
+        {
+          "page": 2,
+          "location": "regulation 2(6)(b)(iii)",
+          "phrase": "entitlement under regulation 13, Articles 5 and 19(3) did not apply"
+        }
+      ]
+    }
+  ],
+  "effects_feeds": [
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/nisr/2016/49/data.feed?results-count=50",
+      "sha256": "ebfb83253b48b9c758c8184423d05c6ae99d74877bbe89f0d8a607b6a1600e7b",
+      "total": 31,
+      "regulation_20_effects": [
+        [
+          "reg. 20(2)",
+          "http://www.legislation.gov.uk/id/nisr/2023/223",
+          "reg. 2(6)(a)"
+        ],
+        [
+          "reg. 20(3)(c)",
+          "http://www.legislation.gov.uk/id/nisr/2023/223",
+          "reg. 2(6)(b)(i)"
+        ],
+        [
+          "reg. 20(3)(d)",
+          "http://www.legislation.gov.uk/id/nisr/2023/223",
+          "reg. 2(6)(b)(ii)"
+        ],
+        [
+          "reg. 20(3)(e)",
+          "http://www.legislation.gov.uk/id/nisr/2023/223",
+          "reg. 2(6)(b)(iii)"
+        ],
+        [
+          "reg. 20(3a)-(3g)",
+          "http://www.legislation.gov.uk/id/nisr/2023/223",
+          "reg. 2(6)(c)"
+        ]
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/nisr/2023/223/data.feed?results-count=50",
+      "sha256": "f42a045a6009f7cab4a582db56783690f2d502dc918caaba8da6fd3d109890a6",
+      "total": 2,
+      "regulation_20_effects": []
+    }
+  ],
+  "lean_facts": [
+    {
+      "name": "gbDeadlineChange",
+      "pin": "deadlineChange",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "backstopAppliesToClaimsFrom",
+      "pin": "backstop",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "gbReferenceChanged",
+      "pin": "referenceChange",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "normalPayAmendmentsFrom",
+      "pin": "normalStart",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "irregularLeaveYearsFrom",
+      "pin": "leaveYearChange",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "recordsDutyFrom",
+      "pin": "recordsBegin",
+      "type": "date",
+      "read": "(\\d{1,2}(?:st|nd|rd|th)? [a-z]+ \\d{4})"
+    },
+    {
+      "name": "shortMonths",
+      "pin": "shortLimit",
+      "type": "nat",
+      "read": "(three) months"
+    },
+    {
+      "name": "longMonths",
+      "pin": "longLimit",
+      "type": "nat",
+      "read": "(six) months"
+    },
+    {
+      "name": "oldReferenceWeeks",
+      "pin": "legacyReference",
+      "type": "nat",
+      "read": "(twelve) weeks"
+    },
+    {
+      "name": "gbReferenceWeeks",
+      "pin": "referenceWeeks",
+      "type": "nat",
+      "read": "case, (\\d+)"
+    },
+    {
+      "name": "gbReferenceHorizon",
+      "pin": "referenceHorizon",
+      "type": "nat",
+      "read": "(\\d+) weeks"
+    },
+    {
+      "name": "niSupplementWeeks",
+      "pin": "niSupplementWeeks",
+      "type": "nat",
+      "read": "(\\d+) weeks"
+    },
+    {
+      "name": "niSupplementHorizon",
+      "pin": "niHorizon",
+      "type": "nat",
+      "read": "(\\d+) weeks"
+    },
+    {
+      "name": "baseLeaveWeeks",
+      "pin": "baseLeave",
+      "type": "nat",
+      "read": "(four) weeks"
+    },
+    {
+      "name": "niBasicLeaveRegulation",
+      "pin": "niPaidScope",
+      "type": "nat",
+      "read": "under regulation (\\d+)"
+    },
+    {
+      "name": "niAdditionalLeaveRegulation",
+      "pin": "niPaidScope",
+      "type": "nat",
+      "read": "and regulation (\\d+)"
+    },
+    {
+      "name": "niDisapplicationReference",
+      "pin": "niPrintedReference",
+      "type": "nat",
+      "read": "entitlement under regulation (\\d+)"
+    },
+    {
+      "name": "retainYears",
+      "pin": "retention",
+      "type": "nat",
+      "read": "(six) years"
+    },
+    {
+      "name": "additionalLeaveTenths",
+      "pin": "extraLeave",
+      "type": "scaled",
+      "read": "(\\d+\\.\\d+) weeks",
+      "scale": 10
+    },
+    {
+      "name": "accrualBasisPoints",
+      "pin": "accrual",
+      "type": "scaled",
+      "read": "(\\d+\\.\\d+)%",
+      "scale": 100
+    }
+  ]
+}

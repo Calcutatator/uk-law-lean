@@ -1,0 +1,73 @@
+{
+  "prior": {
+    "extentUnresolved": 13136,
+    "noWholeAuthorityLocated": 4613,
+    "outsidePublishedExtent": 2028,
+    "wholeStarted": 107
+  },
+  "after": {
+    "extentUnresolved": 1051,
+    "noWholeAuthorityLocated": 646,
+    "outsidePublishedExtent": 6536,
+    "wholeStarted": 11651
+  },
+  "transitions": 16052,
+  "by_rule": {
+    "assent": 10856,
+    "englandCare": 105,
+    "immediate": 307,
+    "northern": 122,
+    "outside": 4508,
+    "scottish": 33,
+    "welshCare": 95,
+    "welshNine": 26
+  },
+  "by_territory": {
+    "england": {
+      "wholeStarted": 3084,
+      "outsidePublishedExtent": 959
+    },
+    "wales": {
+      "wholeStarted": 3100,
+      "outsidePublishedExtent": 959
+    },
+    "scotland": {
+      "wholeStarted": 2626,
+      "outsidePublishedExtent": 1268
+    },
+    "northernIreland": {
+      "wholeStarted": 2734,
+      "outsidePublishedExtent": 1322
+    }
+  },
+  "retained": 1697,
+  "retained_reasons": {
+    "appointment not established for whole address and territory (q11)": 38,
+    "appointment not established for whole address and territory (q12)": 200,
+    "appointment not established for whole address and territory (q15)": 236,
+    "appointment not established for whole address and territory (q7)": 566,
+    "appointment not established for whole address and territory (q8)": 141,
+    "appointment not established for whole address and territory (q9)": 67,
+    "appointment not established for whole address and territory (s10)": 3,
+    "appointment not established for whole address and territory (s25)": 64,
+    "appointment not established for whole address and territory (s26)": 72,
+    "appointment not established for whole address and territory (s27)": 56,
+    "appointment not established for whole address and territory (s28)": 20,
+    "appointment not established for whole address and territory (s29)": 60,
+    "appointment not established for whole address and territory (s9)": 88,
+    "colliding addresses": 16,
+    "later insertions": 14,
+    "mixed extent parent": 56
+  },
+  "proof_groups": 902,
+  "proof_rows": 17749,
+  "act": "ukpga/2020/7",
+  "review_day": "2026-12-11",
+  "historical_start_only": true,
+  "reader_sha256": "ac046bc3962770f5d3edafedc28bbee4f77666d5ca6a1f6bb34d78790d1f16d3",
+  "sha256": {
+    "Checked.lean": "3cd3619697437abef5a1a619bee9e6ce6dee914111f512c10d0076ecabd926b5",
+    "resolutions.jsonl.gz": "cff14b6b7659c1b230f42b5aa4d704ccb526fb0c51dcdfa6d0e2e1573cdfee92",
+    "sources.json": "a854153b6cb19f035978964ca8be92722ca1b69435169efc0571d9b299d92bcb"
+  }
+}

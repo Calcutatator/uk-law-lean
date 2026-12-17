@@ -1,0 +1,1514 @@
+{
+  "audit_day": "2026-12-11",
+  "instruments": {
+    "uksi/2024/942": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2024/942/made/data.xml",
+        "sha256": "a843f14649ffe9b34ee55a13dc6f0bb49f9955bd6c5458e3a13e42a7b479a2dc"
+      },
+      "regulations": {
+        "regulation/1/1": [
+          "These Regulations may be cited as the Recognition of Overseas Qualifications (Charges) Regulations 2024."
+        ],
+        "regulation/1/2": [
+          "These Regulations come into force on 4th October 2024."
+        ],
+        "regulation/1/3": [
+          "These Regulations extend to England and Wales, Scotland and Northern Ireland."
+        ],
+        "regulation/2/1": [
+          "In these Regulations—",
+          "“database” means a collection of information including the comparison of UK qualifications with overseas qualifications;",
+          "“overseas qualification” means a qualification issued by a body that is based outside the United Kingdom;",
+          "“qualification” means any record, issued by a body whose ordinary activities include the issuing of such records, of having attained a particular standard following a course of study or training;",
+          "“qualification reference statement” means a statement providing information about an individual’s UK qualification;",
+          "“qualification reference statement bundle service” means services including, but not limited to, the provision of a specified number of qualification reference statements;",
+          "“refugee” has the meaning given by the Convention relating to the Status of Refugees done at Geneva on 28 July 1951 and its Protocol;",
+          "“refugee bundle service” means services including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis;",
+          "“refugee organisation” means an organisation, including any body corporate or unincorporated association and any combination of persons, that, as part of or all of its service, provides help or information to refugees;",
+          "“standard bundle service” means services including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis;",
+          "“statement of comparability” means a statement comparing an individual’s overseas qualification to a UK qualification or level of UK qualification;",
+          "“subscription package” means the provision of a range of services for a period of 12 months including, but not limited to, access to a database;",
+          "“UK qualification” means a qualification issued by a body that is based in the United Kingdom."
+        ],
+        "regulation/2/2": [
+          "For the purposes of these Regulations, a body is based—"
+        ],
+        "regulation/2/2/a": [
+          "where its registered office is,"
+        ],
+        "regulation/2/2/b": [
+          "if it does not have a registered office, where its head office is, or"
+        ],
+        "regulation/2/2/c": [
+          "if it does not have a registered office or a head office, where its principal place of operation is."
+        ],
+        "regulation/3": [
+          "Schedule 1 specifies the charges for an application for—"
+        ],
+        "regulation/3/a": [
+          "a statement of comparability, and"
+        ],
+        "regulation/3/b": [
+          "a qualification reference statement."
+        ],
+        "regulation/4": [
+          "Schedule 2 specifies the charges for—"
+        ],
+        "regulation/4/a": [
+          "a standard bundle service,"
+        ],
+        "regulation/4/b": [
+          "a refugee bundle service, and"
+        ],
+        "regulation/4/c": [
+          "a qualification reference statement bundle service."
+        ],
+        "regulation/5": [
+          "Schedule 3 specifies the charges for a subscription package."
+        ],
+        "regulation/6": [
+          "Schedule 4 specifies the charges for an ancillary service."
+        ],
+        "regulation/7": [
+          "Any charge for any service provided under these Regulations is payable—"
+        ],
+        "regulation/7/a": [
+          "to the organisation providing that service on behalf of the Secretary of State, and"
+        ],
+        "regulation/7/b": [
+          "at the time that the application is submitted."
+        ]
+      },
+      "day": "2024-10-04",
+      "extent": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "revocation_extent": [],
+      "power": "The Secretary of State makes these Regulations, with the consent of the Treasury, in exercise of the powers conferred by section 56(1) and (2) of the Finance Act 1973.",
+      "rates": [
+        {
+          "code": "1.1",
+          "service": "comparability",
+          "description": "A statement of comparability.",
+          "pence": [
+            4950
+          ]
+        },
+        {
+          "code": "1.2",
+          "service": "priority",
+          "description": "A statement of comparability provided under a priority service.",
+          "pence": [
+            17350
+          ]
+        },
+        {
+          "code": "1.3",
+          "service": "superPriority",
+          "description": "A statement of comparability provided under a super priority service.",
+          "pence": [
+            22350
+          ]
+        },
+        {
+          "code": "1.4",
+          "service": "reference",
+          "description": "A qualification reference statement.",
+          "pence": [
+            4950
+          ]
+        },
+        {
+          "code": "2.1.1",
+          "service": "bundle .standard 5",
+          "description": "5",
+          "pence": [
+            40000
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "service": "bundle .standard 10",
+          "description": "10",
+          "pence": [
+            75000
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "service": "bundle .standard 20",
+          "description": "20",
+          "pence": [
+            140000
+          ]
+        },
+        {
+          "code": "2.1.4",
+          "service": "bundle .standard 30",
+          "description": "30",
+          "pence": [
+            195000
+          ]
+        },
+        {
+          "code": "2.1.5",
+          "service": "bundle .standard 40",
+          "description": "40",
+          "pence": [
+            240000
+          ]
+        },
+        {
+          "code": "2.1.6",
+          "service": "bundle .standard 50",
+          "description": "50",
+          "pence": [
+            300000
+          ]
+        },
+        {
+          "code": "2.2.1",
+          "service": "bundle .refugee 5",
+          "description": "5",
+          "pence": [
+            12500
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "service": "bundle .refugee 10",
+          "description": "10",
+          "pence": [
+            25000
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "service": "bundle .refugee 15",
+          "description": "15",
+          "pence": [
+            37500
+          ]
+        },
+        {
+          "code": "2.2.4",
+          "service": "bundle .refugee 20",
+          "description": "20",
+          "pence": [
+            50000
+          ]
+        },
+        {
+          "code": "2.2.5",
+          "service": "bundle .refugee 25",
+          "description": "25",
+          "pence": [
+            62500
+          ]
+        },
+        {
+          "code": "2.2.6",
+          "service": "bundle .refugee 30",
+          "description": "30",
+          "pence": [
+            75000
+          ]
+        },
+        {
+          "code": "2.2.7",
+          "service": "bundle .refugee 40",
+          "description": "40",
+          "pence": [
+            100000
+          ]
+        },
+        {
+          "code": "2.2.8",
+          "service": "bundle .refugee 50",
+          "description": "50",
+          "pence": [
+            125000
+          ]
+        },
+        {
+          "code": "2.2.9",
+          "service": "bundle .refugee 60",
+          "description": "60",
+          "pence": [
+            150000
+          ]
+        },
+        {
+          "code": "2.3.1",
+          "service": "bundle .reference 5",
+          "description": "5",
+          "pence": [
+            40000
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "service": "bundle .reference 10",
+          "description": "10",
+          "pence": [
+            75000
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "service": "bundle .reference 20",
+          "description": "20",
+          "pence": [
+            140000
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "service": "bundle .reference 30",
+          "description": "30",
+          "pence": [
+            195000
+          ]
+        },
+        {
+          "code": "2.3.5",
+          "service": "bundle .reference 40",
+          "description": "40",
+          "pence": [
+            240000
+          ]
+        },
+        {
+          "code": "2.3.6",
+          "service": "bundle .reference 50",
+          "description": "50",
+          "pence": [
+            300000
+          ]
+        },
+        {
+          "code": "3.1",
+          "service": "fiveOneDatabase",
+          "description": "Maximum of 5 individuals, each of whom are given access to 1 database.",
+          "pence": [
+            92500
+          ]
+        },
+        {
+          "code": "3.2",
+          "service": "fiveFiveDatabases",
+          "description": "Maximum of 5 individuals, each of whom are given access to 5 databases.",
+          "pence": [
+            130000
+          ]
+        },
+        {
+          "code": "3.3",
+          "service": "tenFiveDatabases",
+          "description": "Maximum of 10 individuals, each of whom are given access to 5 databases.",
+          "pence": [
+            215000
+          ]
+        },
+        {
+          "code": "3.4",
+          "service": "thirtyFiveDatabases",
+          "description": "Maximum of 30 individuals, each of whom are given access to 5 databases.",
+          "pence": [
+            320000
+          ]
+        },
+        {
+          "code": "3.5",
+          "service": "unlimitedFiveDatabases",
+          "description": "Unlimited number of individuals, each of whom are given access to 5 databases.",
+          "pence": [
+            480000
+          ]
+        },
+        {
+          "code": "4.1",
+          "service": "electronicSignature",
+          "description": "The delivery of a statement of comparability or qualification reference statement in electronic format containing an electronically verifiable signature.",
+          "pence": [
+            750,
+            750
+          ]
+        },
+        {
+          "code": "4.2",
+          "service": "translationDispensation",
+          "description": "The dispensation of any need for a certified translation into English of any documents that evidence an overseas qualification as part of an application for a statement of comparability.",
+          "pence": [
+            4000,
+            4000
+          ]
+        },
+        {
+          "code": "4.3",
+          "service": "halfDayTraining",
+          "description": "Provision of a half day of training regarding education, qualifications and the services in respect of which regulations 3 to 6 specify a charge.",
+          "pence": [
+            25500,
+            21000
+          ]
+        },
+        {
+          "code": "4.4",
+          "service": "fullDayTraining",
+          "description": "Provision of a full day of training regarding education, qualifications and the services in respect of which regulations 3 to 6 specify a charge.",
+          "pence": [
+            35500,
+            31000
+          ]
+        },
+        {
+          "code": "4.5",
+          "service": "originalConference",
+          "description": "Booking for an individual to attend as a delegate at a conference regarding education or qualifications and further to obligations deriving from a relevant international agreement.",
+          "pence": [
+            54500,
+            49500
+          ]
+        }
+      ]
+    },
+    "uksi/2025/256": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2025/256/made/data.xml",
+        "sha256": "305143dc844c50adf276dccb542ef382498ebce27c0b73e090fcf9e525d63a5e"
+      },
+      "regulations": {
+        "regulation/1/1": [
+          "These Regulations may be cited as the Recognition of Overseas Qualifications (Charges) (England and Wales and Northern Ireland) Regulations 2025."
+        ],
+        "regulation/1/2": [
+          "These Regulations come into force on 28th March 2025."
+        ],
+        "regulation/1/3": [
+          "These Regulations extend to England and Wales and Northern Ireland."
+        ],
+        "regulation/2/1": [
+          "In these Regulations—",
+          "“database” means a collection of information including the comparison of UK qualifications with overseas qualifications;",
+          "“overseas qualification” means a qualification issued by a body that is based outside the United Kingdom;",
+          "“qualification” means any record, issued by a body whose ordinary activities include the issuing of such records, of having attained a particular standard following a course of study or training;",
+          "“qualification reference statement” means a statement providing information about an individual’s UK qualification;",
+          "“qualification reference statement bundle service” means services including, but not limited to, the provision of a specified number of qualification reference statements;",
+          "“refugee” has the meaning given by the Convention relating to the Status of Refugees done at Geneva on 28 July 1951 and its Protocol;",
+          "“refugee bundle service” means services intended for refugee organisations, including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis;",
+          "“refugee organisation” means an organisation, including any body corporate or unincorporated association and any combination of persons, that, as part of or all of its service, provides help or information to refugees or those seeking refugee status;",
+          "“standard bundle service” means services including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis;",
+          "“statement of comparability” means a statement comparing an individual’s overseas qualification to a UK qualification or level of UK qualification;",
+          "“subscriber” means a person who receives a subscription package under an agreement between the person and the provider of the subscription package;",
+          "“subscription package” means the provision of a range of services for a period of 12 months including, but not limited to, access to a database;",
+          "“UK qualification” means a qualification issued by a body that is based in the United Kingdom;",
+          "“working day” means any day except a Saturday or Sunday, Christmas Day, Good Friday or a bank holiday under section 1 of the Banking and Financial Dealings Act 1971."
+        ],
+        "regulation/2/2": [
+          "For the purposes of these Regulations, a body is based—"
+        ],
+        "regulation/2/2/a": [
+          "where its registered office is,"
+        ],
+        "regulation/2/2/b": [
+          "if it does not have a registered office, where its head office is, or"
+        ],
+        "regulation/2/2/c": [
+          "if it does not have a registered office or a head office, where its principal place of operation is."
+        ],
+        "regulation/3": [
+          "Schedule 1 specifies the charges relating to applications for—"
+        ],
+        "regulation/3/a": [
+          "a statement of comparability;"
+        ],
+        "regulation/3/b": [
+          "a qualification reference statement."
+        ],
+        "regulation/4": [
+          "Schedule 2 specifies the charges relating to applications for—"
+        ],
+        "regulation/4/a": [
+          "a standard bundle service;"
+        ],
+        "regulation/4/b": [
+          "a refugee bundle service;"
+        ],
+        "regulation/4/c": [
+          "a qualification reference statement bundle service."
+        ],
+        "regulation/5": [
+          "Schedule 3 specifies the charges relating to applications for subscription packages."
+        ],
+        "regulation/6": [
+          "Schedule 4 specifies the charges relating to applications for ancillary services."
+        ],
+        "regulation/7/1": [
+          "Any charge in relation to an application for a statement, service or package payable under these Regulations is payable to—",
+          "at the time that the application is submitted."
+        ],
+        "regulation/7/1/a": [
+          "the Secretary of State, or"
+        ],
+        "regulation/7/1/b": [
+          "an organisation providing a statement, service or package pursuant to arrangements between that organisation and the Secretary of State, and"
+        ],
+        "regulation/7/2": [
+          "In paragraph (1), “statement, service or package” means—"
+        ],
+        "regulation/7/2/a": [
+          "a statement of comparability or a qualification reference statement;"
+        ],
+        "regulation/7/2/b": [
+          "a standard bundle service, a refugee bundle service or a qualification reference statement bundle service;"
+        ],
+        "regulation/7/2/c": [
+          "a subscription package;"
+        ],
+        "regulation/7/2/d": [
+          "an ancillary service as set out in Schedule 4 to these Regulations."
+        ],
+        "regulation/8/1": [
+          "Any charge, or any part of a charge, in relation to an application for a statement, service or package paid under these Regulations may be refunded by—"
+        ],
+        "regulation/8/1/a": [
+          "the Secretary of State, or"
+        ],
+        "regulation/8/1/b": [
+          "an organisation providing a statement, service or package pursuant to arrangements between that organisation and the Secretary of State."
+        ],
+        "regulation/8/2": [
+          "Any charge, or any part of a charge, which was paid for by a person under the Recognition of Overseas Qualifications (Charges) Regulations 2024 before 28th March 2025 may be refunded by—"
+        ],
+        "regulation/8/2/a": [
+          "the Secretary of State, or"
+        ],
+        "regulation/8/2/b": [
+          "an organisation providing a statement, service or package pursuant to arrangements between that organisation and the Secretary of State."
+        ],
+        "regulation/8/3": [
+          "In this regulation, “statement, service or package” has the same meaning as in regulation 7(2)."
+        ],
+        "regulation/9": [
+          "The Recognition of Overseas Qualifications (Charges) Regulations 2024 are revoked so far as they extend to England and Wales and Northern Ireland."
+        ]
+      },
+      "day": "2025-03-28",
+      "extent": [
+        "england",
+        "wales",
+        "northernIreland"
+      ],
+      "revocation_extent": [
+        "england",
+        "wales",
+        "northernIreland"
+      ],
+      "power": "The Secretary of State makes these Regulations, with the consent of the Treasury, in exercise of the powers conferred by section 56(1) and (2) of the Finance Act 1973.",
+      "rates": [
+        {
+          "code": "1.1",
+          "service": "comparability",
+          "description": "A statement of comparability",
+          "pence": [
+            5800
+          ]
+        },
+        {
+          "code": "1.2",
+          "service": "priority",
+          "description": "A statement of comparability provided under a priority service",
+          "pence": [
+            18600
+          ]
+        },
+        {
+          "code": "1.3",
+          "service": "superPriority",
+          "description": "A statement of comparability provided under a super priority service",
+          "pence": [
+            23700
+          ]
+        },
+        {
+          "code": "1.4",
+          "service": "reference",
+          "description": "A qualification reference statement",
+          "pence": [
+            5800
+          ]
+        },
+        {
+          "code": "2.1.1",
+          "service": "bundle .standard 5",
+          "description": "5",
+          "pence": [
+            41200
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "service": "bundle .standard 10",
+          "description": "10",
+          "pence": [
+            77300
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "service": "bundle .standard 20",
+          "description": "20",
+          "pence": [
+            144200
+          ]
+        },
+        {
+          "code": "2.1.4",
+          "service": "bundle .standard 30",
+          "description": "30",
+          "pence": [
+            200900
+          ]
+        },
+        {
+          "code": "2.1.5",
+          "service": "bundle .standard 40",
+          "description": "40",
+          "pence": [
+            247200
+          ]
+        },
+        {
+          "code": "2.1.6",
+          "service": "bundle .standard 50",
+          "description": "50",
+          "pence": [
+            309100
+          ]
+        },
+        {
+          "code": "2.2.1",
+          "service": "bundle .refugee 5",
+          "description": "5",
+          "pence": [
+            12800
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "service": "bundle .refugee 10",
+          "description": "10",
+          "pence": [
+            25600
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "service": "bundle .refugee 15",
+          "description": "15",
+          "pence": [
+            38400
+          ]
+        },
+        {
+          "code": "2.2.4",
+          "service": "bundle .refugee 20",
+          "description": "20",
+          "pence": [
+            51300
+          ]
+        },
+        {
+          "code": "2.2.5",
+          "service": "bundle .refugee 25",
+          "description": "25",
+          "pence": [
+            64100
+          ]
+        },
+        {
+          "code": "2.2.6",
+          "service": "bundle .refugee 30",
+          "description": "30",
+          "pence": [
+            76900
+          ]
+        },
+        {
+          "code": "2.2.7",
+          "service": "bundle .refugee 40",
+          "description": "40",
+          "pence": [
+            102500
+          ]
+        },
+        {
+          "code": "2.2.8",
+          "service": "bundle .refugee 50",
+          "description": "50",
+          "pence": [
+            128100
+          ]
+        },
+        {
+          "code": "2.2.9",
+          "service": "bundle .refugee 60",
+          "description": "60",
+          "pence": [
+            153800
+          ]
+        },
+        {
+          "code": "2.3.1",
+          "service": "bundle .reference 5",
+          "description": "5",
+          "pence": [
+            41000
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "service": "bundle .reference 10",
+          "description": "10",
+          "pence": [
+            76900
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "service": "bundle .reference 20",
+          "description": "20",
+          "pence": [
+            143500
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "service": "bundle .reference 30",
+          "description": "30",
+          "pence": [
+            199900
+          ]
+        },
+        {
+          "code": "2.3.5",
+          "service": "bundle .reference 40",
+          "description": "40",
+          "pence": [
+            246000
+          ]
+        },
+        {
+          "code": "2.3.6",
+          "service": "bundle .reference 50",
+          "description": "50",
+          "pence": [
+            307500
+          ]
+        },
+        {
+          "code": "3.1",
+          "service": "fiveOneDatabase",
+          "description": "Maximum of 5 individuals, each of whom is given access to 1 database.",
+          "pence": [
+            95300
+          ]
+        },
+        {
+          "code": "3.2",
+          "service": "fiveFiveDatabases",
+          "description": "Maximum of 5 individuals, each of whom is given access to 5 databases.",
+          "pence": [
+            133900
+          ]
+        },
+        {
+          "code": "3.3",
+          "service": "tenFiveDatabases",
+          "description": "Maximum of 10 individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within five working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            221500
+          ]
+        },
+        {
+          "code": "3.4",
+          "service": "thirtyFiveDatabases",
+          "description": "Maximum of 30 individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within two working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            329600
+          ]
+        },
+        {
+          "code": "3.5",
+          "service": "unlimitedFiveDatabases",
+          "description": "Unlimited number of individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within two working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            494400
+          ]
+        },
+        {
+          "code": "4.1",
+          "service": "translationDispensation",
+          "description": "The dispensation of any need for a certified translation into English of any documents that evidence an overseas qualification as part of an application for a statement of comparability.",
+          "pence": [
+            4100,
+            4100
+          ]
+        },
+        {
+          "code": "4.2",
+          "service": "halfDayTraining",
+          "description": "Provision of half a day of training regarding education, qualifications and the recognition of overseas qualifications.",
+          "pence": [
+            26300,
+            21600
+          ]
+        },
+        {
+          "code": "4.3",
+          "service": "fullDayTraining",
+          "description": "Provision of a full day of training regarding education, qualifications and the recognition of overseas qualifications.",
+          "pence": [
+            36600,
+            31900
+          ]
+        },
+        {
+          "code": "4.4",
+          "service": "twoDayConference",
+          "description": "Booking for an individual to attend as a delegate at a two day conference regarding education or qualifications and further to obligations deriving from a relevant international agreement.",
+          "pence": [
+            55800,
+            50700
+          ]
+        },
+        {
+          "code": "4.5",
+          "service": "oneDayConference",
+          "description": "Booking for an individual to attend as a delegate at a one day conference regarding education or qualifications and further to obligations deriving from a relevant international agreement.",
+          "pence": [
+            35500,
+            31000
+          ]
+        },
+        {
+          "code": "4.6",
+          "service": "fiveDaySupport",
+          "description": "Support to the subscriber from the provider of the subscription package (within five working days) for up to 300 additional queries.",
+          "pence": [
+            null,
+            90000
+          ]
+        },
+        {
+          "code": "4.7",
+          "service": "twoDaySupport",
+          "description": "Support to the subscriber from the provider of the subscription package (within two working days) for up to 300 additional queries.",
+          "pence": [
+            null,
+            200000
+          ]
+        }
+      ],
+      "explanatory_passages": [
+        "To note that provision on charges in this area was previously contained in the Recognition of Overseas Qualifications (Charges) Regulations 2024 (S.I. 2024/942). Those regulations are being revoked and remade in so far as they extend to England and Wales and Northern Ireland following discussions with the devolved Governments in relation to matters of competence.",
+        "In re-making provision contained in S.I. 2024/942, this instrument also corrects previous drafting errors with respect to definitions relating to services intended for refugee organisations and priority services."
+      ]
+    },
+    "ssi/2025/67": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ssi/2025/67/made/data.xml",
+        "sha256": "ed2bfde24314d01b9b782f5bc55ba95ab57d631f0eb37f63e9d7df5ced94c5d8"
+      },
+      "regulations": {
+        "regulation/1/1": [
+          "These Regulations may be cited as the Recognition of Overseas Qualifications (Charges) (Scotland) Regulations 2025 and come into force on 28 March 2025."
+        ],
+        "regulation/1/2": [
+          "These Regulations extend to Scotland only."
+        ],
+        "regulation/2/1": [
+          "In these Regulations—",
+          "“database” means a collection of information including the comparison of UK qualifications with overseas qualifications,",
+          "“overseas qualification” means a qualification issued by a body that is based outside the United Kingdom,",
+          "“qualification” means any record, issued by a body whose ordinary activities include the issuing of such records, of having attained a particular standard following a course of study or training,",
+          "“qualification reference statement” means a statement providing information about an individual’s UK qualification,",
+          "“qualification reference statement bundle service” means services including, but not limited to, the provision of a specified number of qualification reference statements,",
+          "“refugee” has the meaning given by the Convention relating to the Status of Refugees done at Geneva on 28 July 1951 and its Protocol,",
+          "“refugee bundle service” means services intended for refugee organisations, including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis,",
+          "“refugee organisation” means an organisation, including any body corporate or unincorporated association and any combination of persons, that, as part of or all of its service, provides help or information to refugees or those seeking refugee status,",
+          "“standard bundle service” means services including, but not limited to, the provision of a specified number of statements of comparability, with each statement processed on an expedited basis,",
+          "“statement of comparability” means a statement comparing an individual’s overseas qualification to a UK qualification or level of UK qualification,",
+          "“subscriber” means a person who receives a subscription package under an agreement between the person and the provider of the subscription package,",
+          "“subscription package” means the provision of a range of services for a period of 12 months including, but not limited to, access to a database,",
+          "“UK qualification” means a qualification issued by a body that is based in the United Kingdom,",
+          "“working day” means any day except a Saturday or Sunday, Christmas Day, Good Friday or a bank holiday under section 1 of the Banking and Financial Dealings Act 1971."
+        ],
+        "regulation/2/2": [
+          "For the purposes of these Regulations, a body is based—"
+        ],
+        "regulation/2/2/a": [
+          "where its registered office is,"
+        ],
+        "regulation/2/2/b": [
+          "if it does not have a registered office, where its head office is, or"
+        ],
+        "regulation/2/2/c": [
+          "if it does not have a registered office or a head office, where its principal place of operation is."
+        ],
+        "regulation/3": [
+          "Schedule 1 specifies the charges relating to applications for—"
+        ],
+        "regulation/3/a": [
+          "a statement of comparability,"
+        ],
+        "regulation/3/b": [
+          "a qualification reference statement."
+        ],
+        "regulation/4": [
+          "Schedule 2 specifies the charges relating to applications for—"
+        ],
+        "regulation/4/a": [
+          "a standard bundle service,"
+        ],
+        "regulation/4/b": [
+          "a refugee bundle service,"
+        ],
+        "regulation/4/c": [
+          "a qualification reference statement bundle service."
+        ],
+        "regulation/5": [
+          "Schedule 3 specifies the charges relating to applications for subscription packages."
+        ],
+        "regulation/6": [
+          "Schedule 4 specifies the charges relating to applications for ancillary services."
+        ],
+        "regulation/7/1": [
+          "Any charge in relation to an application for a statement, service or package payable under these Regulations is payable to—",
+          "at the time that the application is submitted."
+        ],
+        "regulation/7/1/a": [
+          "the Scottish Ministers,"
+        ],
+        "regulation/7/1/b": [
+          "an organisation providing a statement, service or package pursuant to arrangements between that organisation and the Secretary of State acting on behalf of the Scottish Ministers, or"
+        ],
+        "regulation/7/1/c": [
+          "the Secretary of State (pursuant to arrangements between an organisation providing a statement, service or package and the Secretary of State) acting on behalf of the Scottish Ministers,"
+        ],
+        "regulation/7/2": [
+          "In paragraph (1), “statement, service or package” means—"
+        ],
+        "regulation/7/2/a": [
+          "a statement of comparability or a qualification reference statement,"
+        ],
+        "regulation/7/2/b": [
+          "a standard bundle service, a refugee bundle service or a qualification reference statement bundle service,"
+        ],
+        "regulation/7/2/c": [
+          "a subscription package,"
+        ],
+        "regulation/7/2/d": [
+          "an ancillary service as set out in schedule 4 of these Regulations."
+        ],
+        "regulation/8/1": [
+          "Any charge, or any part of a charge, in relation to an application for a statement, service or package paid under these Regulations may be refunded by—"
+        ],
+        "regulation/8/1/a": [
+          "the Scottish Ministers,"
+        ],
+        "regulation/8/1/b": [
+          "an organisation providing a statement, service or package pursuant to arrangements between that organisation and the Secretary of State acting on behalf of the Scottish Ministers, or"
+        ],
+        "regulation/8/1/c": [
+          "the Secretary of State (pursuant to arrangements between an organisation providing a statement, service or package and the Secretary of State) acting on behalf of the Scottish Ministers."
+        ],
+        "regulation/8/2": [
+          "In this regulation, “statement, service or package” has the same meaning as in regulation 7(2)."
+        ],
+        "regulation/9": [
+          "The Recognition of Overseas Qualifications (Charges) Regulations 2024 are revoked so far as they extend to Scotland."
+        ]
+      },
+      "day": "2025-03-28",
+      "extent": [
+        "scotland"
+      ],
+      "revocation_extent": [
+        "scotland"
+      ],
+      "power": "The Scottish Ministers make the following Regulations in exercise of the powers conferred by section 56(1) and (2) of the Finance Act 1973 and all other powers enabling them to do so.",
+      "rates": [
+        {
+          "code": "1.1",
+          "service": "comparability",
+          "description": "A statement of comparability",
+          "pence": [
+            5800
+          ]
+        },
+        {
+          "code": "1.2",
+          "service": "priority",
+          "description": "A statement of comparability provided under a priority service",
+          "pence": [
+            18600
+          ]
+        },
+        {
+          "code": "1.3",
+          "service": "superPriority",
+          "description": "A statement of comparability provided under a super priority service",
+          "pence": [
+            23700
+          ]
+        },
+        {
+          "code": "1.4",
+          "service": "reference",
+          "description": "A qualification reference statement",
+          "pence": [
+            5800
+          ]
+        },
+        {
+          "code": "2.1.1",
+          "service": "bundle .standard 5",
+          "description": "5",
+          "pence": [
+            41200
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "service": "bundle .standard 10",
+          "description": "10",
+          "pence": [
+            77300
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "service": "bundle .standard 20",
+          "description": "20",
+          "pence": [
+            144200
+          ]
+        },
+        {
+          "code": "2.1.4",
+          "service": "bundle .standard 30",
+          "description": "30",
+          "pence": [
+            200900
+          ]
+        },
+        {
+          "code": "2.1.5",
+          "service": "bundle .standard 40",
+          "description": "40",
+          "pence": [
+            247200
+          ]
+        },
+        {
+          "code": "2.1.6",
+          "service": "bundle .standard 50",
+          "description": "50",
+          "pence": [
+            309100
+          ]
+        },
+        {
+          "code": "2.2.1",
+          "service": "bundle .refugee 5",
+          "description": "5",
+          "pence": [
+            12800
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "service": "bundle .refugee 10",
+          "description": "10",
+          "pence": [
+            25600
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "service": "bundle .refugee 15",
+          "description": "15",
+          "pence": [
+            38400
+          ]
+        },
+        {
+          "code": "2.2.4",
+          "service": "bundle .refugee 20",
+          "description": "20",
+          "pence": [
+            51300
+          ]
+        },
+        {
+          "code": "2.2.5",
+          "service": "bundle .refugee 25",
+          "description": "25",
+          "pence": [
+            64100
+          ]
+        },
+        {
+          "code": "2.2.6",
+          "service": "bundle .refugee 30",
+          "description": "30",
+          "pence": [
+            76900
+          ]
+        },
+        {
+          "code": "2.2.7",
+          "service": "bundle .refugee 40",
+          "description": "40",
+          "pence": [
+            102500
+          ]
+        },
+        {
+          "code": "2.2.8",
+          "service": "bundle .refugee 50",
+          "description": "50",
+          "pence": [
+            128100
+          ]
+        },
+        {
+          "code": "2.2.9",
+          "service": "bundle .refugee 60",
+          "description": "60",
+          "pence": [
+            153800
+          ]
+        },
+        {
+          "code": "2.3.1",
+          "service": "bundle .reference 5",
+          "description": "5",
+          "pence": [
+            41000
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "service": "bundle .reference 10",
+          "description": "10",
+          "pence": [
+            76900
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "service": "bundle .reference 20",
+          "description": "20",
+          "pence": [
+            143500
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "service": "bundle .reference 30",
+          "description": "30",
+          "pence": [
+            199900
+          ]
+        },
+        {
+          "code": "2.3.5",
+          "service": "bundle .reference 40",
+          "description": "40",
+          "pence": [
+            246000
+          ]
+        },
+        {
+          "code": "2.3.6",
+          "service": "bundle .reference 50",
+          "description": "50",
+          "pence": [
+            307500
+          ]
+        },
+        {
+          "code": "3.1",
+          "service": "fiveOneDatabase",
+          "description": "Maximum of 5 individuals, each of whom is given access to 1 database.",
+          "pence": [
+            95300
+          ]
+        },
+        {
+          "code": "3.2",
+          "service": "fiveFiveDatabases",
+          "description": "Maximum of 5 individuals, each of whom is given access to 5 databases.",
+          "pence": [
+            133900
+          ]
+        },
+        {
+          "code": "3.3",
+          "service": "tenFiveDatabases",
+          "description": "Maximum of 10 individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within five working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            221500
+          ]
+        },
+        {
+          "code": "3.4",
+          "service": "thirtyFiveDatabases",
+          "description": "Maximum of 30 individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within two working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            329600
+          ]
+        },
+        {
+          "code": "3.5",
+          "service": "unlimitedFiveDatabases",
+          "description": "Unlimited number of individuals, each of whom is given access to 5 databases, and support to the subscriber from the provider of the subscription package (within two working days) in relation to any queries (not exceeding 300 in number).",
+          "pence": [
+            494400
+          ]
+        },
+        {
+          "code": "4.1",
+          "service": "translationDispensation",
+          "description": "The dispensation of any need for a certified translation into English of any documents that evidence an overseas qualification as part of an application for a statement of comparability.",
+          "pence": [
+            4100,
+            4100
+          ]
+        },
+        {
+          "code": "4.2",
+          "service": "halfDayTraining",
+          "description": "Provision of half a day of training regarding education, qualifications and the recognition of overseas qualifications.",
+          "pence": [
+            26300,
+            21600
+          ]
+        },
+        {
+          "code": "4.3",
+          "service": "fullDayTraining",
+          "description": "Provision of a full day of training regarding education, qualifications and the recognition of overseas qualifications.",
+          "pence": [
+            36600,
+            31900
+          ]
+        },
+        {
+          "code": "4.4",
+          "service": "twoDayConference",
+          "description": "Booking for an individual to attend as a delegate at a two day conference regarding education or qualifications and further to obligations deriving from a relevant international agreement.",
+          "pence": [
+            55800,
+            50700
+          ]
+        },
+        {
+          "code": "4.5",
+          "service": "oneDayConference",
+          "description": "Booking for an individual to attend as a delegate at a one day conference regarding education or qualifications and further to obligations deriving from a relevant international agreement.",
+          "pence": [
+            35500,
+            31000
+          ]
+        },
+        {
+          "code": "4.6",
+          "service": "fiveDaySupport",
+          "description": "Support to the subscriber from the provider of the subscription package (within five working days) for up to 300 additional queries.",
+          "pence": [
+            null,
+            90000
+          ]
+        },
+        {
+          "code": "4.7",
+          "service": "twoDaySupport",
+          "description": "Support to the subscriber from the provider of the subscription package (within two working days) for up to 300 additional queries.",
+          "pence": [
+            null,
+            200000
+          ]
+        }
+      ],
+      "explanatory_passages": [
+        "To note that provision on charges in this area was previously contained in the 2024 Regulations. The 2024 Regulations are revoked and remade by these Regulations, in so far as they extend to Scotland, and by the 2025 Regulations, in so far as they extend to England and Wales and Northern Ireland, following discussions between the Scottish Government and the UK Government in relation to matters of competence.",
+        "In re-making provision contained in the 2024 Regulations, this instrument also corrects previous drafting errors with respect to definitions relating to services intended for refugee organisations and priority services."
+      ]
+    }
+  },
+  "validation": {
+    "day": "2025-12-02",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/enacted/data.xml",
+        "sha256": "7c1ddb73fe0f7605eb8810fa00060034b69b4986b21b28072f1e61ada3c0c31f"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/2026-12-11/data.xml",
+        "sha256": "8888863df60a71904f15377037f2bc089341d342da80cd11e35bdca1c2caacc5"
+      }
+    ],
+    "wording": {
+      "section/60/1": [
+        "A fee charged at any time before the day on which this Act is passed by a person to whom this section applies is taken to have been lawfully charged if condition A, B or C is met."
+      ],
+      "section/60/2": [
+        "Condition A is that the fee was charged in connection with services relating to the comparability, recognition or assessment for immigration or nationality purposes of a UK qualification or a non-UK qualification."
+      ],
+      "section/60/3": [
+        "Condition B is that the fee was charged in connection with services relating to the comparability, recognition or assessment of a non-UK qualification obtained by a person where—"
+      ],
+      "section/60/3/a": [
+        "the person was employed or seeking employment with an early years provider within the meaning of Part 3 of the Childcare Act 2006, and"
+      ],
+      "section/60/3/b": [
+        "the status of the person’s non-UK qualification was relevant to the welfare requirements imposed on early years providers under section 39(1)(b) of that Act."
+      ],
+      "section/60/4": [
+        "Condition C is that the fee was charged in connection with—"
+      ],
+      "section/60/4/a": [
+        "the provision of a service pursuant to an international agreement or arrangement requiring services to be provided relating to—"
+      ],
+      "section/60/4/a/i": [
+        "the comparability, recognition or assessment of UK qualifications or non-UK qualifications, or"
+      ],
+      "section/60/4/a/ii": [
+        "the provision of information or advice about such qualifications or the systems for awarding them, or"
+      ],
+      "section/60/4/b": [
+        "any associated services provided by a person providing services mentioned in paragraph (a)."
+      ],
+      "section/60/5": [
+        "This section applies to—"
+      ],
+      "section/60/5/a": [
+        "the Secretary of State, and"
+      ],
+      "section/60/5/b": [
+        "a person other than the Secretary of State who charged the fee pursuant to arrangements between that person and the Secretary of State."
+      ],
+      "section/60/6": [
+        "In this section—",
+        "“fee” includes charge;",
+        "“non-UK qualification” means a qualification issued by a body located outside the United Kingdom;",
+        "“UK qualification” means a qualification issued by a body located in the United Kingdom."
+      ],
+      "section/60/7": [
+        "This section binds the Crown."
+      ],
+      "section/64/1": [
+        "This Act extends to England and Wales, Scotland and Northern Ireland, subject to subsection (2)."
+      ],
+      "section/65/3": [
+        "The following provisions come into force on the day on which this Act is passed—"
+      ],
+      "section/65/3/d": [
+        "this Part;"
+      ]
+    }
+  },
+  "changes": {
+    "cohort_hashes": {
+      "coverage.json": "f7045f32589f6f463df41d6f6507a2b8c6ef0c5394457e7499dec8b3fe162971",
+      "instruments.jsonl.gz": "af30bdda56f22aee7a393696a7298326c33931dd74a0f7375fd86db19a66bfea",
+      "incoming-effects.jsonl.gz": "78adf2056dbe462224c28ffba57646ad6b9ba8fbae4e5aa07434fdd16143808b"
+    },
+    "incoming_count": {
+      "uksi/2024/942": 15,
+      "uksi/2025/256": 0,
+      "ssi/2025/67": 0
+    },
+    "effects_on_2024_instrument": [
+      {
+        "id": "key-9b4194dabce81899bae2ab94c335eb50",
+        "target": "reg. 1",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-4b8e71acbcb0d635197bcda4c872ba12",
+        "target": "reg. 2",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-5141447dfa8ffb63b9bb00c9572aae58",
+        "target": "reg. 3",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-ee9ada913adda82338d9b0086eff85b0",
+        "target": "reg. 4",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-327e55e15ecf57c54c5ac7a2a3289172",
+        "target": "reg. 5",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-d861c5e7d2c9b926e3bb702271a94d15",
+        "target": "reg. 6",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-dc71b289f5cdcfbc9bcb0e58f9c5ff92",
+        "target": "reg. 7",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-5cf1fa74b376aed6329eb22e4991adee",
+        "target": "Sch. 1 para. 1",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-83a6fc73401f928155e05f5b0081c962",
+        "target": "Sch. 1 para. 2",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-56bce4747e21359dde54224bc080bea7",
+        "target": "Sch. 2",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-62f134ebabb3bddb2c3d6ee3accb5a51",
+        "target": "Sch. 3",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-03f6fe2c2bb7daedd98cc24db42cb64e",
+        "target": "Sch. 4 para. 1",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-969a15474825cabd3a8aea9b982050a3",
+        "target": "Sch. 4 para. 2",
+        "authority": "uksi/2024/942",
+        "provision": "reg. 1(2)",
+        "action": "coming into force",
+        "day": "2024-10-04",
+        "extent": null,
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-5b347d09ff02b9215d7a0a65fd052355",
+        "target": "Regulations",
+        "authority": "uksi/2025/256",
+        "provision": "reg. 9",
+        "action": "revoked",
+        "day": "2025-03-28",
+        "extent": "E+W+N.I.",
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      },
+      {
+        "id": "key-2a47a1753fd17c0a98e65a9a89563ca7",
+        "target": "Regulations",
+        "authority": "ssi/2025/67",
+        "provision": "reg. 9",
+        "action": "revoked",
+        "day": "2025-03-28",
+        "extent": "S",
+        "page": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+        "page_sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994"
+      }
+    ]
+  },
+  "charge_rows": 109,
+  "amounts": 124,
+  "not_applicable": 4,
+  "model_sha256": "03590c8b006bc4a3c2db4ec6ff8c9260b2a5cdbe733610317fce07fb1e61e81a",
+  "reader_sha256": "daf69f86103ccb8c5601fea881c9cebc86ded0a7ed0a7f3a944560ff75ebf183",
+  "proof_sha256": "63607c1ad85a2e8d59e4b7c367891672469a3f870d99bab8a7bf1df77e0cb43b"
+}

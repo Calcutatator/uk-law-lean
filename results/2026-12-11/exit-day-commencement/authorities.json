@@ -1,0 +1,937 @@
+{
+  "deferral": {
+    "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml",
+    "sha256": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de"
+  },
+  "commencement": {
+    "url": "https://www.legislation.gov.uk/uksi/2020/75/made/data.xml",
+    "sha256": "b277cb22143279e6f28dfe421622a9300b525bf129512220d203cb2f6d3a8872"
+  },
+  "exit_day": {
+    "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/20/2020-12-31/data.xml",
+    "sha256": "920ff417b464f48d2ca35402f760cda1d77091fc6c0b4c66f608346a54d17d55"
+  },
+  "ip_completion_day": {
+    "url": "https://www.legislation.gov.uk/ukpga/2020/1/section/39/2026-12-11/data.xml",
+    "sha256": "5c8da91dad43ee0bd620014fc795a2799f5756b48ad21cc2c3c79b65eea58a7d"
+  },
+  "numbering": {
+    "uksi": {
+      "url": "https://www.legislation.gov.uk/uksi/1948/1/2019-12-31/data.xml",
+      "sha256": "e40e9e6d4319bf73e731cfaa09e7c4e0d6bd3e2c5374e5671ba08de13aac56ac",
+      "provision": "regulation-3"
+    },
+    "wsi": {
+      "url": "https://www.legislation.gov.uk/uksi/1948/1/2019-12-31/data.xml",
+      "sha256": "e40e9e6d4319bf73e731cfaa09e7c4e0d6bd3e2c5374e5671ba08de13aac56ac",
+      "provision": "regulation-3"
+    },
+    "ssi": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/195/2019-12-31/data.xml",
+      "sha256": "79939c211aa894e814a9547b7f8371404e540b8dc8b78ca3b1282783026c5692",
+      "provision": "regulation-3"
+    },
+    "nisr": {
+      "url": "https://www.legislation.gov.uk/nisi/1979/1573/2019-12-31/data.xml",
+      "sha256": "6bf0f994f1294ed702fe842190c53972e6aa56ef41bb1f606632ad8d78c98619",
+      "provision": "article-5"
+    }
+  },
+  "official_effects": {
+    "path": "/changes/affected/ukpga/2020/1/data.feed",
+    "total_reported": 207,
+    "unique_entries": 207,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/1/data.feed?results-count=100",
+        "sha256": "dd8091f46507789c9766d39da6e45ec4543deb25ed8e1f7ab02256cb9ad527b0",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-11T22:40:36.382857Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/1/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "37cc9ab87747159066118281cf8ef2280caa0de90bcca450e1ab2b00849d167e",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-11T22:40:46.409683Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/1/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "0f607abcdb66d1117885edf36a7de4e9f6a77c8ff58e83320d2235febf32a4c2",
+        "start": 201,
+        "entries": 7,
+        "updated": "2026-12-11T22:40:56.868101Z",
+        "effect_entries": 7
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "disapplications": {
+    "ssi/2020/18": {
+      "target": "ssi/2020/18",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "These Regulations may be cited as the Direct Payments to Farmers (Legislative Continuity) (Scotland) (Miscellaneous Amendments) Regulations 2020. These Regulations come into force on exit day and paragraph 1(1) of schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply. These Regulations extend to Scotland only.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/ssi/2020/18/made/data.xml",
+        "sha256": "f1905c5dba9898c379177d7660e90f168cb1d8b2d7afcf36bcf37aa8954d41ff"
+      },
+      "effect_id": "/id/effect/key-414d2e797fb9ee01d243b5b0d6be15c0",
+      "annotation": "M_C_d9c359a3-e037-4e70-e19c-f758c14ef773"
+    },
+    "uksi/2020/56": {
+      "target": "uksi/2020/56",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "These Regulations may be cited as the Financial Services (Consequential Amendments) Regulations 2020 and come into force immediately before exit day. Paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply to these Regulations.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/56/made/data.xml",
+        "sha256": "f9a6b4247cbfb6716f11d53613f8f7ff46591713850b6f0bb22d6d6f1a6a8e1b"
+      },
+      "effect_id": "/id/effect/key-223b54405eeef7e756a3a46a4d1f4687",
+      "annotation": "M_C_e1e7eb61-e711-41a1-fe69-b57761bab8e0"
+    },
+    "uksi/2020/61": {
+      "target": "uksi/2020/61",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "These Regulations may be cited as the Immigration (Citizens’ Rights Appeals) (EU Exit) Regulations 2020. These Regulations come into force on exit dayand paragraph 1(1) of Schedule5 to the European Union (Withdrawal Agreement) Act 2020 does not apply.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/61/made/data.xml",
+        "sha256": "9a111428c57fd74e484f540f4e64a3202f516e0786c5b6525d89eea9a1b858ee"
+      },
+      "effect_id": "/id/effect/key-a8a5aed151c7f63c01b32812942fad52",
+      "annotation": "M_C_c4a60227-d436-4766-c8cb-b33a3f6445c3"
+    },
+    "uksi/2020/87": {
+      "target": "uksi/2019/513",
+      "scope": {
+        "kind": "scopedVATAppointment",
+        "whole": [
+          "4/1",
+          "4/2"
+        ],
+        "qualified": [
+          "2"
+        ]
+      },
+      "wording": "Paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply to regulation 2.",
+      "provision": "regulation-3",
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/87/made/data.xml",
+        "sha256": "de86b16cc77ef9d9d6ab2a1baafbe53bd86efe3c1845754138da3ec8bf587ad9"
+      },
+      "effect_id": "/id/effect/key-e9e9f1ae8f9fcd8b028b6d7212022c75",
+      "annotation": "M_C_fa57ba4d-08b0-48d9-e72e-8a3f5e9c6f3d"
+    },
+    "uksi/2020/90": {
+      "target": "uksi/2020/90",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "These Regulations may be cited as the Financing, Management and Monitoring of Direct Payments to Farmers (Amendment) Regulations 2020. These Regulations come into force on exit day and paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply. Subject to paragraph 4, these Regulations extend to the United Kingdom. Regulation 16 extends to England and Wales and applies in England only.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/90/made/data.xml",
+        "sha256": "2e35c8c9a950b0f57cd86b6dd51da336f05c8a267de28bed33f6dbbaf36fcf2f"
+      },
+      "effect_id": "/id/effect/key-89962dacebe7c545a7c2a10318c91701",
+      "annotation": "M_C_aeb9bebd-0619-4281-91b3-a012ed67a3a2"
+    },
+    "uksi/2020/91": {
+      "target": "uksi/2020/91",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "These Regulations may be cited as the Rules for Direct Payments to Farmers (Amendment) Regulations 2020. These Regulations come into force on exit day and paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply. Subject to paragraph 4, these Regulations extend to the United Kingdom. Regulation 25 extends to England and Wales and applies in England only.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/91/made/data.xml",
+        "sha256": "525cd80b92e0ffbfe7b70eee65fd08d0112944cfacf358fd414b6b1170ee8de4"
+      },
+      "effect_id": "/id/effect/key-b4f506b001b68ecd081e441a2a969913",
+      "annotation": "M_C_9684741c-5c45-4fda-818b-7fd163b33a36"
+    },
+    "wsi/2020/104": {
+      "target": "wsi/2020/104",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "The title of these Regulations is the Common Agricultural Policy (Direct Payments to Farmers) (Miscellaneous Amendments) (Wales) Regulations 2020. These Regulations come into force on exit day and paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply.",
+      "provision": "regulation-1",
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2020/104/made/data.xml",
+        "sha256": "cb622ce2ba3a8c70869a34f9da70364d58b724ec0663a46906dc4e7f7208f3e7"
+      },
+      "effect_id": "/id/effect/key-22f869650600931ec9a7af01f7b2e51b",
+      "annotation": "M_C_a2541d42-244f-4b91-e524-1ac5ca5f27ea"
+    },
+    "wsi/2020/93": {
+      "target": "wsi/2019/115",
+      "scope": {
+        "kind": "wholeInstrument"
+      },
+      "wording": "Paragraph 1(1) of Schedule 5 to the European Union (Withdrawal Agreement) Act 2020 does not apply to the Elections (Wales) (Amendment) (EU Exit) Regulations 2019.",
+      "provision": "regulation-2",
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2020/93/made/data.xml",
+        "sha256": "cdb8dcb088635d5008b7959abdab568ec22c60d4b2dc28b3c61328670cfa759c"
+      },
+      "effect_id": "/id/effect/key-7214737b9105765ff21c759d429d34e6",
+      "annotation": "M_C_93847493-dc95-4e25-c65d-ed58c0c613d4"
+    }
+  },
+  "seed_potatoes": {
+    "target": "wsi/2019/738",
+    "original": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/738/made/data.xml",
+      "sha256": "dcec3bd6c146b9253a5c7376b0b92f54b20d303eadadd0e2d5c76c5c6d28f596"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/738/2026-12-11/data.xml",
+      "sha256": "6d8d6b29b0052651e59883a0212839bb09959bf7db68cf445fa6ee08adde6b0d"
+    },
+    "original_second_stage": "Regulations 3 and 4 come into force on the day one year after the day on which exit day falls.",
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/wsi/2020/1573/made/data.xml",
+      "sha256": "d2f18fb895051a1e082daa28e97fdccbbe12a58b33f42c833d12fe11d13f0519"
+    },
+    "commencement": "regulations 2 and 4 come into force immediately before implementation period completion day.",
+    "changes": {
+      "regulation-2-2": "In regulation 1— in paragraph (2), omit “, apart from regulations 3 and 4,”; omit paragraph (3).",
+      "regulation-2-4": "Omit regulations 3 and 4."
+    },
+    "official_effects": {
+      "path": "/changes/affected/wsi/2019/738/data.feed",
+      "total_reported": 72,
+      "unique_entries": 72,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100",
+          "sha256": "f3e97e8e4b62fcc7288b5054de1f9f7d1af00ce4261e909a073b0e4700d8d158",
+          "start": 1,
+          "entries": 72,
+          "updated": "2026-12-11T22:52:37.489491Z",
+          "effect_entries": 72
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "omissions": [
+      {
+        "type": "omitted",
+        "attributes": {
+          "WelshApplied": "true",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-160527c42a9df057e54e473e40bce606",
+          "Row": "8",
+          "RequiresWelshApplied": "true",
+          "AffectingTerritorialApplication": "W",
+          "Modified": "2025-03-12T12:10:45Z",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "AffectingNumber": "1573",
+          "AffectingProvisions": "reg. 2(2)(b)",
+          "AffectingYear": "2020",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2020/1573",
+          "Applied": "true",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "AppliedModified": "2021-11-19T16:07:22.518793Z",
+          "EffectId": "key-160527c42a9df057e54e473e40bce606",
+          "AffectingEffectsExtent": "E+W",
+          "WelshAppliedModified": "2025-03-12T12:08:23.415995Z",
+          "Type": "omitted",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Comments": "IP completion day",
+          "RequiresApplied": "true",
+          "AffectedNumber": "738",
+          "AffectedYear": "2019",
+          "AffectedProvisions": "reg. 1(3)"
+        },
+        "id": "key-160527c42a9df057e54e473e40bce606",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2020/1573",
+        "affected_label": "reg. 1(3)",
+        "affecting_label": "reg. 2(2)(b)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(3)",
+            "path": "wsi/2019/738/regulation/1/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/1/3"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 2(2)(b)",
+            "path": "wsi/2020/1573/regulation/2/2/b",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-2-2-b",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/2/2/b"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/1/3",
+        "affecting_path": "wsi/2020/1573/regulation/2/2/b",
+        "savings": [],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(2)(b)",
+            "path": "wsi/2020/1573/regulation/1/2/b",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-2-b",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/1/2/b"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "true",
+              "Applied": "true",
+              "Date": "2020-12-31",
+              "Qualification": "Other",
+              "OtherQualification": "immediately before IP completion day"
+            },
+            "day": "2020-12-31",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-160527c42a9df057e54e473e40bce606",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2020/1573/key-160527c42a9df057e54e473e40bce606/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      },
+      {
+        "type": "omitted",
+        "attributes": {
+          "AffectedProvisions": "reg. 3",
+          "AffectedYear": "2019",
+          "Type": "omitted",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "AffectingEffectsExtent": "E+W",
+          "RequiresWelshApplied": "true",
+          "Row": "73",
+          "Modified": "2025-03-12T12:10:45Z",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2020/1573",
+          "AffectingNumber": "1573",
+          "Applied": "true",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "WelshApplied": "true",
+          "EffectId": "key-e356c4d7585dd39ddb0e29225fabfc8b",
+          "AffectedNumber": "738",
+          "AppliedModified": "2021-11-19T16:07:22.518793Z",
+          "WelshAppliedModified": "2025-03-12T12:08:23.415995Z",
+          "AffectingProvisions": "reg. 2(4)",
+          "RequiresApplied": "true",
+          "Comments": "IP completion day - N and Note added to original amendments",
+          "AffectingYear": "2020",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-e356c4d7585dd39ddb0e29225fabfc8b",
+          "AffectingTerritorialApplication": "W"
+        },
+        "id": "key-e356c4d7585dd39ddb0e29225fabfc8b",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2020/1573",
+        "affected_label": "reg. 3",
+        "affecting_label": "reg. 2(4)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 3",
+            "path": "wsi/2019/738/regulation/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/3"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 2(4)",
+            "path": "wsi/2020/1573/regulation/2/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-2-4",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/2/4"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/3",
+        "affecting_path": "wsi/2020/1573/regulation/2/4",
+        "savings": [],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(2)(b)",
+            "path": "wsi/2020/1573/regulation/1/2/b",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-2-b",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/1/2/b"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "true",
+              "Applied": "true",
+              "Date": "2020-12-31",
+              "Qualification": "Other",
+              "OtherQualification": "immediately before IP completion day"
+            },
+            "day": "2020-12-31",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-e356c4d7585dd39ddb0e29225fabfc8b",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2020/1573/key-e356c4d7585dd39ddb0e29225fabfc8b/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      },
+      {
+        "type": "omitted",
+        "attributes": {
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Row": "76",
+          "RequiresApplied": "true",
+          "Comments": "IP completion day",
+          "AppliedModified": "2021-11-19T16:07:22.518793Z",
+          "WelshAppliedModified": "2025-03-12T12:08:23.415995Z",
+          "AffectingEffectsExtent": "E+W",
+          "AffectingProvisions": "reg. 2(4)",
+          "AffectingYear": "2020",
+          "Applied": "true",
+          "AffectedNumber": "738",
+          "WelshApplied": "true",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2020/1573",
+          "EffectId": "key-b09fd9e967b33b699a6ff6e5cac639c0",
+          "AffectingTerritorialApplication": "W",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "AffectedYear": "2019",
+          "AffectingNumber": "1573",
+          "AffectedProvisions": "reg. 4",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-b09fd9e967b33b699a6ff6e5cac639c0",
+          "Type": "omitted",
+          "RequiresWelshApplied": "true",
+          "Modified": "2025-03-12T12:10:45Z"
+        },
+        "id": "key-b09fd9e967b33b699a6ff6e5cac639c0",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2020/1573",
+        "affected_label": "reg. 4",
+        "affecting_label": "reg. 2(4)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 4",
+            "path": "wsi/2019/738/regulation/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-4",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 2(4)",
+            "path": "wsi/2020/1573/regulation/2/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-2-4",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/2/4"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/4",
+        "affecting_path": "wsi/2020/1573/regulation/2/4",
+        "savings": [],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(2)(b)",
+            "path": "wsi/2020/1573/regulation/1/2/b",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-2-b",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2020/1573/regulation/1/2/b"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "true",
+              "Applied": "true",
+              "Date": "2020-12-31",
+              "Qualification": "Other",
+              "OtherQualification": "immediately before IP completion day"
+            },
+            "day": "2020-12-31",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-b09fd9e967b33b699a6ff6e5cac639c0",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2020/1573/key-b09fd9e967b33b699a6ff6e5cac639c0/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      }
+    ],
+    "recorded_commencements": [
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Type": "coming into force",
+          "AffectingNumber": "738",
+          "Row": "71",
+          "AffectedNumber": "738",
+          "WelshApplied": "false",
+          "AffectedYear": "2019",
+          "Applied": "false",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "RequiresWelshApplied": "false",
+          "EffectId": "key-5831acc1eea38c174380876edc6d94d9",
+          "AffectingYear": "2019",
+          "AffectedProvisions": "reg. 3",
+          "AffectedExtent": "E+W",
+          "AffectingProvisions": "reg. 1(3)",
+          "Modified": "2025-03-12T12:10:45Z",
+          "Comments": "omitted before coming into force",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "RequiresApplied": "false",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-5831acc1eea38c174380876edc6d94d9"
+        },
+        "id": "key-5831acc1eea38c174380876edc6d94d9",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2019/738",
+        "affected_label": "reg. 3",
+        "affecting_label": "reg. 1(3)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 3",
+            "path": "wsi/2019/738/regulation/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/3"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(3)",
+            "path": "wsi/2019/738/regulation/1/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/1/3"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/3",
+        "affecting_path": "wsi/2019/738/regulation/1/3",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "false",
+              "Date": "2022-01-01",
+              "Qualification": "other(no date)",
+              "OtherQualification": "in force one year after IP completion day (in accordance with 2020 c. 1, Sch. 5 para. 1(1))"
+            },
+            "day": "2022-01-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-5831acc1eea38c174380876edc6d94d9",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2019/738/key-5831acc1eea38c174380876edc6d94d9/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectingProvisions": "reg. 1(3)",
+          "Row": "72",
+          "AffectedYear": "2019",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Comments": "omitted before coming into force",
+          "Modified": "2025-03-12T12:10:45Z",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "Applied": "false",
+          "AffectedExtent": "E+W",
+          "AffectingNumber": "738",
+          "RequiresWelshApplied": "false",
+          "Type": "coming into force",
+          "WelshApplied": "false",
+          "AffectedNumber": "738",
+          "AffectingYear": "2019",
+          "AffectedProvisions": "reg. 3",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-17fb0bbc617af32a659a68d7de144be9",
+          "RequiresApplied": "false",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "EffectId": "key-17fb0bbc617af32a659a68d7de144be9"
+        },
+        "id": "key-17fb0bbc617af32a659a68d7de144be9",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2019/738",
+        "affected_label": "reg. 3",
+        "affecting_label": "reg. 1(3)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 3",
+            "path": "wsi/2019/738/regulation/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/3"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(3)",
+            "path": "wsi/2019/738/regulation/1/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/1/3"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/3",
+        "affecting_path": "wsi/2019/738/regulation/1/3",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "false",
+              "Date": "2022-01-01",
+              "Qualification": "other(no date)",
+              "OtherQualification": "mewn grym blwyddyn ar ol diwrnod ymadael (yn unol a 2020 c. 1, Atod. 5 para. 1(1))"
+            },
+            "day": "2022-01-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-17fb0bbc617af32a659a68d7de144be9",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2019/738/key-17fb0bbc617af32a659a68d7de144be9/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Row": "74",
+          "AffectedExtent": "E+W",
+          "RequiresApplied": "false",
+          "AffectedNumber": "738",
+          "AffectingNumber": "738",
+          "EffectId": "key-d8ce6619f37b9d5ce553469abe84d25b",
+          "AffectedProvisions": "reg. 4",
+          "AffectingYear": "2019",
+          "AffectedYear": "2019",
+          "Applied": "false",
+          "Modified": "2025-03-12T12:10:45Z",
+          "RequiresWelshApplied": "false",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "WelshApplied": "false",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "Type": "coming into force",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "AffectingProvisions": "reg. 1(3)",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-d8ce6619f37b9d5ce553469abe84d25b",
+          "Comments": "omitted before coming into force"
+        },
+        "id": "key-d8ce6619f37b9d5ce553469abe84d25b",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2019/738",
+        "affected_label": "reg. 4",
+        "affecting_label": "reg. 1(3)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 4",
+            "path": "wsi/2019/738/regulation/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-4",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(3)",
+            "path": "wsi/2019/738/regulation/1/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/1/3"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/4",
+        "affecting_path": "wsi/2019/738/regulation/1/3",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "false",
+              "Date": "2022-01-01",
+              "Qualification": "other(no date)",
+              "OtherQualification": "in force one year after IP completion day (in accordance with 2020 c. 1, Sch. 5 para. 1(1))"
+            },
+            "day": "2022-01-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-d8ce6619f37b9d5ce553469abe84d25b",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2019/738/key-d8ce6619f37b9d5ce553469abe84d25b/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedExtent": "E+W",
+          "Comments": "omitted before coming into force",
+          "EffectId": "key-7e7a9a64546d0b22d0ccc34bb849b4e0",
+          "Type": "coming into force",
+          "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "WelshApplied": "false",
+          "AffectingProvisions": "reg. 1(3)",
+          "AffectedProvisions": "reg. 4",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "AffectedClass": "WelshStatutoryInstrument",
+          "AffectingYear": "2019",
+          "AffectedYear": "2019",
+          "AffectingNumber": "738",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2019/738",
+          "RequiresWelshApplied": "false",
+          "Applied": "false",
+          "AffectedNumber": "738",
+          "Modified": "2025-03-12T12:10:45Z",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-7e7a9a64546d0b22d0ccc34bb849b4e0",
+          "Row": "75",
+          "RequiresApplied": "false"
+        },
+        "id": "key-7e7a9a64546d0b22d0ccc34bb849b4e0",
+        "affected_act": "wsi/2019/738",
+        "affecting_act": "wsi/2019/738",
+        "affected_label": "reg. 4",
+        "affecting_label": "reg. 1(3)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 4",
+            "path": "wsi/2019/738/regulation/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-4",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(3)",
+            "path": "wsi/2019/738/regulation/1/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-3",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2019/738/regulation/1/3"
+            }
+          }
+        ],
+        "affected_path": "wsi/2019/738/regulation/4",
+        "affecting_path": "wsi/2019/738/regulation/1/3",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "WelshApplied": "false",
+              "Date": "2022-01-01",
+              "Qualification": "other(no date)",
+              "OtherQualification": "mewn grym blwyddyn ar ol diwrnod ymadael (yn unol a 2020 c. 1, Atod. 5 para. 1(1))"
+            },
+            "day": "2022-01-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ],
+        "effect_uri": "/id/effect/key-7e7a9a64546d0b22d0ccc34bb849b4e0",
+        "atom_id": "http://www.legislation.gov.uk/changes/affected/wsi/2019/738/affecting/wsi/2019/738/key-7e7a9a64546d0b22d0ccc34bb849b4e0/modified/2025-03-12T12:10:45Z",
+        "feed_url": "https://www.legislation.gov.uk/changes/affected/wsi/2019/738/data.feed?results-count=100"
+      }
+    ]
+  },
+  "exit_definition_history": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/20/enacted/data.xml",
+      "sha256": "ed89e8e7402faac3b7fb7bbd41dd609dd67dbf23666090738599dc7a64e96234"
+    },
+    "edits": [
+      {
+        "authority": {
+          "url": "https://www.legislation.gov.uk/uksi/2019/718/made/data.xml",
+          "sha256": "cd8f2ffb02bf13b9dbb8aa2432c1605e13e8ce0a8270c06f6385aa002707ff2b"
+        },
+        "made_day": "2019-03-28",
+        "made_time": "12:40:00",
+        "prior_days": [
+          "2019-03-29"
+        ],
+        "commencement": "These Regulations may be cited as the European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019 and come into force immediately after they are made.",
+        "substitution": "Section 20 of the European Union (Withdrawal) Act 2018 (interpretation) is amended as follows. In subsection (1), in the definition of “exit day”, for “29 March 2019 at 11.00 p.m. (and” substitute— — if, in accordance with Article 1 of European Council Decision (EU) 2019/476 of 22 March 2019, the period provided for in Article 50(3) of the Treaty on European Union is extended until 22 May 2019, 11.00 p.m. on that day, or if not, 11.00 p.m. on 12 April 2019, (and In subsection (2) for the words from “references”, where it first appears, to the end substitute— — references to before, after or on exit day are to be read as references to before, after or at 11.00 p.m. on 22 May 2019 or (as the case may be) 12 April 2019, and references to beginning with exit day are to be read as references to beginning with 11.00 p.m. on the day concerned."
+      },
+      {
+        "authority": {
+          "url": "https://www.legislation.gov.uk/uksi/2019/859/made/data.xml",
+          "sha256": "7ffc3b210ec0590dab5697b3377047cbf3c0944b21470991f2259e351001120d"
+        },
+        "made_day": "2019-04-11",
+        "made_time": "15:15:00",
+        "prior_days": [
+          "2019-04-12",
+          "2019-05-22"
+        ],
+        "commencement": "These Regulations may be cited as the European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019 and come into force immediately after they are made.",
+        "substitution": "Section 20 of the European Union (Withdrawal) Act 2018 (interpretation) is amended as follows. In subsection (1), in the definition of “exit day”, for the words from “means—” to “(and”, substitute “means 31 October 2019 at 11.00 p.m. (and”. In subsection (2), for the words from “Act—” to the end of the subsection, substitute “Act references to before, after or on exit day, or to beginning with exit day, are to be read as references to before, after or at 11.00 p.m. on 31 October 2019 or (as the case may be) to beginning with 11.00 p.m. on that day.”."
+      },
+      {
+        "authority": {
+          "url": "https://www.legislation.gov.uk/uksi/2019/1423/made/data.xml",
+          "sha256": "92030733c7d2a0e8ca449121b2dc810794f4373576191961f6ef209396da2831"
+        },
+        "made_day": "2019-10-30",
+        "made_time": "14:06:00",
+        "prior_days": [
+          "2019-10-31"
+        ],
+        "commencement": "These Regulations may be cited as the European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019 and come into force immediately after they are made.",
+        "substitution": "Section 20 of the European Union (Withdrawal) Act 2018 (interpretation) is amended as follows. In subsection (1), in the definition of “exit day”, for “31 October 2019” substitute “31 January 2020”. In subsection (2) for “31 October 2019” substitute “31 January 2020”."
+      }
+    ]
+  },
+  "editorial_links": [
+    {
+      "annotation": "M_C_c4a60227-d436-4766-c8cb-b33a3f6445c3",
+      "wording": "Sch. 5 para. 1(1) disapplied (31.1.2020) by The Immigration (Citizens’ Rights Appeals) (EU Exit) Regulations 2020 (S.I. 2020/61), reg. 1(2)",
+      "published_target": "uksi/2020/93/regulation/1/2",
+      "intended_target": "uksi/2020/61/regulation/1/2",
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml",
+        "sha256": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de"
+      },
+      "intended_source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/61/made/data.xml",
+        "sha256": "9a111428c57fd74e484f540f4e64a3202f516e0786c5b6525d89eea9a1b858ee"
+      }
+    },
+    {
+      "annotation": "M_C_aeb9bebd-0619-4281-91b3-a012ed67a3a2",
+      "wording": "Sch. 5 para. 1(1) disapplied (31.1.2020) by The Financing, Management and Monitoring of Direct Payments to Farmers (Amendment) Regulations 2020 (S.I. 2020/90), reg. 1(2)",
+      "published_target": "uksi/2020/93/regulation/1/2",
+      "intended_target": "uksi/2020/90/regulation/1/2",
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml",
+        "sha256": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de"
+      },
+      "intended_source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/90/made/data.xml",
+        "sha256": "2e35c8c9a950b0f57cd86b6dd51da336f05c8a267de28bed33f6dbbaf36fcf2f"
+      }
+    },
+    {
+      "annotation": "M_C_a2541d42-244f-4b91-e524-1ac5ca5f27ea",
+      "wording": "Sch. 5 para. 1(1) disapplied (31.1.2020) by The Common Agricultural Policy (Direct Payments to Farmers) (Miscellaneous Amendments) (Wales) Regulations 2020 (S.I. 2020/104), reg. 1(2)",
+      "published_target": "uksi/2020/93/regulation/1/2",
+      "intended_target": "wsi/2020/104/regulation/1/2",
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml",
+        "sha256": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de"
+      },
+      "intended_source": {
+        "url": "https://www.legislation.gov.uk/wsi/2020/104/made/data.xml",
+        "sha256": "cb622ce2ba3a8c70869a34f9da70364d58b724ec0663a46906dc4e7f7208f3e7"
+      }
+    }
+  ]
+}

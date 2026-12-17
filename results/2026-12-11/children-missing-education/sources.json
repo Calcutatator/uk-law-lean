@@ -1,0 +1,4118 @@
+{
+  "audit_date": "2026-12-11",
+  "database_pilot": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/440/made/data.xml",
+      "sha256": "5d9af9175a6c0e73d1df61e62b1b3bf1b910d8ba5a917b7c185c5417969cb43c"
+    },
+    "expiry_edition": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/440/2026-04-08/data.xml",
+      "sha256": "a68b2ff4a12557ec51db09565ff507a280a47f395d5391518368d177f7cdd80c"
+    },
+    "passages": {
+      "regulation/1/2": "These Regulations come into force on 8 April 2025 and cease to have effect on 8 April 2026.",
+      "regulation/1/3": "These Regulations apply in relation to Wales.",
+      "regulation/3/1": "A pilot local authority must establish and operate a CME database.",
+      "regulation/3/3/a": "the child is ordinarily resident in the pilot local authority’s area,",
+      "regulation/3/3/b": "the child is not a registered pupil, and",
+      "regulation/3/3/c": "it appears to the pilot local authority that the child is not, or may not be, receiving a suitable education.",
+      "regulation/4/1": "Paragraph (2) applies where a Local Health Board, in the exercise of its functions under Part 4 of the 2006 Act, or a GMS contractor, holds any of the information specified in paragraphs 1 to 3 of Schedule 2 in relation to a child who is usually resident in a pilot local authority’s area.",
+      "regulation/4/2": "A Local Health Board and a GMS contractor must secure that the information it holds, which is specified in paragraphs 1 to 3 of Schedule 2 in relation to a child, is disclosed to the child’s relevant pilot local authority by 30 April 2025.",
+      "regulation/5": "Where it appears to a pilot local authority that a CME record for which it is responsible is, or may be, inaccurate or incomplete, the pilot local authority must take reasonable steps to correct the inaccuracy or to complete the record.",
+      "regulation/6/a": "inform the receiving local authority of the child’s CME record within 28 days of the date that it became aware, and",
+      "regulation/6/b": "remove that child’s CME record from the CME database as soon as reasonably practicable after the child has left its area.",
+      "regulation/7": "Where a pilot local authority becomes aware that a child whose name is included in the CME database has left its area and it does not know where the child has become ordinarily resident, the pilot local authority must remove that child’s CME record from the CME database as soon as is reasonably practicable.",
+      "regulation/8": "Where a pilot local authority becomes aware that a child whose name is included in the CME database has become a registered pupil, the pilot local authority must remove that child’s CME record from the CME database as soon as is reasonably practicable.",
+      "regulation/9": "Where a pilot local authority is satisfied that a child whose name is included in the CME database is receiving a suitable education, the pilot local authority must remove that child’s CME record from the CME database as soon as is reasonably practicable.",
+      "regulation/10": "Where a pilot local authority becomes aware that a child whose name is included in the CME database has died, the pilot local authority must remove that child’s CME record from the CME database as soon as is reasonably practicable.",
+      "regulation/11": "Where a pilot local authority becomes aware that a child whose name is included in the CME database ceases to be of compulsory school age, the pilot local authority must remove that child’s CME record from the CME database as soon as is reasonably practicable.",
+      "regulation/12/1": "Only a person employed by, or acting on behalf of, a pilot local authority in relation to the exercise of the functions specified in paragraph (2) may have access to the CME database for the purpose of adding or reading information.",
+      "regulation/12/2/a": "Part 6 (school admissions, attendance and charges) of the 1996 Act,",
+      "regulation/12/2/b": "section 175 of the Education Act 2002 (duties of local authorities and governing bodies in relation to welfare of children), or",
+      "regulation/12/2/c": "Part 2 (additional learning needs) of the 2018 Act.",
+      "schedule/1": "Cardiff County Council Carmarthenshire County Council Gwynedd County Council Isle of Anglesey County Council Monmouthshire County Council Powys County Council Rhondda, Cynon, Taff County Borough Council",
+      "schedule/2/paragraph/1": "The child’s name (including any former name).",
+      "schedule/2/paragraph/2": "The child’s address (or last known address) including postcode.",
+      "schedule/2/paragraph/3": "The child’s date of birth.",
+      "schedule/2/paragraph/4": "The name, address and postcode, telephone number and email address of all parents of the child.",
+      "schedule/2/paragraph/5": "The name and address of the person providing all or part of the education.",
+      "schedule/2/paragraph/6": "Any additional learning needs that the child may have and any additional learning provision that is called for."
+    },
+    "cessation": "2026-04-08",
+    "cessation_annotation": "Regulations cease to have effect (8.4.2026) by virtue of The Children Act 2004 (Children Missing Education Database) (Pilot) (Wales) Regulations 2025 (S.I. 2025/440), reg. 1(2)",
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/wsi/2025/440/data.feed",
+        "total_reported": 20,
+        "unique_entries": 20,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2025/440/data.feed?results-count=100",
+            "sha256": "b9e257b126092849fd17477a271fb9567392ab7dce9dd6e9d59224948a0cabc6",
+            "start": 1,
+            "entries": 20,
+            "updated": "2026-12-12T11:56:46.492761Z",
+            "effect_entries": 20
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "records": [
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingNumber": "440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "WelshApplied": "true",
+            "Applied": "true",
+            "AffectedNumber": "440",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-1007dd3fd6f173532a87001728513d30",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Row": "5",
+            "Type": "coming into force",
+            "RequiresWelshApplied": "true",
+            "AffectingYear": "2025",
+            "AffectedExtent": "E+W",
+            "AffectingProvisions": "reg. 1(2)",
+            "RequiresApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedProvisions": "reg. 1",
+            "EffectId": "key-1007dd3fd6f173532a87001728513d30",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedYear": "2025"
+          },
+          "id": "key-1007dd3fd6f173532a87001728513d30",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "wsi/2025/440/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/1",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectedExtent": "E+W",
+            "AffectedProvisions": "reg. 2",
+            "AffectingProvisions": "reg. 1(2)",
+            "RequiresApplied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectingYear": "2025",
+            "EffectId": "key-8ad2dbfe9d83b95b1e96545c878bc4f0",
+            "WelshApplied": "true",
+            "Type": "coming into force",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "RequiresWelshApplied": "true",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-8ad2dbfe9d83b95b1e96545c878bc4f0",
+            "AffectedNumber": "440",
+            "AffectedYear": "2025",
+            "Applied": "true",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectingNumber": "440",
+            "Row": "6"
+          },
+          "id": "key-8ad2dbfe9d83b95b1e96545c878bc4f0",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 2",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 2",
+              "path": "wsi/2025/440/regulation/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/2",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "URI": "http://www.legislation.gov.uk/id/effect/key-28552a3d974caebd33c5ac9e0c532b43",
+            "AffectingYear": "2025",
+            "Applied": "true",
+            "EffectId": "key-28552a3d974caebd33c5ac9e0c532b43",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedExtent": "E+W",
+            "Row": "7",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedProvisions": "reg. 3",
+            "Type": "coming into force",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedNumber": "440",
+            "RequiresApplied": "true",
+            "WelshApplied": "true",
+            "AffectingNumber": "440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedYear": "2025",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "RequiresWelshApplied": "true"
+          },
+          "id": "key-28552a3d974caebd33c5ac9e0c532b43",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 3",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3",
+              "path": "wsi/2025/440/regulation/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/3"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/3",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingNumber": "440",
+            "AffectedProvisions": "reg. 4",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingYear": "2025",
+            "RequiresWelshApplied": "true",
+            "Row": "8",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedYear": "2025",
+            "RequiresApplied": "true",
+            "Applied": "true",
+            "AffectedNumber": "440",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "EffectId": "key-c0b674ba76c5985933669543b59776bb",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-c0b674ba76c5985933669543b59776bb",
+            "WelshApplied": "true",
+            "Type": "coming into force",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedExtent": "E+W"
+          },
+          "id": "key-c0b674ba76c5985933669543b59776bb",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 4",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 4",
+              "path": "wsi/2025/440/regulation/4",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-4",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/4"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/4",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "URI": "http://www.legislation.gov.uk/id/effect/key-2c86d5a759657a2683cb7bf96d2e677a",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingProvisions": "reg. 1(2)",
+            "Type": "coming into force",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedYear": "2025",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedProvisions": "reg. 5",
+            "RequiresApplied": "true",
+            "AffectingNumber": "440",
+            "AffectedNumber": "440",
+            "AffectingYear": "2025",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedExtent": "E+W",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Row": "9",
+            "Modified": "2026-07-27T08:51:41Z",
+            "EffectId": "key-2c86d5a759657a2683cb7bf96d2e677a",
+            "WelshApplied": "true",
+            "RequiresWelshApplied": "true",
+            "Applied": "true"
+          },
+          "id": "key-2c86d5a759657a2683cb7bf96d2e677a",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 5",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 5",
+              "path": "wsi/2025/440/regulation/5",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-5",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/5"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/5",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "Row": "10",
+            "RequiresWelshApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedNumber": "440",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-c9b8cc6cd63b6570cf7e6d268a25c9f4",
+            "AffectedExtent": "E+W",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "RequiresApplied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingNumber": "440",
+            "Applied": "true",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "EffectId": "key-c9b8cc6cd63b6570cf7e6d268a25c9f4",
+            "AffectingYear": "2025",
+            "Type": "coming into force",
+            "AffectedProvisions": "reg. 6",
+            "AffectedYear": "2025",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "WelshApplied": "true"
+          },
+          "id": "key-c9b8cc6cd63b6570cf7e6d268a25c9f4",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 6",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 6",
+              "path": "wsi/2025/440/regulation/6",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-6",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/6"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/6",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-2a63df9ac0807adca7dc87968499bb43",
+            "AffectedProvisions": "reg. 7",
+            "AffectingYear": "2025",
+            "AffectingNumber": "440",
+            "Type": "coming into force",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Applied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Row": "11",
+            "AffectedYear": "2025",
+            "RequiresApplied": "true",
+            "AffectedExtent": "E+W",
+            "RequiresWelshApplied": "true",
+            "AffectedNumber": "440",
+            "EffectId": "key-2a63df9ac0807adca7dc87968499bb43",
+            "WelshApplied": "true",
+            "AffectedClass": "WelshStatutoryInstrument"
+          },
+          "id": "key-2a63df9ac0807adca7dc87968499bb43",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 7",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 7",
+              "path": "wsi/2025/440/regulation/7",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-7",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/7"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/7",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "WelshApplied": "true",
+            "AffectedNumber": "440",
+            "AffectingNumber": "440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedYear": "2025",
+            "Applied": "true",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-fe1460a9050ea478311f5dec30a1e802",
+            "RequiresWelshApplied": "true",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "EffectId": "key-fe1460a9050ea478311f5dec30a1e802",
+            "AffectingYear": "2025",
+            "AffectingProvisions": "reg. 1(2)",
+            "RequiresApplied": "true",
+            "AffectedExtent": "E+W",
+            "Row": "12",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedProvisions": "reg. 8",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Type": "coming into force"
+          },
+          "id": "key-fe1460a9050ea478311f5dec30a1e802",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 8",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 8",
+              "path": "wsi/2025/440/regulation/8",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-8",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/8"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/8",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingNumber": "440",
+            "AffectedYear": "2025",
+            "AffectedProvisions": "reg. 9",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-720b1e9b873b6c6911bf1db78145983a",
+            "AffectedNumber": "440",
+            "AffectedExtent": "E+W",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "RequiresApplied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Row": "13",
+            "Type": "coming into force",
+            "EffectId": "key-720b1e9b873b6c6911bf1db78145983a",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Applied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingYear": "2025",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "RequiresWelshApplied": "true",
+            "WelshApplied": "true"
+          },
+          "id": "key-720b1e9b873b6c6911bf1db78145983a",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 9",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 9",
+              "path": "wsi/2025/440/regulation/9",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-9",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/9"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/9",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectedExtent": "E+W",
+            "AffectedNumber": "440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingProvisions": "reg. 1(2)",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-9656b91b3bca9e954a033462c085b690",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectingYear": "2025",
+            "AffectedYear": "2025",
+            "Type": "coming into force",
+            "Applied": "true",
+            "RequiresApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingNumber": "440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "RequiresWelshApplied": "true",
+            "WelshApplied": "true",
+            "EffectId": "key-9656b91b3bca9e954a033462c085b690",
+            "Row": "14",
+            "AffectedProvisions": "reg. 10"
+          },
+          "id": "key-9656b91b3bca9e954a033462c085b690",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 10",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 10",
+              "path": "wsi/2025/440/regulation/10",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-10",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/10"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/10",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectedExtent": "E+W",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "RequiresWelshApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedYear": "2025",
+            "AffectingNumber": "440",
+            "AffectedNumber": "440",
+            "EffectId": "key-907cfdfbe2805b66966ffb48f1f302a1",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedProvisions": "reg. 11",
+            "Type": "coming into force",
+            "Row": "15",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-907cfdfbe2805b66966ffb48f1f302a1",
+            "AffectingYear": "2025",
+            "Modified": "2026-07-27T08:51:41Z",
+            "RequiresApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectingProvisions": "reg. 1(2)",
+            "WelshApplied": "true",
+            "Applied": "true",
+            "AffectedClass": "WelshStatutoryInstrument"
+          },
+          "id": "key-907cfdfbe2805b66966ffb48f1f302a1",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 11",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 11",
+              "path": "wsi/2025/440/regulation/11",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-11",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/11"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/11",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "EffectId": "key-e79d530e5d02801b069256e1d37d688f",
+            "RequiresWelshApplied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedExtent": "E+W",
+            "AffectingNumber": "440",
+            "AffectedYear": "2025",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-e79d530e5d02801b069256e1d37d688f",
+            "Applied": "true",
+            "WelshApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedNumber": "440",
+            "AffectingYear": "2025",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Type": "coming into force",
+            "Row": "16",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "RequiresApplied": "true",
+            "AffectedProvisions": "reg. 12"
+          },
+          "id": "key-e79d530e5d02801b069256e1d37d688f",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "reg. 12",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 12",
+              "path": "wsi/2025/440/regulation/12",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-12",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/12"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/regulation/12",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "EffectId": "key-92b73b681733ae49829dfd2461ef6f72",
+            "RequiresApplied": "true",
+            "AffectedYear": "2025",
+            "AffectingYear": "2025",
+            "AffectedProvisions": "Sch. 1",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedExtent": "E+W",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedNumber": "440",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "WelshApplied": "true",
+            "Applied": "true",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-92b73b681733ae49829dfd2461ef6f72",
+            "Row": "17",
+            "RequiresWelshApplied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectingNumber": "440",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Type": "coming into force"
+          },
+          "id": "key-92b73b681733ae49829dfd2461ef6f72",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 1",
+              "path": "wsi/2025/440/schedule/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/440/schedule/1",
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "EffectId": "key-cfdae9a427f9b48ad7d77a048faf9d87",
+            "AffectedProvisions": "Sch. 2 para. 1",
+            "AffectedYear": "2025",
+            "AffectedNumber": "440",
+            "Type": "coming into force",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Row": "18",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingYear": "2025",
+            "RequiresApplied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedExtent": "E+W",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-cfdae9a427f9b48ad7d77a048faf9d87",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Applied": "true",
+            "WelshApplied": "true",
+            "RequiresWelshApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectingNumber": "440"
+          },
+          "id": "key-cfdae9a427f9b48ad7d77a048faf9d87",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 1",
+              "path": "wsi/2025/440/schedule/2/paragraph/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "Row": "19",
+            "AffectedYear": "2025",
+            "WelshApplied": "true",
+            "Type": "coming into force",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Applied": "true",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedNumber": "440",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-4b83ea6020b195b0d7711ca41a8588f5",
+            "AffectingNumber": "440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "RequiresApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingProvisions": "reg. 1(2)",
+            "RequiresWelshApplied": "true",
+            "EffectId": "key-4b83ea6020b195b0d7711ca41a8588f5",
+            "AffectingYear": "2025",
+            "AffectedProvisions": "Sch. 2 para. 2",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedExtent": "E+W"
+          },
+          "id": "key-4b83ea6020b195b0d7711ca41a8588f5",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 2",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2",
+              "path": "wsi/2025/440/schedule/2/paragraph/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "RequiresApplied": "true",
+            "RequiresWelshApplied": "true",
+            "AffectingNumber": "440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedNumber": "440",
+            "AffectingProvisions": "reg. 1(2)",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-d398c2c2950d3402b2ec9b4d7d2fe590",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingYear": "2025",
+            "EffectId": "key-d398c2c2950d3402b2ec9b4d7d2fe590",
+            "WelshApplied": "true",
+            "AffectedYear": "2025",
+            "AffectedExtent": "E+W",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Row": "20",
+            "AffectedProvisions": "Sch. 2 para. 3",
+            "Applied": "true",
+            "Type": "coming into force"
+          },
+          "id": "key-d398c2c2950d3402b2ec9b4d7d2fe590",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 3",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 3",
+              "path": "wsi/2025/440/schedule/2/paragraph/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/3"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingProvisions": "reg. 1(2)",
+            "Row": "21",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "RequiresApplied": "true",
+            "Applied": "true",
+            "AffectingYear": "2025",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectedExtent": "E+W",
+            "AffectedProvisions": "Sch. 2 para. 4",
+            "AffectingNumber": "440",
+            "AffectedNumber": "440",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-a6866e36ba7595a072deb1df8515d0d6",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "RequiresWelshApplied": "true",
+            "WelshApplied": "true",
+            "EffectId": "key-a6866e36ba7595a072deb1df8515d0d6",
+            "AffectedYear": "2025",
+            "Type": "coming into force",
+            "Modified": "2026-07-27T08:51:41Z"
+          },
+          "id": "key-a6866e36ba7595a072deb1df8515d0d6",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 4",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 4",
+              "path": "wsi/2025/440/schedule/2/paragraph/4",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-4",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/4"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingNumber": "440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedProvisions": "Sch. 2 para. 5",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "Row": "22",
+            "AffectingProvisions": "reg. 1(2)",
+            "WelshApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-cafe12f71df79890ad2baceffbc0686b",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedExtent": "E+W",
+            "AffectedNumber": "440",
+            "AffectedYear": "2025",
+            "EffectId": "key-cafe12f71df79890ad2baceffbc0686b",
+            "AffectingYear": "2025",
+            "RequiresApplied": "true",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Applied": "true",
+            "RequiresWelshApplied": "true",
+            "Type": "coming into force"
+          },
+          "id": "key-cafe12f71df79890ad2baceffbc0686b",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 5",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 5",
+              "path": "wsi/2025/440/schedule/2/paragraph/5",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-5",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/5"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "AffectingYear": "2025",
+            "AffectedExtent": "E+W",
+            "WelshAppliedModified": "2025-07-29T12:13:52Z",
+            "RequiresWelshApplied": "true",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-be62079488e109705b8aa8533edbe280",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "Applied": "true",
+            "AffectedYear": "2025",
+            "EffectId": "key-be62079488e109705b8aa8533edbe280",
+            "WelshApplied": "true",
+            "RequiresApplied": "true",
+            "AffectingNumber": "440",
+            "Type": "coming into force",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedNumber": "440",
+            "AffectedProvisions": "Sch. 2 para. 6",
+            "Row": "23"
+          },
+          "id": "key-be62079488e109705b8aa8533edbe280",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Sch. 2 para. 6",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/440/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 6",
+              "path": "wsi/2025/440/schedule/2/paragraph/6",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-6",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/schedule/2/paragraph/6"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "cease to have effect",
+          "attributes": {
+            "AffectedProvisions": "Regulations",
+            "Applied": "true",
+            "AppliedModified": "2026-07-27T08:51:56.910941+01:00",
+            "RequiresApplied": "true",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-c5be5c72ca41fbfdb993c77d0be0bcec",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "Modified": "2026-07-27T08:51:41Z",
+            "AffectedExtent": "E+W",
+            "EffectId": "key-a23ee3b98458bc4044f02607665100e5",
+            "WelshApplied": "true",
+            "AffectedYear": "2025",
+            "Row": "24",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/440",
+            "WelshAppliedModified": "2026-10-16T16:02:06.844359+01:00",
+            "AffectingYear": "2025",
+            "RequiresWelshApplied": "true",
+            "AffectedNumber": "440",
+            "Type": "cease to have effect",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingEffectsExtent": "E+W",
+            "AffectingNumber": "440"
+          },
+          "id": "key-a23ee3b98458bc4044f02607665100e5",
+          "affected_act": "wsi/2025/440",
+          "affecting_act": "wsi/2025/440",
+          "affected_label": "Regulations",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/440/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/440/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/440/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2026-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2026-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "school_disclosure": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/308/made/data.xml",
+      "sha256": "d161a4659e2798d21cf1fe51fc6fdc736544b1359a6d583f0b9bc87ffe880815"
+    },
+    "expiry_edition": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/308/2025-05-20/data.xml",
+      "sha256": "1f4a9a7113406c38c6bfb81b57dfb8b020e963e63c05236939588234827342d3"
+    },
+    "passages": {
+      "regulation/1/2": "These Regulations come into force on 8 April 2025 and cease to have effect on 20 May 2025.",
+      "regulation/2": "In these Regulations— “the Act” (“y Ddeddf”) means the Education Act 1996; “child” (“plentyn”) means a person of compulsory school age who is ordinarily resident in the area of a pilot local authority; “compulsory school age” (“oedran ysgol gorfodol”) has the same meaning as in section 8 of the Act; “independent school” (“ysgol annibynnol”) means a school included in the register of independent schools in Wales under section 158 of the Education Act 2002; “local authority” (“awdurdod lleol”) means the council of a county or county borough in Wales; “pilot local authority” (“awdurdod lleol peilot”) means a local authority listed in Schedule 1; “proprietor” (“perchennog”) has the same meaning as in section 579(1) of the Act; “registered pupil” (“disgybl cofrestredig”) has the same meaning as in section 434(5) of the Act; “relevant local authority” (“awdurdod lleol perthanasol”) means the pilot local authority in whose area the child is ordinarily resident.",
+      "regulation/3/2": "The proprietor must provide the relevant information held to the relevant local authority by 20 May 2025.",
+      "regulation/3/3": "In this Regulation “relevant information” means any of the information specified in Schedule 2 in relation to a child who is a registered pupil at the independent school.",
+      "schedule/1": "Cardiff County Council Carmarthenshire County Council Gwynedd Council The Isle of Anglesey County Council Monmouthshire County Council Powys County Council Rhondda Cynon Taff County Borough Council",
+      "schedule/2/paragraph/1": "The child’s name (including any former name).",
+      "schedule/2/paragraph/2": "The child’s address (or last known address) including postcode.",
+      "schedule/2/paragraph/3": "The child’s date of birth."
+    },
+    "cessation": "2025-05-20",
+    "cessation_annotation": "Regulations expired (20.5.2025) by The Education (Information about Children in Independent Schools) (Pilot) (Wales) Regulations 2025 (S.I. 2025/308), reg. 1(2)",
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/wsi/2025/308/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2025/308/data.feed?results-count=100",
+            "sha256": "96154fa62c80696e105af7af4db9128424d58ba42050cfecb6a0d28aee93f18a",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-12T11:56:21.229112Z",
+            "effect_entries": 8
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "records": [
+        {
+          "type": "coming into force",
+          "attributes": {
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "RequiresApplied": "true",
+            "Applied": "true",
+            "Modified": "2025-07-29T12:37:17Z",
+            "EffectId": "key-6f111e4d600c5715c9fa06d57921cd9c",
+            "AffectingYear": "2025",
+            "WelshApplied": "true",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "RequiresWelshApplied": "true",
+            "AffectingNumber": "308",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "Type": "coming into force",
+            "AffectedYear": "2025",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-6f111e4d600c5715c9fa06d57921cd9c",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedNumber": "308",
+            "AffectedExtent": "E+W",
+            "AffectedProvisions": "reg. 1",
+            "Row": "1",
+            "AffectingProvisions": "reg. 1(2)"
+          },
+          "id": "key-6f111e4d600c5715c9fa06d57921cd9c",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "reg. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "wsi/2025/308/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/308/regulation/1",
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingYear": "2025",
+            "AffectedYear": "2025",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-b699ebc5f3a339804434fd534a6d3541",
+            "AffectedProvisions": "reg. 2",
+            "RequiresWelshApplied": "true",
+            "Type": "coming into force",
+            "Row": "2",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingNumber": "308",
+            "AffectingProvisions": "reg. 1(2)",
+            "Modified": "2025-07-29T12:37:17Z",
+            "WelshApplied": "true",
+            "AffectedNumber": "308",
+            "EffectId": "key-b699ebc5f3a339804434fd534a6d3541",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Applied": "true",
+            "RequiresApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "AffectedExtent": "E+W"
+          },
+          "id": "key-b699ebc5f3a339804434fd534a6d3541",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "reg. 2",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 2",
+              "path": "wsi/2025/308/regulation/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/308/regulation/2",
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "Applied": "true",
+            "AffectingNumber": "308",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedProvisions": "reg. 3",
+            "Row": "3",
+            "AffectedNumber": "308",
+            "RequiresWelshApplied": "true",
+            "AffectedYear": "2025",
+            "Type": "coming into force",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "Modified": "2025-07-29T12:37:17Z",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedExtent": "E+W",
+            "AffectingYear": "2025",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "RequiresApplied": "true",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "WelshApplied": "true",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "EffectId": "key-41142781bf73dadd77cb90ec24b9d0f7",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-41142781bf73dadd77cb90ec24b9d0f7"
+          },
+          "id": "key-41142781bf73dadd77cb90ec24b9d0f7",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "reg. 3",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3",
+              "path": "wsi/2025/308/regulation/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/3"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/308/regulation/3",
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "RequiresWelshApplied": "true",
+            "AffectingNumber": "308",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-55c797a7e5dcbfe0603bbef928aa118f",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "WelshApplied": "true",
+            "EffectId": "key-55c797a7e5dcbfe0603bbef928aa118f",
+            "AffectedProvisions": "Sch. 1",
+            "Row": "7",
+            "AffectedYear": "2025",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "Modified": "2025-07-29T12:37:17Z",
+            "AffectingYear": "2025",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Applied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "Type": "coming into force",
+            "RequiresApplied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedExtent": "E+W",
+            "AffectedNumber": "308"
+          },
+          "id": "key-55c797a7e5dcbfe0603bbef928aa118f",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "Sch. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 1",
+              "path": "wsi/2025/308/schedule/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": "wsi/2025/308/schedule/1",
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "RequiresApplied": "true",
+            "RequiresWelshApplied": "true",
+            "Applied": "true",
+            "AffectedYear": "2025",
+            "Row": "4",
+            "AffectedProvisions": "Sch. 2 para. 1",
+            "AffectedNumber": "308",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-de53d33bb9ed227411781fd1b3bbb701",
+            "AffectingNumber": "308",
+            "AffectingYear": "2025",
+            "EffectId": "key-de53d33bb9ed227411781fd1b3bbb701",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "AffectedExtent": "E+W",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Modified": "2025-07-29T12:37:17Z",
+            "Type": "coming into force",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "WelshApplied": "true"
+          },
+          "id": "key-de53d33bb9ed227411781fd1b3bbb701",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "Sch. 2 para. 1",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/308/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 1",
+              "path": "wsi/2025/308/schedule/2/paragraph/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2/paragraph/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectedYear": "2025",
+            "RequiresWelshApplied": "true",
+            "RequiresApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "EffectId": "key-c97f23bdd23996c1b5299976b60850a6",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "AffectingNumber": "308",
+            "AffectedExtent": "E+W",
+            "Row": "5",
+            "Applied": "true",
+            "WelshApplied": "true",
+            "Type": "coming into force",
+            "AffectedProvisions": "Sch. 2 para. 2",
+            "AffectingYear": "2025",
+            "Modified": "2025-07-29T12:37:17Z",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectedNumber": "308",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-c97f23bdd23996c1b5299976b60850a6",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308"
+          },
+          "id": "key-c97f23bdd23996c1b5299976b60850a6",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "Sch. 2 para. 2",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/308/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2",
+              "path": "wsi/2025/308/schedule/2/paragraph/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2/paragraph/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "WelshApplied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "AffectingYear": "2025",
+            "Row": "6",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectedProvisions": "Sch. 2 para. 3",
+            "AffectingNumber": "308",
+            "AffectedYear": "2025",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-4fd14249939fae135e210a32a08f5bd5",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "EffectId": "key-4fd14249939fae135e210a32a08f5bd5",
+            "AffectedNumber": "308",
+            "RequiresApplied": "true",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Modified": "2025-07-29T12:37:17Z",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "Applied": "true",
+            "AffectedExtent": "E+W",
+            "WelshAppliedModified": "2025-07-29T12:37:17Z",
+            "Type": "coming into force",
+            "RequiresWelshApplied": "true"
+          },
+          "id": "key-4fd14249939fae135e210a32a08f5bd5",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "Sch. 2 para. 3",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "wsi/2025/308/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 3",
+              "path": "wsi/2025/308/schedule/2/paragraph/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/schedule/2/paragraph/3"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-04-08",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-04-08",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "expired",
+          "attributes": {
+            "URI": "http://www.legislation.gov.uk/id/effect/upload-to8du875-4",
+            "EffectId": "key-d2c3e206020138e1d44659533fb78949",
+            "AffectedExtent": "E+W",
+            "Applied": "true",
+            "AffectingProvisions": "reg. 1(2)",
+            "Created": "2025-06-18T13:14:18Z",
+            "RequiresApplied": "true",
+            "AffectedNumber": "308",
+            "AffectingEffectsExtent": "E+W",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AppliedModified": "2025-06-18T13:57:27.093557+01:00",
+            "Type": "expired",
+            "AffectedYear": "2025",
+            "Row": "5",
+            "AffectedProvisions": "Regulations",
+            "AffectedURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "AffectedClass": "WelshStatutoryInstrument",
+            "AffectingNumber": "308",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/308",
+            "AffectingYear": "2025",
+            "WelshApplied": "true",
+            "RequiresWelshApplied": "true",
+            "WelshAppliedModified": "2025-07-30T17:43:26.192157+01:00"
+          },
+          "id": "key-d2c3e206020138e1d44659533fb78949",
+          "affected_act": "wsi/2025/308",
+          "affecting_act": "wsi/2025/308",
+          "affected_label": "Regulations",
+          "affecting_label": "reg. 1(2)",
+          "affected_refs": [],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "wsi/2025/308/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2025/308/regulation/1/2"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2025/308/regulation/1/2",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "WelshApplied": "true",
+                "Applied": "true",
+                "Date": "2025-05-20",
+                "Qualification": "wholly in force"
+              },
+              "day": "2025-05-20",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "current_routes": {
+    "current_act": {
+      "url": "https://www.legislation.gov.uk/ukpga/1996/56/part/VI/chapter/II/2026-12-11/data.xml",
+      "sha256": "76dd61546bc54cf0894cbdb6263cce8dd72e07cfce664b8542c34f1dac1d1a92"
+    },
+    "current_passages": {
+      "section/436A/1": "A local authority must make arrangements to enable them to establish (so far as it is possible to do so) the identities of children in their area who are of compulsory school age but—",
+      "section/436A/1/a": "are not registered pupils at a school, and",
+      "section/436A/1/b": "are not receiving suitable education otherwise than at a school.",
+      "section/437/1": "If it appears to a local authority that a child of compulsory school age in their area is not receiving suitable education, either by regular attendance at school or otherwise, they shall serve a notice in writing on the parent requiring him to satisfy them within the period specified in the notice that the child is receiving such education.",
+      "section/437/2": "That period shall not be less than 15 days beginning with the day on which the notice is served.",
+      "section/437/3/a": "a parent on whom a notice has been served under subsection (1) fails to satisfy the local authority, within the period specified in the notice, that the child is receiving suitable education, and",
+      "section/437/3/b": "in the opinion of the authority it is expedient that the child should attend school,",
+      "section/437/3": "If— the authority shall serve on the parent an order (referred to in this Act as a “school attendance order”), in such form as may be prescribed, requiring him to cause the child to become a registered pupil at a school named in the order.",
+      "section/437/4": "A school attendance order shall (subject to any amendment made by the local authority) continue in force for so long as the child is of compulsory school age, unless—",
+      "section/437/4/a": "it is revoked by the authority, or",
+      "section/437/4/b": "a direction is made in respect of it under section 443(2) or 447(5)."
+    },
+    "later_act": {
+      "url": "https://www.legislation.gov.uk/ukpga/2026/21/2026-12-11/data.xml",
+      "sha256": "6b4e96bb55babf5cba242232f011d89031025e95c7491e4cecbd2b317b089c72"
+    },
+    "later_commencement": {
+      "section/78/1/a": "any provision of or amendment made by Part 1 or 2, so far as it confers or relates to a power to make—",
+      "section/78/1/a/i": "regulations, or",
+      "section/78/3": "Subject to subsection (1), the following come into force, in relation to Wales, on such day as the Welsh Ministers may by regulations made by Welsh statutory instrument appoint—",
+      "section/78/3/b": "sections 37 to 42 and Schedule 2.",
+      "section/78/5": "Subject to subsections (1) to (4) , this Act comes into force on such day as the Secretary of State may by regulations made by statutory instrument appoint."
+    },
+    "later_effect_feed": {
+      "path": "/changes/affected/ukpga/2026/21/data.feed",
+      "total_reported": 213,
+      "unique_entries": 213,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2026/21/data.feed?results-count=100",
+          "sha256": "59d44d591743ecd40c445d54e337640bcfea08aed8ce3b38a59e0943a5252b7e",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T20:22:37.587005Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2026/21/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "041a9869c9f87962a352e98505c8a42c292f412c8cc4badb0cfffe62dd2a8ca9",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T20:24:07.944408Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2026/21/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "96cf739c120da6c8c14b7bd8b0bfacc744691bc5cb6f760516a365c1a3f806eb",
+          "start": 201,
+          "entries": 13,
+          "updated": "2026-12-11T20:24:17.776504Z",
+          "effect_entries": 13
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "later_effects_for_sections_37_to_42_and_schedule": [
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectingYear": "2026",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "Type": "coming into force",
+          "AffectedProvisions": "s. 37",
+          "AffectedExtent": "E+W",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingProvisions": "s. 78(1)(a)(5)",
+          "Row": "37",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedNumber": "21",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-d3159436a9c022ef59e189985489075f",
+          "Created": "2026-06-02T16:17:32Z",
+          "RequiresApplied": "true",
+          "Applied": "true",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectingNumber": "21",
+          "AffectedYear": "2026",
+          "EffectId": "key-d3159436a9c022ef59e189985489075f"
+        },
+        "id": "key-d3159436a9c022ef59e189985489075f",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 37",
+        "affecting_label": "s. 78(1)(a)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 37",
+            "path": "ukpga/2026/21/section/37",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-37",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/37"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(1)(a)",
+            "path": "ukpga/2026/21/section/78/1/a",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-1-a",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/1/a"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/37",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2026-04-29",
+              "Qualification": "for specified purposes"
+            },
+            "day": "2026-04-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": false,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Type": "coming into force",
+          "AffectingNumber": "21",
+          "AffectedYear": "2026",
+          "AffectedExtent": "E+W",
+          "AffectingProvisions": "s. 78(1)(a)(3)(5)",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-93b21d1350c375725941d3f147649b79",
+          "Row": "38",
+          "Applied": "true",
+          "AffectingYear": "2026",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "EffectId": "key-93b21d1350c375725941d3f147649b79",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedProvisions": "s. 38",
+          "Created": "2026-06-02T16:17:32Z",
+          "RequiresApplied": "true",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedNumber": "21"
+        },
+        "id": "key-93b21d1350c375725941d3f147649b79",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 38",
+        "affecting_label": "s. 78(1)(a)(3)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 38",
+            "path": "ukpga/2026/21/section/38",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-38",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/38"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(1)(a)",
+            "path": "ukpga/2026/21/section/78/1/a",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-1-a",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/1/a"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(3)",
+            "path": "ukpga/2026/21/section/78/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/38",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2026-04-29",
+              "Qualification": "for specified purposes"
+            },
+            "day": "2026-04-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": false,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "EffectId": "key-b057276510c211fa8a676641811491e9",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-b057276510c211fa8a676641811491e9",
+          "AffectingProvisions": "s. 78(1)(a)(3)(5)",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedYear": "2026",
+          "Applied": "true",
+          "AffectedProvisions": "s. 39",
+          "AffectedExtent": "E+W",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectingNumber": "21",
+          "RequiresApplied": "true",
+          "Row": "39",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "Type": "coming into force",
+          "AffectedNumber": "21",
+          "AffectingYear": "2026"
+        },
+        "id": "key-b057276510c211fa8a676641811491e9",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 39",
+        "affecting_label": "s. 78(1)(a)(3)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 39",
+            "path": "ukpga/2026/21/section/39",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-39",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/39"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(1)(a)",
+            "path": "ukpga/2026/21/section/78/1/a",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-1-a",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/1/a"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(3)",
+            "path": "ukpga/2026/21/section/78/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/39",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2026-04-29",
+              "Qualification": "for specified purposes"
+            },
+            "day": "2026-04-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": false,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "Row": "40",
+          "AffectedYear": "2026",
+          "AffectingNumber": "21",
+          "Type": "coming into force",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "RequiresApplied": "true",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-25431605bf0327ed5b69265a1daf5d8a",
+          "EffectId": "key-25431605bf0327ed5b69265a1daf5d8a",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectedProvisions": "s. 40",
+          "AffectingYear": "2026",
+          "Applied": "true",
+          "AffectedExtent": "E+W",
+          "AffectingProvisions": "s. 78(1)(a)(3)(5)",
+          "AffectedNumber": "21"
+        },
+        "id": "key-25431605bf0327ed5b69265a1daf5d8a",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 40",
+        "affecting_label": "s. 78(1)(a)(3)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 40",
+            "path": "ukpga/2026/21/section/40",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-40",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/40"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(1)(a)",
+            "path": "ukpga/2026/21/section/78/1/a",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-1-a",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/1/a"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(3)",
+            "path": "ukpga/2026/21/section/78/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/40",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2026-04-29",
+              "Qualification": "for specified purposes"
+            },
+            "day": "2026-04-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": false,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedExtent": "E+W",
+          "AffectingNumber": "21",
+          "Applied": "true",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedNumber": "21",
+          "Type": "coming into force",
+          "EffectId": "key-06cb84409d1de3a5db92be68f2834f09",
+          "AffectingProvisions": "s. 78(3)(5)",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingYear": "2026",
+          "AffectedYear": "2026",
+          "Row": "41",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-244b21bdd1ef7f15bea205409a1a307c",
+          "RequiresApplied": "true",
+          "AffectedProvisions": "s. 41"
+        },
+        "id": "key-06cb84409d1de3a5db92be68f2834f09",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 41",
+        "affecting_label": "s. 78(3)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 41",
+            "path": "ukpga/2026/21/section/41",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-41",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/41"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(3)",
+            "path": "ukpga/2026/21/section/78/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/41",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Type": "coming into force",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectingProvisions": "s. 78(3)(5)",
+          "EffectId": "key-bc4e3e2162c32b224e74799bd2ea52ef",
+          "AffectedNumber": "21",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-fb429e2516079cc5da192fa37a6ea6db",
+          "Applied": "true",
+          "Row": "42",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedExtent": "E+W",
+          "AffectingNumber": "21",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedProvisions": "s. 42",
+          "RequiresApplied": "true",
+          "AffectingYear": "2026",
+          "AffectedYear": "2026",
+          "Created": "2026-06-02T16:17:32Z"
+        },
+        "id": "key-bc4e3e2162c32b224e74799bd2ea52ef",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "s. 42",
+        "affecting_label": "s. 78(3)(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 42",
+            "path": "ukpga/2026/21/section/42",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-42",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/42"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(3)",
+            "path": "ukpga/2026/21/section/78/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2026/21/section/42",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedYear": "2026",
+          "AffectedProvisions": "Sch. 2 para. 1",
+          "AffectingYear": "2026",
+          "Row": "98",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-a8c050eee235e66804639a896fbe01aa",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "RequiresApplied": "true",
+          "Applied": "true",
+          "AffectingNumber": "21",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectedExtent": "E+W",
+          "Type": "coming into force",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedNumber": "21",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "EffectId": "key-e1ef77cc095336703807648e10c247d1",
+          "AffectingProvisions": "s. 78(5)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21"
+        },
+        "id": "key-e1ef77cc095336703807648e10c247d1",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "Sch. 2 para. 1",
+        "affecting_label": "s. 78(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 2",
+            "path": "ukpga/2026/21/schedule/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 1",
+            "path": "ukpga/2026/21/schedule/2/paragraph/1",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2-paragraph-1",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2/paragraph/1"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": "ukpga/2026/21/section/78/5",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Applied": "true",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-6f73c153e29b40975dd985890775962b",
+          "Row": "99",
+          "RequiresApplied": "true",
+          "AffectedYear": "2026",
+          "AffectedProvisions": "Sch. 2 para. 2",
+          "Type": "coming into force",
+          "AffectedExtent": "E+W",
+          "AffectingProvisions": "s. 78(5)",
+          "AffectingYear": "2026",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "EffectId": "key-beafab566ebc80f934174710be730d61",
+          "AffectedNumber": "21",
+          "AffectingNumber": "21",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct"
+        },
+        "id": "key-beafab566ebc80f934174710be730d61",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "Sch. 2 para. 2",
+        "affecting_label": "s. 78(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 2",
+            "path": "ukpga/2026/21/schedule/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 2",
+            "path": "ukpga/2026/21/schedule/2/paragraph/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2-paragraph-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2/paragraph/2"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": "ukpga/2026/21/section/78/5",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "Created": "2026-06-02T16:17:32Z",
+          "AffectedProvisions": "Sch. 2 para. 3",
+          "AffectingProvisions": "s. 78(5)",
+          "Applied": "true",
+          "AffectingYear": "2026",
+          "AffectedYear": "2026",
+          "AffectedNumber": "21",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "EffectId": "key-bf1575ba989389bb9f09977c121b068d",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "RequiresApplied": "true",
+          "Type": "coming into force",
+          "AffectingNumber": "21",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "Row": "100",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-55bf1703bd5cb06863fc73dd57a39522",
+          "AffectedExtent": "E+W"
+        },
+        "id": "key-bf1575ba989389bb9f09977c121b068d",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "Sch. 2 para. 3",
+        "affecting_label": "s. 78(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 2",
+            "path": "ukpga/2026/21/schedule/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 3",
+            "path": "ukpga/2026/21/schedule/2/paragraph/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2-paragraph-3",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2/paragraph/3"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": "ukpga/2026/21/section/78/5",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedNumber": "21",
+          "AffectedExtent": "E+W",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+          "EffectId": "key-b27b2ee08bd1c8c6df993060da821037",
+          "AffectedYear": "2026",
+          "Created": "2026-06-02T16:17:32Z",
+          "Type": "coming into force",
+          "AffectingNumber": "21",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-dce83956c26223f9bd4ef83796591df2",
+          "Applied": "true",
+          "AffectedProvisions": "Sch. 2 para. 4",
+          "RequiresApplied": "true",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "Row": "101",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingYear": "2026",
+          "AffectingProvisions": "s. 78(5)"
+        },
+        "id": "key-b27b2ee08bd1c8c6df993060da821037",
+        "affected_act": "ukpga/2026/21",
+        "affecting_act": "ukpga/2026/21",
+        "affected_label": "Sch. 2 para. 4",
+        "affecting_label": "s. 78(5)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 2",
+            "path": "ukpga/2026/21/schedule/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 4",
+            "path": "ukpga/2026/21/schedule/2/paragraph/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-2-paragraph-4",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/schedule/2/paragraph/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 78(5)",
+            "path": "ukpga/2026/21/section/78/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-78-5",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2026/21/section/78/5"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": "ukpga/2026/21/section/78/5",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": false,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      }
+    ]
+  },
+  "former_enabling_act": {
+    "url": "https://www.legislation.gov.uk/ukpga/1993/35/section/192/enacted/data.xml",
+    "sha256": "545935f6708242131094e3442d2c55fcb02dd9f981ca10267522c8c493a675cf"
+  },
+  "former_power": {
+    "section/192/3": "If— the authority shall serve on the parent an order (referred to in this Act as a “school attendance order”), in such form as may be prescribed, requiring him to cause the child to become a registered pupil at a school named in the order."
+  },
+  "continuity": {
+    "url": "https://www.legislation.gov.uk/ukpga/1996/56/schedule/39/paragraph/1/2026-12-11/data.xml",
+    "sha256": "94602feb20dd23b2285caee9b3aa4341d212aca2673ac70af06251fec4fd91d1"
+  },
+  "continuity_provisions": {
+    "schedule/39/paragraph/1/2": "Any subordinate legislation made or other thing done, or having effect as if made or done, under or for the purposes of any provision repealed and re-enacted by this Act shall, if in force or effective immediately before the commencement of the corresponding provision of this Act, have effect thereafter as if made or done under or for the purposes of that corresponding provision.",
+    "schedule/39/paragraph/1/6": "Sub-paragraphs (1) to (5) have effect instead of section 17(2) of the Interpretation Act 1978 (but are without prejudice to any other provision of that Act); and sub-paragraph (1) has effect subject to any amendments of the law which give effect to recommendations of the Law Commission.",
+    "schedule/39/paragraph/1/7": "Sub-paragraph (2) does not apply to any subordinate legislation in so far as it is reproduced in this Act."
+  },
+  "consolidation_commencement": {
+    "url": "https://www.legislation.gov.uk/ukpga/1996/56/section/583/enacted/data.xml",
+    "sha256": "fed712337e91bbd3ffd1a82a6bda64decad16ea0e760c2c6163bfdd33881f00b"
+  },
+  "consolidation_date": {
+    "section/583/2": "Subject to subsection (3), this Act shall come into force on 1st November 1996 (and references to the commencement of this Act are to its coming into force on that date)."
+  },
+  "form_1995": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/1995/2090/made/data.xml",
+      "sha256": "4492df18465d775a80a56ed3a968b8ec20559929d834061b5a0d24c4d5dff5ec"
+    },
+    "numbered_regulations": [
+      1,
+      1,
+      2
+    ],
+    "original_texts": [
+      "1 These Regulations may be cited as the Education (School Attendance Order) Regulations 1995 and shall come into force on 1st September 1995.",
+      "1 The School Attendance Order Regulations 1944 shall be revoked.",
+      "2 The form set out in the Schedule to these Regulations is prescribed as the form of a school attendance order which is to be served upon the parent of a child of compulsory school age by a local education authority under section 192(3) of the Education Act 1993."
+    ],
+    "english_original": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1172/made/data.xml",
+      "sha256": "d5bc5e0557dba451e50958b39197ccef7f932b8b89fde98222d2bce0a83baed6"
+    },
+    "english_dated": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1172/schedule/2/paragraph/2/2026-12-11/data.xml",
+      "sha256": "b24c2e4d6cbc8b8f9f2ba4c0c5ecb80650ed8cfd126c42a59a1acf66e578b94d"
+    },
+    "english_made": "2010-03-31",
+    "english_amendment": {
+      "schedule/2/paragraph/2/2": "In regulation 3 for “local education authority” substitute “local authority”."
+    },
+    "welsh_original": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/1142/made/data.xml",
+      "sha256": "60cb2c22eeffeb1f3acda7bfc0c009670f0497b094a2951da77d8d7635f486d1"
+    },
+    "welsh_amendment": {
+      "schedule/1/paragraph/2/2": "In regulation 2 for “local education authority” substitute “local authority”."
+    },
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/uksi/1995/2090/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/1995/2090/data.feed?results-count=100",
+            "sha256": "e670720aa0033b030e654dcefd5eefa471b799793a52d16eff4655fae6516c38",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-12T11:55:26.131632Z",
+            "effect_entries": 8
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "records": [
+        {
+          "type": "words substituted",
+          "attributes": {
+            "AffectingYear": "2010",
+            "AffectingNumber": "1172",
+            "Modified": "2017-12-19T13:45:26Z",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "AffectedNumber": "2090",
+            "AffectingTerritorialApplication": "E",
+            "AffectingClass": "UnitedKingdomStatutoryInstrument",
+            "EffectId": "key-3eb1859767b5ef5ae76256c8e1a9bcbc",
+            "Type": "words substituted",
+            "RequiresApplied": "true",
+            "AffectedYear": "1995",
+            "Applied": "false",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "AffectingProvisions": "Sch. 2 para. 2(2)",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-3eb1859767b5ef5ae76256c8e1a9bcbc",
+            "AffectingEffectsExtent": "E+W+S+N.I.",
+            "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2010/1172",
+            "Row": "7",
+            "AffectedProvisions": "reg. 3"
+          },
+          "id": "key-3eb1859767b5ef5ae76256c8e1a9bcbc",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "uksi/2010/1172",
+          "affected_label": "reg. 3",
+          "affecting_label": "Sch. 2 para. 2(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3",
+              "path": "uksi/1995/2090/regulation/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/3",
+                "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+                "Missing": "true"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "uksi/2010/1172/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2(2)",
+              "path": "uksi/2010/1172/schedule/2/paragraph/2/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-2-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/schedule/2/paragraph/2/2"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/regulation/3",
+          "affecting_path": null,
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 1(1)",
+              "path": "uksi/2010/1172/article/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-1-1",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/article/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2010-05-05",
+                "Qualification": "wholly in force"
+              },
+              "day": "2010-05-05",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "words omitted",
+          "attributes": {
+            "AffectedNumber": "2090",
+            "RequiresApplied": "true",
+            "AffectingProvisions": "Sch. 2 para. 2(3)",
+            "AffectingEffectsExtent": "E+W+S+N.I.",
+            "Modified": "2017-12-19T13:45:26Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2010/1172",
+            "AffectedProvisions": "Sch.",
+            "EffectId": "key-cd9572070dff5a408c566d60201c3efa",
+            "AffectingNumber": "1172",
+            "AffectedYear": "1995",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "AffectingYear": "2010",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-cd9572070dff5a408c566d60201c3efa",
+            "AffectingTerritorialApplication": "E",
+            "AffectingClass": "UnitedKingdomStatutoryInstrument",
+            "Type": "words omitted",
+            "Row": "8",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "Applied": "false"
+          },
+          "id": "key-cd9572070dff5a408c566d60201c3efa",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "uksi/2010/1172",
+          "affected_label": "Sch.",
+          "affecting_label": "Sch. 2 para. 2(3)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch.",
+              "path": "uksi/1995/2090/schedule",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/schedule"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 2",
+              "path": "uksi/2010/1172/schedule/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/schedule/2"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2(3)",
+              "path": "uksi/2010/1172/schedule/2/paragraph/2/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-2-paragraph-2-3",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/schedule/2/paragraph/2/3"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/schedule",
+          "affecting_path": null,
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 1(1)",
+              "path": "uksi/2010/1172/article/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-1-1",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2010/1172/article/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2010-05-05",
+                "Qualification": "wholly in force"
+              },
+              "day": "2010-05-05",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "words substituted",
+          "attributes": {
+            "AffectingNumber": "1142",
+            "Applied": "false",
+            "AffectingYear": "2010",
+            "AffectingProvisions": "Sch. 1 para. 2(2)",
+            "EffectId": "key-43c467f18bf21cdaf75cd10a5dcbe82f",
+            "affectingLegislation": "2010 SI1142",
+            "AffectingTerritorialApplication": "W",
+            "RequiresApplied": "true",
+            "AffectedYear": "1995",
+            "AffectedProvisions": "reg. 2",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "Type": "words substituted",
+            "AffectedNumber": "2090",
+            "Created": "2012-10-17T05:39:26Z",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2010/1142",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2010-1142-ofnxurm3-22",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Modified": "2012-10-17T05:39:26Z",
+            "AffectingEffectsExtent": "E+W",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "Row": "22"
+          },
+          "id": "key-43c467f18bf21cdaf75cd10a5dcbe82f",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2010/1142",
+          "affected_label": "reg. 2",
+          "affecting_label": "Sch. 1 para. 2(2)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 2",
+              "path": "uksi/1995/2090/regulation/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 1",
+              "path": "wsi/2010/1142/schedule/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/schedule/1"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2(2)",
+              "path": "wsi/2010/1142/schedule/1/paragraph/2/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1-paragraph-2-2",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/schedule/1/paragraph/2/2"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/regulation/2",
+          "affecting_path": null,
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 1(1)",
+              "path": "wsi/2010/1142/article/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/article/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2010-05-05",
+                "Qualification": "wholly in force"
+              },
+              "day": "2010-05-05",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "words omitted",
+          "attributes": {
+            "AffectedProvisions": "Sch.",
+            "AffectedYear": "1995",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingEffectsExtent": "E+W",
+            "Type": "words omitted",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "AffectingTerritorialApplication": "W",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2010-1142-ofnxurm3-23",
+            "RequiresApplied": "true",
+            "Modified": "2012-10-17T05:39:26Z",
+            "Applied": "false",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2010/1142",
+            "AffectingYear": "2010",
+            "EffectId": "key-1fcc33de187e9e64cea9f2c5c355f587",
+            "Row": "23",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "AffectingProvisions": "Sch. 1 para. 2(3)",
+            "AffectingNumber": "1142",
+            "AffectedNumber": "2090",
+            "affectingLegislation": "2010 SI1142",
+            "Created": "2012-10-17T05:39:26Z"
+          },
+          "id": "key-1fcc33de187e9e64cea9f2c5c355f587",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2010/1142",
+          "affected_label": "Sch.",
+          "affecting_label": "Sch. 1 para. 2(3)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch.",
+              "path": "uksi/1995/2090/schedule",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/schedule"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 1",
+              "path": "wsi/2010/1142/schedule/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/schedule/1"
+              }
+            },
+            {
+              "tag": "Section",
+              "text": "para. 2(3)",
+              "path": "wsi/2010/1142/schedule/1/paragraph/2/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-1-paragraph-2-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/schedule/1/paragraph/2/3"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/schedule",
+          "affecting_path": null,
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 1(1)",
+              "path": "wsi/2010/1142/article/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2010/1142/article/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2010-05-05",
+                "Qualification": "wholly in force"
+              },
+              "day": "2010-05-05",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "words substituted",
+          "attributes": {
+            "AffectedProvisions": "reg. 1 heading",
+            "Created": "2026-11-23T09:49:54Z",
+            "AffectingNumber": "136",
+            "Comments": "Carry out amendment in the first version of reg. 1",
+            "AffectedNumber": "2090",
+            "Type": "words substituted",
+            "AffectingYear": "2026",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "AffectingTerritorialApplication": "W",
+            "AffectingProvisions": "reg. 3(2)(a)",
+            "Applied": "false",
+            "RequiresApplied": "true",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectedYear": "1995",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2026/136",
+            "AffectingEffectsExtent": "E+W",
+            "EffectId": "key-35eeab06c9af0c83a6bd985bc9530d0c",
+            "Row": "5",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2026-136-efmbuli6-5"
+          },
+          "id": "key-35eeab06c9af0c83a6bd985bc9530d0c",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2026/136",
+          "affected_label": "reg. 1 heading",
+          "affecting_label": "reg. 3(2)(a)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "uksi/1995/2090/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3(2)(a)",
+              "path": "wsi/2026/136/regulation/3/2/a",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3-2-a",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/3/2/a"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "wsi/2026/136/regulation/3/2/a",
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(1)",
+              "path": "wsi/2026/136/regulation/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2026-12-14",
+                "Qualification": "wholly in force"
+              },
+              "day": "2026-12-14",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "futureDatedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "reg. 1 renumbered as reg. 1(1)",
+          "attributes": {
+            "AffectingClass": "WelshStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2026-136-efmbuli6-6",
+            "Row": "6",
+            "Comments": "Carry out amendment in the first version of reg. 1",
+            "EffectId": "key-6ad47785c2cdb554119e4966a3384deb",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2026/136",
+            "Created": "2026-11-23T09:49:54Z",
+            "AffectingProvisions": "reg. 3(2)(b)",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "AffectingYear": "2026",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "AffectingEffectsExtent": "E+W",
+            "AffectingNumber": "136",
+            "Type": "reg. 1 renumbered as reg. 1(1)",
+            "AffectedYear": "1995",
+            "AffectedNumber": "2090",
+            "RequiresApplied": "true",
+            "AffectedProvisions": "reg. 1(1)",
+            "Applied": "false",
+            "AffectingTerritorialApplication": "W"
+          },
+          "id": "key-6ad47785c2cdb554119e4966a3384deb",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2026/136",
+          "affected_label": "reg. 1(1)",
+          "affecting_label": "reg. 3(2)(b)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(1)",
+              "path": "uksi/1995/2090/regulation/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-1",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/1/1",
+                "FoundRef": "regulation-1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3(2)(b)",
+              "path": "wsi/2026/136/regulation/3/2/b",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3-2-b",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/3/2/b"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/regulation/1/1",
+          "affecting_path": "wsi/2026/136/regulation/3/2/b",
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(1)",
+              "path": "wsi/2026/136/regulation/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2026-12-14",
+                "Qualification": "wholly in force"
+              },
+              "day": "2026-12-14",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "futureDatedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "inserted",
+          "attributes": {
+            "Type": "inserted",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2026/136",
+            "RequiresApplied": "true",
+            "EffectId": "key-346d7f594cd60a96d7b3ce38e2bb014b",
+            "AffectedProvisions": "reg. 1(2)",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "Created": "2026-11-23T09:49:54Z",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2026-136-efmbuli6-7",
+            "AffectedYear": "1995",
+            "AffectedNumber": "2090",
+            "AffectingProvisions": "reg. 3(2)(c)",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "AffectingTerritorialApplication": "W",
+            "AffectingEffectsExtent": "E+W",
+            "Applied": "false",
+            "AffectingNumber": "136",
+            "AffectingYear": "2026",
+            "Comments": "Carry out amendment in the first version of reg. 1",
+            "Row": "7"
+          },
+          "id": "key-346d7f594cd60a96d7b3ce38e2bb014b",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2026/136",
+          "affected_label": "reg. 1(2)",
+          "affecting_label": "reg. 3(2)(c)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(2)",
+              "path": "uksi/1995/2090/regulation/1/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/1/2",
+                "FoundRef": "regulation-1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3(2)(c)",
+              "path": "wsi/2026/136/regulation/3/2/c",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3-2-c",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/3/2/c"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/regulation/1/2",
+          "affecting_path": "wsi/2026/136/regulation/3/2/c",
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(1)",
+              "path": "wsi/2026/136/regulation/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2026-12-14",
+                "Qualification": "wholly in force"
+              },
+              "day": "2026-12-14",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "futureDatedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "words inserted",
+          "attributes": {
+            "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2026/136",
+            "AffectedProvisions": "reg. 2",
+            "AffectedURI": "http://www.legislation.gov.uk/id/uksi/1995/2090",
+            "AffectedClass": "UnitedKingdomStatutoryInstrument",
+            "URI": "http://www.legislation.gov.uk/id/effect/wsi-2026-136-efmbuli6-8",
+            "AffectingNumber": "136",
+            "EffectId": "key-18a949ad8178576a3fca30663110eea2",
+            "AffectedYear": "1995",
+            "AffectingProvisions": "reg. 3(3)",
+            "AffectedNumber": "2090",
+            "RequiresApplied": "true",
+            "Row": "8",
+            "Type": "words inserted",
+            "AffectingClass": "WelshStatutoryInstrument",
+            "Applied": "false",
+            "AffectingTerritorialApplication": "W",
+            "AffectingEffectsExtent": "E+W",
+            "Created": "2026-11-23T09:49:54Z",
+            "AffectingYear": "2026"
+          },
+          "id": "key-18a949ad8178576a3fca30663110eea2",
+          "affected_act": "uksi/1995/2090",
+          "affecting_act": "wsi/2026/136",
+          "affected_label": "reg. 2",
+          "affecting_label": "reg. 3(3)",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 2",
+              "path": "uksi/1995/2090/regulation/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-2",
+                "URI": "http://www.legislation.gov.uk/id/uksi/1995/2090/regulation/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 3(3)",
+              "path": "wsi/2026/136/regulation/3/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-3-3",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/3/3"
+              }
+            }
+          ],
+          "affected_path": "uksi/1995/2090/regulation/2",
+          "affecting_path": "wsi/2026/136/regulation/3/3",
+          "savings": [],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1(1)",
+              "path": "wsi/2026/136/regulation/1/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1-1",
+                "URI": "http://www.legislation.gov.uk/id/wsi/2026/136/regulation/1/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "false",
+                "Date": "2026-12-14",
+                "Qualification": "wholly in force"
+              },
+              "day": "2026-12-14",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "futureDatedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "form_2026": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/136/made/data.xml",
+    "sha256": "4674b116a7a801fb2122c4460cea60773f18667513a73f91848f20b3f9a24036"
+  },
+  "form_2026_passages": {
+    "regulation/1/1": "The title of these Regulations is the Education (School Attendance Order) (Wales) Regulations 2026 and they come into force on 14 December 2026.",
+    "regulation/1/2": "These Regulations apply in relation to Wales.",
+    "regulation/2/1": "The form set out in the Schedule is prescribed as the form of a school attendance order to be served by a local authority in Wales for the purpose of section 437(3) of the 1996 Act.",
+    "regulation/3/2": "In the first regulation bearing the number 1 (citation and commencement)—",
+    "regulation/3/3": "In the regulation bearing the number 2, after “authority” insert “in England”."
+  },
+  "form_2026_numbering_notes": [
+    "As published, S.I. 1995/2090 contains two regulations bearing the number 1.",
+    "The regulation bearing the number 2 in S.I. 1995/2090, as published, is the third regulation."
+  ],
+  "form_2026_effects_searched": {
+    "path": "/changes/affected/wsi/2026/136/data.feed",
+    "total_reported": 0,
+    "unique_entries": 0,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/136/data.feed?results-count=100",
+        "sha256": "327778c23c9a0ba97ede163f3cb0b7c88027877986550c07b8b13fa095c72b69",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T11:55:56.176413Z",
+        "effect_entries": 0
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "model_sha256": "33771d9d72ad587776999d651457f735b4d1e6056800e2a21ed3cd4dd58f1b7f",
+  "lean_proofs": {
+    "Cases.lean": "e90756bd48d0187baee01df6148708802bd61e69ca915edfe65b9dd0ea98be9c",
+    "Sources.lean": "1820bb0733333c7f6fb07e59320753fc468ff2ebb848ca807aec1cb132d83cfc"
+  }
+}

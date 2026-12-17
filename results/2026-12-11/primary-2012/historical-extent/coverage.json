@@ -1,0 +1,7418 @@
+{
+  "year": 2012,
+  "as_of": "2026-12-11",
+  "source_hashes": {
+    "https://www.legislation.gov.uk/anaw/2012/2/enacted/data.xml": "f6e7a2ba27bb99124ae730337a1a2fe55e0a02f0d505c1aba054ad356175b0e6",
+    "https://www.legislation.gov.uk/anaw/2012/2/2026-12-11/data.xml": "74014eedb0c7c3a7d769924516a3b61ed86bd4cf7cf2523c0b344794ef88e606",
+    "https://www.legislation.gov.uk/anaw/2012/2/2012-12-31/data.xml": "501c94849a63f23fb04ca372024b6c6ebfe28b2eeb6937ac25714bbbb0a4a0be",
+    "https://www.legislation.gov.uk/asp/2012/1/enacted/data.xml": "429d77662f6f8c79b740cc516128a0cfc18db90a490bb2acb8fd29c2a102396b",
+    "https://www.legislation.gov.uk/asp/2012/1/2026-12-11/data.xml": "eb2064a716507935ce6c912465e88d6e57ced7f5589b5ab0948f48d8c0ed8c63",
+    "https://www.legislation.gov.uk/asp/2012/1/2018-04-19/data.xml": "ed6f255820c561d0034a6977ad425f317ad5d915fdad3bf5e55aa2f2dc56a65b",
+    "https://www.legislation.gov.uk/asp/2012/2/enacted/data.xml": "f6f554da1b48d118bef2c3be0784b16f80cd98d3259c4c9e05a5e84f3d280dbb",
+    "https://www.legislation.gov.uk/asp/2012/2/2026-12-11/data.xml": "838b7a937326f7baf772bab4c9d7a1c31e572ba3cf8131aa0cf5027628d86d18",
+    "https://www.legislation.gov.uk/asp/2012/2/2012-12-31/data.xml": "9b55d293b365e83fde1116c45e076a0c894e1c7896b50b2ab867d882ba96b68d",
+    "https://www.legislation.gov.uk/asp/2012/5/enacted/data.xml": "096318667d970411eb373edd5176d453ebad5b7ae2f3dfe046a98cce50da33de",
+    "https://www.legislation.gov.uk/asp/2012/5/2026-12-11/data.xml": "cba1f410729e916056d227a8e9cfbc7428d2e625fa1c2b1634b35a627757b195",
+    "https://www.legislation.gov.uk/asp/2012/5/2012-12-31/data.xml": "647488538d9d07c0d10fa8c054336741a77c778e8ae9c508c724b5e78e8420e2",
+    "https://www.legislation.gov.uk/asp/2012/8/enacted/data.xml": "d4abc2b2ead2a450b3b088c32e9d9b3ca111e51250e4759884759f6484f9e2f2",
+    "https://www.legislation.gov.uk/asp/2012/8/2026-12-11/data.xml": "adef5ec322bf43a337c26aacc199a6170ade101943089006b57b22a5de5aac86",
+    "https://www.legislation.gov.uk/asp/2012/8/2012-12-31/data.xml": "6967252e8566b5a6a5bcd3c243833f394359ebb8e091cc01eecbe20541ffa33c",
+    "https://www.legislation.gov.uk/asp/2012/8/2014-12-31/data.xml": "a33e7739470ce4474578480ed32779b93a2b39a4d37b938dbd60b090bcc1d530",
+    "https://www.legislation.gov.uk/nia/2012/2/enacted/data.xml": "f17c74e589226dc6dda2d40b6e97ff0e56cc7f56a4b6bb9870ab6a2fa0fd5acd",
+    "https://www.legislation.gov.uk/nia/2012/2/2026-12-11/data.xml": "29287ddce91231aafdc8637a60093f10b5d4edda72d1abb91864089f27eb0ff5",
+    "https://www.legislation.gov.uk/nia/2012/2/2015-07-23/data.xml": "d7b59e83998bda1fcb178454cc1ae47a56e3c43a99a5acf1ed4a6706d44ba8fd",
+    "https://www.legislation.gov.uk/nia/2012/3/enacted/data.xml": "6708f9c16b5c10c2c3193383a26f480c7b6233187162534704182816cf4afb8a",
+    "https://www.legislation.gov.uk/nia/2012/3/2026-12-11/data.xml": "1aa99e1df9765d3407d0a920e277b481a31bd55e73338907c0c00688b37a498f",
+    "https://www.legislation.gov.uk/nia/2012/3/2012-12-31/data.xml": "bb3dd57f06f9496ca8df16a87e6600a1e5d84d2b7338533bc22e7cf3d69d3750",
+    "https://www.legislation.gov.uk/nia/2012/3/2014-12-31/data.xml": "03c7860509b3fae570acce29f8f469ab548cbf773c3bcaf20bae339caa9b1b23",
+    "https://www.legislation.gov.uk/nia/2012/4/enacted/data.xml": "d3f84d1b8574a2995b095260267202b45298449865f65dcfec60d9fbea4ea229",
+    "https://www.legislation.gov.uk/nia/2012/4/2026-12-11/data.xml": "874a370c3eda65c75826196b3cc3a7e642533656c94eeb36fce0ca504044453c",
+    "https://www.legislation.gov.uk/nia/2012/4/2015-07-23/data.xml": "35cde1245948666f8194d8527623da885cbf7dcc6f7dbcb2d6b5c27b07708b13",
+    "https://www.legislation.gov.uk/ukpga/2012/5/enacted/data.xml": "6f9812be4dc18b236694ff300eba782626266d739a9c1ad27bbe0d20ccdf7bdf",
+    "https://www.legislation.gov.uk/ukpga/2012/5/2026-12-11/data.xml": "65360a02b649a626bb855332eade83691c6f490422ee243ca59e1794111bb78f",
+    "https://www.legislation.gov.uk/ukpga/2012/5/2012-12-31/data.xml": "96787c013e6e39703b28517c2f795c3e3711d5601c5937efda55f30570abcb20",
+    "https://www.legislation.gov.uk/ukpga/2012/5/2014-12-31/data.xml": "0a333bf83f52b8aad2ca6fd2882a3b79305fc8b2d6bb1bd20843a6a57e329df4",
+    "https://www.legislation.gov.uk/ukpga/2012/6/enacted/data.xml": "cb52adad9241775f7eb8044ee2eb37079d37917354bd4c579ae45d7e3ac035e4",
+    "https://www.legislation.gov.uk/ukpga/2012/6/2026-12-11/data.xml": "7d999050783508d65f3ef83bdd49774f78cd646a0e763af1351487f60fc362f6",
+    "https://www.legislation.gov.uk/ukpga/2012/7/enacted/data.xml": "8c53be865243369a194035886c68fb67b0264e447d821793f2786aed29cdb89b",
+    "https://www.legislation.gov.uk/ukpga/2012/7/2026-12-11/data.xml": "359fe65f4d648334acbbe68573f1f72f97ffe91fca6f86a40294b3c8839192cc",
+    "https://www.legislation.gov.uk/ukpga/2012/7/2012-12-31/data.xml": "199aa4a5750c3b2c07312a9c3c65f395e9d1a8b497557576f05044e0f3063e49",
+    "https://www.legislation.gov.uk/ukpga/2012/7/2013-04-08/data.xml": "6c8df7d904029fca0d2b5c2e74b41d80cf77c290c4366ad7e01435ce8b29afe0",
+    "https://www.legislation.gov.uk/ukpga/2012/9/enacted/data.xml": "2faceba1c80a61d773f32dbbe2eb06e28b65578df5452847e3087c8dd0f753a6",
+    "https://www.legislation.gov.uk/ukpga/2012/9/2026-12-11/data.xml": "4343664390c77dac6356eadba80d2e05cef030c304715b52047a807e26ff82ec",
+    "https://www.legislation.gov.uk/ukpga/2012/9/2012-12-31/data.xml": "455216116b74bb91681676bbaf3cd6bf2018fa0cd4fbfb3b676ad6f37175de8e",
+    "https://www.legislation.gov.uk/ukpga/2012/9/2014-12-31/data.xml": "44c239c050b0a5e07163a4beb2ca464c26fa36a24dd28b34d8c3d507fdcf7024",
+    "https://www.legislation.gov.uk/ukpga/2012/10/enacted/data.xml": "f7df0726b231d61484ec4b8057fed9da7a8daec38549b6fbe91191f7828e1f84",
+    "https://www.legislation.gov.uk/ukpga/2012/10/2026-12-11/data.xml": "05c3572e12f9a2c5329ab8ee1e6810b35142e11605894d3dbba404e868e61cc9",
+    "https://www.legislation.gov.uk/ukpga/2012/10/2012-12-31/data.xml": "81c6047a6b80d198b2828e2a763e317cc2c548c36e64d1ad656ba648a1e47a83",
+    "https://www.legislation.gov.uk/ukpga/2012/10/2013-04-08/data.xml": "cdeb039a636a9dc9c418b7b209d2ae37aa920ae64cd2928ee55d5827f1ffd6e0",
+    "https://www.legislation.gov.uk/ukpga/2012/11/enacted/data.xml": "41385a9c293c816931649dc69887b0ad755f87a762dfd01a8be90b196a9c8ad9",
+    "https://www.legislation.gov.uk/ukpga/2012/11/2026-12-11/data.xml": "c08700d7fa27df837242b64869639b035dc3088b7a1a2ad90bd416b42ca73955",
+    "https://www.legislation.gov.uk/ukpga/2012/11/2012-12-31/data.xml": "6e423f89347e039319fc8c73d6c44363f590e6d56e23a88946199525f5ecbc13",
+    "https://www.legislation.gov.uk/ukpga/2012/11/2014-12-31/data.xml": "98d474c87c8d931b9913ed2c782f92472e9225f2abe1199e817802fffbb9db06",
+    "https://www.legislation.gov.uk/ukpga/2012/12/enacted/data.xml": "b09f924af6ff812b84572a43581ed744938246ca5f142d5e4a59bdb1b3fbf95f",
+    "https://www.legislation.gov.uk/ukpga/2012/12/2026-12-11/data.xml": "7664a5dd269a3f1f6d3aa2358651c9d27e9310a3cff7fc430ecabfb8845ece81",
+    "https://www.legislation.gov.uk/ukpga/2012/14/enacted/data.xml": "74d49ea267bf22dd02e1dbe968d5c2782a750094e7a1236800f376ea49a503ed",
+    "https://www.legislation.gov.uk/ukpga/2012/14/2026-12-11/data.xml": "3c0650d2a9bd902a8d51338732dabc9fab45ad01bf7c26ccfe66c165376d25d6",
+    "https://www.legislation.gov.uk/ukpga/2012/14/2012-12-31/data.xml": "36229e5e0d87726930fe31ffc4f7c940594a90920bb447a5776ae5f28a3a6f37",
+    "https://www.legislation.gov.uk/ukpga/2012/14/2014-12-31/data.xml": "0ab372caf238741da501f777c670faf1bc49731ba946d810b15dac56927e05a7",
+    "https://www.legislation.gov.uk/ukpga/2012/15/enacted/data.xml": "57b1dd8eac012f8f6fbb8772e263f75c12309f4b95a20cb7a40685f79c0422eb",
+    "https://www.legislation.gov.uk/ukpga/2012/15/2026-12-11/data.xml": "57d6fb44e3e09c55b6a458fcd9c28f3ce22bff018ed780cebe6e2b7a7252e1b5",
+    "https://www.legislation.gov.uk/ukpga/2012/17/enacted/data.xml": "af376c48c9a508fc7eedb4a09e3244cca3400374552cc11559f6d5db6c922b07",
+    "https://www.legislation.gov.uk/ukpga/2012/17/2026-12-11/data.xml": "3c9776383751455cb1737a79adcb0459a19a99f46abf2d06c606f14d9bef3230",
+    "https://www.legislation.gov.uk/ukpga/2012/17/2012-12-31/data.xml": "e9e97f802b51010c91c9fe13449c7067391408093a021143ff65d295ebae9598",
+    "https://www.legislation.gov.uk/ukpga/2012/19/enacted/data.xml": "55708bf29f74be431eb6513a2d57757ec29086f5faa0a83381761cbe86de6444",
+    "https://www.legislation.gov.uk/ukpga/2012/19/2026-12-11/data.xml": "86041dfc2a850e324196e503193722f80d32723db16bf55da42a09f8f55e791d",
+    "https://www.legislation.gov.uk/ukpga/2012/19/2012-12-31/data.xml": "9bbb6946f474d073bf1a35f3b1859485de4bfbd3760f3dd33c64f732032517c9",
+    "https://www.legislation.gov.uk/ukpga/2012/19/2014-12-31/data.xml": "4de112d9780f34452756ea83c640667146fbfb68636c38ca278c60fdf83f308f",
+    "https://www.legislation.gov.uk/ukpga/2012/21/enacted/data.xml": "c19b432d65db5a6026edf3bb7b3843b7e193f1cddb689250c1bac4aba00f9ddb",
+    "https://www.legislation.gov.uk/ukpga/2012/21/2026-12-11/data.xml": "a08629a60511cc789b233c4aadba0480c2f3ed47d0e1b9109fc7749393fc8444",
+    "https://www.legislation.gov.uk/ukpga/2012/23/enacted/data.xml": "1c999fd4faffa372321be04470905f5e834c6240ac5a3286e217f12f2f0b246c",
+    "https://www.legislation.gov.uk/ukpga/2012/23/2026-12-11/data.xml": "cffc11930685ba616cf8a7a453a6e6fa73a84d6bb4ddb2303c97ce73270603d5"
+  },
+  "originals": "0f351e2aaa953acb5dd5a40608e4c596a821865f9f5742958a8403d813dd8608",
+  "dated_inventory": "ee03f83388adba15dcd49269e19469e3fb4176a490daea54958fe2f84d0be7aa",
+  "counts": {
+    "unresolved": 1002,
+    "displayedEarlier": 1552,
+    "expressClause": 134
+  },
+  "acts": {
+    "anaw/2012/2": {
+      "absent_addresses": 5,
+      "clause": null,
+      "editions": [
+        "2012-12-31"
+      ],
+      "recovered": {}
+    },
+    "asp/2012/1": {
+      "absent_addresses": 154,
+      "clause": null,
+      "editions": [
+        "2018-04-19"
+      ],
+      "recovered": {
+        "asp/2012/1/section/1/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/1/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/1/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/a/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/a/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/a/iii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/d": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/2/e": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/d": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/e": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/f": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/4/g": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/5": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/5/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/5/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/6": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/6/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/1/6/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/10/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/10/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/10/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/10/3/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/10/3/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/4/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/4/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/5": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/5/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/11/5/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/12/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/12/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/1/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/1/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/a/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/a/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/a/iii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/2/b/iii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/2/4/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/1/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/1/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b/iii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b/iv": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/3/b/v": [
+          "scotland"
+        ],
+        "asp/2012/1/section/4/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a/iii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a/iv": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/a/v": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/1/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/5/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2/c/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/2/c/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/3/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/3/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/5": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/5/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/5/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/6": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/7": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/7/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/6/7/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/1/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/1/d": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/7/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/4": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/4/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/4/a/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/4/a/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/5": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/6": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/6/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/8/6/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/a/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/a/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/b/i": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/1/b/ii": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/2": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/2/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/2/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/2/c": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/2/d": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/3": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/3/a": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/3/b": [
+          "scotland"
+        ],
+        "asp/2012/1/section/9/3/c": [
+          "scotland"
+        ]
+      }
+    },
+    "asp/2012/2": {
+      "absent_addresses": 9,
+      "clause": null,
+      "editions": [
+        "2012-12-31"
+      ],
+      "recovered": {
+        "asp/2012/2/section/6/1": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/2": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/2/a": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/2/b": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/3": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/3/a": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/3/b": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/4": [
+          "scotland"
+        ],
+        "asp/2012/2/section/6/5": [
+          "scotland"
+        ]
+      }
+    },
+    "asp/2012/5": {
+      "absent_addresses": 11,
+      "clause": null,
+      "editions": [
+        "2012-12-31"
+      ],
+      "recovered": {}
+    },
+    "asp/2012/8": {
+      "absent_addresses": 45,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "asp/2012/8/schedule/3/paragraph/1/1": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/1/2": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/1/2/a": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/1/2/b": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/1/3/a": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/1/3/b": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/3/1": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/3/3": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/4/a": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/4/b": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/3/paragraph/4/c": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/1": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/2": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/2/b": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/3": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/3/a": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/3/b": [
+          "scotland"
+        ],
+        "asp/2012/8/schedule/7/paragraph/26/3/b/i": [
+          "scotland"
+        ],
+        "asp/2012/8/section/57/1": [
+          "scotland"
+        ],
+        "asp/2012/8/section/57/1/a": [
+          "scotland"
+        ],
+        "asp/2012/8/section/57/1/b": [
+          "scotland"
+        ],
+        "asp/2012/8/section/57/2": [
+          "scotland"
+        ],
+        "asp/2012/8/section/57/3": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/1": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/1/a": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/1/b": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/2": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3/a": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3/b": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3/c": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3/d": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/3/e": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/4": [
+          "scotland"
+        ],
+        "asp/2012/8/section/59/5": [
+          "scotland"
+        ]
+      }
+    },
+    "nia/2012/2": {
+      "absent_addresses": 33,
+      "clause": null,
+      "editions": [
+        "2015-07-23"
+      ],
+      "recovered": {
+        "nia/2012/2/section/1/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/1/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/1/3": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/a": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/b": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/c": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/d": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/e": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/f": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/2/g": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/3": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/4": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/2/5": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/3/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/3/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/3/3": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/4/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/4/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/5/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/5/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/1": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/a": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/b": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/c": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/d": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/e": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/f": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/2/g": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/3": [
+          "northernIreland"
+        ],
+        "nia/2012/2/section/6/4": [
+          "northernIreland"
+        ]
+      }
+    },
+    "nia/2012/3": {
+      "absent_addresses": 46,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "nia/2012/3/schedule/2/paragraph/3/1": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/3/2": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/3/3": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/3/4": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/3/5": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/3/6": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/4/a": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/4/b": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/4/c": [
+          "northernIreland"
+        ],
+        "nia/2012/3/schedule/2/paragraph/4/d": [
+          "northernIreland"
+        ],
+        "nia/2012/3/section/11/1": [
+          "northernIreland"
+        ],
+        "nia/2012/3/section/11/2": [
+          "northernIreland"
+        ],
+        "nia/2012/3/section/11/3": [
+          "northernIreland"
+        ],
+        "nia/2012/3/section/3/7/a": [
+          "northernIreland"
+        ],
+        "nia/2012/3/section/3/7/b": [
+          "northernIreland"
+        ]
+      }
+    },
+    "nia/2012/4": {
+      "absent_addresses": 19,
+      "clause": null,
+      "editions": [
+        "2015-07-23"
+      ],
+      "recovered": {
+        "nia/2012/4/section/1/1": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/1/2": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/2/1": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/2/2": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/1": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/a": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/b": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/c": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/d": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/e": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/f": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/2/g": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/3/3": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/4/1": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/4/2": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/5/1": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/5/2": [
+          "northernIreland"
+        ],
+        "nia/2012/4/section/5/3": [
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/5": {
+      "absent_addresses": 22,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/5/schedule/2/paragraph/6/1": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/2": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/2/a": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/2/b": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/3": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/3/a": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/3/a/i": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/3/a/ii": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/schedule/2/paragraph/6/3/b": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/section/96/11/a": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/5/section/96/11/b": [
+          "england",
+          "wales",
+          "scotland"
+        ]
+      }
+    },
+    "ukpga/2012/6": {
+      "absent_addresses": 8,
+      "clause": "section/12/6",
+      "editions": [],
+      "recovered": {
+        "ukpga/2012/6/section/11/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/11/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/11/1/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/11/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/11/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/11/2/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/2/5/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/6/section/2/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/7": {
+      "absent_addresses": 1213,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2013-04-08"
+      ],
+      "recovered": {
+        "ukpga/2012/7/schedule/10/paragraph/1/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/1/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/1/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/1/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/f": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/g": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/h": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/1/j": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/13": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/10/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/4/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/4/1/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/4/1/a/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/4/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/5/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/6/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/7/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/12/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/12/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/8/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/8/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/10/paragraph/9/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/1/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/10/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/11/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/11/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/11/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/12/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/13/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/13/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/13/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/13/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/14/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/14/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/14/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/14/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/14/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/3/b/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/15/3/b/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/17/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/2/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/3/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/4/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/4/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/5/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/5/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/5/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/6/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/6/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/6/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/6/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/6/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/7/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/7/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/7/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/7/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/7/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/8/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/8/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/9/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/9/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/18/paragraph/9/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/157/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/157/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/159/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/159/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/172/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/172/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/50/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/5/paragraph/50/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/1/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/10/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/10/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/f": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/g": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/h": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/j": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/k": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/l": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/m": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/n": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/o": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/2/p": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/11/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/12/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/12/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/13/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/2/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/2/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/3/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/4/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/5/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/7/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/7/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/7/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/7/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/7/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/8/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/9/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/6/paragraph/9/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/1/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/1/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/1/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/2/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/2/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/2/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/4/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/4/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/4/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/4/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/5/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/5/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/5/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/5/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/5/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/schedule/9/paragraph/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/7/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/100/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/a/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/a/iii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/c/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/c/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/c/iii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/5/c/iv": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/7/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/101/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/104/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/104/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/104/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/104/4/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/13": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/7/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/7/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/116/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/117/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/11": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/11/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/11/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/12/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/12/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/13": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/14": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/14/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/14/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/3/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/9/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/118/9/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/119/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/120/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/8/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/9/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/9/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/121/9/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/7/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/123/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/124/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/125/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/130/11/a": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/7/section/130/11/b": [
+          "england",
+          "wales",
+          "scotland"
+        ],
+        "ukpga/2012/7/section/138/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/138/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/5/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/a/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/b/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/6/b/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/142/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/156/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/156/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/199/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/199/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/200/15/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/200/15/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/f": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/g": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/h": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/j": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/k": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/l": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/7/m": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/8/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/213/8/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/13": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/215/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/216/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/237/10/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/250/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/252/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/252/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/253/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/253/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/b/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/b/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/2/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/262/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/263/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/263/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/271/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/271/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/1/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/1/a/ii": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/272/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/273/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/273/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/290/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/290/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/290/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/290/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/290/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/293/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/293/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/300/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/8/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/8/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/300/9": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/1/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/e": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/f": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/g": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/h": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/2/i": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/3/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/3/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/6/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/301/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/306/7/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/306/7/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/7/section/48/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/48/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/54/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/61/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/61/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/61/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/61/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/62/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/63/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/64/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/65/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/65/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/65/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/65/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/65/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/f": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/2/g": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/66/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/5/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/67/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/68/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/1/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/10/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/9": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/9/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/69/9/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/70/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/70/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/70/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/71/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/2/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/72/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/73/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/74/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/74/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/74/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/74/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/74/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/75/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/5/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/6/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/76/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/77/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/78/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/79/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/80/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/80/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/80/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/80/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/80/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/11/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/11/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/11/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/8/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/8/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/8/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/7/section/94/8/e": [
+          "england",
+          "wales"
+        ]
+      }
+    },
+    "ukpga/2012/9": {
+      "absent_addresses": 45,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/9/schedule/9/paragraph/10/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/10/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/141/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/141/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/141/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/141/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/schedule/9/paragraph/30/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/9/section/101/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/3/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/3/e": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/3/f": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/101/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/109/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/109/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/109/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/109/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/3/a/i": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/6/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/110/6/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/92/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/92/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/9/section/92/1/c": [
+          "england",
+          "wales"
+        ]
+      }
+    },
+    "ukpga/2012/10": {
+      "absent_addresses": 638,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2013-04-08"
+      ],
+      "recovered": {
+        "ukpga/2012/10/schedule/1/paragraph/28/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/28/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/28/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/28/4/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/30/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/30/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/36/1/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/44/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/1/paragraph/44/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/12/paragraph/43/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/12/paragraph/43/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/13/paragraph/12/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/13/paragraph/8/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/19/paragraph/20/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/19/paragraph/20/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/19/paragraph/20/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/19/paragraph/24/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/19/paragraph/24/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/11/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/11/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/11/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/12/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/12/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/12/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/14/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/14/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/15/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/15/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/15/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/15/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/15/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/22/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/22/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/25/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/34/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/34/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/34/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/34/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/34/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/36/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/21/paragraph/36/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/14/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/14/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/14/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/16/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/17/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/17/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/17/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/18/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/18/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/18/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/22/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/22/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/22/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/31/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/31/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/26/paragraph/31/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/44/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/44/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/45/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/45/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/53/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/5/paragraph/53/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/10/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/10/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/12/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/12/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/12/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/6/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/6/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/6/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/7/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/schedule/9/paragraph/7/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/109/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/109/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/109/7/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/109/7/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/110/10/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/2/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/3/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/145/3/d": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/10": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/12": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/12/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/12/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/13": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/14": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/146/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/147/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/64/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/65/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/65/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/65/5/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/65/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/66/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/5/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/67/7": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/69/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/69/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/69/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/69/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/69/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/70/8": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/71/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/72/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/72/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/72/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/72/6": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/73/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/73/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/74/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/74/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/74/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/74/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/77/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/10": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/10/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/10/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/5/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/6/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/7/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/7/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/7/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/77/9": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/10/section/79/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/79/2/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/81/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/82/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/82/2/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/1/c": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/2/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/83/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/84/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/84/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/84/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/84/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/10/section/84/4/b/i": [
+          "england",
+          "wales"
+        ]
+      }
+    },
+    "ukpga/2012/11": {
+      "absent_addresses": 43,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/11/section/13/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/13/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/13/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/13/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/11/section/26/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/12": {
+      "absent_addresses": 16,
+      "clause": "section/3/4",
+      "editions": [],
+      "recovered": {
+        "ukpga/2012/12/section/1/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/1/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/1/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/1/3/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/1/3/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/1/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/1": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/1/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/1/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/2": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/3": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/4": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/4/a": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/4/b": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/5": [
+          "england",
+          "wales"
+        ],
+        "ukpga/2012/12/section/2/6": [
+          "england",
+          "wales"
+        ]
+      }
+    },
+    "ukpga/2012/14": {
+      "absent_addresses": 250,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/14/schedule/16/paragraph/106/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/4/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/106/7/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/190/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/190/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/190/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/220/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/220/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/221/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/222/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/16/paragraph/222/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/20/paragraph/44/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/29/paragraph/12/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/13/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/13/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/13/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/14/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/14/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/14/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/21/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/5/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/22/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/23/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/25/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/27/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/29/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/29/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/29/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/29/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/3/paragraph/7/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/13/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/13/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/14/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/14/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/14/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/14/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/14/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/18/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/18/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/19/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/19/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/20/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/20/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/3/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/2/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/32/paragraph/5/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/10/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/10/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/12/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/12/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/13/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/13/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/15/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/15/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/15/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/16/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/16/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/16/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/22/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/22/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/9/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/5/paragraph/9/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/8/paragraph/21/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/schedule/8/paragraph/21/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/189/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/189/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/216/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/216/6/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/22/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/22/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/22/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/22/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/79/9": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/2/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/80/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/81/5/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/81/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/88/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/14/section/88/6/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/15": {
+      "absent_addresses": 6,
+      "clause": "section/2/1",
+      "editions": [],
+      "recovered": {
+        "ukpga/2012/15/section/1/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/15/section/1/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/15/section/1/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/15/section/2/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/15/section/2/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/15/section/2/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/17": {
+      "absent_addresses": 2,
+      "clause": null,
+      "editions": [
+        "2012-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/17/schedule/3/paragraph/31/b": [
+          "england",
+          "wales"
+        ]
+      }
+    },
+    "ukpga/2012/19": {
+      "absent_addresses": 19,
+      "clause": null,
+      "editions": [
+        "2012-12-31",
+        "2014-12-31"
+      ],
+      "recovered": {
+        "ukpga/2012/19/section/62/3/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/21": {
+      "absent_addresses": 46,
+      "clause": "section/121",
+      "editions": [],
+      "recovered": {
+        "ukpga/2012/21/schedule/15/paragraph/10/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/15/paragraph/10/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/15/paragraph/9/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/15/paragraph/9/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/18/paragraph/132/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/18/paragraph/132/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/18/paragraph/132/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/18/paragraph/132/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/schedule/18/paragraph/132/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/8/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/8/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/102/8/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/107/2/g/i": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/107/2/g/ii": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/107/2/g/iii": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/107/2/g/iv": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/a/i": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/a/ii": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/a/iii": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/10/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/7/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/7/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/7/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/8/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/8/a/i": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/8/a/ii": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/8/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/8/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/9/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/16/9/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/25/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/25/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/55/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/55/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/55/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/21/section/55/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    },
+    "ukpga/2012/23": {
+      "absent_addresses": 58,
+      "clause": "section/20",
+      "editions": [],
+      "recovered": {
+        "ukpga/2012/23/section/12/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/1/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/1/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/6/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/6/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/6/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/6/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/12/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/1": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/1/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/1/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/2": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/2/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/2/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/3": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/4": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/4/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/4/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/5": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/6": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7/c": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7/d": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/7/e": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/13/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/2/1/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/2/1/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/6/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/6/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/8/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/8/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/3/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/3/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/4/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/4/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/5/a": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/5/b": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/7": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ],
+        "ukpga/2012/23/section/9/8": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      }
+    }
+  },
+  "proof_rows": 2554,
+  "proof_cases": 68,
+  "models": {
+    "audit/annual_extent.py": "01c26018ca653dd5a453530b1abc74ce7a6d4857e061d51f0455b9d809c28bb0",
+    "UKLaw/Interpretation/HistoricalExtent.lean": "80cd88c40fd03c411e48dadb8e4021d7f6466ad4a41e9a513c3bcf4d3dd7126f",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "UKLaw/Interpretation/ProvisionVersions.lean": "f1b552b41f24ef685d0b4ab95fec65948c348987ff6c0aef8a8e3d2be55f139e"
+  },
+  "proof_sha256": "cff65b110f05aa493a197dbaaf7f8e49251c0936e57de014191356d6dc3e0f42"
+}

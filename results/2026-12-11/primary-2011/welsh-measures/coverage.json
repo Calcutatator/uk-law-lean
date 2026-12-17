@@ -1,0 +1,757 @@
+{
+  "year": 2011,
+  "as_of": "2026-12-11",
+  "counts": {
+    "registrations": 7,
+    "editions": 28,
+    "missing_editions": 0,
+    "bilingual_original_dates": 7,
+    "catalogue_date_differences": 7,
+    "measures_with_metadata_date_differences": 7,
+    "dated_preambles_omitted": 2,
+    "effects_pages": 20,
+    "effect_entries": 1551,
+    "coming_into_force_entries": 1219
+  },
+  "measures": {
+    "mwa/2011/1": {
+      "title": "Welsh Language (Wales) Measure 2011 / Mesur y Gymraeg (Cymru) 2011",
+      "catalogue_creation_date": "2011-02-21",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Welsh Language (Wales) Measure 2011",
+          "clml_number": "2011 nawm 1",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-02-21",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 7 December 2010 and approved by Her Majesty in Council on 9 February 2011, enacts the following provisions:–",
+          "preamble_dates": {
+            "passed": "2010-12-07",
+            "approved_in_council": "2011-02-09"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 45
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur y Gymraeg (Cymru) 2011",
+          "clml_number": "2011 mccc 1",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-02-21",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 7 Rhagfyr 2010 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 9 Chwefror 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2010-12-07",
+            "approved_in_council": "2011-02-09"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 49
+        },
+        "dated": {
+          "language": "en",
+          "title": "Welsh Language (Wales) Measure 2011",
+          "clml_number": "2011 nawm 1",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 7 December 2010 and approved by Her Majesty in Council on 9 February 2011, enacts the following provisions:–",
+          "preamble_dates": {
+            "passed": "2010-12-07",
+            "approved_in_council": "2011-02-09"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 45
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur y Gymraeg (Cymru) 2011",
+          "clml_number": "2011 mccc 1",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-02-21",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 7 Rhagfyr 2010 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 9 Chwefror 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2010-12-07",
+            "approved_in_council": "2011-02-09"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 49
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2010-12-07",
+        "approved_in_council": "2011-02-09"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 660,
+        "distinct_effect_uris": 660,
+        "coming_into_force_entries": 534,
+        "types": {
+          "coming into force": 534,
+          "entry inserted": 1,
+          "entry omitted": 6,
+          "inserted": 2,
+          "omitted": 3,
+          "substituted": 4,
+          "word substituted": 2,
+          "words inserted": 31,
+          "words omitted": 54,
+          "words substituted": 23
+        }
+      }
+    },
+    "mwa/2011/2": {
+      "title": "Rights of Children and Young Persons (Wales) Measure 2011 / Mesur Hawliau Plant a Phobl Ifanc (Cymru) 2011",
+      "catalogue_creation_date": "2011-03-23",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Rights of Children and Young Persons (Wales) Measure 2011",
+          "clml_number": "2011 nawm 2",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-03-23",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 18 January 2011 and approved by Her Majesty in Council on 16 March 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-01-18",
+            "approved_in_council": "2011-03-16"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Hawliau Plant a Phobl Ifanc (Cymru) 2011",
+          "clml_number": "2011 mccc 2",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-03-23",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 18 Ionawr 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar [16 Mawrth 2011], yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-01-18",
+            "approved_in_council": "2011-03-16"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated": {
+          "language": "en",
+          "title": "Rights of Children and Young Persons (Wales) Measure 2011",
+          "clml_number": "2011 nawm 2",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 18 January 2011 and approved by Her Majesty in Council on 16 March 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-01-18",
+            "approved_in_council": "2011-03-16"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Hawliau Plant a Phobl Ifanc (Cymru) 2011",
+          "clml_number": "2011 mccc 2",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-03-23",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 18 Ionawr 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar [16 Mawrth 2011], yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-01-18",
+            "approved_in_council": "2011-03-16"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-01-18",
+        "approved_in_council": "2011-03-16"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 17,
+        "distinct_effect_uris": 17,
+        "coming_into_force_entries": 15,
+        "types": {
+          "applied": 2,
+          "coming into force": 15
+        }
+      }
+    },
+    "mwa/2011/3": {
+      "title": "Domestic Fire Safety (Wales) Measure 2011 (repealed) / Mesur Diogelwch Tân Domestig (Cymru) 2011 (diddymwyd)",
+      "catalogue_creation_date": "2011-04-14",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Domestic Fire Safety (Wales) Measure 2011",
+          "clml_number": "2011 nawm 3",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-04-14",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 16 February 2011 and approved by her Majesty in Council on 7 April 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-02-16",
+            "approved_in_council": "2011-04-07"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Diogelwch Tân Domestig (Cymru) 2011",
+          "clml_number": "2011 mccc 3",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-04-14",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 16 Chwefror 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 7 Ebrill 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-02-16",
+            "approved_in_council": "2011-04-07"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated": {
+          "language": "en",
+          "title": "Domestic Fire Safety (Wales) Measure 2011 (repealed)",
+          "clml_number": "2011 nawm 3",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "preamble_dates": null,
+          "preamble_omitted": true,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Diogelwch Tân Domestig (Cymru) 2011 (diddymwyd)",
+          "clml_number": "2011 mccc 3",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-04-14",
+          "preamble": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "preamble_dates": null,
+          "preamble_omitted": true,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-02-16",
+        "approved_in_council": "2011-04-07"
+      },
+      "dated_preambles": {
+        "dated": "omitted",
+        "dated_cy": "omitted"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 33,
+        "distinct_effect_uris": 33,
+        "coming_into_force_entries": 24,
+        "types": {
+          "coming into force": 24,
+          "inserted": 1,
+          "repealed": 1,
+          "word omitted": 1,
+          "words inserted": 3,
+          "words substituted": 3
+        }
+      }
+    },
+    "mwa/2011/4": {
+      "title": "Local Government (Wales) Measure 2011 / Mesur Llywodraeth Leol (Cymru) 2011",
+      "catalogue_creation_date": "2011-05-17",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Local Government (Wales) Measure 2011",
+          "clml_number": "2011 mccc 4",
+          "number_in_other_language": true,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 15 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:–",
+          "preamble_dates": {
+            "passed": "2011-03-15",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 3
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Llywodraeth Leol (Cymru) 2011",
+          "clml_number": "2011 mccc 4",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cendlaethol Cymru ar 15 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-15",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": true,
+          "unapplied_effect_elements": 2
+        },
+        "dated": {
+          "language": "en",
+          "title": "Local Government (Wales) Measure 2011",
+          "clml_number": "2011 nawm 4",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 15 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:–",
+          "preamble_dates": {
+            "passed": "2011-03-15",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 3
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Llywodraeth Leol (Cymru) 2011",
+          "clml_number": "2011 mccc 4",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cendlaethol Cymru ar 15 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-15",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": true,
+          "unapplied_effect_elements": 2
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-03-15",
+        "approved_in_council": "2011-05-10"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 522,
+        "distinct_effect_uris": 522,
+        "coming_into_force_entries": 343,
+        "types": {
+          "applied": 1,
+          "applied (with modifications)": 2,
+          "coming into force": 343,
+          "excluded": 2,
+          "excluded (conditional)": 1,
+          "inserted": 30,
+          "modified": 2,
+          "modified (temp.)": 2,
+          "omitted": 30,
+          "repealed": 5,
+          "substituted": 6,
+          "substituted for s. 147(9)": 1,
+          "substituted for s. 58(3)(a)": 1,
+          "word omitted": 3,
+          "word substituted": 12,
+          "words inserted": 30,
+          "words omitted": 10,
+          "words repealed": 2,
+          "words substituted": 39
+        }
+      }
+    },
+    "mwa/2011/5": {
+      "title": "Housing (Wales) Measure 2011 / Mesur Tai (Cymru) 2011",
+      "catalogue_creation_date": "2011-05-17",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Housing (Wales) Measure 2011",
+          "clml_number": "2011 nawm 5",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 22 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 1
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Tai (Cymru) 2011",
+          "clml_number": "2011 mccc 5",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 22 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 1
+        },
+        "dated": {
+          "language": "en",
+          "title": "Housing (Wales) Measure 2011",
+          "clml_number": "2011 nawm 5",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 22 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 1
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Tai (Cymru) 2011",
+          "clml_number": "2011 mccc 5",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 22 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 1
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-03-22",
+        "approved_in_council": "2011-05-10"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 230,
+        "distinct_effect_uris": 230,
+        "coming_into_force_entries": 227,
+        "types": {
+          "coming into force": 227,
+          "omitted": 1,
+          "repealed": 1,
+          "savings for amendments by 2018 anaw 1, s. 6, Sch. 6": 1
+        }
+      }
+    },
+    "mwa/2011/6": {
+      "title": "Safety on Learner Transport (Wales) Measure 2011 / Mesur Diogelwch ar Gludiant i Ddysgwyr (Cymru) 2011",
+      "catalogue_creation_date": "2011-05-17",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Safety on Learner Transport (Wales) Measure 2011",
+          "clml_number": "2011 nawm 6",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 22 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Diogelwch ar Gludiant i Ddysgwyr (Cymru) 2011",
+          "clml_number": "2011 mccc 6",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 22 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated": {
+          "language": "en",
+          "title": "Safety on Learner Transport (Wales) Measure 2011",
+          "clml_number": "2011 nawm 6",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 22 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Diogelwch ar Gludiant i Ddysgwyr (Cymru) 2011",
+          "clml_number": "2011 mccc 6",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 22 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-22",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-03-22",
+        "approved_in_council": "2011-05-10"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 18,
+        "distinct_effect_uris": 18,
+        "coming_into_force_entries": 18,
+        "types": {
+          "coming into force": 18
+        }
+      }
+    },
+    "mwa/2011/7": {
+      "title": "Education (Wales) Measure 2011 / Mesur Addysg (Cymru) 2011",
+      "catalogue_creation_date": "2011-05-17",
+      "editions": {
+        "original": {
+          "language": "en",
+          "title": "Education (Wales) Measure 2011",
+          "clml_number": "2011 nawm 7",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "This Measure, passed by the National Assembly for Wales on 29 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-29",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "original_cy": {
+          "language": "cy",
+          "title": "Mesur Addysg (Cymru) 2011",
+          "clml_number": "2011 mccc 7",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 29 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-29",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated": {
+          "language": "en",
+          "title": "Education (Wales) Measure 2011",
+          "clml_number": "2011 nawm 7",
+          "number_in_other_language": false,
+          "metadata_enactment_date": null,
+          "preamble": "This Measure, passed by the National Assembly for Wales on 29 March 2011 and approved by Her Majesty in Council on 10 May 2011, enacts the following provisions:—",
+          "preamble_dates": {
+            "passed": "2011-03-29",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        },
+        "dated_cy": {
+          "language": "cy",
+          "title": "Mesur Addysg (Cymru) 2011",
+          "clml_number": "2011 mccc 7",
+          "number_in_other_language": false,
+          "metadata_enactment_date": "2011-05-17",
+          "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 29 Mawrth 2011 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 10 Mai 2011, yn deddfu'r darpariaethau a ganlyn:—",
+          "preamble_dates": {
+            "passed": "2011-03-29",
+            "approved_in_council": "2011-05-10"
+          },
+          "preamble_omitted": false,
+          "assembly_spelling_differs_from_long_title": false,
+          "unapplied_effect_elements": 0
+        }
+      },
+      "missing_editions": [],
+      "original_preambles": "agree",
+      "original_dates": {
+        "passed": "2011-03-29",
+        "approved_in_council": "2011-05-10"
+      },
+      "dated_preambles": {
+        "dated": "agree",
+        "dated_cy": "agree"
+      },
+      "catalogue_differs_from_approval": true,
+      "metadata_dates_differing_from_approval": [
+        "original",
+        "original_cy",
+        "dated_cy"
+      ],
+      "effects": {
+        "entries": 71,
+        "distinct_effect_uris": 71,
+        "coming_into_force_entries": 58,
+        "types": {
+          "coming into force": 58,
+          "inserted": 1,
+          "omitted": 6,
+          "substituted": 1,
+          "words omitted": 2,
+          "words substituted": 3
+        }
+      }
+    }
+  },
+  "in_force_denominator": null,
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100": "d5bb0f92956a560890d55d03cc4d0a645c1c5c2c883a1e254114730d5c437807",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=2": "1ca915026bd1b260ccef3e6badd50a93a2af4d9b44d879547689d17715f6642b",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=3": "d36f05829776b07f768765fa9facbe677249f95e1f57cbadee6205c4ca7a6e02",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=4": "bbc6030f51f5ead798e10daa7d27e17c3a01fa5652840739adc15cbd6c9d83c9",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=5": "8bcb685931aaab68fc6f9f971104124989e150ec9b78f2259bf52acc371ffa2f",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=6": "b8dfc42e5fa8b2423c4617675a34727657c3ab13da34060f82d69ffd43969623",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=7": "9b2681a489cdcbda84bea3c97fb512f56092998fe0a5febdb3aae863386c9632",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/2/data.feed?results-count=100": "be510050e5c1776b9e10e64f8747af01e1ee5e322fd2ffe1586966cacd21e4ed",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/3/data.feed?results-count=100": "0cbf8f84556991cdf13e3476a2e6161ad4c34a822810dc8b6cf4461c09f70c64",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100": "f7e65ee37f84f7980e359a1208c735f376a4b7215742c635eb3f15ef0c7c94a9",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=2": "f7611a76a9ddda5621b48fea673104dc02b80c76fe8c2930893c711923c65047",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=3": "0b300f566b5138face2ab388058682993469443499cc769e9e3f5c22385609fd",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=4": "5080885bdb8bfaf527bad73aac3b9ea890d63281c62abe9f5361fe4523beb068",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=5": "eafd09bd4cf684714147faa522586b6999f217e9caf9410cde2f8c8b1199f10f",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=6": "af62ed155e5c576149f10716f74e5366cb10de6b4e85018f5e78cd34b33834bb",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100": "aee41e1f0a1ceaac648a3f86d1930b41a12d32d7e5637b2e293a92b379373b3b",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100&sort=modified&page=2": "3fd9da38f5d979778f87e02fd1e231d0b63c473872391c91a00f8260e02b02e6",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100&sort=modified&page=3": "1c647b800db86beb3899699ca063723aa97195c423d800364e8c84ae373cbafe",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/6/data.feed?results-count=100": "dceff5a9873eb0bc60e23c87f583c0fb1d628c38d7763b5f860f277c56240141",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/7/data.feed?results-count=100": "41e2d656a418934de66ae264200a37db19d9958bfcec77ca4df9d9cb60bdb9f5",
+    "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/data.xml": "dc7d0fe40cf5c3d5c280ecaeee852d55f1fb0ed59a0b25e7333a894244771641",
+    "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/welsh/data.xml": "32b2528558fc6432994571b84f8f4f42c0b227003dd8c79dfd9816a7e8c71d9a",
+    "https://www.legislation.gov.uk/mwa/2011/1/enacted/data.xml": "f4143fc52662ee763a38aea26ae23fbe0f30438c51dd44ea1faf3f74b36ee5df",
+    "https://www.legislation.gov.uk/mwa/2011/1/enacted/welsh/data.xml": "5cbfba95ceea715fd2a146ffc3e02d23401c0d3f471dcc2490765371ff660c2c",
+    "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/data.xml": "ba39ae4d2650cfc3b606338a548dab67295eec0a944789a11c85b08083661e2f",
+    "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/welsh/data.xml": "b40402ed07c713616462307de84ad404821ceb5985dd0a829c85c1e465a4f22e",
+    "https://www.legislation.gov.uk/mwa/2011/2/enacted/data.xml": "b856cbe6b8a9db91f66d1e98373fc0bd72445f65e3ddc62981d4242219ba91e7",
+    "https://www.legislation.gov.uk/mwa/2011/2/enacted/welsh/data.xml": "b2809cd1fb690e6e7274d38014d15183d68a189461e5452b213b494d4e1ce4c6",
+    "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/data.xml": "825290b2213d782abd4fc09fee6eef11c62dfadd1e1330566fdbf6f0a090b37b",
+    "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/welsh/data.xml": "d042af3f3b0203d082f45ff2644ee5298b2dd9d15915fd84458dd34737670deb",
+    "https://www.legislation.gov.uk/mwa/2011/3/enacted/data.xml": "f52f973cc76231cee49eb9835f7dcd66836846d71bcc5c244bab8d1af443edd9",
+    "https://www.legislation.gov.uk/mwa/2011/3/enacted/welsh/data.xml": "bfa00a105f9d23e57ccffcede70526bf162d5306e1af42cd88869b01293318e7",
+    "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/data.xml": "65549c0544f2dc010f1755dd4ea5a70089d7a6e5033df28e88f4bea8fe96f347",
+    "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/welsh/data.xml": "e8e9706d40dff31a1290c46e455d9827d38620bd2f3018ccaf454d83b4da8845",
+    "https://www.legislation.gov.uk/mwa/2011/4/enacted/data.xml": "91464c62e4f6f25a9fcdf956703e0c63cc43370f298c56f0f0899a6b7ca07e96",
+    "https://www.legislation.gov.uk/mwa/2011/4/enacted/welsh/data.xml": "77c712011402874cecadb34391259cde13c95132aba7c5c783738e4fd10ab53c",
+    "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/data.xml": "2027707f2336ecb8a6daf9efa591df456d4425060d06bed2750aa566f0b0c8b1",
+    "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/welsh/data.xml": "b06a4bfa0c13c9e1b139efd7cbbe8708e7b5181fb1fc6d2de0c45480262d60fc",
+    "https://www.legislation.gov.uk/mwa/2011/5/enacted/data.xml": "ebcfb4b8a4779bc7da2bb4d6066cae43efcc92798398824fd540d585eec57134",
+    "https://www.legislation.gov.uk/mwa/2011/5/enacted/welsh/data.xml": "f810d0b44de790212e73fa360b7cde3fcf6be587727ea53aeeb5437e7b3b739e",
+    "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/data.xml": "63b042afbeeb0f9d19d9199fbede6ac9d9aec30a5805379e75ef2c80e25731dd",
+    "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/welsh/data.xml": "1d101bd1795587f23ad7d9f206077731ed64c793c41886bb69496932eb1d17fc",
+    "https://www.legislation.gov.uk/mwa/2011/6/enacted/data.xml": "7f9f2792fee728804aafe883dad229f73037fce5f12ba17faf14f17b31531ee2",
+    "https://www.legislation.gov.uk/mwa/2011/6/enacted/welsh/data.xml": "a223705f51424cb37663670bdbdb8e929cb1afbb06ebb3e284b988b11fea73c0",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/data.xml": "b6ac3fa551c5add13466fba9989f1c4ec50ada686caed12ee95022a310121a27",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/welsh/data.xml": "88450df4b7f690a1abd95b7688ff200c90a58a0b453228dcbb7ac8ac841949e7",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/data.xml": "f791950b652cc8b9ff0dcdbfebe865c13317b43ae4970f9ce50d2677f22fbc1e",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/welsh/data.xml": "d092793cdd9d297abf76aef895b82308a82543eecd2f69109cdbdca84c36ec02",
+    "https://www.legislation.gov.uk/primary/2011/data.feed?results-count=200": "6f1293e6ecd634795ecaf09ec12f9eb6b98399a8f0e91660755c07b9fb060207"
+  },
+  "reader_hashes": {
+    "audit/welsh_measures.py": "16f011c13aade390c2013ef010001c2888ae32d92a425192b72bc43e9cf3e3fe",
+    "audit/published_inventory.py": "ad0fc65839028cdd722b037ce9459e1efc2a4a8947996cb649deb477c23e0c58",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "UKLaw/Interpretation/Scope.lean": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/SourceDates.lean": "3d66d38579037dcf454801f8e811bbb453b46f87395b17fec448f3f6bfee9829"
+  },
+  "artifact_hashes": {
+    "sources.json": "777b46091418066138cfc518d276a93205ad056528975753dc4b25fa603b99ff",
+    "Checked.lean": "180c7338a8d48e73731e097b9994f14b5aadde925cd2af0bd821ef934ec360b0",
+    "README.md": "652987830db11a050378b71e77150cba829cfe57ec606e89ce9c829149c760e8"
+  }
+}

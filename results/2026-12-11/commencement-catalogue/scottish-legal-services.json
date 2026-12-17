@@ -1,0 +1,401 @@
+{
+  "as_of": "2026-12-11",
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asp/2025/8/enacted/data.xml",
+    "sha256": "e2fe3a2479e4cfb484c36ad8588badf9fdddcb76feee677d6849e6274b390e4d"
+  },
+  "appointment_power": {
+    "section/103/3": [
+      "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint."
+    ],
+    "section/103/4/b": [
+      "make different provision for different purposes."
+    ]
+  },
+  "instruments": {
+    "ssi/2026/96": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/96/made/data.xml",
+      "sha256": "709165ed36fa1751803446bd83c0d710208228a23e7280e15ba6deb1e2d3b31e"
+    },
+    "ssi/2026/357": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/357/made/data.xml",
+      "sha256": "f8801110e6885fb35fbf9573a7866460b4622130b29cbc52852cf0ab0dbc4728"
+    }
+  },
+  "stages": {
+    "lordPresident": {
+      "item": "ssi/2026/96",
+      "reviewed_scope": [
+        "section/16",
+        "section/5",
+        "section/6"
+      ],
+      "clause": "schedule/1/table/row/2",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-03-05",
+      "provision_citations": [
+        "Part 1"
+      ],
+      "included": [
+        "part/1",
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "section/24",
+        "section/25",
+        "section/26",
+        "section/27",
+        "section/28",
+        "section/29",
+        "section/30",
+        "section/31",
+        "section/32",
+        "section/33",
+        "section/34",
+        "section/35",
+        "section/36",
+        "section/37"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of the Lord President making rules under section 95",
+          "holds": true,
+          "clauses": [
+            "regulation/2/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "5 March 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in schedule 1 of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in schedule 1, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Part 1 (sections 1 to 37)",
+        "Regulatory framework",
+        "For the purpose of the Lord President making rules under section 95."
+      ]
+    },
+    "lawSociety": {
+      "item": "ssi/2026/96",
+      "reviewed_scope": [
+        "section/5"
+      ],
+      "clause": "schedule/2/table/row/2",
+      "date_clause": "regulation/2/3",
+      "expression": "namedDay",
+      "day": "2026-07-01",
+      "provision_citations": [
+        "Section 5"
+      ],
+      "included": [
+        "section/5"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of the Law Society of Scotland preparing its rules for authorising and regulating legal businesses in accordance with section 48",
+          "holds": true,
+          "clauses": [
+            "regulation/2/4"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/3": "1 July 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in schedule 2 of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/4": "Where a purpose is specified in column 3 of the table in schedule 2, the corresponding provision in column 1 comes into force in accordance with paragraph (3) only for that purpose."
+      },
+      "table_cells": [
+        "Section 5",
+        "Meaning of “legal services” and “legal services provider”",
+        "For the purpose of the Law Society of Scotland preparing its rules for authorising and regulating legal businesses in accordance with section 48."
+      ]
+    },
+    "remainingDefinitions": {
+      "item": "ssi/2026/357",
+      "reviewed_scope": [
+        "section/5",
+        "section/6"
+      ],
+      "clause": "schedule/part/1/table/row/3",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2027-01-01",
+      "provision_citations": [
+        "Sections 5 and 6"
+      ],
+      "included": [
+        "section/5",
+        "section/6"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": true,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 January 2027 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Parts 1 or 2 of the schedule, the corresponding provision in column 1 of that table comes into force in accordance with paragraph (1) or (2) only for that purpose."
+      },
+      "remaining_purposes": true,
+      "table_cells": [
+        "Sections 5 and 6",
+        "Meaning of key expressions",
+        "For all remaining purposes."
+      ]
+    },
+    "remainingRegister": {
+      "item": "ssi/2026/357",
+      "reviewed_scope": [
+        "section/16"
+      ],
+      "clause": "schedule/part/2/table/row/6",
+      "date_clause": "regulation/2/2",
+      "expression": "namedDay",
+      "day": "2027-07-01",
+      "provision_citations": [
+        "Section 16"
+      ],
+      "included": [
+        "section/16"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": true,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/2": "1 July 2027 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 2 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Parts 1 or 2 of the schedule, the corresponding provision in column 1 of that table comes into force in accordance with paragraph (1) or (2) only for that purpose."
+      },
+      "remaining_purposes": true,
+      "table_cells": [
+        "Section 16",
+        "Register of regulated legal services providers",
+        "For all remaining purposes."
+      ]
+    }
+  },
+  "effects": [
+    {
+      "provision": "section/5",
+      "instrument": "ssi/2026/357",
+      "clause": "reg. 2(1) sch. Pt. 1",
+      "day": "2027-01-01",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-357-ezfrhgb6-6"
+    },
+    {
+      "provision": "section/5",
+      "instrument": "ssi/2026/96",
+      "clause": "reg. 2(1)(2) sch. 1",
+      "day": "2026-03-05",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-96-3h0tnxd6-9"
+    },
+    {
+      "provision": "section/5",
+      "instrument": "ssi/2026/96",
+      "clause": "reg. 2(3)(4) sch. 2",
+      "day": "2026-07-01",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-96-3h0tnxd6-77"
+    },
+    {
+      "provision": "section/5",
+      "instrument": "asp/2025/8",
+      "clause": "s. 103(3)",
+      "day": null,
+      "effect_url": "http://www.legislation.gov.uk/id/effect/key-105cce2711379f05032b1d2dfa8a48e4"
+    },
+    {
+      "provision": "section/6",
+      "instrument": "ssi/2026/357",
+      "clause": "reg. 2(1) sch. Pt. 1",
+      "day": "2027-01-01",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-357-ezfrhgb6-7"
+    },
+    {
+      "provision": "section/6",
+      "instrument": "ssi/2026/96",
+      "clause": "reg. 2(1)(2) sch. 1",
+      "day": "2026-03-05",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-96-3h0tnxd6-10"
+    },
+    {
+      "provision": "section/6",
+      "instrument": "asp/2025/8",
+      "clause": "s. 103(3)",
+      "day": null,
+      "effect_url": "http://www.legislation.gov.uk/id/effect/key-6d5ba3e6a655791ac154ee9ad6a9557b"
+    },
+    {
+      "provision": "section/16",
+      "instrument": "ssi/2026/357",
+      "clause": "reg. 2(2) sch. Pt. 2",
+      "day": "2027-07-01",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-357-ezfrhgb6-46"
+    },
+    {
+      "provision": "section/16",
+      "instrument": "ssi/2026/96",
+      "clause": "reg. 2(1)(2) sch. 1",
+      "day": "2026-03-05",
+      "effect_url": "http://www.legislation.gov.uk/id/effect/ssi-2026-96-3h0tnxd6-20"
+    },
+    {
+      "provision": "section/16",
+      "instrument": "asp/2025/8",
+      "clause": "s. 103(3)",
+      "day": null,
+      "effect_url": "http://www.legislation.gov.uk/id/effect/key-8d265a5d04dad0170f40fc96445cc6d9"
+    }
+  ],
+  "effects_feeds": {
+    "ssi/2026/96": {
+      "path": "/changes/affected/ssi/2026/96/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/96/data.feed?results-count=100",
+          "sha256": "08941469f7edfd41e9ecdb24c9f7185082fcf31ad1d776748f4bb9519ac00e7d",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T17:09:28.309443Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "ssi/2026/357": {
+      "path": "/changes/affected/ssi/2026/357/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/357/data.feed?results-count=100",
+          "sha256": "78662b1ae35ec114276618ab53dee8b1c632a75fb3fb7b6f3533f7f627276f59",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T17:09:33.310452Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "asp/2025/8": {
+      "path": "/changes/affected/asp/2025/8/data.feed",
+      "total_reported": 399,
+      "unique_entries": 399,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/8/data.feed?results-count=100",
+          "sha256": "19ef9289319c356da79c885ecef9fc6bddaeb48bfc292ad1f57da50e6bbe033d",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T17:09:38.310498Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/8/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "4922866522f65a1d39b9ef4ae1e3f6309f9cd9bab400ca12ab595a1a47be0c76",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T17:09:43.753913Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/8/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "2f592faf226984c0a9a807419571eace2f6bb84e291fc29a4bad22c6ae68d2c5",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-11T17:09:48.697294Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/8/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "d2ee7a34959428c3f330dd43335b8124f1b4de76b91b890cdea6ee44fc0cd3ee",
+          "start": 301,
+          "entries": 99,
+          "updated": "2026-12-11T17:09:53.332966Z",
+          "effect_entries": 99
+        }
+      ]
+    }
+  },
+  "dated_provisions": {
+    "section/16": {
+      "url": "https://www.legislation.gov.uk/asp/2025/8/section/16/2026-12-11/data.xml",
+      "sha256": "f34bcf9759c73b9588b428f1ce63834231cd3d9f850bc159c64fcdc321a53cd2",
+      "notes": [
+        "S. 16 not in force at Royal Assent, see s. 103(3)",
+        "S. 16 in force at 5.3.2026 for specified purposes by S.S.I. 2026/96, reg. 2(1)(2), sch. 1"
+      ]
+    },
+    "section/5": {
+      "url": "https://www.legislation.gov.uk/asp/2025/8/section/5/2026-12-11/data.xml",
+      "sha256": "7deb1e0f855105c36ecbe5a32ca124b6eb5806b965b4315f3ae47caf01f4343a",
+      "notes": [
+        "S. 5 not in force at Royal Assent, see s. 103(3)",
+        "S. 5 in force at 5.3.2026 for specified purposes by S.S.I. 2026/96, reg. 2(1)(2), sch. 1",
+        "S. 5 in force at 1.7.2026 for specified purposes by S.S.I. 2026/96, reg. 2(3)(4), sch. 2"
+      ]
+    },
+    "section/6": {
+      "url": "https://www.legislation.gov.uk/asp/2025/8/section/6/2026-12-11/data.xml",
+      "sha256": "0184836e91aa80c8a93901a1b8c863004cab840fd75c1091a6f227b84138db4e",
+      "notes": [
+        "S. 6 not in force at Royal Assent, see s. 103(3)",
+        "S. 6 in force at 5.3.2026 for specified purposes by S.S.I. 2026/96, reg. 2(1)(2), sch. 1"
+      ]
+    }
+  },
+  "transition": {
+    "clause": "regulation/3",
+    "wording": "The requirement in section 16(2)(a)(iv) and (2)(b)(iv) of the Act for the register to contain details of any sanction resulting from disciplinary action taken against an individual or, as the case may be, a body applies only in relation to any sanction imposed by a relevant disciplinary body in connection with a complaint received on or after 1 July 2027.",
+    "sanction_fields": [
+      "section/16/2/a/iv",
+      "section/16/2/b/iv"
+    ],
+    "bodies": [
+      "The Association of Construction Attorneys",
+      "The Faculty of Advocates",
+      "The Law Society of Scotland",
+      "The Tribunal"
+    ],
+    "complaint_cutoff": "2027-07-01"
+  },
+  "lean_facts_sha256": "690c9c5b63e713efe880d0512e745b85ce6a5468b486c5c5aec5f19033d8c634"
+}

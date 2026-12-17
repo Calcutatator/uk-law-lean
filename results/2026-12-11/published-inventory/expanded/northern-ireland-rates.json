@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-11",
+  "printed": {
+    "former": {
+      "url": "https://www.legislation.gov.uk/nisi/1972/1633/pdfs/uksi_19721633_en.pdf",
+      "sha256": "454dc3defbf3d300430cc797a391a5adfe8241cf4c652047ae7dec40c10d5320",
+      "file": "gap-mirror/official-prints/nisi-1972-1633--uksi_19721633_en.pdf"
+    },
+    "commencement": {
+      "url": "https://www.legislation.gov.uk/nisro/1973/47/pdfs/nisro_19730047_en.pdf",
+      "sha256": "8385f2074cd12ca6234a7fdf216ed21a0c797b53bf3d73ed83beafa50484b679",
+      "file": "ni-rates/commencement-1973.pdf"
+    },
+    "modifications": {
+      "url": "https://www.legislation.gov.uk/nisro/1973/48/pdfs/nisro_19730048_en.pdf",
+      "sha256": "bff7fe236c3be2f6d76eb713af3088f3c3ec756f0dacda5b0b91e10ac7c238ca",
+      "file": "ni-rates/transitional-1973.pdf"
+    },
+    "replacement": {
+      "url": "https://www.legislation.gov.uk/nisi/1977/2157/pdfs/uksi_19772157_en.pdf",
+      "sha256": "e9aa1b217c46f3e56ae94a62b8abac8db6426c95b4f501cfd22d5efc28bf81c1",
+      "file": "ni-rates/rates-1977.pdf"
+    }
+  },
+  "election": {
+    "url": "https://api.parliament.uk/historic-hansard/commons/1973/jun/21/northern-ireland-assembly-election",
+    "sha256": "b60579ca1d44ab1b5084cb009e5e8bd972cf02a790f55e5d3fd3a44788388cae",
+    "general_election": "1973-05-30",
+    "debate_day": "1973-06-21"
+  },
+  "dates": {
+    "appointingOrderMade": "1973-02-27",
+    "aprilStart": "1973-04-01",
+    "districtElectionDay": "1973-05-30",
+    "septemberEnd": "1973-09-30",
+    "octoberStart": "1973-10-01",
+    "replacementMade": "1977-12-21",
+    "replacementDayOnCover": "1978-01-22"
+  },
+  "reviewed_table_rows_by_pdf_page": {
+    "2": 10,
+    "3": 10,
+    "7": 13,
+    "8": 18,
+    "9": 8
+  },
+  "repeal_appendix_pages": {
+    "april": [
+      4,
+      6
+    ],
+    "october": [
+      10,
+      19
+    ]
+  },
+  "replacement_repeal": {
+    "authority_page": 43,
+    "schedule_row_page": 78,
+    "entire": "nisi/1972/1633"
+  },
+  "same_day_changes": {
+    "order": "nisro/1973/48",
+    "schedule": 2,
+    "pages": [
+      3,
+      4
+    ],
+    "new_paragraphs": [
+      "schedule/18/part/I/paragraph/4A",
+      "schedule/18/part/I/paragraph/16A",
+      "schedule/18/part/III/paragraph/3A"
+    ]
+  },
+  "replacement_revised": {
+    "url": "https://www.legislation.gov.uk/nisi/1977/2157/2026-12-11/data.xml",
+    "sha256": "40b1ee603a273354cd7ca72e06e34f4c5adb5b6b009187ea7412f354f861c0e5",
+    "retained": {
+      "article/63/2": "Schedule 16",
+      "article/63/4": "the word “statutory”",
+      "schedule/16/part/I/crossheading/commissioner-of-valuation-and-boundary-surveyor/paragraph/8": "the officer who, immediately before that commencement, was exercising the functions of Boundary Surveyor",
+      "schedule/16/part/II/paragraph/1": "in force immediately before 1st October 1973",
+      "schedule/16/part/II/paragraph/2": "as references to a rate under this Order",
+      "schedule/16/part/II/paragraph/3": "in any other connection shall be construed as references to the Department and district councils",
+      "schedule/16/part/II/paragraph/4": "a hereditament within the meaning of this Order",
+      "schedule/16/part/II/paragraph/8": "except a reference to such an officer in relation to functions of the Boundary Surveyor",
+      "schedule/16/part/III/crossheading/halfrents/paragraph/5": "which a landlord is required by that section to pay or allow"
+    }
+  },
+  "time_computation": {
+    "url": "https://www.legislation.gov.uk/apni/1954/33/1978-01-22/data.xml",
+    "sha256": "1aef24240890eb059f41e46dd28eb130f3691c03c5a0bd72b576882f45dab8a6",
+    "returned_document_uri": "http://www.legislation.gov.uk/apni/1954/33/2006-01-01",
+    "paths": [
+      "section/39/2",
+      "section/39/6/c"
+    ]
+  },
+  "model_sha256": "20b623a6d9c6bb60e3bd458812ffc548c60f3906f57616d55c3c52fd82f7a547",
+  "lean_facts_sha256": "e99e39b3044a22255c1c3fa0be22c1b4cd6162a5f4152ab01926cc34a122bd16"
+}

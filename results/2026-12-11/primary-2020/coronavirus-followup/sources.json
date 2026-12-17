@@ -1,0 +1,1564 @@
+{
+  "act": "ukpga/2020/7",
+  "review_day": "2026-12-11",
+  "assent": "2020-03-25",
+  "annual_inputs": {
+    "coverage.json": "dc685ff6a4a4cd4858591e4b61e662ed88bd2d0d4140b76a4f54d2792070d5ba",
+    "source-capture.json": "587734b5ad56290868e0ecbe726448035eb64525a9e5923e8790913f5f8484e3",
+    "order-changes.json": "738ee718eb779a63dd7ae7c8bd6aaef532d79f53533fefdfd9f2beafacc98c15",
+    "lifecycle.jsonl.gz": "856f3ae282b9a3f96d2c4340e58f08ed93e2d13e692b14bd66607b110d038fc1"
+  },
+  "editions": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/7/enacted/data.xml",
+      "sha256": "fa98b58c077d6c676eeee1eaafdc89d3c7b773cf933885b2021dc5e31d4280dd"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/7/2020-03-25/data.xml",
+      "sha256": "15bd513e8e2bc1c39c6e1670e7e1f11e12636022ff3b784a68f73b5353c56967"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/7/2026-12-11/data.xml",
+      "sha256": "c51abbb5d6da8f1bf26f4002e27e0116b398dad1b9857b3ec46c75f530992df1"
+    }
+  ],
+  "address_counts": {
+    "original": 4966,
+    "first_day": 4660,
+    "review_day": 1687
+  },
+  "print": {
+    "url": "https://www.legislation.gov.uk/ukpga/2020/7/pdfs/ukpga_20200007_en.pdf",
+    "sha256": "3c50ce2bb6667734630bb45626ed24da4d6a5cc20a3efb29b52a0a59905a7712",
+    "section_87": "(1) This Act comes into force on the day on which this Act is passed, subject to subsection (2). (2) The following provisions of this Act come into force on such day as a Minister of the Crown may by regulations appoint, subject to subsections (3) to (9)— (a) section 8 (and Schedule 7); (b) section 9; (c) section 10 (and Schedules 8, 9, 10 and 11); (d) section 15 (and Schedule 12); (e) section 16; (f) section 17; (g) section 18 (and Schedule 13); (h) section 19; (i) section 21; (j) sections 25 to 29 (and Schedule 15). (3) In the case of provision made by regulations under subsection (2) which could also be made by an authority under subsection (4), (6) or (8), a Minister of the Crown may not make the provision without the authority’s consent. (4) If the condition in subsection (5) is met, the Welsh Ministers may by regulations provide that a provision of this Act to which subsection (2) applies comes into force, so far as it extends to England and Wales and applies in relation to Wales, on a day appointed by the regulations. (5) The condition is that, so far as it extends to England and Wales and applies in relation to Wales, the provision would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of that Assembly (including any provision that could only be made with the consent of a Minister of the Crown within the meaning of the Ministers of the Crown Act 1975). (6) If the condition in subsection (7) is met, the Scottish Ministers may by regulations provide that a provision of this Act to which subsection (2) applies comes into force so far as it extends to Scotland on a day appointed by the regulations. (7) The condition is that, so far as it extends to Scotland, the provision would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament. (8) If the condition in subsection (9) is met, a Northern Ireland department may by order provide that a provision of this Act to which subsection (2) applies comes into force so far as it extends to Northern Ireland on a day appointed by the order. (9) The condition is that the provision, so far as it extends to Northern Ireland— (a) would be within the legislative competence of the Northern Ireland Assembly, and (b) would not require the consent of the Secretary of State, if it were contained in an Act of that Assembly. (10) Different days may be appointed under subsection (2), (4), (6) or (8) for different purposes or areas. (11) A Minister of the Crown may by regulations make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act, subject as follows. (12) In the case of provision made by regulations under subsection (11) which could also be made by an authority under any of subsections (13) to (15), a Minister of the Crown may not make the provision without the authority’s consent. (13) The Welsh Ministers may by regulations make transitional, transitory or saving provision in connection with the coming into force in relation to Wales of a provision of this Act if the Welsh Ministers— (a) have the power to bring the provision into force in relation to Wales by virtue of subsection (4) (whether or not it has been brought into force), or (b) would have that power if the provision were listed in subsection (2). (14) The Scottish Ministers may by regulations make transitional, transitory or saving provision in connection with the coming into force in relation to Scotland of a provision of this Act if the Scottish Ministers— (a) have the power to bring the provision into force in relation to Scotland by virtue of subsection (6) (whether or not it has been brought into force), or (b) would have that power if the provision were listed in subsection (2). (15) A Northern Ireland department may by order make transitional, transitory or saving provision in connection with the coming into force in relation to Northern Ireland of any provision of this Act if a Northern Ireland department— (a) has the power to bring the provision into force in relation to Northern Ireland by virtue of subsection (8) (whether or not it has been brought into force), or (b) would have that power if the provision were listed in subsection (2). (16) Any power of a Minister of the Crown or the Welsh Ministers to make regulations under this section is exercisable by statutory instrument. (17) Any power of a Northern Ireland department to make an order under this section is exercisable by statutory rule for the purposes of the Statutory Rules (Northern Ireland) Order 1979 (S.I. 1979/1573 (N.I. 12)) (and not by statutory instrument).",
+    "section_100": {
+      "s.100(1)(a)": {
+        "print": "section 1;",
+        "scope": [
+          "s1"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(b)": {
+        "print": "section 2 (and Schedule 1);",
+        "scope": [
+          "s2",
+          "q1"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(c)": {
+        "print": "section 8, so far as it relates to Parts 1, 2 and 5 of Schedule 7 (and those Parts of that Schedule);",
+        "scope": [
+          "q7.1",
+          "q7.2",
+          "q7.5"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(d)": {
+        "print": "section 9;",
+        "scope": [
+          "s9"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(e)": {
+        "print": "sections 22 and 23;",
+        "scope": [
+          "s22",
+          "s23"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(f)": {
+        "print": "section 24;",
+        "scope": [
+          "s24"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(g)": {
+        "print": "sections 25 to 29 (and Schedule 15);",
+        "scope": [
+          "s25",
+          "s26",
+          "s27",
+          "s28",
+          "s29",
+          "q15"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(h)": {
+        "print": "section 50 (and Schedule 20);",
+        "scope": [
+          "s50",
+          "q20"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(i)": {
+        "print": "section 51 (and Schedule 21);",
+        "scope": [
+          "s51",
+          "q21"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(j)": {
+        "print": "section 52 (and Schedule 22);",
+        "scope": [
+          "s52",
+          "q22"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(k)": {
+        "print": "section 54, so far as it relates to Part 2 of Schedule 24 (and that Part of that Schedule);",
+        "scope": [
+          "s54.b",
+          "q24.2"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(l)": {
+        "print": "section 55, so far as it relates to paragraph 2 of Schedule 25 (and that paragraph of that Schedule);",
+        "scope": [
+          "s55.b",
+          "q25.2"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(m)": {
+        "print": "section 58 (and Schedule 28);",
+        "scope": [
+          "s58",
+          "q28"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(n)": {
+        "print": "sections 62 to 64 and 66;",
+        "scope": [
+          "s62",
+          "s63",
+          "s64",
+          "s66"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(o)": {
+        "print": "sections 68 and 69;",
+        "scope": [
+          "s68",
+          "s69"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(p)": {
+        "print": "section 71;",
+        "scope": [
+          "s71"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(q)": {
+        "print": "sections 72 to 74;",
+        "scope": [
+          "s72",
+          "s73",
+          "s74"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(r)": {
+        "print": "section 75;",
+        "scope": [
+          "s75"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(s)": {
+        "print": "section 76;",
+        "scope": [
+          "s76"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(t)": {
+        "print": "section 77(1) and (2);",
+        "scope": [
+          "s77.1",
+          "s77.2"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(1)(u)": {
+        "print": "this Part.",
+        "scope": [
+          "s85",
+          "s86",
+          "s87",
+          "s88",
+          "s89",
+          "s90",
+          "s91",
+          "s92",
+          "s93",
+          "s94",
+          "s95",
+          "s96",
+          "s97",
+          "s98",
+          "s99",
+          "s100",
+          "s101",
+          "s102"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland",
+          "northernIreland"
+        ]
+      },
+      "s.100(2)(a)": {
+        "print": "section 8, so far as it relates to Part 3 of Schedule 7 (and that Part of that Schedule);",
+        "scope": [
+          "q7.3"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland"
+        ]
+      },
+      "s.100(2)(b)": {
+        "print": "sections 39 to 41;",
+        "scope": [
+          "s39",
+          "s40",
+          "s41"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland"
+        ]
+      },
+      "s.100(2)(c)": {
+        "print": "section 77(3).",
+        "scope": [
+          "s77.3"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "scotland"
+        ]
+      },
+      "s.100(3)(a)": {
+        "print": "section 61;",
+        "scope": [
+          "s61"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "northernIreland"
+        ]
+      },
+      "s.100(3)(b)": {
+        "print": "section 78.",
+        "scope": [
+          "s78"
+        ],
+        "territories": [
+          "england",
+          "wales",
+          "northernIreland"
+        ]
+      },
+      "s.100(4)(a)": {
+        "print": "section 3 (and Schedule 2);",
+        "scope": [
+          "s3",
+          "q2"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(b)": {
+        "print": "section 6 (and Schedule 5);",
+        "scope": [
+          "s6",
+          "q5"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(c)": {
+        "print": "section 10(1) (and Schedule 8);",
+        "scope": [
+          "s10.1",
+          "q8"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(d)": {
+        "print": "section 11;",
+        "scope": [
+          "s11"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(e)": {
+        "print": "sections 14 and 15 (and Schedule 12);",
+        "scope": [
+          "s14",
+          "s15",
+          "q12"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(f)": {
+        "print": "section 18(1) (and Part 1 of Schedule 13);",
+        "scope": [
+          "s18.1",
+          "q13.1"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(g)": {
+        "print": "section 19;",
+        "scope": [
+          "s19"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(h)": {
+        "print": "section 30;",
+        "scope": [
+          "s30"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(i)": {
+        "print": "section 33;",
+        "scope": [
+          "s33"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(j)": {
+        "print": "section 37(1) (and Part 1 of Schedule 16);",
+        "scope": [
+          "s37.1",
+          "q16.1"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(k)": {
+        "print": "section 38(1) (and Part 1 of Schedule 17);",
+        "scope": [
+          "s38.1",
+          "q17.1"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(l)": {
+        "print": "section 45;",
+        "scope": [
+          "s45"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(m)": {
+        "print": "section 53 (and Schedule 23);",
+        "scope": [
+          "s53",
+          "q23"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(n)": {
+        "print": "section 54, so far as it relates to Parts 1 and 3 of Schedule 24 (and those Parts of that Schedule);",
+        "scope": [
+          "s54.a",
+          "s54.c",
+          "s54.d",
+          "s54.e",
+          "q24.1",
+          "q24.3"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(o)": {
+        "print": "section 55, so far as it relates to paragraph 1 of Schedule 25 (and that paragraph of that Schedule);",
+        "scope": [
+          "s55.a",
+          "q25.1"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(p)": {
+        "print": "section 56 (and Schedule 26);",
+        "scope": [
+          "s56",
+          "q26"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(q)": {
+        "print": "sections 59, 60, 65 and 67;",
+        "scope": [
+          "s59",
+          "s60",
+          "s65",
+          "s67"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(r)": {
+        "print": "section 79;",
+        "scope": [
+          "s79"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(s)": {
+        "print": "section 81 (and Schedule 29);",
+        "scope": [
+          "s81",
+          "q29"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(t)": {
+        "print": "section 82;",
+        "scope": [
+          "s82"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(4)(u)": {
+        "print": "section 84.",
+        "scope": [
+          "s84"
+        ],
+        "territories": [
+          "england",
+          "wales"
+        ]
+      },
+      "s.100(5)(a)": {
+        "print": "section 4 (and Schedule 3);",
+        "scope": [
+          "s4",
+          "q3"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(b)": {
+        "print": "section 7 (and Schedule 6);",
+        "scope": [
+          "s7",
+          "q6"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(c)": {
+        "print": "section 10(2) (and Schedule 9);",
+        "scope": [
+          "s10.2",
+          "q9"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(d)": {
+        "print": "section 12;",
+        "scope": [
+          "s12"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(e)": {
+        "print": "sections 16 and 17;",
+        "scope": [
+          "s16",
+          "s17"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(f)": {
+        "print": "section 18(2) (and Part 2 of Schedule 13);",
+        "scope": [
+          "s18.2",
+          "q13.2"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(g)": {
+        "print": "section 20 (and Schedule 14);",
+        "scope": [
+          "s20",
+          "q14"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(h)": {
+        "print": "sections 34 and 35;",
+        "scope": [
+          "s34",
+          "s35"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(i)": {
+        "print": "section 36;",
+        "scope": [
+          "s36"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(j)": {
+        "print": "section 37(2) (and Part 2 of Schedule 16);",
+        "scope": [
+          "s37.2",
+          "q16.2"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(k)": {
+        "print": "section 38(2) (and Part 2 of Schedule 17);",
+        "scope": [
+          "s38.2",
+          "q17.2"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(l)": {
+        "print": "section 46;",
+        "scope": [
+          "s46"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(m)": {
+        "print": "section 49 (and Schedule 19);",
+        "scope": [
+          "s49",
+          "q19"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(5)(n)": {
+        "print": "section 70.",
+        "scope": [
+          "s70"
+        ],
+        "territories": [
+          "scotland"
+        ]
+      },
+      "s.100(6)(a)": {
+        "print": "section 5 (and Schedule 4);",
+        "scope": [
+          "s5",
+          "q4"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(b)": {
+        "print": "section 8, so far as it relates to Part 4 of Schedule 7 (and that Part of that Schedule);",
+        "scope": [
+          "q7.4"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(c)": {
+        "print": "section 10(3) and (4) (and Schedules 10 and 11);",
+        "scope": [
+          "s10.3",
+          "s10.4",
+          "q10",
+          "q11"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(d)": {
+        "print": "section 13;",
+        "scope": [
+          "s13"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(e)": {
+        "print": "section 18(3) (and Part 3 of Schedule 13);",
+        "scope": [
+          "s18.3",
+          "q13.3"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(f)": {
+        "print": "section 21;",
+        "scope": [
+          "s21"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(g)": {
+        "print": "section 31;",
+        "scope": [
+          "s31"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(h)": {
+        "print": "section 32;",
+        "scope": [
+          "s32"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(i)": {
+        "print": "section 37(3) (and Part 3 of Schedule 16);",
+        "scope": [
+          "s37.3",
+          "q16.3"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(j)": {
+        "print": "section 38(3) (and Part 3 of Schedule 17);",
+        "scope": [
+          "s38.3",
+          "q17.3"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(k)": {
+        "print": "sections 42 to 44;",
+        "scope": [
+          "s42",
+          "s43",
+          "s44"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(l)": {
+        "print": "section 47;",
+        "scope": [
+          "s47"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(m)": {
+        "print": "section 48 (and Schedule 18);",
+        "scope": [
+          "s48",
+          "q18"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(n)": {
+        "print": "section 57 (and Schedule 27);",
+        "scope": [
+          "s57",
+          "q27"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(o)": {
+        "print": "section 80;",
+        "scope": [
+          "s80"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      },
+      "s.100(6)(p)": {
+        "print": "section 83.",
+        "scope": [
+          "s83"
+        ],
+        "territories": [
+          "northernIreland"
+        ]
+      }
+    }
+  },
+  "schedule_part_last_paragraph": {
+    "7": [
+      4,
+      7,
+      18,
+      29,
+      34
+    ],
+    "8": [
+      2,
+      13,
+      19
+    ],
+    "11": [
+      2,
+      19,
+      21,
+      22
+    ],
+    "12": [
+      18,
+      35
+    ],
+    "13": [
+      9,
+      16,
+      30
+    ],
+    "16": [
+      5,
+      13,
+      16
+    ],
+    "17": [
+      8,
+      13,
+      17
+    ],
+    "24": [
+      7,
+      10,
+      13
+    ]
+  },
+  "broad_annotations": [
+    {
+      "path": "ukpga/2020/7/section/10/1",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(c)"
+    },
+    {
+      "path": "ukpga/2020/7/section/10/2",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "scotland"
+      ],
+      "basis": "s.100(5)(c)"
+    },
+    {
+      "path": "ukpga/2020/7/section/10/3",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(c)"
+    },
+    {
+      "path": "ukpga/2020/7/section/10/4",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(c)"
+    },
+    {
+      "path": "ukpga/2020/7/section/18/1",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(f)"
+    },
+    {
+      "path": "ukpga/2020/7/section/18/2",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "scotland"
+      ],
+      "basis": "s.100(5)(f)"
+    },
+    {
+      "path": "ukpga/2020/7/section/18/3",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(e)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/1",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/2",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "scotland"
+      ],
+      "basis": "s.100(5)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/3",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(i)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/3/a",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(i)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/3/b",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(i)"
+    },
+    {
+      "path": "ukpga/2020/7/section/37/3/c",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(i)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/1",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(k)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/1/a",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(k)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/1/b",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(k)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/2",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "scotland"
+      ],
+      "basis": "s.100(5)(k)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/3",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/3/a",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/3/b",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/38/3/c",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "northernIreland"
+      ],
+      "basis": "s.100(6)(j)"
+    },
+    {
+      "path": "ukpga/2020/7/section/54/a",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(n)"
+    },
+    {
+      "path": "ukpga/2020/7/section/54/c",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(n)"
+    },
+    {
+      "path": "ukpga/2020/7/section/54/d",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(n)"
+    },
+    {
+      "path": "ukpga/2020/7/section/54/e",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(n)"
+    },
+    {
+      "path": "ukpga/2020/7/section/55/a",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales"
+      ],
+      "basis": "s.100(4)(o)"
+    },
+    {
+      "path": "ukpga/2020/7/section/77/3",
+      "published": [
+        "england",
+        "wales",
+        "scotland",
+        "northernIreland"
+      ],
+      "statutory": [
+        "england",
+        "wales",
+        "scotland"
+      ],
+      "basis": "s.100(2)(c)"
+    }
+  ],
+  "withheld_collisions": [
+    "ukpga/2020/7/section/100/k",
+    "ukpga/2020/7/section/100/l",
+    "ukpga/2020/7/section/100/m",
+    "ukpga/2020/7/section/100/n"
+  ],
+  "later_insertions": [
+    "ukpga/2020/7/schedule/24/paragraph/14",
+    "ukpga/2020/7/section/78/7/s",
+    "ukpga/2020/7/section/78/7/t",
+    "ukpga/2020/7/section/78/7/u",
+    "ukpga/2020/7/section/78/7/v"
+  ],
+  "act_effects": {
+    "path": "/changes/affected/ukpga/2020/7/data.feed",
+    "total_reported": 590,
+    "unique_entries": 590,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100",
+        "sha256": "bef5f96f2f02f2eb7952484eb8aaae6cc782d7bb19bfb1f77dc2fd4d4ef022ff",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:32.692632Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "e421a5fa4516fe65401f6b5352dd1f09c614a629c590fb8ac82541d8a7ea7a90",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:37.734846Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "5362b49405e53bdad684cfdc105f7644c81555da1f8f80ca4bde9474e912456b",
+        "start": 201,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:42.735353Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=4",
+        "sha256": "06d828bd217971b7cf44d3ca21973ac26ad89e7ab84c8e491066cb6bb515468c",
+        "start": 301,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:47.743038Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=5",
+        "sha256": "64cd484795aa8c7ff959324cee27545dcd29071cb083ffea7fad73b566475633",
+        "start": 401,
+        "entries": 100,
+        "updated": "2026-12-12T04:56:52.747004Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/7/data.feed?results-count=100&sort=modified&page=6",
+        "sha256": "8e38dcdc42295fe1b43f49a3ca4c20f4b342971ef6a5642d081446dbff7e1114",
+        "start": 501,
+        "entries": 90,
+        "updated": "2026-12-12T04:56:57.755323Z",
+        "effect_entries": 90
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "effects_count": 590,
+  "commencement_stages": 112,
+  "application_dates": {
+    "s. 82(12)": {
+      "rule": "A right of re-entry or forfeiture, under a relevant business tenancy, for non-payment of rent may not be enforced, by action or otherwise, during the relevant period.",
+      "definition": "In this section— “relevant business tenancy” means — a tenancy to which Part 2 of the Landlord and Tenant Act 1954 applies, or a tenancy to which that Part of that Act would apply if any relevant occupier were the tenant; “relevant national authority” means— in relation to England, the Secretary of State, and in relation to Wales, the Welsh Ministers; “relevant occupier”, in relation to a tenancy, means a person, other than the tenant, who lawfully occupies premises which are, or form part of, the property comprised in the tenancy; “relevant period” means the period— beginning with the day after the day on which this Act is passed, and ending with 30 June 2020 or such later date as may be specified by the relevant national authority in regulations made by statutory instrument (and that power may be exercised on more than one occasion so as to further extend the period); “rent” includes any sum a tenant is liable to pay under a relevant business tenancy.",
+      "separate_feed_rows": [
+        "key-7d01fe1020358537e37d0a6e14336bc2",
+        "key-ae59868e1be240cf5fb198ee10697fcc",
+        "key-1bc0d2985def704bad2720a511245151",
+        "key-c8b14e03b74170d7b70a80d8e1122b3b",
+        "key-784c8faa3b689059c2d8c4cf26b5a024",
+        "key-b4dc457ef220ed1d2da8e05322367cd7",
+        "key-6dc4432ec3d39557537b7555fdd829d0",
+        "key-3a1a2de68764b484d05029076606abc5",
+        "key-8cf530a4ec57c1c99673c011fe54acf3",
+        "key-6841b41cebfbbed7072cf309c0e36238"
+      ]
+    },
+    "s. 83(7)": {
+      "rule": "A right of re-entry or forfeiture, under a relevant business tenancy, for non-payment of rent may not be enforced, by action or otherwise, during the relevant period.",
+      "definition": "In this section— “court” means the county court or the High Court; “relevant business tenancy” means— a tenancy to which the Business Tenancies (Northern Ireland) Order 1996 (S.I. 1996/725 (N.I. 5)) applies, or a tenancy to which that Order would apply if any relevant occupier were the tenant; “relevant occupier”, in relation to a tenancy, means a person, other than the tenant, who lawfully occupies premises which are, or form part of, the property comprised in the tenancy; “relevant period” means the period— beginning with the day after the day on which this Act is passed, and ending with 30 June 2020 or such later date as may be specified in regulations made by the Department of Finance in Northern Ireland (and that power may be exercised on more than one occasion so as to further extend the period); “rent” includes any sum a tenant is liable to pay under a relevant business tenancy.",
+      "separate_feed_rows": [
+        "key-37870526f4c3e4e1d53bd62886eab1d9",
+        "key-ac8f16794b2c6c89f9a2db10dcac4d25",
+        "key-8bfaf72f44969bca113f8d25668b4779",
+        "key-66773626b5087d369b6cd7404e4c901a",
+        "key-0627835b810d2a684a89f6a162c35fff",
+        "key-ef361473f4dcb90a7aa3d1de2607450a"
+      ]
+    }
+  },
+  "instruments": {
+    "nisr/2020/58": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/nisr/2020/58/made/data.xml",
+        "sha256": "f24c04b091751fc592aa3b8a8446bc66ed3e07df88586b51b32ec728245eda43"
+      },
+      "made": {
+        "Date": "2020-03-31"
+      },
+      "preliminaries": "2020 No. 58 (C. 3) Mental Health And Mental Capacity The Coronavirus Act 2020 (Commencement No.1) Order (Northern Ireland) 2020 Made 31st March 2020 The Department of Health , in exercise of the powers conferred by section 87(8) of the Coronavirus Act 2020 , makes the following Order. The Department of Health is satisfied that the condition specified in section 87(9) of that Act, is satisfied in relation to the provisions commenced by this Order.",
+      "wording": {
+        "article/1/1": "This Order may be cited as the Coronavirus Act 2020 (Commencement No.1) Order (Northern Ireland) 2020.",
+        "article/1/2": "In this Order “the Act” means the Coronavirus Act 2020.",
+        "article/2": "The day appointed for the coming into force of the following provisions of the Act is 2nd April 2020—",
+        "article/2/a": "section 10(3) (temporary modification of mental health and mental capacity legislation);",
+        "article/2/b": "section 10(4) (temporary modification of mental health and mental capacity legislation) insofar as it relates to the provisions of Schedule 11 (Mental Capacity: Northern Ireland) to the Act referred to in sub-paragraphs (d) to (g);",
+        "article/2/c": "Schedule 10 (Mental Health: Northern Ireland);",
+        "article/2/d": "Part 1 (Introductory provisions etc) of Schedule 11 (Mental Capacity: Northern Ireland);",
+        "article/2/e": "paragraphs 3, 4, 5, 6, 7, 8, 9, 10 and 19 in Part 2 (Modifications of the Mental Capacity Act (Northern Ireland) 2016) of Schedule 11 (Mental Capacity: Northern Ireland);",
+        "article/2/f": "paragraph 20 in Part 3 (Transitional provisions) of Schedule 11 (Mental Capacity: Northern Ireland) insofar as it refers to paragraphs 5 and 9 of that Schedule; and",
+        "article/2/g": "Part 4 (Review of operation of certain provisions of this Schedule) of Schedule 11 (Mental Capacity: Northern Ireland)"
+      },
+      "control": {
+        "url": "https://www.legislation.gov.uk/changes/affected/nisr/2020/58/data.feed?results-count=100",
+        "sha256": "0d64a287ae708348e0bfda8d29a58cc8205c9a30658a4e3e9195909e074a2951",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T05:15:08.684151Z",
+        "effect_entries": 0
+      }
+    },
+    "ssi/2020/121": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ssi/2020/121/made/data.xml",
+        "sha256": "02ae8a7e74b79519f5d4f7ba1d58e827545e429fe5f8c5770b2ac4bee9467cb3"
+      },
+      "made": {
+        "Date": "2020-04-03",
+        "Time": "14:00:00"
+      },
+      "preliminaries": "2020 No. 121 (C. 13) Social Care Children And Young Persons The Coronavirus Act 2020 (Commencement No. 1) (Scotland) Regulations 2020 Made at 2.00 p.m. on 3rd April 2020 Laid before the Scottish Parliament at 3.30 p.m. on 3rd April 2020 Coming into force 5th April 2020 The Scottish Ministers make the following Regulations in exercise of the power conferred by section 87(6) of the Coronavirus Act 2020 .",
+      "wording": {
+        "regulation/1": "These Regulations may be cited as the Coronavirus Act 2020 (Commencement No. 1) (Scotland) Regulations 2020 and come into force on 5 April 2020.",
+        "regulation/2": "5 April 2020 is the day appointed for the coming into force of the following provisions of the Coronavirus Act 2020—",
+        "regulation/2/a": "section 16 (duty of local authority to assess needs: Scotland), and",
+        "regulation/2/b": "section 17 (section 16: further provision)."
+      },
+      "control": {
+        "url": "https://www.legislation.gov.uk/changes/affected/ssi/2020/121/data.feed?results-count=100",
+        "sha256": "7622154c20a2e4c220430850b7cb5cecae116ced71c54be3c1a26d2c3cc56f40",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T05:15:28.744377Z",
+        "effect_entries": 0
+      }
+    },
+    "uksi/2020/361": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/361/made/data.xml",
+        "sha256": "f9397a1b4a00d3025c403133379ef4fabef2b441fe586bdbfce962fc357e46b2"
+      },
+      "made": {
+        "Date": "2020-03-26"
+      },
+      "preliminaries": "2020 No. 361 (C. 18) Cremation, England And Wales Cremation, Northern Ireland Registration Of Births, Deaths & Marriages, Etc. The Coronavirus Act 2020 (Commencement No. 1) Regulations 2020 Made 26th March 2020 The Secretary of State, in exercise of the power conferred by section 87(2)(g), (h) and (i) of the Coronavirus Act 2020 , and with the consent of the Scottish Ministers and the Northern Ireland Department of Finance and the Northern Ireland Department of Justice, makes the following Regulations:",
+      "wording": {
+        "regulation/1/1": "These Regulations may be cited as the Coronavirus Act 2020 (Commencement No. 1) Regulations 2020.",
+        "regulation/1/2": "In these Regulations, “the 2020 Act” means the Coronavirus Act 2020.",
+        "regulation/2": "The following provisions of the 2020 Act come into force immediately after these Regulations are made—",
+        "regulation/2/a": "section 18 and schedule 13 (registration of deaths and still-births etc.);",
+        "regulation/2/b": "section 19 (confirmatory medical certificate not required for cremations: England and Wales); and",
+        "regulation/2/c": "section 21 (modifications of requirements regarding medical certificates for cremations: Northern Ireland)."
+      },
+      "control": {
+        "url": "https://www.legislation.gov.uk/changes/affected/uksi/2020/361/data.feed?results-count=100",
+        "sha256": "ee6e35e91764b1759b1e32fba57c7727648fcb7763c7629c3d2d790039d64905",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T05:19:34.408822Z",
+        "effect_entries": 0
+      }
+    },
+    "uksi/2020/388": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/uksi/2020/388/made/data.xml",
+        "sha256": "82b11f23b49bb00feb2f53d378e5e346a9ec4f60cb34b4179b83098144a80e5f"
+      },
+      "made": {
+        "Date": "2020-03-31",
+        "Time": "15:30:00"
+      },
+      "preliminaries": "2020 No. 388 (C. 20) Social Care, England The Coronavirus Act 2020 (Commencement No. 2) Regulations 2020 Made at 3.30 p.m. on 31st March 2020 The Secretary of State, in exercise of the powers conferred by section 87(2) of the Coronavirus Act 2020 , makes the following Regulations.",
+      "wording": {
+        "regulation/1/1": "These Regulations may be cited as the Coronavirus Act 2020 (Commencement No. 2) Regulations 2020.",
+        "regulation/1/2": "These Regulations apply in relation to England only.",
+        "regulation/2": "Section 15 (local authority care and support) of, and Part 1 of Schedule 12 (powers and duties of local authorities in England) to, the Coronavirus Act 2020 come into force on 31st March 2020."
+      },
+      "control": {
+        "url": "https://www.legislation.gov.uk/changes/affected/uksi/2020/388/data.feed?results-count=100",
+        "sha256": "e9fc735aedc5de4faf22ba0a0edf18acfa9299494e125ee7f49be2023c9c9855",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T05:19:39.477233Z",
+        "effect_entries": 0
+      }
+    },
+    "wsi/2020/366": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2020/366/made/data.xml",
+        "sha256": "c5729d890e19d0dcfc407050937592a7ffcbd0e6ee6f498beb7166e8ee50ca67"
+      },
+      "made": {
+        "Date": "2020-03-26"
+      },
+      "preliminaries": "2020 No. 366 (W. 81) (C. 19) Mental Health, Wales Social Care, Wales The Coronavirus Act 2020 (Commencement No. 1) (Wales) Regulations 2020 Made 26 March 2020 The Welsh Ministers make these Regulations in exercise of the powers conferred by section 87(4) of the Coronavirus Act 2020 . The Welsh Ministers are satisfied that the condition specified in section 87(5) of that Act, is satisfied in relation to the provisions commenced by these Regulations.",
+      "wording": {
+        "regulation/1/1": "The title of these Regulations is the Coronavirus Act 2020 (Commencement No. 1) (Wales) Regulations 2020.",
+        "regulation/1/2": "These Regulations apply in relation to Wales.",
+        "regulation/1/3": "In these Regulations, “the Act” means the Coronavirus Act 2020.",
+        "regulation/2": "The following provisions of the Act come into force at 9 a.m. on 27 March 2020—",
+        "regulation/2/a": "section 10 (temporary modification of mental health and mental capacity legislation);",
+        "regulation/2/b": "Part 1 of Schedule 8 (introductory provision);",
+        "regulation/2/c": "paragraphs 11, 12 and 13 of Schedule 8 (constitution and proceedings of the Mental Health Review Tribunal for Wales).",
+        "regulation/3": "Section 15 (local authority care and support) of, and Part 2 of Schedule 12 (powers and duties of local authorities in Wales) to, the Act come into force on 1 April 2020."
+      },
+      "control": {
+        "url": "https://www.legislation.gov.uk/changes/affected/wsi/2020/366/data.feed?results-count=100",
+        "sha256": "0d9740f69c75cbb852d333644d59f1104a04889ceb992c91f7142934ec109a95",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-12T05:21:19.59687Z",
+        "effect_entries": 0
+      }
+    }
+  },
+  "days": {
+    "assent": "2020-03-25",
+    "immediate": "2020-03-26",
+    "welshNine": "2020-03-27",
+    "englandCare": "2020-03-31",
+    "welshCare": "2020-04-01",
+    "northern": "2020-04-02",
+    "scottish": "2020-04-05"
+  }
+}

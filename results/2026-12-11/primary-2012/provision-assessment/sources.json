@@ -1,0 +1,2485 @@
+{
+  "year": 2012,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "anaw/2012/1": {
+      "title": "National Assembly for Wales (Official Languages) Act 2012 / Deddf Cynulliad Cenedlaethol Cymru (Ieithoedd Swyddogol) 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2012/1/enacted/data.xml",
+        "sha256": "85e83d9a0f884ea9bc6fbf1cada62947c868d37bc5362e187f53a59b034a5b17"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2012/1/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2012/1/data.feed?results-count=100",
+            "sha256": "7a53b266722d7d208d13a3040a10279ede5071e60e352fd7c394b943758881a0",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T16:14:11.97334Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2012/1/2026-12-11/data.xml",
+        "sha256": "fa52ebf254c9c47af01b4c363cac2af3c2482b7bc583ccb6ba79301c62c902ad"
+      }
+    },
+    "anaw/2012/2": {
+      "title": "Local Government Byelaws (Wales) Act 2012 / Deddf Is-ddeddfau Llywodraeth Leol (Cymru) 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2012/2/enacted/data.xml",
+        "sha256": "f6e7a2ba27bb99124ae730337a1a2fe55e0a02f0d505c1aba054ad356175b0e6"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2012/2/data.feed",
+        "total_reported": 111,
+        "unique_entries": 111,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2012/2/data.feed?results-count=100",
+            "sha256": "1c5425dbefb908fd2cb15aca0696ca93e97340874baab093e96704c3d25e4fdb",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:14:21.97965Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2012/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "bbaf26ef4236054cde0cf785900b5c621ce898229877937dd6d563e77aac12a6",
+            "start": 101,
+            "entries": 11,
+            "updated": "2026-12-12T16:14:31.988685Z",
+            "effect_entries": 11
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2012/2/2026-12-11/data.xml",
+        "sha256": "74014eedb0c7c3a7d769924516a3b61ed86bd4cf7cf2523c0b344794ef88e606"
+      }
+    },
+    "asp/2012/1": {
+      "title": "Offensive Behaviour at Football and Threatening Communications (Scotland) Act 2012 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/1/enacted/data.xml",
+        "sha256": "429d77662f6f8c79b740cc516128a0cfc18db90a490bb2acb8fd29c2a102396b"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/1/data.feed",
+        "total_reported": 12,
+        "unique_entries": 12,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/1/data.feed?results-count=100",
+            "sha256": "3d1c757125f8bd35dc455cb7df7f6a6db0362d28e20abb7c46bf380b317f68c3",
+            "start": 1,
+            "entries": 12,
+            "updated": "2026-12-12T16:14:42.257763Z",
+            "effect_entries": 12
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/1/2026-12-11/data.xml",
+        "sha256": "eb2064a716507935ce6c912465e88d6e57ced7f5589b5ab0948f48d8c0ed8c63"
+      }
+    },
+    "asp/2012/2": {
+      "title": "Budget (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/2/enacted/data.xml",
+        "sha256": "f6f554da1b48d118bef2c3be0784b16f80cd98d3259c4c9e05a5e84f3d280dbb"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/2/data.feed",
+        "total_reported": 57,
+        "unique_entries": 57,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/2/data.feed?results-count=100",
+            "sha256": "f71814f9bcfbbbdb3b07d94efc5bbb4ed3455ed66240677ac24786fa5418519d",
+            "start": 1,
+            "entries": 57,
+            "updated": "2026-12-12T16:14:52.018068Z",
+            "effect_entries": 57
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/2/2026-12-11/data.xml",
+        "sha256": "838b7a937326f7baf772bab4c9d7a1c31e572ba3cf8131aa0cf5027628d86d18"
+      }
+    },
+    "asp/2012/3": {
+      "title": "National Library of Scotland Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/3/enacted/data.xml",
+        "sha256": "a345b8747cac7323ad59f5248e6de7501cf17fd72ab8cd676ceaa591d1ec2153"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/3/data.feed",
+        "total_reported": 34,
+        "unique_entries": 34,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/3/data.feed?results-count=100",
+            "sha256": "cc1b30b264ebcdb77577da5fb68097a3f00291ce4808ad73ef7d9a48b2fd238e",
+            "start": 1,
+            "entries": 34,
+            "updated": "2026-12-12T16:14:57.38314Z",
+            "effect_entries": 34
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/3/2026-12-11/data.xml",
+        "sha256": "1703a9f886d28d5634231e1541acdfa2635379b38d23e46663cce904d7faf77b"
+      }
+    },
+    "asp/2012/4": {
+      "title": "Alcohol (Minimum Pricing) (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/4/enacted/data.xml",
+        "sha256": "54261b2ff75ddd759dd1a939f41a9feab41733c4a7a7b8919faedec3d30b6616"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/4/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/4/data.feed?results-count=100",
+            "sha256": "fe09c25fc6510930e131b9d84123966c190a763e53a883239fd91ced197f9592",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-12T16:15:02.0413Z",
+            "effect_entries": 5
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/4/2026-12-11/data.xml",
+        "sha256": "b64bfb9a5df887f3b479a1164896e4cdd65398312a5c5e31929ccabc53743082"
+      }
+    },
+    "asp/2012/5": {
+      "title": "Land Registration etc. (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/5/enacted/data.xml",
+        "sha256": "096318667d970411eb373edd5176d453ebad5b7ae2f3dfe046a98cce50da33de"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/5/data.feed",
+        "total_reported": 316,
+        "unique_entries": 316,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/5/data.feed?results-count=100",
+            "sha256": "df22cbce0cdd294df40232ec9868135d0ab851901748af60a6a5da14ebe86263",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:07.042468Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/5/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "d366203c22d670f53311a10f50b9e4bdca23f45daaadeb653359177dd2dae2e8",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:12.047096Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/5/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "f4b0fef49e529d5c9cf963a297891ed8b612d469701f04cde53174faf602b655",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:17.056229Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/5/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "fcc509b6ff37659899c33a164b0c51fc0393968ee6777c5072367a6de0f009fe",
+            "start": 301,
+            "entries": 16,
+            "updated": "2026-12-12T16:15:22.051767Z",
+            "effect_entries": 16
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/5/2026-12-11/data.xml",
+        "sha256": "cba1f410729e916056d227a8e9cfbc7428d2e625fa1c2b1634b35a627757b195"
+      }
+    },
+    "asp/2012/6": {
+      "title": "Agricultural Holdings (Amendment) (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/6/enacted/data.xml",
+        "sha256": "d88f38307cbbab32ad8d5ea989f5702b3e8e860eccb13212c141d80c0072a168"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/6/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/6/data.feed?results-count=100",
+            "sha256": "174ee3eb5b5954d970c2a9f9f7b2c7c07be63b34c556b48dceef8f07423a6731",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T16:15:27.06205Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/6/2026-12-11/data.xml",
+        "sha256": "c0967044e4c0ab9813c635e9cd71a16201cb181685620af3645962a62c915d13"
+      }
+    },
+    "asp/2012/7": {
+      "title": "Criminal Cases (Punishment and Review) (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/7/enacted/data.xml",
+        "sha256": "df9351e5218bc0f76495dd739ed5bbd04c8a8c864b2a7a765f9f700320d3af3a"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/7/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/7/data.feed?results-count=100",
+            "sha256": "341a11bbfdedd0dc21ae3eb1788b9e37b37f87cf6b9aa987277b431f7be6bb88",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T16:15:32.066025Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/7/2026-12-11/data.xml",
+        "sha256": "ad2c4cb9cc53866be96723bb347c9bf2594c091ae141b0852183f375e381a461"
+      }
+    },
+    "asp/2012/8": {
+      "title": "Police and Fire Reform (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/8/enacted/data.xml",
+        "sha256": "d4abc2b2ead2a450b3b088c32e9d9b3ca111e51250e4759884759f6484f9e2f2"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/8/data.feed",
+        "total_reported": 332,
+        "unique_entries": 332,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/8/data.feed?results-count=100",
+            "sha256": "253a0d0d7fcde4f80090e884df576be37ad0c79d12f7eec91cfc0cedb48a67b3",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:37.069958Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/8/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "36d2bc89dd16656e369fc8cad27931a4d787096777d6297d047f09a325ba1e0f",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:42.079325Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/8/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "0d81f93b32404713c486548e472b38c940a70db382dfc5a04fe445e0ff6ba5a8",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:47.09446Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/8/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "69dd4e2927a387e0adbf020eb27e9893e09291993f5a15fb2560a5e731e10d6a",
+            "start": 301,
+            "entries": 32,
+            "updated": "2026-12-12T16:15:52.10415Z",
+            "effect_entries": 32
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/8/2026-12-11/data.xml",
+        "sha256": "adef5ec322bf43a337c26aacc199a6170ade101943089006b57b22a5de5aac86"
+      }
+    },
+    "asp/2012/9": {
+      "title": "Long Leases (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/9/enacted/data.xml",
+        "sha256": "24be056ff5b76a2ccdc6daaecf9f204e1953325b685adc48deea964f07020b3e"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/9/data.feed",
+        "total_reported": 113,
+        "unique_entries": 113,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/9/data.feed?results-count=100",
+            "sha256": "082997e670f0ef297796e18778b845962fd1868d4e6f83fe733d8ea3f20831f9",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:15:57.122379Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/9/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "f72ebff1b939d6adab92bee360bd910c6abddf716a1238a59e44f7a115190ef6",
+            "start": 101,
+            "entries": 13,
+            "updated": "2026-12-12T16:16:02.123299Z",
+            "effect_entries": 13
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/9/2026-12-11/data.xml",
+        "sha256": "4878a60d2bd4036b2d2c8f463e35f0e8c9967c026def6b380d8dd5929c33ab1b"
+      }
+    },
+    "asp/2012/10": {
+      "title": "Welfare Reform (Further Provision) (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/10/enacted/data.xml",
+        "sha256": "645f8ca913b455b2743f9ba5fb2a42ba388d529c81280991d8fba415b8680177"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/10/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/10/data.feed?results-count=100",
+            "sha256": "2eef16ecae209f8aadd5399b2a27d905f27c6bcb3891a7451b4457cde3ba33f9",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:16:07.121022Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/10/2026-12-11/data.xml",
+        "sha256": "6384fa8752e989b838603eacd883c65f128e7c5e7bf9a5ef06479621f0ff43d9"
+      }
+    },
+    "asp/2012/11": {
+      "title": "Local Government Finance (Unoccupied Properties etc.) (Scotland) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2012/11/enacted/data.xml",
+        "sha256": "3e4bf659080bdeca62ed337813b90665a85c62e7b74f662d16872f852a266241"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2012/11/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2012/11/data.feed?results-count=100",
+            "sha256": "9f881ec4f31c4b1abbc35008d0bc061e91d65903d37fb117cf82cb94de7404c0",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:16:12.133952Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2012/11/2026-12-11/data.xml",
+        "sha256": "33c17746caba5f18ce3c82cba4f3097e93909b660ffb8a72eae7be3c559bde99"
+      }
+    },
+    "nia/2012/1": {
+      "title": "Rates (Amendment) Act (Northern Ireland) 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2012/1/enacted/data.xml",
+        "sha256": "be205abe47bc50819d2af63e7e9b1c9ccdd1e181a51b235d68715f600bdc0c86"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2012/1/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2012/1/data.feed?results-count=100",
+            "sha256": "78aa94134ac1f3558af241ec49d60f6245181d10ca0f48187595ea17c9235543",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T16:16:17.204968Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2012/1/2026-12-11/data.xml",
+        "sha256": "5fde3891a83f1d41aa27655a6ff016f05c3527c10586355f964975b0fcc7b10d"
+      }
+    },
+    "nia/2012/2": {
+      "title": "Budget Act (Northern Ireland) 2012 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2012/2/enacted/data.xml",
+        "sha256": "f17c74e589226dc6dda2d40b6e97ff0e56cc7f56a4b6bb9870ab6a2fa0fd5acd"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2012/2/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2012/2/data.feed?results-count=100",
+            "sha256": "63cdb19143601bb5f1bada3449784796a8e5b8a842d1f092028bd1241cd0db96",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:16:22.162283Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2012/2/2026-12-11/data.xml",
+        "sha256": "29287ddce91231aafdc8637a60093f10b5d4edda72d1abb91864089f27eb0ff5"
+      }
+    },
+    "nia/2012/3": {
+      "title": "Pensions Act (Northern Ireland) 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2012/3/enacted/data.xml",
+        "sha256": "6708f9c16b5c10c2c3193383a26f480c7b6233187162534704182816cf4afb8a"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2012/3/data.feed",
+        "total_reported": 83,
+        "unique_entries": 83,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2012/3/data.feed?results-count=100",
+            "sha256": "8beea3f80792abab2e54a07f01f2b15e261ee8bf5f18fb894c39938b28eed44a",
+            "start": 1,
+            "entries": 83,
+            "updated": "2026-12-12T16:16:27.170648Z",
+            "effect_entries": 83
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2012/3/2026-12-11/data.xml",
+        "sha256": "1aa99e1df9765d3407d0a920e277b481a31bd55e73338907c0c00688b37a498f"
+      }
+    },
+    "nia/2012/4": {
+      "title": "Budget (No. 2) Act (Northern Ireland) 2012 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2012/4/enacted/data.xml",
+        "sha256": "d3f84d1b8574a2995b095260267202b45298449865f65dcfec60d9fbea4ea229"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2012/4/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2012/4/data.feed?results-count=100",
+            "sha256": "a87a4c4e66a2b9c820ca5175fdfb40dac2e87861d1ce00b9fed4176d29a4a1e3",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:16:32.168368Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2012/4/2026-12-11/data.xml",
+        "sha256": "874a370c3eda65c75826196b3cc3a7e642533656c94eeb36fce0ca504044453c"
+      }
+    },
+    "nia/2012/5": {
+      "title": "Air Passenger Duty (Setting of Rate) Act (Northern Ireland) 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2012/5/enacted/data.xml",
+        "sha256": "bb20c7ce4138da087e83ab57fbe0e0ad6499e538d8b3314c674191662ecaa879"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2012/5/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2012/5/data.feed?results-count=100",
+            "sha256": "43264dcde8666a1baa4bea156541fcfb36fa94a9da85b3e0bd24cb9bb40facfd",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T16:16:37.190826Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2012/5/2026-12-11/data.xml",
+        "sha256": "25b246a27cb169a7af00f9b273e2bfe4c8c7fbbbc619fe6f75e62a31ce5cbb39"
+      }
+    },
+    "ukcm/2012/1": {
+      "title": "Church of England Marriage (Amendment) Measure 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2012/1/enacted/data.xml",
+        "sha256": "042b0363fdc4cad1dfcf1fbc6e86f8c051fcf9b009bcf6db026e4b0ff71cdd0d"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2012/1/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2012/1/data.feed?results-count=100",
+            "sha256": "ef79dc56d20f8f3952b67b5dcf9f6857dfd4686cc5f83c494623b0073a19bf9a",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:16:42.190082Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2012/1/2026-12-11/data.xml",
+        "sha256": "bd249f387b7d97e6b9f968cb9ec8d8ce9a270e09747efb8ada77de7161edbfc4"
+      }
+    },
+    "ukla/2012/1": {
+      "title": "Bank of Ireland (UK) plc Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2012/1/enacted/data.xml",
+        "sha256": "9ded78666e0f623bac48c44f3a681c88e277dfce66bdd4704cbc8cb5a0a17b0a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2012/1/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2012/1/data.feed?results-count=100",
+            "sha256": "2a8d180eebf0cd66fa2b8b5735267ff42dd2e694453bd0c7d12d71fb0931eb09",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:16:47.202234Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2012/1/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "ukla/2012/2": {
+      "title": "London Local Authorities Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2012/2/enacted/data.xml",
+        "sha256": "42a0647da807bf56095d531a595946df5dd4fae789d8da803ecf26889752c1b3"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2012/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2012/2/data.feed?results-count=100",
+            "sha256": "584761b1971fb2cd80bc35bfeb54196c9b86deb1690cbec6bda5aa45551d5f76",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:16:52.209368Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2012/2/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "ukpga/2012/1": {
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/1/enacted/data.xml",
+        "sha256": "67f2e41622b147870143601da2af84b09d2d630b861769fab1560803cb16b1c7"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/1/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/1/data.feed?results-count=100",
+            "sha256": "8ac420a9a494d7c146416576bc93fd895953ed7d0ca2504fbad40a27b8e222c1",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:16:57.209531Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/1/2026-12-11/data.xml",
+        "sha256": "79ec5ebd932b185fffad81551c2c915dd6b7403c2b62bc6e86eb25988268a288"
+      }
+    },
+    "ukpga/2012/2": {
+      "title": "Live Music Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/2/enacted/data.xml",
+        "sha256": "bab70ffddcaf6da5c0b183471dd6db8c5601008033eafee47629131ebce32ecb"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/2/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/2/data.feed?results-count=100",
+            "sha256": "af541d489217edd775c84fe07fe651de1ab82c2c57f5171dce43426f8bbdeebc",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T16:17:02.222161Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/2/2026-12-11/data.xml",
+        "sha256": "a1d3f75d7986eda9e7600a8cb7a37c0cacb2329522a25e0cb4cd37a29a63583a"
+      }
+    },
+    "ukpga/2012/3": {
+      "title": "Public Services (Social Value) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/3/enacted/data.xml",
+        "sha256": "14a3398cfd49590dc9811486e2611e78a357d46e32458e3b5e01552434139dfc"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/3/data.feed",
+        "total_reported": 35,
+        "unique_entries": 35,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/3/data.feed?results-count=100",
+            "sha256": "e39a7d9f1a22f10a80fd23130508dec195ade3552d3a45225f4695f2bc77526c",
+            "start": 1,
+            "entries": 35,
+            "updated": "2026-12-12T16:17:07.237015Z",
+            "effect_entries": 35
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/3/2026-12-11/data.xml",
+        "sha256": "6dbe32b8435349e3fc7c0c8dc8094b3d37de62d4659074c3c3cdce07ac9ce665"
+      }
+    },
+    "ukpga/2012/4": {
+      "title": "Domestic Violence, Crime and Victims (Amendment) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/4/enacted/data.xml",
+        "sha256": "c9856f5cf326be9366bbd2ccb51d9aebc4c89d320e8812cb76daef4f68f7a43e"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/4/data.feed",
+        "total_reported": 16,
+        "unique_entries": 16,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/4/data.feed?results-count=100",
+            "sha256": "b7237bd5d3f081a1d7761dfb15269ffba6d44b68d17c9210ccc3b97e2ddb5263",
+            "start": 1,
+            "entries": 16,
+            "updated": "2026-12-12T16:17:12.540564Z",
+            "effect_entries": 16
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/4/2026-12-11/data.xml",
+        "sha256": "d6797b43a775e9af007033caf2818463e6836af3272a85379c744bb994329e54"
+      }
+    },
+    "ukpga/2012/5": {
+      "title": "Welfare Reform Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/5/enacted/data.xml",
+        "sha256": "6f9812be4dc18b236694ff300eba782626266d739a9c1ad27bbe0d20ccdf7bdf"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/5/data.feed",
+        "total_reported": 1390,
+        "unique_entries": 1390,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100",
+            "sha256": "c9690f0a343e96e8b7d8ca4b93cd4334d73c9ca1b0444d3db741a5e6e4eceffc",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:17.250181Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3797dace414fde88495360d2ad6ece2d04553fdbf1e12246e9b78b787c80b3ba",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:22.254751Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "444f67c4ca8e5ba8e333de5fd73788100456586d7b3f8eca5656d8542965be6d",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:27.254305Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "b887c2781b13ba576a0a9715356c915a9e579d5723f29f65f03e846d01e51839",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:32.289341Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "c196e9a929771b49ba5be0f5d911558e5808c29fb9a00869e9bf0ef9aed73674",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:37.273427Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "a494d47c85b209bb857dbce43541c092f45c56c4516faee53e9545d3f5ec66e9",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:42.284689Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "904a3b6cec8cc01cf66e3278294ee815f9283eb4d3a83f2d30822b6e6501ff1d",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:47.291398Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "cd7c3f4a331455c50ba5eec59b8d7b6e006f09bdd47beeab2a8d03fae5b198ce",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:52.304604Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "6579d0971a0908f6e111ca14e729b778a01d5d84ccf9028f1d5fd6beb34e121d",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T16:17:57.319571Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "506671d25b713463aeb4ce7716f5725129b2e3dc47ad180adc94820cce57d9bd",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T16:18:02.325841Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "fe8fe9e72e9fcc54ed4a7373e45d3148ae129731a451365714d37e18f76ff5a8",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T16:18:07.332856Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "81d06b7665f6a578cdb0376ca46a434f6c0162c143e9fd1101f352f75a74344c",
+            "start": 1101,
+            "entries": 100,
+            "updated": "2026-12-12T16:18:12.784207Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=13",
+            "sha256": "a3101d37783e80d6fee0f18beeef0fda355e921a19559e45e44776fbcd6f3811",
+            "start": 1201,
+            "entries": 100,
+            "updated": "2026-12-12T16:18:19.82748Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/5/data.feed?results-count=100&sort=modified&page=14",
+            "sha256": "aa33b2f3bb0708c619ab37fd212feae8cdb0fabb97f061379b709f7579097d01",
+            "start": 1301,
+            "entries": 90,
+            "updated": "2026-12-12T16:18:34.927967Z",
+            "effect_entries": 90
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/5/2026-12-11/data.xml",
+        "sha256": "65360a02b649a626bb855332eade83691c6f490422ee243ca59e1794111bb78f"
+      }
+    },
+    "ukpga/2012/6": {
+      "title": "Consumer Insurance (Disclosure and Representations) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/6/enacted/data.xml",
+        "sha256": "cb52adad9241775f7eb8044ee2eb37079d37917354bd4c579ae45d7e3ac035e4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/6/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/6/data.feed?results-count=100",
+            "sha256": "90cdd78d0925f57538fc522b81f7e6a4f749005458b0041f7c5e4e2f8426820b",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T16:18:44.844535Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/6/2026-12-11/data.xml",
+        "sha256": "7d999050783508d65f3ef83bdd49774f78cd646a0e763af1351487f60fc362f6"
+      }
+    },
+    "ukpga/2012/7": {
+      "title": "Health and Social Care Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/7/enacted/data.xml",
+        "sha256": "8c53be865243369a194035886c68fb67b0264e447d821793f2786aed29cdb89b"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/7/data.feed",
+        "total_reported": 1838,
+        "unique_entries": 1838,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100",
+            "sha256": "3e0a448a22f79c7c77f0549cc87a9031fb2372dbe4897a69d834d197680f48c5",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:18:54.20528Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "eaaca8b6ba073a17b84cf16e3d4fa33a61ffdffddb7dc7a9b12ca933b6592304",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:07.872999Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "a620069c8a47405a54846508415091d8f8dcae84d8a42b4e8abc8832e5e6736a",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:12.557668Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "efddb417eed19899ff0df921a3267b85b2bf9a167a092dfb73432aed1f9823b8",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:17.665968Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "f0e7bdb27a8873fa8e5a526c5ba6ec738805e708fef6c9617c8022f6d965f21d",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:27.442095Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "f4553f85340c25f2555f6496fb2ddac480f0d3c3e5929e0092a42b95f2d4e90f",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:42.381677Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "0c594365bfb19f3ca185e75d27a48a730f7a8f86c349d1402717fbb9d2efb955",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T16:19:52.082387Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "c960b8628b7ab6b198f6ab52a0c7be416d646cf16a1e4923adecf824f9f6a4f5",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:07.100354Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "c837e295a180156c829a65ad27239c810a11e67f61974152da9c836e81b45069",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:22.127484Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "81300b2255cda5de4a072b96e164b0bf319d857e9d79d43e50a41c46ecd8d27c",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:32.142672Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "ff07420dd526bbc451adaab22fe5e56a0100ce684353b5b9ae3f900d1ff72e07",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:42.246321Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "554b31671a121bb6b17cd78c805cc510f4aefb3c97085ebca830ff321395474c",
+            "start": 1101,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:47.303724Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=13",
+            "sha256": "6130241b843b9e0bb2259e508008d91c996055744b3546fc981eeeaa1726010e",
+            "start": 1201,
+            "entries": 100,
+            "updated": "2026-12-12T16:20:57.169936Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=14",
+            "sha256": "70e27194b727faed28b8ac69fe98dcc8e8cf6e7d9d4842f191c14182e22aa8f4",
+            "start": 1301,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:07.19037Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=15",
+            "sha256": "d10ffd6be949fac2b7209de508e346f1cbc4ccae60a4e26441741f0605baacbc",
+            "start": 1401,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:12.402215Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=16",
+            "sha256": "2c0c1eb464e4caddc0fd8b3b4c854d7cbc356dbda10cfcc4b79807bf5038f863",
+            "start": 1501,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:17.354845Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=17",
+            "sha256": "a155ad3f35cff2be65d0e55f56c1c8f0649557c98fc52609c531d19db030aa2a",
+            "start": 1601,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:22.205705Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=18",
+            "sha256": "fda261d46727f1d87dbfa45223000de6522c7c43c5a5381591c6d285687c7b39",
+            "start": 1701,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:27.209986Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/7/data.feed?results-count=100&sort=modified&page=19",
+            "sha256": "10739cf3dd20a05e22c4bf99f588a7f9ffc8e076008b41642ac3cd598fc776a3",
+            "start": 1801,
+            "entries": 38,
+            "updated": "2026-12-12T16:21:32.21578Z",
+            "effect_entries": 38
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/7/2026-12-11/data.xml",
+        "sha256": "359fe65f4d648334acbbe68573f1f72f97ffe91fca6f86a40294b3c8839192cc"
+      }
+    },
+    "ukpga/2012/8": {
+      "title": "Water Industry (Financial Assistance) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/8/enacted/data.xml",
+        "sha256": "c019bfd6b22b6e06662bc178ac34b3dbd4399a7059c7552aae2cbda4c2f7bd5c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/8/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/8/data.feed?results-count=100",
+            "sha256": "ed1802b4e21c0eb7fd2813394c80aedc419485aab5830c9f9d02e9519bed7630",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:21:37.221274Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/8/2026-12-11/data.xml",
+        "sha256": "edc8bdfd9fd247a1ded6c8c9448b56c773724b816f24e07b5e39e915d64554fa"
+      }
+    },
+    "ukpga/2012/9": {
+      "title": "Protection of Freedoms Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/9/enacted/data.xml",
+        "sha256": "2faceba1c80a61d773f32dbbe2eb06e28b65578df5452847e3087c8dd0f753a6"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/9/data.feed",
+        "total_reported": 536,
+        "unique_entries": 536,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100",
+            "sha256": "3730c030c70779ffaae19cae11cda3f790d00f86afb713283d259f9335565c98",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:42.22932Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "e079266c82da9f487c00a3f7bb2e46d02a15260ef814fc1177706c7d8a5baed8",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:47.222274Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "359b28af41b4baa28f39744edb9613a9467192fa4fec3a7d5af75fb510a3db5a",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:52.234858Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "958a12802a869a1e508aa41a0814fb36a31872d58aede93e293cbbd06273ad85",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:21:57.236487Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "5f8943e26d21628b89c747d921c9d9056505d6d98040aefcb446691bbc1ce9f1",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:02.462293Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/9/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "74ff31cf7c9958d4b5e163193814598887a110210415f6823114858bb4c20637",
+            "start": 501,
+            "entries": 36,
+            "updated": "2026-12-12T16:22:07.245843Z",
+            "effect_entries": 36
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/9/2026-12-11/data.xml",
+        "sha256": "4343664390c77dac6356eadba80d2e05cef030c304715b52047a807e26ff82ec"
+      }
+    },
+    "ukpga/2012/10": {
+      "title": "Legal Aid, Sentencing and Punishment of Offenders Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/10/enacted/data.xml",
+        "sha256": "f7df0726b231d61484ec4b8057fed9da7a8daec38549b6fbe91191f7828e1f84"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/10/data.feed",
+        "total_reported": 1229,
+        "unique_entries": 1229,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100",
+            "sha256": "63adf371ab9bbb65da97a2c11bb354372106e249800b14c6ff24b5946619cf60",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:12.252094Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "7729ca511643fb0c90822622607fba0369689b728c27c742cfbe98e7eb5099ca",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:17.25305Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "673466e2bdbf535d1598b6e638405989b35a8a91d387a051dc064f3ce204d437",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:22.252236Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "bd99f49e7964e19fa5d542c2e0fb4fe8d0e87632ef512432a966993b00cd94fc",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:27.269651Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "f69db967d7f9a0f0b074a63c5a953dd4801d380cf003d6c3e4b0fab7be1a690d",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:32.277192Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "253600fac1dffe66461a7b62855b90ba077569ef2f31e7f40866d3afbdc51616",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:37.273696Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "fb02ed53dc971f42babccbc539ed20071cb4760b6ff03d18965dd671ca799399",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:42.276292Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "ac98c5dcc70a6d36862416b0aa330492ac77231f173cd9d808925d878063b064",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:47.298059Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "63bddb0880afe0503e02d0c37cffed0e5245ca30d460aa156366e1486731ef1c",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:52.300245Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "586b7296de81e20a8b0c0de2703320986a7fb75c392f99a1415074799cccd8b8",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T16:22:57.295293Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "a5a954ecb7f2678fe2ca712e835858ceb676d2e1fba673d79f8eacb36fc184c1",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T16:23:02.307423Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "7fd05bf2f4cfe2861d720f44ab83f26adf76ddab08a73923547ae847689cec16",
+            "start": 1101,
+            "entries": 100,
+            "updated": "2026-12-12T16:23:07.320389Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/10/data.feed?results-count=100&sort=modified&page=13",
+            "sha256": "67e05864683e188d8d80489ce175fb2ba2b4990b5605d4ea7d0ae39c12f85db9",
+            "start": 1201,
+            "entries": 29,
+            "updated": "2026-12-12T16:23:12.336156Z",
+            "effect_entries": 29
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/10/2026-12-11/data.xml",
+        "sha256": "05c3572e12f9a2c5329ab8ee1e6810b35142e11605894d3dbba404e868e61cc9"
+      }
+    },
+    "ukpga/2012/11": {
+      "title": "Scotland Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/11/enacted/data.xml",
+        "sha256": "41385a9c293c816931649dc69887b0ad755f87a762dfd01a8be90b196a9c8ad9"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/11/data.feed",
+        "total_reported": 88,
+        "unique_entries": 88,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/11/data.feed?results-count=100",
+            "sha256": "4049cec3a125227bde84bb807d7a7d89cbcb6ca35367b7a889914ecbd2b48cfc",
+            "start": 1,
+            "entries": 88,
+            "updated": "2026-12-12T16:23:17.346103Z",
+            "effect_entries": 88
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/11/2026-12-11/data.xml",
+        "sha256": "c08700d7fa27df837242b64869639b035dc3088b7a1a2ad90bd416b42ca73955"
+      }
+    },
+    "ukpga/2012/12": {
+      "title": "Sunday Trading (London Olympic Games and Paralympic Games) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/12/enacted/data.xml",
+        "sha256": "b09f924af6ff812b84572a43581ed744938246ca5f142d5e4a59bdb1b3fbf95f"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/12/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/12/data.feed?results-count=100",
+            "sha256": "af0eaf90532031937f3582d588768ddc500679751b819cf49678f14fdcef7400",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T16:23:22.363791Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/12/2026-12-11/data.xml",
+        "sha256": "7664a5dd269a3f1f6d3aa2358651c9d27e9310a3cff7fc430ecabfb8845ece81"
+      }
+    },
+    "ukpga/2012/13": {
+      "title": "Supply and Appropriation (Main Estimates) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/13/enacted/data.xml",
+        "sha256": "6b5c8c7ff9c700a5ba112d2290fdf50b1f93d4f872ba98a043316f4b12e83b9f"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/13/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/13/data.feed?results-count=100",
+            "sha256": "a318564c718b2d38b338f14ed117af1e00b58b92e717cf4055860c0eecd9bcd0",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:23:27.367902Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/13/2026-12-11/data.xml",
+        "sha256": "ca5c060695e94bc37ab989a4283e4eac5ecf24092dbcddb319a3bbf4412fb7c4"
+      }
+    },
+    "ukpga/2012/14": {
+      "title": "Finance Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/14/enacted/data.xml",
+        "sha256": "74d49ea267bf22dd02e1dbe968d5c2782a750094e7a1236800f376ea49a503ed"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/14/data.feed",
+        "total_reported": 359,
+        "unique_entries": 359,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/14/data.feed?results-count=100",
+            "sha256": "aee9d5d676290b6104fa72d4d1eae3386f4c69222edf458f2049b982b0967176",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:23:32.366069Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/14/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "26d54357b365a7c396b3e716750ef0800bfb713acfad32df617667b2a3fbdfcd",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:23:37.37324Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/14/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "e452feb840d4b403178ada1ecd52c1e2f31b4a94da4ebf7e85e83e6ec47d6f1e",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:23:42.376888Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/14/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "e8d15afe9854100e7c7636e143f29f4d7921556a40ea3ddfeaaa5e2051e8d05f",
+            "start": 301,
+            "entries": 59,
+            "updated": "2026-12-12T16:23:47.383086Z",
+            "effect_entries": 59
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/14/2026-12-11/data.xml",
+        "sha256": "3c0650d2a9bd902a8d51338732dabc9fab45ad01bf7c26ccfe66c165376d25d6"
+      }
+    },
+    "ukpga/2012/15": {
+      "title": "European Union (Approval of Treaty Amendment Decision) Act 2012 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/15/enacted/data.xml",
+        "sha256": "57b1dd8eac012f8f6fbb8772e263f75c12309f4b95a20cb7a40685f79c0422eb"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/15/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/15/data.feed?results-count=100",
+            "sha256": "1f2ff5360e98809ef4ecad9fa80161108d41fea21c5df676adf3f2c326bb72c8",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:23:52.391253Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/15/2026-12-11/data.xml",
+        "sha256": "57d6fb44e3e09c55b6a458fcd9c28f3ce22bff018ed780cebe6e2b7a7252e1b5"
+      }
+    },
+    "ukpga/2012/16": {
+      "title": "Infrastructure (Financial Assistance) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/16/enacted/data.xml",
+        "sha256": "ff72f30d8bf24a1e00cb545ced3d6ab26eecb220ed87f4c59bc75f0ddb32bf9e"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/16/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/16/data.feed?results-count=100",
+            "sha256": "9ccdbf2c73d753f272085f98eaaad2ca9d2017b2f9bce179e17a9e7bad0c592f",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:23:57.404676Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/16/2026-12-11/data.xml",
+        "sha256": "33a2579755812e619dea0f52fed014ae682988d9d147b71ee8a3eceaa2688a13"
+      }
+    },
+    "ukpga/2012/17": {
+      "title": "Local Government Finance Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/17/enacted/data.xml",
+        "sha256": "af376c48c9a508fc7eedb4a09e3244cca3400374552cc11559f6d5db6c922b07"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/17/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/17/data.feed?results-count=100",
+            "sha256": "71e184a244ccf9f445be1c89bdde3ee8565457882c70c738b17313f48d6e652f",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:24:02.437871Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/17/2026-12-11/data.xml",
+        "sha256": "3c9776383751455cb1737a79adcb0459a19a99f46abf2d06c606f14d9bef3230"
+      }
+    },
+    "ukpga/2012/18": {
+      "title": "Mental Health (Approval Functions) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/18/enacted/data.xml",
+        "sha256": "ad06ac5f3c23aa0cc539db01c8c6de1f7a55cba56fdb72666c942d7edec2f3c3"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/18/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/18/data.feed?results-count=100",
+            "sha256": "73e6ead8a3b9d5404c0d4b342de465606a771acf34c8768f13e23756381f8423",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T16:24:07.411769Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/18/2026-12-11/data.xml",
+        "sha256": "6aaeca73ad20f89389801520fbe948ec10175ada1d61e7d1a54b8d819f6d3b1d"
+      }
+    },
+    "ukpga/2012/19": {
+      "title": "Civil Aviation Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/19/enacted/data.xml",
+        "sha256": "55708bf29f74be431eb6513a2d57757ec29086f5faa0a83381761cbe86de6444"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/19/data.feed",
+        "total_reported": 412,
+        "unique_entries": 412,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/19/data.feed?results-count=100",
+            "sha256": "0611bee45830cfbce6e94aede3fd19e52187da7a69b0eba536cd1f70eb458b6b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:12.418788Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/19/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "9369baaa0361879a869b4cbdf082cb9b66b4d3945971f4088e90dc02860126bd",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:17.415137Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/19/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "ff56a0c789acb57d7f58deabca7f3af40c568abb8b955fbec6ac0643874684d7",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:22.437303Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/19/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "03f36c0d8323236d32f851b42ff88eec1829af1735aa149eaca53a438fc7e56e",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:27.443459Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/19/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "815a1c3381a68e20b3a93f6ab8569fa8b0d6d92346e890feb62c9fb5ccca3625",
+            "start": 401,
+            "entries": 12,
+            "updated": "2026-12-12T16:24:32.451549Z",
+            "effect_entries": 12
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/19/2026-12-11/data.xml",
+        "sha256": "86041dfc2a850e324196e503193722f80d32723db16bf55da42a09f8f55e791d"
+      }
+    },
+    "ukpga/2012/20": {
+      "title": "Prisons (Interference with Wireless Telegraphy) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/20/enacted/data.xml",
+        "sha256": "f0b3652e402f97fa987df4f4ef86c082bbfe25402371deafff99f137fbadc986"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/20/data.feed",
+        "total_reported": 28,
+        "unique_entries": 28,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/20/data.feed?results-count=100",
+            "sha256": "ebc0a944ebb45c9990c340beb1462711138da5274549e5c54a52acf07111ba90",
+            "start": 1,
+            "entries": 28,
+            "updated": "2026-12-12T16:24:37.455412Z",
+            "effect_entries": 28
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/20/2026-12-11/data.xml",
+        "sha256": "a1ea42fe0dd6759fe9a690778ce0589c64d6771f607c33af315ce47a4b379d88"
+      }
+    },
+    "ukpga/2012/21": {
+      "title": "Financial Services Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/enacted/data.xml",
+        "sha256": "c19b432d65db5a6026edf3bb7b3843b7e193f1cddb689250c1bac4aba00f9ddb"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/21/data.feed",
+        "total_reported": 1043,
+        "unique_entries": 1043,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100",
+            "sha256": "24b89cefad7fc858b3f31902c493b4e96d0c87cf4cdcc60a149a4015710222b5",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:42.473221Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "aae04b73eb6a59d17be76202c9be2ec8daa609b563b39569c6b71b95a273e54d",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:47.794912Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "87e5a37ca975946aba85d5db118baa5151651ad34d5d2968bff5777c7cba7a4c",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:52.987085Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "fe1f7e75025582db9f9d786cf1e2f63aa8a1317881d3ec7249eb28bac0b97f52",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T16:24:57.489258Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "1509556e93daabaf4e3d7db6ec2414a5d0b3892ade2a91044d3a2b6387872a34",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:02.494255Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "de1394e78009764d67af5fe22f47f3ce802aefa3a6eb52b0779f3d59e74dc5fb",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:07.506039Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "b8d705dd1e4197bd30c72dbbed56314fe4557dfba9c5c050759f45cad6cb53c8",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:12.523073Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "eec3df8dea20facf73af0520741e2497107d38df47fcceb463ced77aa12bc8d3",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:17.52801Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "5ff454d92367497b8683d1c3c77a627610442444c5f1b6ec5496f4a329f13371",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:22.605488Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "b1ec42520ac55b67e4b45cd13cb25608bb24cb13aed1aea8d73470d3f408984a",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T16:25:27.542845Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/21/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "d9de3433d7b1741d11007e2182ab041ab4ae6673b4dfe78b0248bbb408b16031",
+            "start": 1001,
+            "entries": 43,
+            "updated": "2026-12-12T16:25:33.005285Z",
+            "effect_entries": 43
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/21/2026-12-11/data.xml",
+        "sha256": "a08629a60511cc789b233c4aadba0480c2f3ed47d0e1b9109fc7749393fc8444"
+      }
+    },
+    "ukpga/2012/22": {
+      "title": "Police (Complaints and Conduct) Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/22/enacted/data.xml",
+        "sha256": "377de3e32b2c1276e902a706f99581fbb896f29d1484336c1d585f1004e6f891"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/22/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/22/data.feed?results-count=100",
+            "sha256": "661f6fd6d0ba21e635d9584074463d3d1835822a361dfdf3242ee6a735ced02b",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T16:25:37.559884Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/22/2026-12-11/data.xml",
+        "sha256": "5e1a3da1cbee976db38c6fb71168fade90d4c09f903720d6162570650f145440"
+      }
+    },
+    "ukpga/2012/23": {
+      "title": "Small Charitable Donations Act 2012",
+      "source": "https://www.legislation.gov.uk/primary/2012/data.feed?results-count=200",
+      "catalogue_page_sha256": "88b4e2d785c5addbfa14a8aae4d3496d3948f07da2e8958643b515fb67906a82",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/23/enacted/data.xml",
+        "sha256": "1c999fd4faffa372321be04470905f5e834c6240ac5a3286e217f12f2f0b246c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2012/23/data.feed",
+        "total_reported": 34,
+        "unique_entries": 34,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/23/data.feed?results-count=100",
+            "sha256": "771aba4d4bd1eed0e0348b9691da5a28ff54361ba26360689cc7aead671ab5e4",
+            "start": 1,
+            "entries": 34,
+            "updated": "2026-12-12T16:25:42.563351Z",
+            "effect_entries": 34
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2012/23/2026-12-11/data.xml",
+        "sha256": "cffc11930685ba616cf8a7a453a6e6fa73a84d6bb4ddb2303c97ce73270603d5"
+      }
+    }
+  },
+  "orders": {
+    "nisr/2012/233": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/233/made/data.xml",
+      "sha256": "881b107391113dc9b2146af373827b94c6612e253ca5eea0968930caed1efe67"
+    },
+    "nisr/2012/265": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/265/made/data.xml",
+      "sha256": "ed1b91f8efdf8ed18d4e5faf465f48ec0eb7d3eea67ab50e534174f216f42416"
+    },
+    "nisr/2012/445": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/445/made/data.xml",
+      "sha256": "b9eae120aaffa7347eaa74c95216d273a3ff0af0fcd43b704e6eefc449f15158"
+    },
+    "nisr/2013/83": {
+      "url": "https://www.legislation.gov.uk/nisr/2013/83/made/data.xml",
+      "sha256": "78b8f6be2470d247109501f0b9a4ab19c52117e2a9bef57072752c3902e7c165"
+    },
+    "nisr/2014/203": {
+      "url": "https://www.legislation.gov.uk/nisr/2014/203/made/data.xml",
+      "sha256": "fa1c0a1fab60be3a20a6cef34973c25eb7f7747387cdbe2447970767c07a3760"
+    },
+    "nisr/2015/206": {
+      "url": "https://www.legislation.gov.uk/nisr/2015/206/made/data.xml",
+      "sha256": "1b9b39cd8945902d79e0042362c32a9dbb94d9c3267d32781a1703f1ec01eb2a"
+    },
+    "ssi/2012/20": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/20/made/data.xml",
+      "sha256": "14f705f4104c566ea57385c89a0f5e19a1d89ea29f7a2d24e8e0b29a635ff8ba"
+    },
+    "ssi/2012/249": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/249/made/data.xml",
+      "sha256": "5a4d61b6e15b1acc16c53885269c7866ab367d55c45e9926fd66f0566f1eb2be"
+    },
+    "ssi/2012/253": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/253/made/data.xml",
+      "sha256": "a038eda069b6cd56012a125c306f666bca32b80953da5323fd971526655aafe8"
+    },
+    "ssi/2012/265": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/265/made/data.xml",
+      "sha256": "ff89808b6898caa6d2c89075f53ca21d6ceaf008ce8804451978ead190620272"
+    },
+    "ssi/2012/333": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/333/made/data.xml",
+      "sha256": "baa377cecf83d0fae4596b1e1a51184fe968b258fdb1ee03280ec0883a6e7c13"
+    },
+    "ssi/2013/1": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/1/made/data.xml",
+      "sha256": "09288c7711366d2edb795bddda9da77b193ce8c6487d3203070fee16c2fbe5ea"
+    },
+    "ssi/2013/322": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/322/made/data.xml",
+      "sha256": "7c4d2c4f5e5eef7973b18574e8aa43ad4e0bf5a3408809618cc6768dce47677e"
+    },
+    "ssi/2013/47": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/47/made/data.xml",
+      "sha256": "551d5c3fd1d82f813cb0ca2e26d9a2d7062449353bac971cdf579a53124f02a0"
+    },
+    "ssi/2013/51": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/51/made/data.xml",
+      "sha256": "9e73bda8742f69624910cde97535088261dbb708564ecb185b7257888d1eb34f"
+    },
+    "ssi/2014/127": {
+      "url": "https://www.legislation.gov.uk/ssi/2014/127/made/data.xml",
+      "sha256": "1a9616c8d9351a89eb097521a9cda9a5373920cf276b18a2cace20b02f65f931"
+    },
+    "ssi/2014/34": {
+      "url": "https://www.legislation.gov.uk/ssi/2014/34/made/data.xml",
+      "sha256": "5b1297647b9144e42a78e3d40f272c3337f482e44c0301e5c368efb6e0c0e156"
+    },
+    "ssi/2014/41": {
+      "url": "https://www.legislation.gov.uk/ssi/2014/41/made/data.xml",
+      "sha256": "96d2fe6b62dcabddd6330d7893eab97147202b71d4961304ba875a950093deb5"
+    },
+    "ssi/2017/402": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/402/made/data.xml",
+      "sha256": "bb9fb698c22ae1cb494d5a50c51fe0283deb3191d180bc99f47f0026e591414e"
+    },
+    "ssi/2018/88": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/88/made/data.xml",
+      "sha256": "fd0b321287a6511aea0e1022b06d300c124fec168781bb8cc4b3a144af6da183"
+    },
+    "ssi/2021/472": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/472/made/data.xml",
+      "sha256": "bb683ba3dd3c5fc52ddd19bcfa4c03087f9f288fe5052d4fd7531d7222af3ecc"
+    },
+    "uksi/2012/1205": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1205/made/data.xml",
+      "sha256": "4813077ca8758396037ed98daddfa0082c0e06a5bf995c454c7d97ce57106013"
+    },
+    "uksi/2012/1246": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1246/made/data.xml",
+      "sha256": "35b18f1135a10093a7155328bff7b113f46d2d65b23bf7335e24dcd1943b799d"
+    },
+    "uksi/2012/1319": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1319/made/data.xml",
+      "sha256": "0639d7dc188c1992c65688e326c6e7bea70bac93279afc8cbf1ab6d9629bc765"
+    },
+    "uksi/2012/1432": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1432/made/data.xml",
+      "sha256": "91f4920bca9722b39e6bbcabb902d68a6a6f7a5be8a9d6803f4fde6c13d5991b"
+    },
+    "uksi/2012/1651": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1651/made/data.xml",
+      "sha256": "c0c1e102ca64704d24d510cc9bf8249a032d667f1826603a83fcdab4e62de72f"
+    },
+    "uksi/2012/1710": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1710/made/data.xml",
+      "sha256": "508a61665d006427eed0287e55ebebb4f033e0a100bd7d76de266834081b1423"
+    },
+    "uksi/2012/1831": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1831/made/data.xml",
+      "sha256": "c23d38881d23e4b329ff79768f5b8b1000279b47fd317b690bbdfb0aefc102e5"
+    },
+    "uksi/2012/1896": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1896/made/data.xml",
+      "sha256": "6e73e492d5a97b0386340f82e834bb36ae03d8ec59cf131dd5ac8bbaacfa8767"
+    },
+    "uksi/2012/1901": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1901/made/data.xml",
+      "sha256": "1e5898d8c959360eddcb09823645b3b86a4556a6f84af4141c66134f47af0937"
+    },
+    "uksi/2012/1956": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1956/made/data.xml",
+      "sha256": "bf56ea68f11c6f177200a15fa6d1cce0f6bb74e7890b18563a119914a1af60bf"
+    },
+    "uksi/2012/2075": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2075/made/data.xml",
+      "sha256": "63c253f658d3733600e9190c2e022a61e6b5222b5ab7db63c806c7f6ef137a4b"
+    },
+    "uksi/2012/2115": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2115/made/data.xml",
+      "sha256": "e745d66067e90ef2bfa0b87fd4420dcac14185c2515e65cd341bd6734ec74be3"
+    },
+    "uksi/2012/2234": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2234/made/data.xml",
+      "sha256": "75844ac2a65c78faeac430458026cf9ce734fa03c5c69aad00e49861c6885221"
+    },
+    "uksi/2012/2412": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2412/made/data.xml",
+      "sha256": "67bff5328fced6c70f5d7f4b01209c294fe4790548550724458761619d6e1f1a"
+    },
+    "uksi/2012/2516": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2516/made/data.xml",
+      "sha256": "aa2981f473663e4a0291b7e3b74b9cea82f71336369d30683a55dccd95ce9476"
+    },
+    "uksi/2012/2521": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2521/made/data.xml",
+      "sha256": "d51cdf5478aa755972a65739412e86b85ba9fc2fce20bad277ed12e7f9909854"
+    },
+    "uksi/2012/2530": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2530/made/data.xml",
+      "sha256": "d48a0ec2851f2472a1ac909674cd02f8902fb207c55c45c3916024e13eb99702"
+    },
+    "uksi/2012/2657": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2657/made/data.xml",
+      "sha256": "86862d94d38f319ace39a01c191cb3d3b632c9e02a5d49649442f39a04bd5fdb"
+    },
+    "uksi/2012/2770": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2770/made/data.xml",
+      "sha256": "4c1efbb0d74d50290fe01e22909e7267eca707a841c5ee65b4fad9c56cdc10c9"
+    },
+    "uksi/2012/2906": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2906/made/data.xml",
+      "sha256": "f7a6d6af2ea5ace34119e90b558ce8f2f3b56a9fc84f0917951040e5a7e949e3"
+    },
+    "uksi/2012/2946": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2946/made/data.xml",
+      "sha256": "aa12d3a6ad0881c737735b20e9ac9ff0014e6a032927bdb3fd8f6bb6084eb177"
+    },
+    "uksi/2012/3090": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/3090/made/data.xml",
+      "sha256": "6f6214be0bb24e3a95bf0c8bc715796a2c3108751ce22712587d6d8fd008240b"
+    },
+    "uksi/2012/3173": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/3173/made/data.xml",
+      "sha256": "616154fc5c540820d0e5aad58392d739c4ac0c217ff9933d7c286aa96eb9b211"
+    },
+    "uksi/2012/863": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/863/made/data.xml",
+      "sha256": "cf3a22d625dd7f2640892f5f977552977b12c2e1ee19605e679f77190280b17e"
+    },
+    "uksi/2013/1127": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1127/made/data.xml",
+      "sha256": "3978d45741a3f0c44da638a362bb3784de99ef7c1b47e3a1a90e9dac64c0f551"
+    },
+    "uksi/2013/113": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/113/made/data.xml",
+      "sha256": "16126a605ec170e59e94b294fcbae9f48e17f727773aeceb17ecf9fa269c728b"
+    },
+    "uksi/2013/1180": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1180/made/data.xml",
+      "sha256": "b46220d1d6861d761f277f54f9ea5d04e39de0c18f9a57c499536dd17e5a18db"
+    },
+    "uksi/2013/1250": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1250/made/data.xml",
+      "sha256": "535fdfcfd9bbfa3d44b2e1174a89340a8974f3ce117c3b38bbb505603200a6ce"
+    },
+    "uksi/2013/1511": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1511/made/data.xml",
+      "sha256": "4bf5eb29af69a0fe8642592048c02d06beef054cbf1f737ac6dcf2a2310e87b2"
+    },
+    "uksi/2013/160": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/160/made/data.xml",
+      "sha256": "e64022776f4632b476d8aab17ff171b55fdf0df1a57c6745140a49ad67e4a8ca"
+    },
+    "uksi/2013/178": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/178/made/data.xml",
+      "sha256": "9b4c734ad2de82d11c5a6712de68d5d8492340547e167bef061bbac050980481"
+    },
+    "uksi/2013/1814": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1814/made/data.xml",
+      "sha256": "5fd270b4a54b7f3860887e0cebd78f348d0f2d0c2bc78804868f4d0f34882145"
+    },
+    "uksi/2013/1906": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1906/made/data.xml",
+      "sha256": "497389ae1eb67bfbf6f60bcd8fb6f86d6d50e436c569a0a7028b607c769bfa6d"
+    },
+    "uksi/2013/2104": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2104/made/data.xml",
+      "sha256": "9964d9bb752c75c8d3459905269ac0e2eea02bc1acf096371bb06bb7baa41c33"
+    },
+    "uksi/2013/2460": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2460/made/data.xml",
+      "sha256": "b958f44c56e579563aed32b07c17b7c18061648781ef7cdebf19c9ccb0edbdf9"
+    },
+    "uksi/2013/2534": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2534/made/data.xml",
+      "sha256": "8c38cb1368872ad6f8eac6c0eb5cc5e0494e5e6cb23884749d3e36192e3d9f3b"
+    },
+    "uksi/2013/2657": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2657/made/data.xml",
+      "sha256": "81999a483b854eb013f6f13a5553b4f16d8ed97ac2c711e479b9cc970d8ea641"
+    },
+    "uksi/2013/279": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/279/made/data.xml",
+      "sha256": "32a7df5314de322175da67ef4eefda37c97ca532ab84c7987a3ac1bca2ff975a"
+    },
+    "uksi/2013/2846": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2846/made/data.xml",
+      "sha256": "9222792fd824cfef953c2ca475874678a2f720734d4666abed32a0afbf9df3c9"
+    },
+    "uksi/2013/2896": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2896/made/data.xml",
+      "sha256": "d6c9ed7638e7f7b7e4ac16efe05e721ccd5c585f4f9eb5518bb5168aeeec2208"
+    },
+    "uksi/2013/2947": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2947/made/data.xml",
+      "sha256": "e0f09998ae412d06283b8929e18f29a34922add59ec5b4e538341aebbea4350e"
+    },
+    "uksi/2013/358": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/358/made/data.xml",
+      "sha256": "0a1cbf0217e6fd943f1b355987cac09d9e32940d047ac3f95ba98eca81c359fe"
+    },
+    "uksi/2013/423": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/423/made/data.xml",
+      "sha256": "1ab1ce1d5e76d149d8bd97ca1758b2c5144db1ee55c9208d4d560fc411abbd88"
+    },
+    "uksi/2013/450": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/450/made/data.xml",
+      "sha256": "048c78f8f0d57b7c8dc7521d254956c6942532da2a720bc2a9ceb49f1273a0c3"
+    },
+    "uksi/2013/453": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/453/made/data.xml",
+      "sha256": "d9a1ac4ddf4026f1bab4ef440a3d9812d497ec2792e6ec42ca7a4938020d7e1c"
+    },
+    "uksi/2013/470": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/470/made/data.xml",
+      "sha256": "3bb7596147063e4bf4f59fff414a5af10e2c4a9521c9b6fbdfac6820fbad1945"
+    },
+    "uksi/2013/589": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/589/made/data.xml",
+      "sha256": "110fff2b70f874ef6752af029871cf941c4c89d0c4015458cd6f671c350443aa"
+    },
+    "uksi/2013/6": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/6/made/data.xml",
+      "sha256": "23213b2331dc89f079585603190f6b5d065eccae12ba8bc7d96832d0d73a8af6"
+    },
+    "uksi/2013/651": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/651/made/data.xml",
+      "sha256": "59ea35b4cad9851b259e4da13900edd88adb0605bd042c675fa3798b2c1a5857"
+    },
+    "uksi/2013/671": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/671/made/data.xml",
+      "sha256": "9cb6576224967d721bbe443239908425c2b0aacb13be54e53dbed75abca1f886"
+    },
+    "uksi/2013/744": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/744/made/data.xml",
+      "sha256": "25b95d1867fa76b1a6f1054d65440554bbb54573ad8c4e7e16960860773b4bfe"
+    },
+    "uksi/2013/77": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/77/made/data.xml",
+      "sha256": "8da5526c7763fd01261e34752d1ff6bb6c1c6a0c8f3b609ca8a56898fc2196ea"
+    },
+    "uksi/2013/773": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/773/made/data.xml",
+      "sha256": "57225d8160c8dc6a1c864d35e6e913d7bcb1391cd2b71d3ecb3cb8970ed0e736"
+    },
+    "uksi/2013/983": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/983/made/data.xml",
+      "sha256": "aebebf434bb7d1d89e75c6eb045505ea26efb3386553b1f49edbe9e5611ca120"
+    },
+    "uksi/2014/1291": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1291/made/data.xml",
+      "sha256": "6b0811a340a6c4029a7838ca761e9dd34cf430ff9f4ed2a13f1c87374204ae46"
+    },
+    "uksi/2014/1447": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1447/made/data.xml",
+      "sha256": "70a7538b761880535e70783f03a47611e009f740ffbc6943384ddb36e8a2554f"
+    },
+    "uksi/2014/1454": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1454/made/data.xml",
+      "sha256": "bf83ff68d8c82291b1583a0ac385f590787a7312d98aa599d3f6174cef61cf2f"
+    },
+    "uksi/2014/1583": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1583/made/data.xml",
+      "sha256": "38f3312fed2d2b2282cb6377a67c55a65effff9387cc0cfbaecb026635863a4c"
+    },
+    "uksi/2014/1635": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1635/made/data.xml",
+      "sha256": "3617ebd4a30de95c9d44c07e2570bc5d7778850ef58932b0cde6d6246fa3359a"
+    },
+    "uksi/2014/1847": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1847/made/data.xml",
+      "sha256": "b269709f8ff87e64222950acf7263c15b8f05734503aa9eb26b11f75b0deab40"
+    },
+    "uksi/2014/209": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/209/made/data.xml",
+      "sha256": "cfbd9c7ed36ad9af0ddc52a198e961bb243c70d27edff1bb3997705530e8b02a"
+    },
+    "uksi/2014/2321": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2321/made/data.xml",
+      "sha256": "173f4bfe790ce1021459a96e882a2919707c1632e0c1c9feb15014aec6f57b5b"
+    },
+    "uksi/2014/262": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/262/made/data.xml",
+      "sha256": "303a01fd0415a2e2f57abbae52ff1f967e4bf8b860667cea7ab0830ff2fb4818"
+    },
+    "uksi/2014/3094": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/3094/made/data.xml",
+      "sha256": "9e19c3cacedade73dcc1c96a99bfdd93e7d384ec451a6531c226c3802675c1ff"
+    },
+    "uksi/2014/3250": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/3250/made/data.xml",
+      "sha256": "6464ad93c3939bed42a5adf092cba5b0949921f918dea3d8c9f89859e8ed349d"
+    },
+    "uksi/2014/3315": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/3315/made/data.xml",
+      "sha256": "4e153044e6658ed03a031bb036622a32eff7f1a5959215930f97dc917fd3bb41"
+    },
+    "uksi/2014/3323": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/3323/made/data.xml",
+      "sha256": "169118e4a27d98959d382a6fab136d45b921062f6d0e8ee648e538e7d328c862"
+    },
+    "uksi/2014/39": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/39/made/data.xml",
+      "sha256": "e20c967fdb811e341be6f2ca53690f8a6d2ff3cd643ba6e6acbe0490c9f7dcd0"
+    },
+    "uksi/2014/423": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/423/made/data.xml",
+      "sha256": "fa4f5bc99e28b2434b7d335e787780fbff3edb220280246105aabc6bcd22daf0"
+    },
+    "uksi/2015/101": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/101/made/data.xml",
+      "sha256": "964df49403c67943ed8ff75c1da17ea5e443ed236047aac1ff181544304c5014"
+    },
+    "uksi/2015/1537": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/1537/made/data.xml",
+      "sha256": "88420c888dc9537e373dd14ca0937039e7436853866bcbabf259911e093535c5"
+    },
+    "uksi/2015/1930": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/1930/made/data.xml",
+      "sha256": "24e6de75d026c4531514a0f0cff778bb9fb12ba92feec6920564eae3818cdd0d"
+    },
+    "uksi/2015/33": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/33/made/data.xml",
+      "sha256": "14afd0db5894b90bf638372b1f712555dcd74bf45441f6082031298211a90d1c"
+    },
+    "uksi/2015/409": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/409/made/data.xml",
+      "sha256": "a0c79fac3be19a89c0a229b4caeae25e43c3a53ff1c491cbefb11512da8284ba"
+    },
+    "uksi/2015/504": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/504/made/data.xml",
+      "sha256": "fe666f2c5ba1a9a64b555358e95281f129198b38d9a77d125b2f9b401acf3942"
+    },
+    "uksi/2015/587": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/587/made/data.xml",
+      "sha256": "95a58ffb1cd743b1cf79e7ea815712497862b3c1c4e9cb00c73032be7a204612"
+    },
+    "uksi/2015/634": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/634/made/data.xml",
+      "sha256": "aaed01ecdfc64008751bd9031365a9babfac8c519077b4a86f42a7a45c14fed4"
+    },
+    "uksi/2015/682": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/682/made/data.xml",
+      "sha256": "302d0d429c83ed5b58e6432489bfdc7945fc781eb5d511663e34d89f3c8cec9b"
+    },
+    "uksi/2016/33": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/33/made/data.xml",
+      "sha256": "b81ebcf6e12310627b4e940b6c0230cefa0529e20f62715ecb53e96cabfb4685"
+    },
+    "uksi/2016/345": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/345/made/data.xml",
+      "sha256": "ae74d1c444fcd57db8ad68e6169e7f700bf3608c8edcfc2f0d5b3f8a603ba6a7"
+    },
+    "uksi/2016/407": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/407/made/data.xml",
+      "sha256": "86e3d9a21884c327ba02ddfd6e46876606e9de8ab23c3677e68ff5168043dea6"
+    },
+    "uksi/2016/511": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/511/made/data.xml",
+      "sha256": "8d00fa77564a876989ad42578633d505413692ef2c89f4c22f0360d7e6710e51"
+    },
+    "uksi/2016/81": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/81/made/data.xml",
+      "sha256": "e5797eece041fdfac96afc569010eab3db0fc5af607ed8e4fbbbb8fe9536f526"
+    },
+    "uksi/2017/525": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/525/made/data.xml",
+      "sha256": "4b8d962ef1a8e0fd42d4f46976154f52fdad4206013e3753808078e6a758c1f7"
+    },
+    "uksi/2017/664": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/664/made/data.xml",
+      "sha256": "135c67da89b0d7dc93f598d7d9aa08072594b18a099926719509573293d9cb83"
+    },
+    "uksi/2018/1287": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/1287/made/data.xml",
+      "sha256": "dda24ae9e0e68c16f05a36919586bfab6cd37c49fa802aaa1bce396df170d11e"
+    },
+    "uksi/2018/145": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/145/made/data.xml",
+      "sha256": "2bcf9e72c3ba6bc9b9d53101e7d2ccc0d46d940791eced4af43394cf016afb0f"
+    },
+    "uksi/2018/617": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/617/made/data.xml",
+      "sha256": "8af170ce334b01eb626abdbc669efcbab8560e042230b2eb729de926e688de2e"
+    },
+    "uksi/2019/1135": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1135/made/data.xml",
+      "sha256": "b1c2a751b961738284b2c9e652bdf30b06faa6cc33463357e21b5c8e9607ee57"
+    },
+    "uksi/2019/167": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/167/made/data.xml",
+      "sha256": "811997b57358b84d06a180aee3b9611aa04402da931ea5fece75cf8ce2735e65"
+    },
+    "uksi/2019/37": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/37/made/data.xml",
+      "sha256": "5a18be1598610648b2496f07bfbcaa9e72109ae15f6b4109a3a3858bab0a03b4"
+    },
+    "uksi/2020/478": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/478/made/data.xml",
+      "sha256": "0332000fd9b302a8e98e803d93fa973d550ac5bbb355861526ae299dff582b44"
+    },
+    "uksi/2022/302": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/302/made/data.xml",
+      "sha256": "b085ccdaad7f75a79b0af7e1ea117e63fe046ef802952b405dc07147e19da761"
+    },
+    "uksi/2025/1148": {
+      "url": "https://www.legislation.gov.uk/uksi/2025/1148/made/data.xml",
+      "sha256": "f36b40edacf1cb65029bc1f31ffe954d396877d47ed9e4b5059e14e84e6aae84"
+    },
+    "uksi/2026/852": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/852/made/data.xml",
+      "sha256": "cf34d39fd21d30867b5512919cc0474d011c0cbf5f319ef2c1921238703d53ee"
+    },
+    "wsi/2012/2499": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/2499/made/data.xml",
+      "sha256": "c54cb8e58de02407f60bc9a8a6998a9d83bffb0a64c64173ad3966a5234d2bbd"
+    },
+    "wsi/2013/1566": {
+      "url": "https://www.legislation.gov.uk/wsi/2013/1566/made/data.xml",
+      "sha256": "cd8f4570876b51260030c991d098d6918d62aaefd8555da01c757262073f3f01"
+    },
+    "wsi/2014/2121": {
+      "url": "https://www.legislation.gov.uk/wsi/2014/2121/made/data.xml",
+      "sha256": "53db41d9cfde4caeac9c8968cefe56af49789ca261f3e9a19420deeb02445b16"
+    },
+    "wsi/2015/1025": {
+      "url": "https://www.legislation.gov.uk/wsi/2015/1025/made/data.xml",
+      "sha256": "963018e79118887938039a64c2092f783588abedc9c6379a025327e28ae6bc0b"
+    },
+    "wsi/2018/550": {
+      "url": "https://www.legislation.gov.uk/wsi/2018/550/made/data.xml",
+      "sha256": "372643693f6650b6dc6985ff85c4502e045a1c8c7fe01bb5bc4a932063533aa7"
+    }
+  }
+}

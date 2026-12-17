@@ -1,0 +1,120 @@
+{
+  "audit_day": "2026-12-11",
+  "text": {
+    "nisr/1992/540": {
+      "url": "https://www.legislation.gov.uk/nisr/1992/540/made/data.xml",
+      "sha256": "ae1437f053bbfe057f2caa0de45750361845574c8b711494f4d1591349788018"
+    },
+    "uksi/2019/347": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/347/made/data.xml",
+      "sha256": "1ec4cf7bd3577b2d471eed5a78604d0e98c7f196435fe29eb17dcd8bd2efd1e6"
+    },
+    "apni/1954/33/section/13": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/section/13/2026-12-11/data.xml",
+      "sha256": "581ddd0c42d9ce4277036d7f98d4e275a325a65124366f46e4c1f77881f04fd8"
+    },
+    "ukpga/2020/1/schedule/5/paragraph/1": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml",
+      "sha256": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de"
+    },
+    "ukpga/2020/1/section/39": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/1/section/39/2026-12-11/data.xml",
+      "sha256": "5c8da91dad43ee0bd620014fc795a2799f5756b48ad21cc2c3c79b65eea58a7d"
+    },
+    "apni/1954/33/section/14": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/section/14/2026-12-11/data.xml",
+      "sha256": "f5e99631c72a415f3cbd242c9a1d6945ad930fdc1ce2f81eee84cec654f1d256"
+    },
+    "nisr/2020/328": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/328/made/data.xml",
+      "sha256": "3785c29b51cc04d0de807914579fe1bbfa3ea0f9922ec403543d65836b37b667"
+    }
+  },
+  "changes": {
+    "nisr/1992/540": {
+      "path": "/changes/affected/nisr/1992/540/data.feed",
+      "total_reported": 6,
+      "unique_entries": 6,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/1992/540/data.feed?results-count=100",
+          "sha256": "ea558f9da265216a0a04bf466c6351324c903bd209139970f2d3c0626f928577",
+          "start": 1,
+          "entries": 6,
+          "updated": "2026-12-12T14:11:30.971761Z",
+          "effect_entries": 6
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "nisr/2020/329": {
+      "path": "/changes/affected/nisr/2020/329/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2020/329/data.feed?results-count=100",
+          "sha256": "1bd5e693327c52797ca51ae44ee31152719551b4bc4c8068bf30cdd407b9889b",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T14:13:46.351159Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2019/347": {
+      "path": "/changes/affected/uksi/2019/347/data.feed",
+      "total_reported": 23,
+      "unique_entries": 23,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2019/347/data.feed?results-count=100",
+          "sha256": "774514afff33cb46499c81f116859248cd8e03e6716fd1d10271cc82f0b47fea",
+          "start": 1,
+          "entries": 23,
+          "updated": "2026-12-12T14:14:57.331458Z",
+          "effect_entries": 23
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "nisr/2020/328": {
+      "path": "/changes/affected/nisr/2020/328/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2020/328/data.feed?results-count=100",
+          "sha256": "d2abe8b16a9d58e8b83d1b9d2ced9ba9e4e50068ad6176c8486ceecc0beff640",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T14:11:15.970072Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "print": {
+    "url": "https://www.legislation.gov.uk/nisr/2020/328/pdfs/nisr_20200328_en.pdf",
+    "sha256": "93fea149d2b446d6cab4287a3d9b743618d3d74e5124a751887c2443350f1ea5"
+  },
+  "examiner": {
+    "url": "https://www.niassembly.gov.uk/globalassets/documents/legislation/examiner-statutory-rules/2020-2021/twenty-first-report-of-the-examiner-of-statutory-rules-2020---2021.pdf",
+    "sha256": "d143434d1f8d5bb481691c4062c278bb08dc548d84743ba92f1ca6983ff66b28",
+    "page": 9
+  }
+}

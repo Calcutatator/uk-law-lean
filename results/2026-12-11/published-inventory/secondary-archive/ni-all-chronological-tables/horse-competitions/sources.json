@@ -1,0 +1,744 @@
+{
+  "audit_day": "2026-12-11",
+  "original_day": "1993-01-01",
+  "prize_amendment_day": "2020-12-31",
+  "registration": {
+    "laid": 328,
+    "duplicate_publication": 329,
+    "making_day": "2020-12-14",
+    "source": {
+      "url": "https://www.niassembly.gov.uk/globalassets/documents/legislation/examiner-statutory-rules/2020-2021/twenty-first-report-of-the-examiner-of-statutory-rules-2020---2021.pdf",
+      "sha256": "d143434d1f8d5bb481691c4062c278bb08dc548d84743ba92f1ca6983ff66b28",
+      "page": 9
+    }
+  },
+  "original_text": {
+    "regulation/1": "These Regulations may be cited as the Horses (Free Access to Competitions) Regulations (Northern Ireland) 1992 and shall come into operation on 1st January 1993.",
+    "regulation/2/2": "In these Regulations— “competition” means any equestrian competition, including horse racing, show-jumping, eventing, dressage, events reserved for horse-drawn vehicles and showing classes; and “horses” means domestic animals of the equine or asinine species or crossbreeds thereof.",
+    "regulation/3/1": "These Regulations apply to horses intended for competition and the conditions governing their participation therein.",
+    "regulation/3/2": "The Regulations do not apply to—",
+    "regulation/3/2/a": "competitions reserved for the purpose of permitting the improvement of the breed;",
+    "regulation/3/2/b": "regional competitions with a view to selecting horses; or",
+    "regulation/3/2/c": "historic or traditional events.",
+    "regulation/4/1": "The rules of any competition shall not discriminate between horses which are registered or originate in the United Kingdom and horses which are registered or originate in another Member State.",
+    "regulation/4/2/a": "the requirements for entering the competition, in particular the minimum or maximum requirements;",
+    "regulation/4/2/b": "the judging of the competition; or",
+    "regulation/4/2/c": "the prize money or profits which may accrue from the competition.",
+    "regulation/5": "The grounds on which a horse registered or originating in another Member State is refused entry to a competition shall be communicated in writing by the organiser of the competition to the owner or his authorised representative."
+  },
+  "prize_amendment": {
+    "regulation/1/1": "These Regulations may be cited as the Horses (Free Access to Competitions) (Amendment) Regulations (Northern Ireland) 2020 and come into operation on 31st December 2020.",
+    "regulation/1/2": "The Interpretation Act (Northern Ireland)1954 shall apply to these Regulations as it applies to an Act of the Northern Ireland Assembly.",
+    "regulation/2/1": "The Horses (Free Access to Competitions) Regulations (Northern Ireland) 1992 are amended as follows—",
+    "regulation/2/2": "In regulation 3(2) for “The Regulations” substitute “Regulations 4 and 5”.",
+    "regulation/2/3": "After regulation 5, insert—"
+  },
+  "prize_rule": "Reservation of prize money or profits 6 For each competition or type of competition listed in regulation 3(2), the Department of Agriculture, Environment and Rural Affairs may reserve, through bodies recognised by that Department for that purpose, a certain percentage (not exceeding 20%) of the prize money or profits for the safeguard, development and improvement of breeding.",
+  "exit_amendment": {
+    "regulation/1": "These Regulations may be cited as the Agriculture, Food and Horse (Miscellaneous Amendments) (Northern Ireland) (EU Exit) Regulations 2019 and come into force on exit day.",
+    "regulation/3/1": "The Horses (Free Access to Competitions) Regulations (Northern Ireland) 1992 are amended as follows.",
+    "regulation/3/2": "In regulation 4(1), for “another” substitute “any”.",
+    "regulation/3/3": "In regulation 5, for “another” substitute “any”."
+  },
+  "exit_amendment_made": "2019-02-21",
+  "timing_authority": {
+    "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+    "schedule/5/paragraph/1/1": "Any provision in subordinate legislation made before exit day under— which provides, by reference to exit day (however expressed), for all or part of that or any other subordinate legislation to come into force immediately before exit day, on exit day or at any time after exit day is to be read instead as providing for the subordinate legislation or (as the case may be) the part to come into force immediately before IP completion day, on IP completion day or (as the case may be) at the time concerned after IP completion day.",
+    "schedule/5/paragraph/1/2": "Sub-paragraph (1) does not apply so far as it is expressly disapplied by the subordinate legislation that provides as mentioned in that sub-paragraph.",
+    "section/39/2": "In this Act references to before, after or on IP completion day, or to beginning with IP completion day, are to be read as references to before, after or at 11.00 p.m. on 31 December 2020 or (as the case may be) to beginning with 11.00 p.m. on that day."
+  },
+  "recorded_effects": [
+    {
+      "type": "words substituted",
+      "attributes": {
+        "AffectingYear": "2020",
+        "Applied": "false",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2020/328",
+        "RequiresApplied": "true",
+        "AffectedProvisions": "reg. 3(2)",
+        "Row": "5",
+        "Type": "words substituted",
+        "AffectingProvisions": "reg. 2(2)",
+        "EffectId": "key-5c72bba117e0335ee9306c223e8971df",
+        "AffectingNumber": "328",
+        "AffectedNumber": "540",
+        "AffectedYear": "1992",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "Modified": "2021-03-24T09:30:18Z",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540",
+        "Created": "2021-03-24T09:30:18Z",
+        "URI": "http://www.legislation.gov.uk/id/effect/nisr-2020-328-49khug84-5",
+        "AffectingClass": "NorthernIrelandStatutoryRule",
+        "AffectingEffectsExtent": "N.I."
+      },
+      "id": "key-5c72bba117e0335ee9306c223e8971df",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "nisr/2020/328",
+      "affected_label": "reg. 3(2)",
+      "affecting_label": "reg. 2(2)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 3(2)",
+          "path": "nisr/1992/540/regulation/3/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-3-2",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/3/2",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 2(2)",
+          "path": "nisr/2020/328/regulation/2/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-2-2",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/328/regulation/2/2"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/3/2",
+      "affecting_path": "nisr/2020/328/regulation/2/2",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1(1)",
+          "path": "nisr/2020/328/regulation/1/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/328/regulation/1/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "inserted",
+      "attributes": {
+        "Modified": "2021-03-24T09:30:18Z",
+        "AffectingNumber": "328",
+        "AffectedNumber": "540",
+        "Created": "2021-03-24T09:30:18Z",
+        "AffectedYear": "1992",
+        "URI": "http://www.legislation.gov.uk/id/effect/nisr-2020-328-49khug84-6",
+        "Applied": "false",
+        "Type": "inserted",
+        "AffectedProvisions": "reg. 6",
+        "AffectingYear": "2020",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2020/328",
+        "EffectId": "key-5b18474c6a3e02764cf9c0cf2ee4e6b6",
+        "RequiresApplied": "true",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540",
+        "Row": "6",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectingProvisions": "reg. 2(3)",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "AffectingClass": "NorthernIrelandStatutoryRule"
+      },
+      "id": "key-5b18474c6a3e02764cf9c0cf2ee4e6b6",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "nisr/2020/328",
+      "affected_label": "reg. 6",
+      "affecting_label": "reg. 2(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 6",
+          "path": "nisr/1992/540/regulation/6",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-6",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/6",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 2(3)",
+          "path": "nisr/2020/328/regulation/2/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-2-3",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/328/regulation/2/3"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/6",
+      "affecting_path": "nisr/2020/328/regulation/2/3",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1(1)",
+          "path": "nisr/2020/328/regulation/1/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/328/regulation/1/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "words substituted",
+      "attributes": {
+        "RequiresApplied": "true",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "AffectingClass": "NorthernIrelandStatutoryRule",
+        "Applied": "false",
+        "AffectingYear": "2020",
+        "Modified": "2021-02-03T12:40:46Z",
+        "Type": "words substituted",
+        "URI": "http://www.legislation.gov.uk/id/effect/nisr-2020-329-2eji5h44-5",
+        "Created": "2021-02-03T12:40:46Z",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540",
+        "Row": "5",
+        "AffectedProvisions": "reg. 3(2)",
+        "AffectedYear": "1992",
+        "AffectingNumber": "329",
+        "AffectingProvisions": "reg. 2(2)",
+        "EffectId": "key-2ea7eb6d97c693d1d079cd9aa13f4544",
+        "AffectedNumber": "540",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2020/329"
+      },
+      "id": "key-2ea7eb6d97c693d1d079cd9aa13f4544",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "nisr/2020/329",
+      "affected_label": "reg. 3(2)",
+      "affecting_label": "reg. 2(2)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 3(2)",
+          "path": "nisr/1992/540/regulation/3/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-3-2",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/3/2",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 2(2)",
+          "path": "nisr/2020/329/regulation/2/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-2-2",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/329/regulation/2/2"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/3/2",
+      "affecting_path": "nisr/2020/329/regulation/2/2",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1(1)",
+          "path": "nisr/2020/329/regulation/1/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/329/regulation/1/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "inserted",
+      "attributes": {
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2020/329",
+        "AffectingProvisions": "reg. 2(3)",
+        "Applied": "false",
+        "AffectedNumber": "540",
+        "EffectId": "key-29746e9ae82e51b3132acf8738da06a2",
+        "Row": "6",
+        "URI": "http://www.legislation.gov.uk/id/effect/nisr-2020-329-2eji5h44-6",
+        "RequiresApplied": "true",
+        "Type": "inserted",
+        "Created": "2021-02-03T12:40:46Z",
+        "AffectingClass": "NorthernIrelandStatutoryRule",
+        "AffectingNumber": "329",
+        "AffectedYear": "1992",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectedProvisions": "reg. 6",
+        "Modified": "2021-02-03T12:40:46Z",
+        "AffectingYear": "2020",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540"
+      },
+      "id": "key-29746e9ae82e51b3132acf8738da06a2",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "nisr/2020/329",
+      "affected_label": "reg. 6",
+      "affecting_label": "reg. 2(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 6",
+          "path": "nisr/1992/540/regulation/6",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-6",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/6",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 2(3)",
+          "path": "nisr/2020/329/regulation/2/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-2-3",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/329/regulation/2/3"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/6",
+      "affecting_path": "nisr/2020/329/regulation/2/3",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1(1)",
+          "path": "nisr/2020/329/regulation/1/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2020/329/regulation/1/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "word substituted",
+      "attributes": {
+        "URI": "http://www.legislation.gov.uk/id/effect/key-2761e527a8477cd54c6d27e2668e20d1",
+        "EffectId": "key-2761e527a8477cd54c6d27e2668e20d1",
+        "AffectedProvisions": "reg. 4(1)",
+        "Type": "word substituted",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540",
+        "AffectingNumber": "347",
+        "AffectingYear": "2019",
+        "Modified": "2020-12-10T13:40:41Z",
+        "Row": "17",
+        "Comments": "IP completion day",
+        "AppendedCommentary": "2020 c. 1, Sch. 5 para. 1(1)",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "Applied": "false",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2019/347",
+        "AffectedYear": "1992",
+        "RequiresApplied": "true",
+        "AffectingProvisions": "reg. 3(2)",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedNumber": "540"
+      },
+      "id": "key-2761e527a8477cd54c6d27e2668e20d1",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "uksi/2019/347",
+      "affected_label": "reg. 4(1)",
+      "affecting_label": "reg. 3(2)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 4(1)",
+          "path": "nisr/1992/540/regulation/4/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-4-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/4/1",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 3(2)",
+          "path": "uksi/2019/347/regulation/3/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-3-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/3/2"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/4/1",
+      "affecting_path": "uksi/2019/347/regulation/3/2",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2019/347/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "word substituted",
+      "attributes": {
+        "URI": "http://www.legislation.gov.uk/id/effect/key-e8b8f8abc12054cff1a8322a5d737861",
+        "Row": "18",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisr/1992/540",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2019/347",
+        "AffectingYear": "2019",
+        "Type": "word substituted",
+        "AffectingProvisions": "reg. 3(3)",
+        "AffectingNumber": "347",
+        "Modified": "2020-12-10T13:40:41Z",
+        "AppendedCommentary": "2020 c. 1, Sch. 5 para. 1(1)",
+        "Applied": "false",
+        "EffectId": "key-e8b8f8abc12054cff1a8322a5d737861",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "RequiresApplied": "true",
+        "AffectedProvisions": "reg. 5",
+        "AffectedYear": "1992",
+        "Comments": "IP completion day",
+        "AffectedClass": "NorthernIrelandStatutoryRule",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectedNumber": "540"
+      },
+      "id": "key-e8b8f8abc12054cff1a8322a5d737861",
+      "affected_act": "nisr/1992/540",
+      "affecting_act": "uksi/2019/347",
+      "affected_label": "reg. 5",
+      "affecting_label": "reg. 3(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 5",
+          "path": "nisr/1992/540/regulation/5",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-5",
+            "URI": "http://www.legislation.gov.uk/id/nisr/1992/540/regulation/5",
+            "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+            "Missing": "true"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 3(3)",
+          "path": "uksi/2019/347/regulation/3/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-3-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/3/3"
+          }
+        }
+      ],
+      "affected_path": "nisr/1992/540/regulation/5",
+      "affecting_path": "uksi/2019/347/regulation/3/3",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2019/347/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "false",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  ],
+  "exit_order_effects": [
+    {
+      "type": "coming into force",
+      "attributes": {
+        "Applied": "true",
+        "Row": "5",
+        "AppliedModified": "2021-11-18T14:15:08.952164Z",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-c840ee93812faf9d4e249a91366c5971",
+        "AffectingProvisions": "reg. 1",
+        "AffectedExtent": "N.I.",
+        "AffectedProvisions": "reg. 1",
+        "AffectedURI": "http://www.legislation.gov.uk/id/uksi/2019/347",
+        "AffectingNumber": "347",
+        "AffectedYear": "2019",
+        "RequiresApplied": "true",
+        "AffectedClass": "UnitedKingdomStatutoryInstrument",
+        "EffectId": "key-c840ee93812faf9d4e249a91366c5971",
+        "AffectedNumber": "347",
+        "Modified": "2020-12-10T13:40:41Z",
+        "AffectingYear": "2019",
+        "Type": "coming into force",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2019/347"
+      },
+      "id": "key-c840ee93812faf9d4e249a91366c5971",
+      "affected_act": "uksi/2019/347",
+      "affecting_act": "uksi/2019/347",
+      "affected_label": "reg. 1",
+      "affecting_label": "reg. 1",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2019/347/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/1"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2019/347/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/1"
+          }
+        }
+      ],
+      "affected_path": "uksi/2019/347/regulation/1",
+      "affecting_path": "uksi/2019/347/regulation/1",
+      "savings": [],
+      "commencement_authority_refs": [],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "coming into force",
+      "attributes": {
+        "AffectedURI": "http://www.legislation.gov.uk/id/uksi/2019/347",
+        "AffectedExtent": "N.I.",
+        "Modified": "2020-12-10T13:40:41Z",
+        "EffectId": "key-2c435ee668373c6a2059628afd5e7c08",
+        "AffectingProvisions": "reg. 1",
+        "AffectedYear": "2019",
+        "AffectingYear": "2019",
+        "AffectingNumber": "347",
+        "RequiresApplied": "true",
+        "Row": "7",
+        "Type": "coming into force",
+        "AppliedModified": "2021-11-18T14:15:08.952164Z",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-2c435ee668373c6a2059628afd5e7c08",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2019/347",
+        "Applied": "true",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedNumber": "347",
+        "AffectedClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedProvisions": "reg. 3"
+      },
+      "id": "key-2c435ee668373c6a2059628afd5e7c08",
+      "affected_act": "uksi/2019/347",
+      "affecting_act": "uksi/2019/347",
+      "affected_label": "reg. 3",
+      "affecting_label": "reg. 1",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 3",
+          "path": "uksi/2019/347/regulation/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/3"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2019/347/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2019/347/regulation/1"
+          }
+        }
+      ],
+      "affected_path": "uksi/2019/347/regulation/3",
+      "affecting_path": "uksi/2019/347/regulation/1",
+      "savings": [],
+      "commencement_authority_refs": [],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2020-12-31",
+            "Qualification": "wholly in force"
+          },
+          "day": "2020-12-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  ],
+  "print": {
+    "url": "https://www.legislation.gov.uk/nisr/2020/328/pdfs/nisr_20200328_en.pdf",
+    "sha256": "93fea149d2b446d6cab4287a3d9b743618d3d74e5124a751887c2443350f1ea5"
+  },
+  "official_hashes": {
+    "https://www.legislation.gov.uk/nisr/1992/540/made/data.xml": "ae1437f053bbfe057f2caa0de45750361845574c8b711494f4d1591349788018",
+    "https://www.legislation.gov.uk/nisr/2020/328/made/data.xml": "3785c29b51cc04d0de807914579fe1bbfa3ea0f9922ec403543d65836b37b667",
+    "https://www.legislation.gov.uk/uksi/2019/347/made/data.xml": "1ec4cf7bd3577b2d471eed5a78604d0e98c7f196435fe29eb17dcd8bd2efd1e6",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2019/347/data.feed?results-count=100": "774514afff33cb46499c81f116859248cd8e03e6716fd1d10271cc82f0b47fea",
+    "https://www.legislation.gov.uk/changes/affected/nisr/1992/540/data.feed?results-count=100": "ea558f9da265216a0a04bf466c6351324c903bd209139970f2d3c0626f928577",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2020/328/data.feed?results-count=100": "d2abe8b16a9d58e8b83d1b9d2ced9ba9e4e50068ad6176c8486ceecc0beff640",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2020/329/data.feed?results-count=100": "1bd5e693327c52797ca51ae44ee31152719551b4bc4c8068bf30cdd407b9889b",
+    "https://www.legislation.gov.uk/apni/1954/33/section/14/2026-12-11/data.xml": "f5e99631c72a415f3cbd242c9a1d6945ad930fdc1ce2f81eee84cec654f1d256",
+    "https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/2026-12-11/data.xml": "fcc38f59d21dbe9935c12369065d3b604eaabc14329b3a09c435f1ecb280d3de",
+    "https://www.legislation.gov.uk/ukpga/2020/1/section/39/2026-12-11/data.xml": "5c8da91dad43ee0bd620014fc795a2799f5756b48ad21cc2c3c79b65eea58a7d"
+  },
+  "model_sha256": "867ee62d4989e390bcd9fdb42de3f2a772b36df5f848513efb393dd5abd471de",
+  "proof_sha256": "c99b76fe0fcc34c9f8248ff699c08e0102af53687b6ce8abeed2c4b4743cada4"
+}

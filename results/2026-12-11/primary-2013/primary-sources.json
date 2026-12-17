@@ -1,0 +1,665 @@
+{
+  "year": 2013,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "anaw/2013/1": {
+      "title": "School Standards and Organisation (Wales) Act 2013 / Deddf Safonau a Threfniadaeth Ysgolion (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/1/enacted/data.xml",
+        "sha256": "508ab70cc646579772c8f81c3d077cd479d0133323d18676d16a54b1fc6b5394"
+      }
+    },
+    "anaw/2013/2": {
+      "title": "Food Hygiene Rating (Wales) Act 2013 / Deddf Sgorio Hylendid Bwyd (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/2/enacted/data.xml",
+        "sha256": "30862c22952c17749f5dabf50f9eeb92f0ac5789992d77a4af97f71544747c36"
+      }
+    },
+    "anaw/2013/3": {
+      "title": "Public Audit (Wales) Act 2013 / Deddf Archwilio Cyhoeddus (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/3/enacted/data.xml",
+        "sha256": "df46c285fc78be3674c5414b780472686d084488148a8d1f10affc60f663e35f"
+      }
+    },
+    "anaw/2013/4": {
+      "title": "Democracy and Boundary Commission Cymru etc. Act 2013 / Deddf Comisiwn Democratiaeth a Ffiniau Cymru etc. 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/4/enacted/data.xml",
+        "sha256": "9013f37be92a48def6faecc669b0de755082ce4e41d8840cecb03f17db69d898"
+      }
+    },
+    "anaw/2013/5": {
+      "title": "Human Transplantation (Wales) Act 2013 / Deddf Trawsblannu Dynol (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/5/enacted/data.xml",
+        "sha256": "4a547d2c74ac87fb4c56e56fdbf13c90954b7af7fecc4a97f8660ba76ad81a07"
+      }
+    },
+    "anaw/2013/6": {
+      "title": "Mobile Homes (Wales) Act 2013 / Deddf Cartrefi Symudol (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/6/enacted/data.xml",
+        "sha256": "e438128a83ac49731b8bf2cd5d8b48f563a6f27cda57bf6708bf43231747baf2"
+      }
+    },
+    "anaw/2013/7": {
+      "title": "Active Travel (Wales) Act 2013 / Deddf Teithio Llesol (Cymru) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2013/7/enacted/data.xml",
+        "sha256": "3ae82dbf78e4d02592bb42c6a198b29118822257c00639edf2ddee088bc51e49"
+      }
+    },
+    "asp/2013/1": {
+      "title": "Social Care (Self-directed Support) (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/1/enacted/data.xml",
+        "sha256": "0aaf0ce05ad166ac0715d078e34b29159a66cccfe0d700e44d4979097bb071f9"
+      }
+    },
+    "asp/2013/2": {
+      "title": "Freedom of Information (Amendment) (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/2/enacted/data.xml",
+        "sha256": "af433f90fbc2e17af18f82a8bdb0c31177ace2a0177333ee20cb7d4add65bb03"
+      }
+    },
+    "asp/2013/3": {
+      "title": "Scottish Civil Justice Council and Criminal Legal Assistance Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/3/enacted/data.xml",
+        "sha256": "3519b1e7118d21ca6262f660ba90951a099ea4a04dba23ff14e6244087b69c1b"
+      }
+    },
+    "asp/2013/4": {
+      "title": "Budget (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/4/enacted/data.xml",
+        "sha256": "ead55c36a607fe2c89571dc9af725351634d0bca32305db075ffc53819d57b9f"
+      }
+    },
+    "asp/2013/5": {
+      "title": "Water Resources (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/5/enacted/data.xml",
+        "sha256": "9200dbfb8401d32c35b4b2b54e5bcbcec31d85622863e8a03ce300f610649033"
+      }
+    },
+    "asp/2013/6": {
+      "title": "High Hedges (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/6/enacted/data.xml",
+        "sha256": "a9f983079252d8ada51ac6f4ebf04382420efa2192f61ff682af1380865777b5"
+      }
+    },
+    "asp/2013/7": {
+      "title": "Aquaculture and Fisheries (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/7/enacted/data.xml",
+        "sha256": "9c278472ec46f6eb563def9adcce6f3e448c62b2e70ff2b2f9ddc740b3e53afe"
+      }
+    },
+    "asp/2013/8": {
+      "title": "Forth Road Bridge Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/8/enacted/data.xml",
+        "sha256": "aa41cf24b7158e95734f75faf3c608496345693174401ddf6b1a5353e8cb5fac"
+      }
+    },
+    "asp/2013/9": {
+      "title": "National Trust for Scotland (Governance etc.) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/9/enacted/data.xml",
+        "sha256": "ead9328f9f1a8812aae33184b512f90e264e8bd103b697536afdc10e71878c22"
+      }
+    },
+    "asp/2013/10": {
+      "title": "Crofting (Amendment) (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/10/enacted/data.xml",
+        "sha256": "aaaf11191cd4dd8a1a2d886f6672e4b512363902f485eed954171317a8a9d9eb"
+      }
+    },
+    "asp/2013/11": {
+      "title": "Land and Buildings Transaction Tax (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/11/enacted/data.xml",
+        "sha256": "a553137dc5e14c5a9334963985791ae90ca0eed6ae813ece3215ebc4fd08b54c"
+      }
+    },
+    "asp/2013/12": {
+      "title": "Post-16 Education (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/12/enacted/data.xml",
+        "sha256": "362a4a33b0d058034845e16bfeeb60417d9aa141152278d5037037ff657ab240"
+      }
+    },
+    "asp/2013/13": {
+      "title": "Scottish Independence Referendum (Franchise) Act 2013 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/13/enacted/data.xml",
+        "sha256": "04c638fe7e81df25df177e6cb6ba93f2ffa0bf8bfc36c91694238eea9a726525"
+      }
+    },
+    "asp/2013/14": {
+      "title": "Scottish Independence Referendum Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2013/14/enacted/data.xml",
+        "sha256": "f89cbcab6e4962c60c6d54a8f3a9bf139b4e791cb2ad0a303a04e912cbf404b7"
+      }
+    },
+    "nia/2013/1": {
+      "title": "Superannuation Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/1/enacted/data.xml",
+        "sha256": "4e38ac99e68b23ba5727806ddf493838db156ca4fa84b72515a1c19ad841fe36"
+      }
+    },
+    "nia/2013/2": {
+      "title": "Inquiry into Historical Institutional Abuse Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/2/enacted/data.xml",
+        "sha256": "0e3d17fd8d3d3b0e624c5c8f40bdf29d0c8c2c6acccdda10a697767c2310f085"
+      }
+    },
+    "nia/2013/3": {
+      "title": "Charities Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/3/enacted/data.xml",
+        "sha256": "214c50f7c925994ce0ff34ec2030f1b8590adb438423619e07750ea4e8329e3d"
+      }
+    },
+    "nia/2013/4": {
+      "title": "Budget Act (Northern Ireland) 2013 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/4/enacted/data.xml",
+        "sha256": "5d1735dae98ab5683b3fdd3a30b097481b8f39e76161717603f963d93bb3e60c"
+      }
+    },
+    "nia/2013/5": {
+      "title": "Business Improvement Districts Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/5/enacted/data.xml",
+        "sha256": "a782bf30aaa7bedfbbe4fdb594697a2ee5ffad75d39d190d488108d46073a1a4"
+      }
+    },
+    "nia/2013/6": {
+      "title": "Water and Sewerage Services (Amendment) Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/6/enacted/data.xml",
+        "sha256": "a0fd181e62c9fb3ac1e1b2802b7fda6ed34d5ab954121bf7e7d815d4b4625f16"
+      }
+    },
+    "nia/2013/7": {
+      "title": "Criminal Justice Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/7/enacted/data.xml",
+        "sha256": "e83080596118cb0e3d339f8019d0bf63b1f9fcede9990166a4ac343d46d20b2a"
+      }
+    },
+    "nia/2013/8": {
+      "title": "Civil Service (Special Advisers) Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/8/enacted/data.xml",
+        "sha256": "262d8c07e406752e9c2b129d178c62e6d95fa506965e9283ee6571bdb47c8a2a"
+      }
+    },
+    "nia/2013/9": {
+      "title": "Budget (No. 2) Act (Northern Ireland) 2013 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/9/enacted/data.xml",
+        "sha256": "f12a23243118e7019f9b293090a93886f4c570f1cc9bc8bbe99855f0e7714124"
+      }
+    },
+    "nia/2013/10": {
+      "title": "Marine Act (Northern Ireland) 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2013/10/enacted/data.xml",
+        "sha256": "4bcfa6e0e64f764d243ea58a9f95d93bbe2fa7c13efdee3f0ea39ed8be86dba4"
+      }
+    },
+    "ukcm/2013/1": {
+      "title": "Diocese in Europe Measure 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2013/1/enacted/data.xml",
+        "sha256": "45fa147846db5591ec1d8c4e1aae3daf9358a284725781067fc63a82d715619d"
+      }
+    },
+    "ukcm/2013/2": {
+      "title": "Clergy Discipline (Amendment) Measure 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2013/2/enacted/data.xml",
+        "sha256": "6819438fde4ee401ce354d5c14d792bb00c36b9a7a95e729707540be4d9edb79"
+      }
+    },
+    "ukla/2013/1": {
+      "title": "Canterbury City Council Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/1/enacted/data.xml",
+        "sha256": "497b9917116c26bdde3de15a36d2fdf55437de2db6d2f60fa3f033f70522b318"
+      }
+    },
+    "ukla/2013/2": {
+      "title": "Leeds City Council Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/2/enacted/data.xml",
+        "sha256": "89006012cbaa0dbf84bfa04f6fdb04297c97f7a34d32b19f0d5a572ade8cae0e"
+      }
+    },
+    "ukla/2013/3": {
+      "title": "Nottingham City Council Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/3/enacted/data.xml",
+        "sha256": "2967f601747d09126f590197e247801414c8dfc1de04f108e0fca912ce96a9f2"
+      }
+    },
+    "ukla/2013/4": {
+      "title": "Reading Borough Council Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/4/enacted/data.xml",
+        "sha256": "869991f59be8afff9a3d9b983c8a13aeb1cd7689fc2eaf295cf41a3708ae2288"
+      }
+    },
+    "ukla/2013/5": {
+      "title": "London Local Authorities and Transport for London Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/5/enacted/data.xml",
+        "sha256": "ed09da805f01373ebca88413b80750cc58bd051cdaf32e7df9426d9918fd6cd5"
+      }
+    },
+    "ukla/2013/6": {
+      "title": "Humber Bridge Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/6/enacted/data.xml",
+        "sha256": "9e6fd1667745fbc7da8f5ca093cb9e1d69af12b5bd14f48118d4afc54866a2b4"
+      }
+    },
+    "ukla/2013/7": {
+      "title": "City of London (Various Powers) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2013/7/enacted/data.xml",
+        "sha256": "24b3c6273ef6bf22fae94b8acb1c9401d7d72834e80b1723e5d3848ddcaed773"
+      }
+    },
+    "ukpga/2013/1": {
+      "title": "Trusts (Capital and Income) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/1/enacted/data.xml",
+        "sha256": "32fcb5c24399042bbabd61a35a22acc9765114e04b63e57e8d7793b3113e580e"
+      }
+    },
+    "ukpga/2013/2": {
+      "title": "Statute Law (Repeals) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/2/enacted/data.xml",
+        "sha256": "2fa8b55c9bac330dc8deb1f54e1a725a1c42737604865b42e8b5f58833b888a5"
+      }
+    },
+    "ukpga/2013/3": {
+      "title": "Prevention of Social Housing Fraud Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/3/enacted/data.xml",
+        "sha256": "b0487547072884978b7a3acb6d4e363eb4b7589bce6626cf1e4a6d6e5299b5ca"
+      }
+    },
+    "ukpga/2013/4": {
+      "title": "Disabled Persons' Parking Badges Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/4/enacted/data.xml",
+        "sha256": "a7bccb6e23747bd1bb4b0eebb73015c03a889e81d2b242833613cec022b7383e"
+      }
+    },
+    "ukpga/2013/5": {
+      "title": "European Union (Croatian Accession and Irish Protocol) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/5/enacted/data.xml",
+        "sha256": "82ef96581a27ebdaa6da7cc2890e3d536001137775f63467ad29c3e65eaedd77"
+      }
+    },
+    "ukpga/2013/6": {
+      "title": "Electoral Registration and Administration Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/6/enacted/data.xml",
+        "sha256": "108b0f940443d9616417788893044a462d1c98c6a2e4d3b84b8ca3a9925aa287"
+      }
+    },
+    "ukpga/2013/7": {
+      "title": "HGV Road User Levy Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/7/enacted/data.xml",
+        "sha256": "fa4bd30a363927cca9a4a3dcb39e05fb27df79fa59e02b6c072d044591b1fe54"
+      }
+    },
+    "ukpga/2013/8": {
+      "title": "Mental Health (Discrimination) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/8/enacted/data.xml",
+        "sha256": "767480d2bffb16a1e58b5b76461ee714e227ea604e29eef2d6fffbd032bd3f9e"
+      }
+    },
+    "ukpga/2013/9": {
+      "title": "European Union (Approvals) Act 2013 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/9/enacted/data.xml",
+        "sha256": "2ebfbb70bc9d307fc70b6b65e9eb59e7f18aff53cd1c60199e44092b11ca5bb7"
+      }
+    },
+    "ukpga/2013/10": {
+      "title": "Scrap Metal Dealers Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/10/enacted/data.xml",
+        "sha256": "2686e14d428fc00253d256c3510c754e68f348b2a706d45f64034919ffbe5b19"
+      }
+    },
+    "ukpga/2013/11": {
+      "title": "Prisons (Property) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/11/enacted/data.xml",
+        "sha256": "26f742ca4d469fbb6c09f77eb5edd90d83e7e3403f2a0854062c2b0010922d62"
+      }
+    },
+    "ukpga/2013/12": {
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/12/enacted/data.xml",
+        "sha256": "fb65ae912e1015adcc722d5ec1da3a01bbe2c93a881bcb74af9462b1e88f7f73"
+      }
+    },
+    "ukpga/2013/13": {
+      "title": "Presumption of Death Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/13/enacted/data.xml",
+        "sha256": "f321b7878e93b0a92b4a7b7dbfa9f86f431891deb2fec22af537081f4672f4e1"
+      }
+    },
+    "ukpga/2013/14": {
+      "title": "Mobile Homes Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/14/enacted/data.xml",
+        "sha256": "572e52f9e3c315677120700c8e48ab95de7e4777623fe8f79135dddffcfe564d"
+      }
+    },
+    "ukpga/2013/15": {
+      "title": "Antarctic Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/15/enacted/data.xml",
+        "sha256": "5d68547abf85fb8f67fc2e685a146bcd29248060910c20fe948babd5606172b0"
+      }
+    },
+    "ukpga/2013/16": {
+      "title": "Welfare Benefits Up-rating Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/16/enacted/data.xml",
+        "sha256": "88673ad055d6b38702d115f27e00389190102044410985f93ff995c6ec0a3a0d"
+      }
+    },
+    "ukpga/2013/17": {
+      "title": "Jobseekers (Back to Work Schemes) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/17/enacted/data.xml",
+        "sha256": "498b7151588ca26b9d5697183614f38b1e611862761cd1bc75e2468f7a0415e0"
+      }
+    },
+    "ukpga/2013/18": {
+      "title": "Justice and Security Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/18/enacted/data.xml",
+        "sha256": "6ee1de20a2e1073f99b0484743da6a54cb757e7a65a90d0c831381f5d221ecce"
+      }
+    },
+    "ukpga/2013/19": {
+      "title": "Groceries Code Adjudicator Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/19/enacted/data.xml",
+        "sha256": "9d40617005591348728a995df1eb969106b26af42ebc41b0308006daefc114fd"
+      }
+    },
+    "ukpga/2013/20": {
+      "title": "Succession to the Crown Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/20/enacted/data.xml",
+        "sha256": "5168bf18b4f6e58e6fe15985c994bb4112681f6b140dcd3516bbbf6ec1bbcf49"
+      }
+    },
+    "ukpga/2013/21": {
+      "title": "Partnerships (Prosecution) (Scotland) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/21/enacted/data.xml",
+        "sha256": "90204c9d46e9133d5cce7e2e8d4c87812cd7dcfe8c24d0fe33e792c1a06397f9"
+      }
+    },
+    "ukpga/2013/22": {
+      "title": "Crime and Courts Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/22/enacted/data.xml",
+        "sha256": "cbc2e3aa92cea8660c45f921f7add3ffa9c8083af2b4000dca1a6c59405d2643"
+      }
+    },
+    "ukpga/2013/23": {
+      "title": "Marine Navigation Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/23/enacted/data.xml",
+        "sha256": "089e292caa9b9be33f157e931946433664006975eb4227d85cf6116b4cdf0b9c"
+      }
+    },
+    "ukpga/2013/24": {
+      "title": "Enterprise and Regulatory Reform Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/24/enacted/data.xml",
+        "sha256": "04551daf38cbaa042ea84c92ce05f61c0201290a4f45a818868270f5a10ea3c9"
+      }
+    },
+    "ukpga/2013/25": {
+      "title": "Public Service Pensions Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/25/enacted/data.xml",
+        "sha256": "d7b9ee66ce94016b811a7888a7db1056f860b190cdcb1429f55f4bd4fe09fe63"
+      }
+    },
+    "ukpga/2013/26": {
+      "title": "Defamation Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/26/enacted/data.xml",
+        "sha256": "3baf8a637e5f6827b8298b57aac761b1ff8f0bc7122c2a1c03f60e9666f9723f"
+      }
+    },
+    "ukpga/2013/27": {
+      "title": "Growth and Infrastructure Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/27/enacted/data.xml",
+        "sha256": "7ede3e3c5ebae22473b715b53c7e457c88d35e0742c6c73ba064b88405f0059f"
+      }
+    },
+    "ukpga/2013/28": {
+      "title": "Supply and Appropriation (Main Estimates) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/28/enacted/data.xml",
+        "sha256": "79c06e08d86222e03e88bf831c6b0b5957df1d1c2353ca3007473ccc880dcb5c"
+      }
+    },
+    "ukpga/2013/29": {
+      "title": "Finance Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/29/enacted/data.xml",
+        "sha256": "037d6067cd4609ffc24f5754ed48e02d9dae2b7afd4238b8ec15736c18c64b29"
+      }
+    },
+    "ukpga/2013/30": {
+      "title": "Marriage (Same Sex Couples) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/30/enacted/data.xml",
+        "sha256": "ebf9e39baf8e543c3548e5e0b2e1b698d19de7d34251db48599108f403a8ef89"
+      }
+    },
+    "ukpga/2013/31": {
+      "title": "High Speed Rail (Preparation) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/31/enacted/data.xml",
+        "sha256": "91b610d4b796cb410d212c0f80925b179bdac1b7c827d45787951d6410e891d1"
+      }
+    },
+    "ukpga/2013/32": {
+      "title": "Energy Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/32/enacted/data.xml",
+        "sha256": "4bb805062fa7db87c26318b6723f4392014c80181ca0a1a7a03767983c607945"
+      }
+    },
+    "ukpga/2013/33": {
+      "title": "Financial Services (Banking Reform) Act 2013",
+      "source": "https://www.legislation.gov.uk/primary/2013/data.feed?results-count=200",
+      "catalogue_page_sha256": "225c164018f76bc2c63195e252018f347b1121c6b2f2f4062869964e06376585",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2013/33/enacted/data.xml",
+        "sha256": "d692bedd4ad87323a6e28ee47c206e63d5280454bb234c61a5ad8ba6f2e6a0c8"
+      }
+    }
+  },
+  "orders": {}
+}

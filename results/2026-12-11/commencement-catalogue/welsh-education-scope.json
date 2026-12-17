@@ -1,0 +1,298 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/62/made/data.xml",
+    "sha256": "da8f077049a966dddfb18faa3bdd98cc30d0bef5bce0721164a292fd11ab9246"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asc/2022/1/enacted/data.xml",
+    "sha256": "868356b680e518aa782d15ad6a08de68853e21ac18bb68d840733c503d545ae1"
+  },
+  "measure": {
+    "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml",
+    "sha256": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6"
+  },
+  "former_inspection_act": {
+    "url": "https://www.legislation.gov.uk/ukpga/2000/21/enacted/data.xml",
+    "sha256": "01c9ca6a352f71b5de3d049d1d127ee8d527f3d226bbe868df08a92947fcaab7"
+  },
+  "earlier_inspection_appointment": {
+    "url": "https://www.legislation.gov.uk/wsi/2023/919/2026-12-11/data.xml",
+    "sha256": "36df72970bfe29984595626a6bf95843b2d6eec91a613b478cb1f500f6fc8ead"
+  },
+  "dated_parent": {
+    "url": "https://www.legislation.gov.uk/asc/2022/1/section/57/2026-12-11/data.xml",
+    "sha256": "e180a2fde81282aaae28aabf92c45a28904b8cfcc71312b4895ab54871b24f30",
+    "notes": [
+      "S. 57 not in force at Royal Assent, see s. 148(2)",
+      "S. 57 in force at 4.9.2023 for specified purposes by S.I. 2023/919, art. 3(bb)",
+      "S. 57 in force at 1.4.2026 in so far as not already in force by W.S.I. 2026/62, art. 7(1) (with arts. 7(2), 13, Sch.)"
+    ]
+  },
+  "inspection_routes": [
+    {
+      "former": "section/76/2/b",
+      "continues_under": "section/59/3/b",
+      "subject_condition": "section/59/1",
+      "wording": "Section 59(3)(b), where section 59(1) applies to the education or training which is the subject of the inspection"
+    },
+    {
+      "former": "section/76/2/b",
+      "continues_under": "section/60/3/b",
+      "subject_condition": "section/60/1",
+      "wording": "Section 60(3)(b), where section 60(1) applies to the education or training which is the subject of the inspection"
+    },
+    {
+      "former": "section/77/1",
+      "continues_under": "section/57/1",
+      "subject_condition": "",
+      "wording": "Section 57(1)"
+    },
+    {
+      "former": "section/78/2",
+      "continues_under": "section/58/1",
+      "subject_condition": "",
+      "wording": "Section 58(1)"
+    },
+    {
+      "former": "section/78/3",
+      "continues_under": "section/58/2",
+      "subject_condition": "",
+      "wording": "Section 58(2)"
+    },
+    {
+      "former": "section/83/1",
+      "continues_under": "section/63/2",
+      "subject_condition": "",
+      "wording": "Section 63(2)"
+    },
+    {
+      "former": "section/83/2",
+      "continues_under": "section/63/1",
+      "subject_condition": "",
+      "wording": "Section 63(1)"
+    }
+  ],
+  "partial_measure_omission": "schedule/paragraph/3",
+  "only_for_affected_provisions": [
+    "section/32/1",
+    "section/33",
+    "section/34",
+    "section/35/2",
+    "section/35/5",
+    "section/36/1",
+    "section/37",
+    "section/38/1",
+    "section/41/1"
+  ],
+  "whole_measure_omissions": [
+    "schedule/paragraph/4",
+    "schedule/paragraph/5",
+    "schedule/paragraph/6",
+    "schedule/paragraph/7",
+    "schedule/paragraph/8"
+  ],
+  "effects": [
+    {
+      "target": "s. 57",
+      "citing_instrument": "wsi/2023/919",
+      "clause": "art. 3(bb)",
+      "date": "2023-09-04",
+      "qualifier": "for specified purposes",
+      "feed_page": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100",
+      "sha256": "ac95dd14e48e6985bf28c358904ccd2f3349ce7cfdd9db8a0dc50539477a2716"
+    },
+    {
+      "target": "s. 57",
+      "citing_instrument": "wsi/2026/62",
+      "clause": "art. 7(1)",
+      "date": "2026-04-01",
+      "qualifier": "in force in so far as not already in force",
+      "feed_page": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "a77cee35fe3b3619210b2ccf5669e7fa5514fec3670de7e9986c5d886e0119f1"
+    },
+    {
+      "target": "Sch. 4 para. 25(4)",
+      "citing_instrument": "wsi/2026/62",
+      "clause": "art. 3(b)(ii)",
+      "date": "2026-04-01",
+      "qualifier": "for specified purposes",
+      "feed_page": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=4",
+      "sha256": "9851e45467aa32db0ea07993987eea95c328eb088a833c6d454dc621f441e6d7"
+    }
+  ],
+  "appointments": [
+    {
+      "clause": "article/3/b/ii/aa",
+      "date_clause": "article/3",
+      "expression": "namedDay",
+      "day": "2026-04-01",
+      "provision_citations": [
+        "paragraph 25(4) of Schedule 4"
+      ],
+      "included": [
+        "schedule/4/paragraph/25/4"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "paragraph 3 of the Schedule to the Learning and Skills (Wales) Measure 2009 in so far as that paragraph relates to sections 32(1), 33, 34, 35(2) and (5), 36(1), 37, 38(1) and 41(1) of the 2000 Act;",
+          "holds": true,
+          "clauses": [
+            "article/3/b/ii/aa"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [
+        "article/3/b/ii"
+      ],
+      "wording": {
+        "article/3": "The following provisions of the Act come into force on 1 April 2026 to the extent specified in relation to each such provision—",
+        "article/3/b": "in Schedule 4—",
+        "article/3/b/ii": "paragraph 25(4) to the extent it omits—",
+        "article/3/b/ii/aa": "paragraph 3 of the Schedule to the Learning and Skills (Wales) Measure 2009 in so far as that paragraph relates to sections 32(1), 33, 34, 35(2) and (5), 36(1), 37, 38(1) and 41(1) of the 2000 Act;"
+      }
+    },
+    {
+      "clause": "article/3/b/ii/bb",
+      "date_clause": "article/3",
+      "expression": "namedDay",
+      "day": "2026-04-01",
+      "provision_citations": [
+        "paragraph 25(4) of Schedule 4"
+      ],
+      "included": [
+        "schedule/4/paragraph/25/4"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "paragraphs 4 to 8 of that Schedule;",
+          "holds": true,
+          "clauses": [
+            "article/3/b/ii/bb"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [
+        "article/3/b/ii"
+      ],
+      "wording": {
+        "article/3": "The following provisions of the Act come into force on 1 April 2026 to the extent specified in relation to each such provision—",
+        "article/3/b": "in Schedule 4—",
+        "article/3/b/ii": "paragraph 25(4) to the extent it omits—",
+        "article/3/b/ii/bb": "paragraphs 4 to 8 of that Schedule;"
+      }
+    },
+    {
+      "clause": "article/7/1",
+      "date_clause": "article/7/1",
+      "expression": "namedDay",
+      "day": "2026-04-01",
+      "provision_citations": [
+        "section 57"
+      ],
+      "included": [
+        "section/57"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "subject to the modification in paragraph (2)",
+          "holds": true,
+          "clauses": [
+            "article/7/1",
+            "article/7/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": true,
+      "other_source_clauses": [
+        "article/7/2",
+        "article/13"
+      ],
+      "wording": {
+        "article/7/1": "Section 57 (duty of the Chief Inspector to inspect and report) comes into force on 1 April 2026 in so far as not already in force subject to the modification in paragraph (2).",
+        "article/7/2": "In relation to an inspection which is being carried out by the Chief Inspector immediately before 1 April 2026 under a provision of the 2000 Act specified in the first column of the table in the Schedule to this Order, the reference to “the Commission” in section 57(1)(d) has effect as if it includes a reference to “the Welsh Ministers”.",
+        "article/13": "An inspection which is being carried out by the Chief Inspector immediately before 1 April 2026 under a provision of the 2000 Act specified in the first column of the table in the Schedule to this Order continues to be carried out after 31 March 2026 under the corresponding provision of the Act in the second column of that table."
+      }
+    }
+  ],
+  "reviewed_flags": [
+    "article/3/b/ii",
+    "article/7/1"
+  ],
+  "continuing_rules": {
+    "clauses": {
+      "article/8/2": "Any local curriculum formed by the Welsh Ministers under section 33A (formation of local curricula for students aged 16 to 18) of the 2000 Act and which has effect immediately before 1 April 2026 continues to have effect as if the curriculum had been formed by the Commission.",
+      "article/9/2": "Any designation made under section 33C(2) (areas with more than one local curriculum) of the 2000 Act before 1 April 2026 continues to have effect after the coming into force of paragraph 14(5) of Schedule 4 to the Act as it had effect immediately before the coming into force of that paragraph.",
+      "article/10/2": "Any guidance published by the Welsh Ministers under section 33J(3) (planning the local curriculum) of the 2000 Act before 1 April 2026 continues to have effect from the coming into force of paragraph 14(10)(c) of Schedule 4 to the Act, as if published by the Commission under section 135(1) (other information, advice and guidance) of the Act.",
+      "article/10/3": "References to “Welsh Ministers” in any guidance published by the Welsh Ministers under section 33J(3) of the 2000 Act which has effect immediately before 1 April 2026 has effect on and after 1 April 2026 as if they were references to “the Commission for Tertiary Education and Research”.",
+      "article/11/2": "Any guidance issued by the Welsh Ministers under section 10(1) (guidance to further and higher education institutions) of the 2015 Act during the period beginning with 1 August 2025 and ending with 31 March 2026, has effect, as far as necessary for continuing its effect from the coming into force of paragraph 33(2)(a) of Schedule 4 to the Act, as if issued by the Commission under section 10(1) of the 2015 Act.",
+      "article/11/3": "Any guidance published by the Welsh Ministers under section 10(6) of the 2015 Act during the period beginning with 1 August 2025 and ending with 31 March 2026, has effect, as far as necessary for continuing its effect from the coming into force of paragraph 33(2)(a) of Schedule 4 to the Act, as if published by the Commission under section 10(6) of the 2015 Act.",
+      "article/12/2": "Any consultation undertaken by the Welsh Ministers under section 10(5) of the 2015 Act during the period beginning with 1 August 2025 and ending with 31 March 2026 in relation to guidance which has not been issued by the Welsh Ministers under section 10(1) of that Act before 1 April 2026, has effect, as far as necessary for continuing its effect from the coming into force of paragraph 33(2)(d) of Schedule 4 to the Act, as if the consultation has been undertaken by the Commission under section 10(5) of the 2015 Act.",
+      "article/14": "The annual report of the Chief Inspector required by section 21(1)(a) of the Education Act 2005 in respect of the period beginning with 1 September 2025 and ending with 31 March 2026 must include an account of the exercise of functions of the Chief Inspector under Part 4 of the 2000 Act during that period.",
+      "article/15/1": "The annual plan which is prepared by the Chief Inspector under section 87 of the 2000 Act in respect of the financial year ending with 31 March 2027 and approved under section 104(4A) of the Government of Wales Act 1998 may be published by the Chief Inspector under section 67(4) of the Act.",
+      "article/15/2": "In paragraph (1), section 67(4) of the Act applies as if the words from “after” to the end were omitted."
+    },
+    "former_provisions": {
+      "ukpga/2000/21/section/33A": {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/21/section/33A/2026-03-31/data.xml",
+        "sha256": "a864ac6315745ef9094050ca7fb227b4732067b41572406b31ca7a2730baeb81",
+        "targets": [
+          "ukpga/2000/21/section/33A/1"
+        ]
+      },
+      "ukpga/2000/21/section/33C": {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/21/section/33C/2026-03-31/data.xml",
+        "sha256": "12463e5c447d7557ce8d2abb3c28fcc98bd91d8dd88ba7c0cc6d77d8f028b25f",
+        "targets": [
+          "ukpga/2000/21/section/33C/2"
+        ]
+      },
+      "ukpga/2000/21/section/33J": {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/21/section/33J/2026-03-31/data.xml",
+        "sha256": "61a4f3d0b2751d79577468e758797224d9c9152cdc9c3fdfd2a3b022a91ad971",
+        "targets": [
+          "ukpga/2000/21/section/33J/3"
+        ]
+      },
+      "anaw/2015/3/section/10": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/3/section/10/2026-03-31/data.xml",
+        "sha256": "4c2c181510e5b2d8161c871bd78514d929288db995ff6903bfd92b57b606a4fd",
+        "targets": [
+          "anaw/2015/3/section/10/1",
+          "anaw/2015/3/section/10/5",
+          "anaw/2015/3/section/10/6"
+        ]
+      },
+      "ukpga/2005/18/section/21": {
+        "url": "https://www.legislation.gov.uk/ukpga/2005/18/section/21/2026-03-31/data.xml",
+        "sha256": "5a79936bb96b55f2f835c32281ea62c82bbf2d6c68a6c2f2f372674edcb61ad1",
+        "targets": [
+          "ukpga/2005/18/section/21/1/a"
+        ]
+      },
+      "ukpga/2000/21/section/87": {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/21/section/87/2026-03-31/data.xml",
+        "sha256": "81e979c4c17d949458fedb50aba8b16d912a00c3d9171f343dd3ca9e896a8b0b",
+        "targets": [
+          "ukpga/2000/21/section/87"
+        ]
+      },
+      "ukpga/1998/38/section/104": {
+        "url": "https://www.legislation.gov.uk/ukpga/1998/38/section/104/2026-03-31/data.xml",
+        "sha256": "59f62bfb1b4612f4c9d920522bc4fb9396bd1d3414d0ba144b93d067da6d0004",
+        "targets": [
+          "ukpga/1998/38/section/104/4A"
+        ]
+      }
+    }
+  },
+  "lean_facts_sha256": "d320c89031905e9563ec7ff18dca71af7537cc109992b44c0f92a99eaf32c79a"
+}

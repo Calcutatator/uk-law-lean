@@ -1,0 +1,1392 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "registrations": 56,
+  "addresses": 52076,
+  "identifiers": 52250,
+  "counts": {
+    "by": 9166,
+    "exact": 36677,
+    "open": 6219,
+    "never": 14
+  },
+  "studies": {
+    "westminster-timing": {
+      "counts": {
+        "exact": 2421,
+        "open": 1457,
+        "by": 2827
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/westminster-timing/Checked.lean": "32e286a44e51d05e0b4e8ef37e051c9964587714d4b39ff3d565796f8023d57a",
+        "results/2026-12-11/primary-2009/westminster-timing/REPORT.md": "5f5a00c1c93e328c8a5ec51d5eaef95ce1569863f108e9d297fccfacdc9d8d05",
+        "results/2026-12-11/primary-2009/westminster-timing/timing.jsonl.gz": "a94d4e4dc1626a0390b5cd4d025257ee2f60c0765cd66149f3464a351d99b93c",
+        "results/2026-12-11/primary-2009/westminster-timing/coverage.json": "a80b08d9a4e10795463a16cc88735fe97b44df1580b34daf3e6fa9f83f508184"
+      }
+    },
+    "tax-timing": {
+      "counts": {
+        "exact": 19703,
+        "open": 489,
+        "never": 14,
+        "by": 431
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/tax-timing/Checked.lean": "54a1b729c0628d820e215fcae87423c0cfa9909d1cc19c4d0dbe56f58d7e7f05",
+        "results/2026-12-11/primary-2009/tax-timing/REPORT.md": "2483b1756842204a337bf2a7a747b1d65d453ce11ce5c46b7ed9368dbdc79879",
+        "results/2026-12-11/primary-2009/tax-timing/timing.jsonl.gz": "341342aeda86c805b4f94fcc2105cd46e10f5029d95fd73f376b5b3a9015e6ea",
+        "results/2026-12-11/primary-2009/tax-timing/coverage.json": "73b0dab16e49502078ccd4ececaf42adf8c4894c9d6d22a87651d07c4ffc4322"
+      }
+    },
+    "late-timing": {
+      "counts": {
+        "open": 14191,
+        "exact": 1738,
+        "by": 814
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/late-timing/Checked.lean": "684ad7dfa32fb1856760a803c27fc1d110ea5d901203245f8c40d4efd4b41f7e",
+        "results/2026-12-11/primary-2009/late-timing/REPORT.md": "d6681a8e1fa24135e710714b4ac80c4d0de7d844fe94dec2b60e7b11bcd909e5",
+        "results/2026-12-11/primary-2009/late-timing/timing.jsonl.gz": "b71d627aeecbca56d045e1c9198e0658f48140adb6f5b8e9e3346687dbd6d3cd",
+        "results/2026-12-11/primary-2009/late-timing/coverage.json": "c045e571df73573b31134ade3653dae39c976442e6057cc28e06ef4c80312f49"
+      }
+    },
+    "ni-timing": {
+      "counts": {
+        "by": 1071,
+        "exact": 691,
+        "open": 8
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/ni-timing/Checked.lean": "6e9d02c37b5c375e0f592301491c13046e13a50afe6fdebf1553b254a95d3d6e",
+        "results/2026-12-11/primary-2009/ni-timing/REPORT.md": "23643db21db607da0ff0b8e7e5f5e45d94039a6ddab1e816ce0787c38add7428",
+        "results/2026-12-11/primary-2009/ni-timing/timing.jsonl.gz": "bbf5f8c6bb74d0d7bd5d2917ca4afd19bd34175f7f6d54258f2013589c8c8b8f",
+        "results/2026-12-11/primary-2009/ni-timing/coverage.json": "d1077d3350aa64d611869267a00870e8b65a319011c16c050a524c4b7441fa0e"
+      }
+    },
+    "scottish-addresses": {
+      "counts": {
+        "by": 1018,
+        "exact": 3291,
+        "open": 352
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/scottish-addresses/Checked.lean": "48a17018fcc45c15f7e1efbec672b996c46978b8dcb51c96d0be1bf0b1792397",
+        "results/2026-12-11/primary-2009/scottish-addresses/REPORT.md": "b7a3ac7283a111812166ef2d1a9c4445f8902e80645e177334b26a2ee4687f47",
+        "results/2026-12-11/primary-2009/scottish-addresses/timing.jsonl.gz": "6946c6582991c8b89acf4a25f08ac625f156178fa27c99530ecd095b709a3365",
+        "results/2026-12-11/primary-2009/scottish-addresses/coverage.json": "059746a50bc7ac2c2868fb972e4f25ee2b2433a04cb5cb45ad8d2b8a6f789c0a"
+      }
+    },
+    "welsh-addresses": {
+      "counts": {
+        "by": 347,
+        "exact": 831,
+        "open": 176
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/welsh-addresses/Checked.lean": "4c44bf3b9383c254a85f9526c6d2f4509c38ed33f21d40848c285b0fbd71fb0b",
+        "results/2026-12-11/primary-2009/welsh-addresses/REPORT.md": "ea5f06185b9ab04b514370b4ac3b5cafc5d4257733b8b213954b4406c7913895",
+        "results/2026-12-11/primary-2009/welsh-addresses/timing.jsonl.gz": "0acba17da59e0459b753168192233786addfe247b6488d5964d0eb1a6cba1aaa",
+        "results/2026-12-11/primary-2009/welsh-addresses/coverage.json": "55d2754d54b8491ea834aeafb263c15abd3787912890b606993fa5d34f364077"
+      }
+    },
+    "local-appointments": {
+      "counts": {
+        "exact": 1410,
+        "by": 1
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/local-appointments/Checked.lean": "5f0242049a603409c91cded2d20ee84c953287ea81237bd2e0ac6481ee6c4d8b",
+        "results/2026-12-11/primary-2009/local-appointments/REPORT.md": "a1fea70a91e94e9922be6c421eb402e38f8eec65faf03a01133e426beaef1704",
+        "results/2026-12-11/primary-2009/local-appointments/timing.jsonl.gz": "aeba0c9299cef45e6ad4d7d4f37769f4792ec165293760010f86318b23dc3ab8",
+        "results/2026-12-11/primary-2009/local-appointments/coverage.json": "862ca196f869b4877a3db9fb5a991f4e2b288c9da674024968bcafb43c4c08c5"
+      }
+    },
+    "health-appointments": {
+      "counts": {
+        "exact": 269,
+        "by": 38
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/health-appointments/Checked.lean": "88b0b7d5066a66da42c702fe88facbb0750a843ca64d447acef641ada417596f",
+        "results/2026-12-11/primary-2009/health-appointments/REPORT.md": "a2ce41a4e6329ab8bb3763593160498e68cb65d1ebaf83d5203b8a8d713893f7",
+        "results/2026-12-11/primary-2009/health-appointments/timing.jsonl.gz": "1c45195c94d4a61b3a34a73f37f8e294a2e235d823aab4a55d9c002321a5834f",
+        "results/2026-12-11/primary-2009/health-appointments/coverage.json": "a415d101138a6f80d312594b61e22ac810f5b00b3abaf61b9b2d7ec7a12ba336"
+      }
+    },
+    "education-appointments": {
+      "counts": {
+        "exact": 2433,
+        "by": 133
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/education-appointments/Checked.lean": "1de8c6d4ac761c23451482b0fee3d9a7e80c6661b037dd538d1e08a1858a89a4",
+        "results/2026-12-11/primary-2009/education-appointments/REPORT.md": "f88762a8e08adad2ecb6570d6a04db972a1ee4b041085f64c3e45acb7b9dbf09",
+        "results/2026-12-11/primary-2009/education-appointments/timing.jsonl.gz": "ff3914254500e0dc15571873041f667c9900671b0bef287e5de7bbb533ecc989",
+        "results/2026-12-11/primary-2009/education-appointments/coverage.json": "3830b4c216eb9ef585d518a90f327467edb93f43744528eb4d5ef721ec12593b"
+      }
+    },
+    "marine-appointments": {
+      "counts": {
+        "by": 2126,
+        "exact": 1374
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/marine-appointments/Checked.lean": "3b2951dde25275e798cc1f16df1169b4ecc22f2460b0c9f17fc38d2f1de35db9",
+        "results/2026-12-11/primary-2009/marine-appointments/REPORT.md": "3cd5c10253bc793c3d6e2caee59da9897c019518350c56182d7f1c547cc94ade",
+        "results/2026-12-11/primary-2009/marine-appointments/timing.jsonl.gz": "c72336967f7d0bde425d35717b5be26f01526c9388cf5c1d73e0fd8cc81450d6",
+        "results/2026-12-11/primary-2009/marine-appointments/coverage.json": "3f50d031df2b424b940c0875d022e424b4c5a23fb80c233a6656c44776025c9b"
+      }
+    },
+    "welfare-appointments": {
+      "counts": {
+        "by": 94,
+        "exact": 28
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/welfare-appointments/Checked.lean": "f70a681a4e1b59f82bb868eca2febb3fc5fcfd2ef040f1d08efd541a6b356d62",
+        "results/2026-12-11/primary-2009/welfare-appointments/REPORT.md": "a3a538d918e9ae11a7ce79f991bffe538158569a3a30b7c03f908225608e0ff7",
+        "results/2026-12-11/primary-2009/welfare-appointments/timing.jsonl.gz": "13bf83a9700de2dca5e7d3c22d3e3bddc977b524c33749aef9b28f2138475749",
+        "results/2026-12-11/primary-2009/welfare-appointments/coverage.json": "fc513cce1b7adbf2f9c6fa6291bfd3f6c6086370dea20171a3f08e519526c4b3"
+      }
+    },
+    "coroners-appointments": {
+      "counts": {
+        "exact": 1880,
+        "by": 39
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/coroners-appointments/Checked.lean": "a7cd1d7204d3b55444510b47c6610fa8822328408482675aa0def101080d6b66",
+        "results/2026-12-11/primary-2009/coroners-appointments/REPORT.md": "91eeb85bb1ba968d951f2e6c41be2012070ad658e540f22947090900c8bb4562",
+        "results/2026-12-11/primary-2009/coroners-appointments/timing.jsonl.gz": "b48a137a27f9bba93e714c5f9967b5c18b3e20db40d8044628a6fa45597b4599",
+        "results/2026-12-11/primary-2009/coroners-appointments/coverage.json": "92eb7aabece67b393c7dbe781489e1699b5d850ae464268d6a5a2e2a45caa268"
+      }
+    },
+    "policing-appointments": {
+      "counts": {
+        "exact": 562,
+        "by": 72
+      },
+      "files": {
+        "results/2026-12-11/primary-2009/policing-appointments/Checked.lean": "27a084c8fb599aaf6385472fb829e048347a0f4a6f7d3c324842bfbccdff6839",
+        "results/2026-12-11/primary-2009/policing-appointments/REPORT.md": "5dceb0242cd9291dc5a1dd878cdb7f4156e7796527eec1a5f60fe9661f9c5157",
+        "results/2026-12-11/primary-2009/policing-appointments/timing.jsonl.gz": "1b0025e34fbc903ef46f6024d03043948c45d31c8b73c4a3c6149598bac65921",
+        "results/2026-12-11/primary-2009/policing-appointments/coverage.json": "df943b796c1b4ac28dea846c887271db07cabf918b0a44da384256f8565f7a03"
+      }
+    }
+  },
+  "acts": {
+    "asp/2009/1": {
+      "initial": {
+        "exact": 799,
+        "by": 5,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 799,
+        "by": 5,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 804
+    },
+    "asp/2009/10": {
+      "initial": {
+        "exact": 4,
+        "by": 19,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 4,
+        "by": 19,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 23
+    },
+    "asp/2009/11": {
+      "initial": {
+        "exact": 7,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 7,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 7
+    },
+    "asp/2009/12": {
+      "initial": {
+        "exact": 1085,
+        "by": 0,
+        "never": 0,
+        "open": 210
+      },
+      "final": {
+        "exact": 1085,
+        "by": 0,
+        "never": 0,
+        "open": 210
+      },
+      "addresses": 1295
+    },
+    "asp/2009/2": {
+      "initial": {
+        "exact": 60,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 60,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 60
+    },
+    "asp/2009/3": {
+      "initial": {
+        "exact": 176,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 176,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 176
+    },
+    "asp/2009/4": {
+      "initial": {
+        "exact": 28,
+        "by": 1,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 28,
+        "by": 1,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 29
+    },
+    "asp/2009/5": {
+      "initial": {
+        "exact": 63,
+        "by": 0,
+        "never": 0,
+        "open": 34
+      },
+      "final": {
+        "exact": 63,
+        "by": 0,
+        "never": 0,
+        "open": 34
+      },
+      "addresses": 97
+    },
+    "asp/2009/6": {
+      "initial": {
+        "exact": 1010,
+        "by": 167,
+        "never": 0,
+        "open": 64
+      },
+      "final": {
+        "exact": 1010,
+        "by": 167,
+        "never": 0,
+        "open": 64
+      },
+      "addresses": 1241
+    },
+    "asp/2009/7": {
+      "initial": {
+        "exact": 20,
+        "by": 82,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 20,
+        "by": 82,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 102
+    },
+    "asp/2009/8": {
+      "initial": {
+        "exact": 4,
+        "by": 0,
+        "never": 0,
+        "open": 44
+      },
+      "final": {
+        "exact": 4,
+        "by": 0,
+        "never": 0,
+        "open": 44
+      },
+      "addresses": 48
+    },
+    "asp/2009/9": {
+      "initial": {
+        "exact": 35,
+        "by": 744,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 35,
+        "by": 744,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 779
+    },
+    "mwa/2009/1": {
+      "initial": {
+        "exact": 207,
+        "by": 8,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 207,
+        "by": 8,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 215
+    },
+    "mwa/2009/2": {
+      "initial": {
+        "exact": 344,
+        "by": 339,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 344,
+        "by": 339,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 683
+    },
+    "mwa/2009/3": {
+      "initial": {
+        "exact": 74,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 74,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 74
+    },
+    "mwa/2009/4": {
+      "initial": {
+        "exact": 71,
+        "by": 0,
+        "never": 0,
+        "open": 128
+      },
+      "final": {
+        "exact": 71,
+        "by": 0,
+        "never": 0,
+        "open": 128
+      },
+      "addresses": 199
+    },
+    "mwa/2009/5": {
+      "initial": {
+        "exact": 135,
+        "by": 0,
+        "never": 0,
+        "open": 48
+      },
+      "final": {
+        "exact": 135,
+        "by": 0,
+        "never": 0,
+        "open": 48
+      },
+      "addresses": 183
+    },
+    "nia/2009/1": {
+      "initial": {
+        "exact": 133,
+        "by": 918,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 133,
+        "by": 918,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 1051
+    },
+    "nia/2009/2": {
+      "initial": {
+        "exact": 53,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 53,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 53
+    },
+    "nia/2009/3": {
+      "initial": {
+        "exact": 183,
+        "by": 2,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 183,
+        "by": 2,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 185
+    },
+    "nia/2009/4": {
+      "initial": {
+        "exact": 62,
+        "by": 1,
+        "never": 0,
+        "open": 2
+      },
+      "final": {
+        "exact": 62,
+        "by": 1,
+        "never": 0,
+        "open": 2
+      },
+      "addresses": 65
+    },
+    "nia/2009/5": {
+      "initial": {
+        "exact": 42,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 42,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 42
+    },
+    "nia/2009/6": {
+      "initial": {
+        "exact": 54,
+        "by": 148,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 54,
+        "by": 148,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 202
+    },
+    "nia/2009/7": {
+      "initial": {
+        "exact": 25,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 25,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 25
+    },
+    "nia/2009/8": {
+      "initial": {
+        "exact": 105,
+        "by": 2,
+        "never": 0,
+        "open": 6
+      },
+      "final": {
+        "exact": 105,
+        "by": 2,
+        "never": 0,
+        "open": 6
+      },
+      "addresses": 113
+    },
+    "nia/2009/9": {
+      "initial": {
+        "exact": 34,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 34,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 34
+    },
+    "ukcm/2009/1": {
+      "initial": {
+        "exact": 40,
+        "by": 155,
+        "never": 0,
+        "open": 5
+      },
+      "final": {
+        "exact": 40,
+        "by": 155,
+        "never": 0,
+        "open": 5
+      },
+      "addresses": 200
+    },
+    "ukcm/2009/2": {
+      "initial": {
+        "exact": 6,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 6,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 6
+    },
+    "ukla/2009/1": {
+      "initial": {
+        "exact": 379,
+        "by": 0,
+        "never": 0,
+        "open": 189
+      },
+      "final": {
+        "exact": 379,
+        "by": 0,
+        "never": 0,
+        "open": 189
+      },
+      "addresses": 568
+    },
+    "ukpga/2009/1": {
+      "initial": {
+        "exact": 174,
+        "by": 2465,
+        "never": 0,
+        "open": 7
+      },
+      "final": {
+        "exact": 174,
+        "by": 2465,
+        "never": 0,
+        "open": 7
+      },
+      "addresses": 2646
+    },
+    "ukpga/2009/10": {
+      "initial": {
+        "exact": 4725,
+        "by": 431,
+        "never": 0,
+        "open": 484
+      },
+      "final": {
+        "exact": 4725,
+        "by": 431,
+        "never": 0,
+        "open": 484
+      },
+      "addresses": 5640
+    },
+    "ukpga/2009/11": {
+      "initial": {
+        "exact": 682,
+        "by": 0,
+        "never": 0,
+        "open": 31
+      },
+      "final": {
+        "exact": 682,
+        "by": 0,
+        "never": 0,
+        "open": 31
+      },
+      "addresses": 713
+    },
+    "ukpga/2009/12": {
+      "initial": {
+        "exact": 252,
+        "by": 2,
+        "never": 0,
+        "open": 298
+      },
+      "final": {
+        "exact": 252,
+        "by": 2,
+        "never": 0,
+        "open": 298
+      },
+      "addresses": 552
+    },
+    "ukpga/2009/13": {
+      "initial": {
+        "exact": 296,
+        "by": 0,
+        "never": 0,
+        "open": 123
+      },
+      "final": {
+        "exact": 296,
+        "by": 0,
+        "never": 0,
+        "open": 123
+      },
+      "addresses": 419
+    },
+    "ukpga/2009/14": {
+      "initial": {
+        "exact": 5,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 5,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 5
+    },
+    "ukpga/2009/15": {
+      "initial": {
+        "exact": 50,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 50,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 50
+    },
+    "ukpga/2009/16": {
+      "initial": {
+        "exact": 27,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 27,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 27
+    },
+    "ukpga/2009/17": {
+      "initial": {
+        "exact": 26,
+        "by": 3,
+        "never": 0,
+        "open": 11
+      },
+      "final": {
+        "exact": 26,
+        "by": 3,
+        "never": 0,
+        "open": 11
+      },
+      "addresses": 40
+    },
+    "ukpga/2009/18": {
+      "initial": {
+        "exact": 152,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 152,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 152
+    },
+    "ukpga/2009/19": {
+      "initial": {
+        "exact": 46,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 46,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 46
+    },
+    "ukpga/2009/2": {
+      "initial": {
+        "exact": 157,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 157,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 157
+    },
+    "ukpga/2009/20": {
+      "initial": {
+        "exact": 379,
+        "by": 34,
+        "never": 0,
+        "open": 1984
+      },
+      "final": {
+        "exact": 1789,
+        "by": 35,
+        "never": 0,
+        "open": 573
+      },
+      "addresses": 2397
+    },
+    "ukpga/2009/21": {
+      "initial": {
+        "exact": 80,
+        "by": 0,
+        "never": 0,
+        "open": 383
+      },
+      "final": {
+        "exact": 349,
+        "by": 38,
+        "never": 0,
+        "open": 76
+      },
+      "addresses": 463
+    },
+    "ukpga/2009/22": {
+      "initial": {
+        "exact": 108,
+        "by": 0,
+        "never": 0,
+        "open": 3243
+      },
+      "final": {
+        "exact": 2541,
+        "by": 133,
+        "never": 0,
+        "open": 677
+      },
+      "addresses": 3351
+    },
+    "ukpga/2009/23": {
+      "initial": {
+        "exact": 174,
+        "by": 780,
+        "never": 0,
+        "open": 4167
+      },
+      "final": {
+        "exact": 1548,
+        "by": 2906,
+        "never": 0,
+        "open": 667
+      },
+      "addresses": 5121
+    },
+    "ukpga/2009/24": {
+      "initial": {
+        "exact": 323,
+        "by": 0,
+        "never": 0,
+        "open": 504
+      },
+      "final": {
+        "exact": 351,
+        "by": 94,
+        "never": 0,
+        "open": 382
+      },
+      "addresses": 827
+    },
+    "ukpga/2009/25": {
+      "initial": {
+        "exact": 497,
+        "by": 0,
+        "never": 0,
+        "open": 2823
+      },
+      "final": {
+        "exact": 2377,
+        "by": 39,
+        "never": 0,
+        "open": 904
+      },
+      "addresses": 3320
+    },
+    "ukpga/2009/26": {
+      "initial": {
+        "exact": 172,
+        "by": 0,
+        "never": 0,
+        "open": 1087
+      },
+      "final": {
+        "exact": 734,
+        "by": 72,
+        "never": 0,
+        "open": 453
+      },
+      "addresses": 1259
+    },
+    "ukpga/2009/27": {
+      "initial": {
+        "exact": 5,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 5,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 5
+    },
+    "ukpga/2009/3": {
+      "initial": {
+        "exact": 62,
+        "by": 357,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 62,
+        "by": 357,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 419
+    },
+    "ukpga/2009/4": {
+      "initial": {
+        "exact": 14978,
+        "by": 0,
+        "never": 14,
+        "open": 5
+      },
+      "final": {
+        "exact": 14978,
+        "by": 0,
+        "never": 14,
+        "open": 5
+      },
+      "addresses": 14997
+    },
+    "ukpga/2009/5": {
+      "initial": {
+        "exact": 10,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 10,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 10
+    },
+    "ukpga/2009/6": {
+      "initial": {
+        "exact": 25,
+        "by": 0,
+        "never": 0,
+        "open": 1
+      },
+      "final": {
+        "exact": 25,
+        "by": 0,
+        "never": 0,
+        "open": 1
+      },
+      "addresses": 26
+    },
+    "ukpga/2009/7": {
+      "initial": {
+        "exact": 45,
+        "by": 0,
+        "never": 0,
+        "open": 531
+      },
+      "final": {
+        "exact": 45,
+        "by": 0,
+        "never": 0,
+        "open": 531
+      },
+      "addresses": 576
+    },
+    "ukpga/2009/8": {
+      "initial": {
+        "exact": 12,
+        "by": 0,
+        "never": 0,
+        "open": 266
+      },
+      "final": {
+        "exact": 12,
+        "by": 0,
+        "never": 0,
+        "open": 266
+      },
+      "addresses": 278
+    },
+    "ukpga/2009/9": {
+      "initial": {
+        "exact": 21,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "final": {
+        "exact": 21,
+        "by": 0,
+        "never": 0,
+        "open": 0
+      },
+      "addresses": 21
+    }
+  },
+  "measure_groups": [
+    {
+      "subject": ".first (.firstSchedule 1)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 11
+    },
+    {
+      "subject": ".first (.firstSchedule 2)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 8
+    },
+    {
+      "subject": ".first (.secondSchedule 1)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 10)",
+      "kind": "open",
+      "day": null,
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 11)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 12)",
+      "kind": "open",
+      "day": null,
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 13)",
+      "kind": "open",
+      "day": null,
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 14)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 15)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 16)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.secondSchedule 17)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.secondSchedule 18)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 19)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 2)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 20)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 21)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.secondSchedule 22)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 3)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 4
+    },
+    {
+      "subject": ".first (.secondSchedule 4)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 6
+    },
+    {
+      "subject": ".first (.secondSchedule 5)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.secondSchedule 6)",
+      "kind": "open",
+      "day": null,
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 7)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 8)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.secondSchedule 9)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.sectionNo 1)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 19
+    },
+    {
+      "subject": ".first (.sectionNo 10)",
+      "kind": "exact",
+      "day": "2009-07-01",
+      "count": 1
+    },
+    {
+      "subject": ".first (.sectionNo 12)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.sectionNo 13)",
+      "kind": "exact",
+      "day": "2009-07-01",
+      "count": 4
+    },
+    {
+      "subject": ".first (.sectionNo 2)",
+      "kind": "exact",
+      "day": "2009-07-01",
+      "count": 22
+    },
+    {
+      "subject": ".first (.sectionNo 3)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 17
+    },
+    {
+      "subject": ".first (.sectionNo 4)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 12
+    },
+    {
+      "subject": ".first (.sectionNo 5)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.sectionNo 6)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 5
+    },
+    {
+      "subject": ".first (.sectionNo 7)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 25
+    },
+    {
+      "subject": ".first (.sectionNo 8)",
+      "kind": "exact",
+      "day": "2009-11-24",
+      "count": 8
+    },
+    {
+      "subject": ".first (.sectionNo 9)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 10
+    },
+    {
+      "subject": ".first (.subsection11 1)",
+      "kind": "exact",
+      "day": "2010-09-27",
+      "count": 3
+    },
+    {
+      "subject": ".first (.subsection11 2)",
+      "kind": "exact",
+      "day": "2010-09-27",
+      "count": 1
+    },
+    {
+      "subject": ".first (.subsection11 3)",
+      "kind": "exact",
+      "day": "2010-09-27",
+      "count": 1
+    },
+    {
+      "subject": ".first (.subsection11 4)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.subsection11 5)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.subsection11 6)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 3
+    },
+    {
+      "subject": ".first (.subsection11 7)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first (.subsection11 8)",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".first .thirdSchedule",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".pensions",
+      "kind": "exact",
+      "day": "2009-04-02",
+      "count": 6
+    },
+    {
+      "subject": ".scheduleOne",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    },
+    {
+      "subject": ".scheduleTwo",
+      "kind": "open",
+      "day": null,
+      "count": 1
+    },
+    {
+      "subject": ".sectionEleven",
+      "kind": "by",
+      "day": "2011-01-31",
+      "count": 1
+    }
+  ],
+  "inputs": {
+    "results/2026-12-11/primary-2009/originals/coverage.json": "0c55a18e98c4dd16f2362a46131d62dbae120c8ce65db9d3b5371f7a0c82b556",
+    "UKLaw/Legislation/OriginalTiming2009.lean": "37631ebacb42abef4864943eb2cf1be503bb908671fb6f3a923b0e0fe71c0c4c",
+    "results/2026-12-11/primary-2009/church-appointments/sources.json": "7332735745f8adddb02b858911e0bc4fe1809b3032536439d0706874c39be58a",
+    "results/2026-12-11/primary-2009/church-appointments/coverage.json": "c6a7278b588fd5c22047c54cf47791259b072216cd9530ef89bacac75c05d50b",
+    "audit/original_timing_2009.py": "233737b5b9b4223740f299d23e6ff8b2c5ca6122d2e25843b551f8f43d995594",
+    "audit/church_appointments_2009.py": "a55de7e5e9d1ac4fa9dec0200e7494609d7cd0ba38d9c0844f2fd0fe7e57b09c",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "UKLaw/Legislation/ChurchAppointments2009.lean": "2f8acb4612cfce624dca52f328f92069fa2006722c298dc9116060c7dcdd0e67"
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/asp/2009/1/enacted/data.xml": "eac1e5fed9c8381624e69bd57177536c593549e8cd0acbbb804a284fce7355c9",
+    "https://www.legislation.gov.uk/asp/2009/10/enacted/data.xml": "e5d2cd26175da2308f1d2991fb5e2e31fb5d06a5edc2af6c3c0af4874773c9a7",
+    "https://www.legislation.gov.uk/asp/2009/11/enacted/data.xml": "f09f769b3a3bb00fa55da93291377464d7fd4128d9c671d9add23f3c0c8f76c2",
+    "https://www.legislation.gov.uk/asp/2009/12/enacted/data.xml": "301e8cc10304e01a8df67ebc7024bff4a1dbeac28f09baefcd343e8594c83b39",
+    "https://www.legislation.gov.uk/asp/2009/2/enacted/data.xml": "260ad9fcf4f81a0dbe182fdb8ac02257fc588cedd1589576378cea243c97ebed",
+    "https://www.legislation.gov.uk/asp/2009/3/enacted/data.xml": "7a62e569f90ef319229ed801b1bfe6ce4f473881aa59912ad3727c896a4c74ff",
+    "https://www.legislation.gov.uk/asp/2009/4/enacted/data.xml": "641d5348f22292db27132ab3f67532a4b5d5dc181967fc6c33768736cb0caab6",
+    "https://www.legislation.gov.uk/asp/2009/5/enacted/data.xml": "e3caac49769227e058e7da012268a002dff09a813bb5ebdc20a20e7b36f1180c",
+    "https://www.legislation.gov.uk/asp/2009/6/enacted/data.xml": "cdd49b431952911b33e3a9fb4d9264c97d8195960e79592c6ecfbc742b6a1c40",
+    "https://www.legislation.gov.uk/asp/2009/7/enacted/data.xml": "8e77b47ed38810910e3b3427374dec3e2ec96acb5a18a91263ef78af52d928b3",
+    "https://www.legislation.gov.uk/asp/2009/8/enacted/data.xml": "d08871145065b79df16d590a7476141df471c1ee2b3efb916501fd70ca7194e2",
+    "https://www.legislation.gov.uk/asp/2009/9/enacted/data.xml": "0233fa50c4d6cb355e1f6bb92dc176714ce08d43673d159a9d07c98af64cbaca",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+    "https://www.legislation.gov.uk/nia/2009/1/enacted/data.xml": "caabc7a0d9a04c8465c14fd3d206d7958caee8b9502060ad8a7b976f605eba16",
+    "https://www.legislation.gov.uk/nia/2009/2/enacted/data.xml": "2ed10c96c4275c22c1e5c2ebedc600035c17b31ec0c3188752381f4ffe9d64aa",
+    "https://www.legislation.gov.uk/nia/2009/3/enacted/data.xml": "9ebf4b3f5dd3501992f9aa9d8c9b4fd0986eeca71f4e402d74dddac6db1bc96f",
+    "https://www.legislation.gov.uk/nia/2009/4/enacted/data.xml": "008f19fad1e09c33c8af9226ecc4acec5bc0870ff6e27d3aaf36ef0b60d99edf",
+    "https://www.legislation.gov.uk/nia/2009/5/enacted/data.xml": "2b989353cc45c20097ecbbf53756d35e0c15336e06013ef3301eeb20e770fe0f",
+    "https://www.legislation.gov.uk/nia/2009/6/enacted/data.xml": "5b2f756645897b94b743053833ae61b2052dc93d9af9d396abcffeba286c3d93",
+    "https://www.legislation.gov.uk/nia/2009/7/enacted/data.xml": "eccab28fbec528c0000d29c21c25b26e192a30cbc1a0e721d9dac7bda52d5b2f",
+    "https://www.legislation.gov.uk/nia/2009/8/enacted/data.xml": "2ea34004ff1224db00195a8a1b60b1d5b3033dd3e64e951fc16703cc41b653a8",
+    "https://www.legislation.gov.uk/nia/2009/9/enacted/data.xml": "e02a11486533d2ce44cf2ad0feaf74955c02278b98144b2041abc780b340fbd9",
+    "https://www.legislation.gov.uk/ukcm/2009/1/enacted/data.xml": "faacf1859b447b5a4ccb4e98650d5c6e02ee04d2f5832a00dcddd8d858291bf9",
+    "https://www.legislation.gov.uk/ukcm/2009/2/enacted/data.xml": "5668b8393e82ee24c0388432bf112b638a136998a7fbc7198a344c7a4cd45c19",
+    "https://www.legislation.gov.uk/ukla/2009/1/enacted/data.xml": "ca4de1d39ed033d8755e68b5ef3402d3c4f7a1b9ae651bc431da0fa5b6e8717f",
+    "https://www.legislation.gov.uk/ukpga/2009/1/enacted/data.xml": "4e687d47ca04bc653a7c7b34a4327a888c445383cd2d8cca8d4027ffe53ffea1",
+    "https://www.legislation.gov.uk/ukpga/2009/10/enacted/data.xml": "711ccc5face5757a8030b6aea0345f1babf5df7e622f17d018cf53b8f00a74e5",
+    "https://www.legislation.gov.uk/ukpga/2009/11/enacted/data.xml": "c9ceaf15a6132505e6021ff1668990f97670740ee0cd7d1f579eea07af557102",
+    "https://www.legislation.gov.uk/ukpga/2009/12/enacted/data.xml": "56c029b1df8abfad153ef001464c166c26776c9a32d704464bd106f110fb2b1a",
+    "https://www.legislation.gov.uk/ukpga/2009/13/enacted/data.xml": "938f43c110977c99c4a4e1f9a69d0898c383a29e124000345b34d4a00edbde93",
+    "https://www.legislation.gov.uk/ukpga/2009/14/enacted/data.xml": "2670de3a773c537005197afbfa6a79eb69456da11758ea78f5b9075f19290888",
+    "https://www.legislation.gov.uk/ukpga/2009/15/enacted/data.xml": "db9c4813205fa1066c4d823d0abe3a7f88ec880eabc9c61ec43f9e7df025694f",
+    "https://www.legislation.gov.uk/ukpga/2009/16/enacted/data.xml": "aabac3236af786f04b209ae55baecee211db80843c53af678d7463234c311240",
+    "https://www.legislation.gov.uk/ukpga/2009/17/enacted/data.xml": "73a5e511efb93481bd3c2360a4a2ee6f34132251563144a40a584b2c064f0653",
+    "https://www.legislation.gov.uk/ukpga/2009/18/enacted/data.xml": "b6f01f83b41c4cc9092dd2a41607a1f924a42efca73b72bc5f8ad9b69337e342",
+    "https://www.legislation.gov.uk/ukpga/2009/19/enacted/data.xml": "9c294c333480f8d618a57a8bcc383afdf3b7cfabf810e0f4ce7b75c2618590d6",
+    "https://www.legislation.gov.uk/ukpga/2009/2/enacted/data.xml": "eec5773bfb4ac73576bf7077d436708278a5400156f5db4407bd1a3f7a2ed770",
+    "https://www.legislation.gov.uk/ukpga/2009/20/enacted/data.xml": "eb131d49a588be028f40153c288142e505f7cf7e59f2dda92f90cf374eebbb5f",
+    "https://www.legislation.gov.uk/ukpga/2009/21/enacted/data.xml": "9e0e1839278e705b22b4ab19450114d96745e334ec0fea9937846fa3305ee127",
+    "https://www.legislation.gov.uk/ukpga/2009/22/enacted/data.xml": "650a28b2f467f4c197348c5d8bc1eaecf1a0e64b3d3f6203e381cb6368e10a36",
+    "https://www.legislation.gov.uk/ukpga/2009/23/enacted/data.xml": "3cf17bb1b990b316569c047e7c1ef703683ff85beb9f677b21020953ccc867b9",
+    "https://www.legislation.gov.uk/ukpga/2009/24/enacted/data.xml": "0dda4a2d933a8d42f273d27772aa8dbe43712efcd27434fbb8467a1b0e601b15",
+    "https://www.legislation.gov.uk/ukpga/2009/25/enacted/data.xml": "280ed7efa50d2b2abcb81cd38568c6f6f2cbea4ee0b3c9ba15df0d9f527f1baa",
+    "https://www.legislation.gov.uk/ukpga/2009/26/enacted/data.xml": "c4593f6b222c988507dc9388df01c9a7624a922a9c2ae8ab7f468353d3c7a443",
+    "https://www.legislation.gov.uk/ukpga/2009/27/enacted/data.xml": "3e72738404e08cc2e2d500a6b3c96cc78013785b1fcf8e9499bb5958247a2496",
+    "https://www.legislation.gov.uk/ukpga/2009/3/enacted/data.xml": "552f90f7d77ae29fa9af71277f7036f65d4439cbbc9e5edfa4f396efa9530fbf",
+    "https://www.legislation.gov.uk/ukpga/2009/4/enacted/data.xml": "56c4e7d8240d70df9ebd89840c40fd7282b2916cee6bff2f5128f48ffd85ae9f",
+    "https://www.legislation.gov.uk/ukpga/2009/5/enacted/data.xml": "d517163d5c906e0a278549058d51acc0fc6cc128651343df84a8503e67c15be9",
+    "https://www.legislation.gov.uk/ukpga/2009/6/enacted/data.xml": "20b1f0d4515f0ba3ffe50546f4db48271aaf5d852503e4f5b68e54532dac5d0c",
+    "https://www.legislation.gov.uk/ukpga/2009/7/enacted/data.xml": "cfc272e472571a73c1fde036fc14ec610969e9488bbd045802fa6265a802bfab",
+    "https://www.legislation.gov.uk/ukpga/2009/8/enacted/data.xml": "8b6c19fd2cc59a0e3a95954266c7742b8bb46a8ad828b61bf80aba23e1b178c3",
+    "https://www.legislation.gov.uk/ukpga/2009/9/enacted/data.xml": "6aff156731c032743ecbc6c29c4ed36ef952248d60ef4db93dd34387d80f3933"
+  },
+  "outputs": {
+    "Checked.lean": "f33c1ab08b2f35c42e209752e9fe928ac0935759c9d8ef5a82cab802452e639f",
+    "REPORT.md": "69f0b5adb959ac19077c54dbea72cc05a2077ffc085e62d78a1fe8940bec3af4",
+    "timing.jsonl.gz": "e98952f23c482d3c96fcd7c01405779f6223c04689971d7fbd7bba3714a6b9dc"
+  }
+}

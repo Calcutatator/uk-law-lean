@@ -1,0 +1,1550 @@
+{
+  "law": {
+    "reform_assent": "2010-06-03",
+    "cutover": "2010-06-04",
+    "order_start": "1999-07-01",
+    "assent_rule": "A Bill receives Royal Assent at the beginning of the day on which Letters Patent under the Scottish Seal signed with Her Majesty’s own hand signifying Her Assent are recorded in the Register of the Great Seal.",
+    "order": {
+      "article/1": "This Order may be cited as the Scotland Act 1998 (Transitory and Transitional Provisions) (Publication and Interpretation etc. of Acts of the Scottish Parliament) Order 1999 and shall come into force on the principal appointed day",
+      "article/6/1": "Schedule 1 shall apply for the purposes of the interpretation and operation of Acts of the Scottish Parliament.",
+      "article/6/2": "Words and expressions used in an Act of the Scottish Parliament which are also listed in Schedule 2 are, unless the contrary intention appears, to be construed in accordance with that Schedule.",
+      "article/8": "This Order, unless previously revoked by the Secretary of State, shall cease to have effect on the day appointed by or under an Act of the Scottish Parliament and different days may be appointed for different purposes.",
+      "schedule/1/paragraph/2": "An Act of the Scottish Parliament or provision of such an Act comes into force–",
+      "schedule/1/paragraph/2/a": "where provision is made for it to come into force on a particular day, at the beginning of that day;",
+      "schedule/1/paragraph/2/b": "where no provision is made for its coming into force, when the Bill for the Act receives Royal Assent."
+    },
+    "reform": {
+      "section/1/1/a": "Acts of the Scottish Parliament the Bills for which receive Royal Assent on or after the day on which this Part comes into force,",
+      "section/1/1/c": "this Act.",
+      "section/1/2/a": "the Act or instrument provides otherwise, or",
+      "section/1/2/b": "the context of the Act or instrument otherwise requires.",
+      "section/1/6": "References in this Part to an Act of the Scottish Parliament include references to a provision of an Act of the Scottish Parliament.",
+      "section/2/1": "Subsection (2) applies where no provision is made for the coming into force of an Act of the Scottish Parliament.",
+      "section/2/2": "The Act comes into force at the beginning of the day after the day on which the Bill for the Act receives Royal Assent.",
+      "section/3/1": "Subsection (2) applies where an Act of the Scottish Parliament or a Scottish instrument provides for the Act or instrument to come into force on a particular day.",
+      "section/3/2": "The Act or instrument comes into force at the beginning of the day.",
+      "section/25/1": "In an Act of the Scottish Parliament or a Scottish instrument words and expressions listed in schedule 1 are to be construed according to that schedule.",
+      "section/55/1": "The day appointed for the purposes of article 8 of the Scotland Act 1998 (Transitory and Transitional Provisions) (Publication and Interpretation etc. of Acts of the Scottish Parliament) Order 1999 (S.I. 1999/1379) as the day on which the Order ceases to have effect is the day on which Part 1 comes into force.",
+      "section/55/2": "Despite its ceasing to have effect on the day appointed by subsection (1), the Order is to continue to apply on and after that day as it applied before that day in relation to—",
+      "section/55/2/a": "Acts of the Scottish Parliament the Bills for which received Royal Assent before that day,",
+      "section/58/2": "Except as mentioned in subsection (3), this Act comes into force at the beginning of the day after the day on which the Bill for the Act receives Royal Assent.",
+      "section/58/3": "Parts 2, 4 and 5, and, in Part 6, section 55(3) come into force on such day as the Scottish Ministers may by order made by statutory instrument appoint."
+    }
+  },
+  "acts": {
+    "asp/2010/1": {
+      "title": "Arbitration (Scotland) Act 2010",
+      "day": "2010-01-05",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/35/1": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/2",
+            "section/31",
+            "section/32",
+            "section/33",
+            "section/34",
+            "section/35",
+            "section/37"
+          ],
+          "day": "2010-01-05",
+          "text": "The following provisions come into force on Royal Assent— section 2 sections 31 to 34 this section section 37"
+        },
+        "section/35/2": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "Other provisions come into force on the day Ministers by order appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/1/enacted/data.xml",
+        "sha256": "8aa8f461bee231d39da1c270ccf690e740b9e6cece9779315586a52a7478e44a"
+      },
+      "body": {
+        "sections": 37,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 37,
+        "references": {
+          "1": "section/35/1",
+          "2": "section/35/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            3,
+            0,
+            28,
+            2
+          ],
+          [
+            31,
+            0,
+            5,
+            1
+          ],
+          [
+            36,
+            0,
+            1,
+            2
+          ],
+          [
+            37,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/2": {
+      "title": "Schools (Consultation) (Scotland) Act 2010",
+      "day": "2010-01-05",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/22/1": {
+          "kind": "daysFromAssent",
+          "value": 1,
+          "role": "commencement",
+          "scope": [
+            "section/19",
+            "section/20",
+            "section/21",
+            "section/22"
+          ],
+          "day": "2010-01-06",
+          "text": "This section and sections 19 to 21 come into force on the day after Royal Assent."
+        },
+        "section/22/2": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The other provisions of this Act come into force on the day that the Scottish Ministers by order made by statutory instrument appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/2/enacted/data.xml",
+        "sha256": "09cddb95d4725a1e39ea5d681067ede87c36923d70900cba9c4edc3434f18893"
+      },
+      "body": {
+        "sections": 22,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 22,
+        "references": {
+          "1": "section/22/1",
+          "2": "section/22/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            18,
+            2
+          ],
+          [
+            19,
+            0,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/3": {
+      "title": "Tobacco and Primary Medical Services (Scotland) Act 2010",
+      "day": "2010-03-03",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/43/2": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/40",
+            "section/41",
+            "section/42",
+            "section/43"
+          ],
+          "day": "2010-03-03",
+          "text": "This Part comes into force on Royal Assent."
+        },
+        "section/43/3": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The remaining provisions of this Act come into force on such day as the Scottish Ministers may by order appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/3/enacted/data.xml",
+        "sha256": "efb77a047d02696f2ae33181647ee8c8f4b8f37bb833e171bc9da13562f68511"
+      },
+      "body": {
+        "sections": 43,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 43,
+        "references": {
+          "1": "section/43/2",
+          "2": "section/43/3"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            39,
+            2
+          ],
+          [
+            40,
+            0,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/4": {
+      "title": "Budget (Scotland) Act 2010",
+      "day": "2010-03-10",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [
+          "whole"
+        ],
+        "day": "2010-03-10",
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {},
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/4/enacted/data.xml",
+        "sha256": "b2e6c0643b76d3f51f7571e65a79efe0b06974be33e6d33abfd9e1db7e9e8a4c"
+      },
+      "body": {
+        "sections": 10,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 10,
+        "references": {
+          "0": "default"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/5": {
+      "title": "Marine (Scotland) Act 2010",
+      "day": "2010-03-10",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [
+          "section/1",
+          "section/2",
+          "section/19",
+          "section/64",
+          "section/65",
+          "section/66",
+          "section/106",
+          "section/133",
+          "section/157",
+          "section/165",
+          "section/166",
+          "section/168"
+        ],
+        "day": "2010-03-10",
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/168/1": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The provisions of this Act, except this section and sections 1, 2, 19, 64, 65, 66, 106, 133, 157, 165 and 166, come into force on such day as the Scottish Ministers may by order appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/5/enacted/data.xml",
+        "sha256": "803a6932300e594023422e7aa36e87a406d9e8a121e22f105ff173cbb7f269ab"
+      },
+      "body": {
+        "sections": 168,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 168,
+        "references": {
+          "0": "default",
+          "1": "section/168/1"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            0,
+            16,
+            1
+          ],
+          [
+            19,
+            0,
+            1,
+            0
+          ],
+          [
+            20,
+            0,
+            44,
+            1
+          ],
+          [
+            64,
+            0,
+            3,
+            0
+          ],
+          [
+            67,
+            0,
+            39,
+            1
+          ],
+          [
+            106,
+            0,
+            1,
+            0
+          ],
+          [
+            107,
+            0,
+            26,
+            1
+          ],
+          [
+            133,
+            0,
+            1,
+            0
+          ],
+          [
+            134,
+            0,
+            23,
+            1
+          ],
+          [
+            157,
+            0,
+            1,
+            0
+          ],
+          [
+            158,
+            0,
+            7,
+            1
+          ],
+          [
+            165,
+            0,
+            2,
+            0
+          ],
+          [
+            167,
+            0,
+            1,
+            1
+          ],
+          [
+            168,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/6": {
+      "title": "Home Owner and Debtor Protection (Scotland) Act 2010",
+      "day": "2010-03-18",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/17/2": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17"
+          ],
+          "day": "2010-03-18",
+          "text": "This Part comes into force on Royal Assent."
+        },
+        "section/17/3": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The remaining provisions come into force on such day as the Scottish Ministers may appoint by order made by statutory instrument."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/6/enacted/data.xml",
+        "sha256": "285c1d89da48e8c8ca549dd30d421374c21dc2384f385859ebcf56253c86c336"
+      },
+      "body": {
+        "sections": 17,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 17,
+        "references": {
+          "1": "section/17/2",
+          "2": "section/17/3"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            13,
+            2
+          ],
+          [
+            14,
+            0,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/7": {
+      "title": "Ure Elder Fund Transfer and Dissolution Act 2010",
+      "day": "2010-04-09",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/4/2": {
+          "kind": "monthsFromAssent",
+          "value": 2,
+          "role": "commencement",
+          "scope": [
+            "whole"
+          ],
+          "day": "2010-06-09",
+          "text": "This Act comes into force two months after it has received Royal Assent."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/7/enacted/data.xml",
+        "sha256": "13b8daf9f97bb380f8c1db3d73b42d9b2d37766ddb68650428af3387a4b6f146"
+      },
+      "body": {
+        "sections": 4,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 4,
+        "references": {
+          "1": "section/4/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/8": {
+      "title": "Public Services Reform (Scotland) Act 2010",
+      "day": "2010-04-28",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/134/2": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/103",
+            "section/109",
+            "section/132",
+            "section/133",
+            "section/134"
+          ],
+          "day": "2010-04-28",
+          "text": "Sections 103, 109, 132 and 133 and this section come into force on Royal Assent."
+        },
+        "section/134/7": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The remaining provisions of this Act come into force on such day as the Scottish Ministers may by order appoint."
+        }
+      },
+      "limits": {
+        "section/134/8": {
+          "text": "An order bringing into force section 3, 130 or 131 or schedule 2 or 3 may not be made before the expiry of the period of 12 months beginning with Royal Assent.",
+          "first_permitted_making": "2011-04-28",
+          "scope": [
+            "section/3",
+            "section/130",
+            "section/131",
+            "schedule/2",
+            "schedule/3"
+          ]
+        }
+      },
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/8/enacted/data.xml",
+        "sha256": "b740661af60a5c8d4fe2cbb01e24f3c2f038aa3b01fb193f6485f9adbc33aa70"
+      },
+      "body": {
+        "sections": 134,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 134,
+        "references": {
+          "1": "section/134/2",
+          "2": "section/134/7"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            102,
+            2
+          ],
+          [
+            103,
+            0,
+            1,
+            1
+          ],
+          [
+            104,
+            0,
+            5,
+            2
+          ],
+          [
+            109,
+            0,
+            1,
+            1
+          ],
+          [
+            110,
+            0,
+            22,
+            2
+          ],
+          [
+            132,
+            0,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/9": {
+      "title": "Control of Dogs (Scotland) Act 2010",
+      "day": "2010-05-26",
+      "regime": "pre2010ScottishAct",
+      "default": {
+        "scope": [
+          "section/18"
+        ],
+        "day": "2010-05-26",
+        "authority": "uksi/1999/1379/schedule/1/paragraph/2/b",
+        "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml"
+      },
+      "clauses": {
+        "section/18/2": {
+          "kind": "monthsAndDaysBeginningFromAssent",
+          "value": [
+            0,
+            9,
+            0
+          ],
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": "2011-02-26",
+          "text": "The provisions of this Act, except this section, come into force at the end of the period of 9 months beginning with the date of Royal Assent."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/9/enacted/data.xml",
+        "sha256": "ab590abd97857eab9d6341629803d36dbcdd5baa32b617044d216e2f512a92d5"
+      },
+      "body": {
+        "sections": 18,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 18,
+        "references": {
+          "0": "default",
+          "1": "section/18/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            17,
+            1
+          ],
+          [
+            18,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/10": {
+      "title": "Interpretation and Legislative Reform (Scotland) Act 2010",
+      "day": "2010-06-03",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/58/2": {
+          "kind": "daysFromAssent",
+          "value": 1,
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": "2010-06-04",
+          "text": "Except as mentioned in subsection (3), this Act comes into force at the beginning of the day after the day on which the Bill for the Act receives Royal Assent."
+        },
+        "section/58/3": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/30",
+            "section/31",
+            "section/32",
+            "section/33",
+            "section/34",
+            "section/35",
+            "section/36",
+            "section/37",
+            "section/48",
+            "section/49",
+            "section/50",
+            "section/51",
+            "section/52",
+            "section/53",
+            "section/54",
+            "section/55/3"
+          ],
+          "day": null,
+          "text": "Parts 2, 4 and 5, and, in Part 6, section 55(3) come into force on such day as the Scottish Ministers may by order made by statutory instrument appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml",
+        "sha256": "eabab7ec9050c0653748fae684076fb993f50387e157cc22909246dab0cc7f3c"
+      },
+      "body": {
+        "sections": 58,
+        "split_at": 55,
+        "subsections": 5,
+        "units": 62,
+        "references": {
+          "1": "section/58/2",
+          "2": "section/58/3"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            26,
+            1
+          ],
+          [
+            27,
+            0,
+            11,
+            2
+          ],
+          [
+            38,
+            0,
+            10,
+            1
+          ],
+          [
+            48,
+            0,
+            7,
+            2
+          ],
+          [
+            55,
+            1,
+            2,
+            1
+          ],
+          [
+            55,
+            3,
+            1,
+            2
+          ],
+          [
+            55,
+            4,
+            2,
+            1
+          ],
+          [
+            56,
+            0,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/11": {
+      "title": "Scottish Parliamentary Commissions and Commissioners etc. Act 2010",
+      "day": "2010-07-19",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/31/2": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/30",
+            "section/31/1",
+            "section/31/2",
+            "section/31/3",
+            "section/31/4",
+            "section/31/5"
+          ],
+          "day": "2010-07-19",
+          "text": "Section 30 and subsections (1) to (5) of this section come into force on Royal Assent."
+        },
+        "section/31/3": {
+          "kind": "namedDay",
+          "value": "2010-08-01",
+          "role": "commencement",
+          "scope": [
+            "schedule/2/paragraph/14"
+          ],
+          "day": "2010-08-01",
+          "text": "Paragraph 14 of schedule 2, to the extent that it inserts paragraph 10C (budget) into schedule 1 to the Ethical Standards Act, comes into force on 1 August 2010.",
+          "qualification": "onlyInsertionOf10C"
+        },
+        "section/31/4": {
+          "kind": "namedDay",
+          "value": "2010-10-01",
+          "role": "commencement",
+          "scope": [
+            "schedule/3/paragraph/20"
+          ],
+          "day": "2010-10-01",
+          "text": "Paragraph 20 of schedule 3 comes into force on 1 October 2010."
+        },
+        "section/31/5": {
+          "kind": "namedDay",
+          "value": "2011-04-01",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": "2011-04-01",
+          "text": "The rest of this Act comes into force on 1 April 2011."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/11/enacted/data.xml",
+        "sha256": "9988b4019e8c73f5390e66efea0cde29d290d592ec31babb138922d44fc21c94"
+      },
+      "body": {
+        "sections": 31,
+        "split_at": 31,
+        "subsections": 6,
+        "units": 36,
+        "references": {
+          "1": "section/31/2",
+          "2": "section/31/3",
+          "3": "section/31/4",
+          "4": "section/31/5"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            29,
+            4
+          ],
+          [
+            30,
+            0,
+            1,
+            1
+          ],
+          [
+            31,
+            1,
+            5,
+            1
+          ],
+          [
+            31,
+            6,
+            1,
+            4
+          ]
+        ]
+      }
+    },
+    "asp/2010/12": {
+      "title": "William Simpson’s Home (Transfer of Property etc.) (Scotland) Act 2010",
+      "day": "2010-07-27",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [
+          "section/5"
+        ],
+        "day": "2010-07-28",
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/5/2": {
+          "kind": "monthsFromAssent",
+          "value": 2,
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": "2010-09-27",
+          "text": "This Act, other than this section, comes into force two months after it has received Royal Assent."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/12/enacted/data.xml",
+        "sha256": "0ce2b8dbdaacfe4190b38e3e2b1b78e58b0509457c89b83b2476e53b1a304ff4"
+      },
+      "body": {
+        "sections": 5,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 5,
+        "references": {
+          "0": "default",
+          "1": "section/5/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            4,
+            1
+          ],
+          [
+            5,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/13": {
+      "title": "Criminal Justice and Licensing (Scotland) Act 2010",
+      "day": "2010-08-06",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [
+          "section/201",
+          "section/202",
+          "section/204",
+          "section/205",
+          "section/206"
+        ],
+        "day": "2010-08-07",
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/206/1": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The provisions of this Act, other than this section and sections 201, 202, 204 and 205, come into force in accordance with provision made by order by the Scottish Ministers."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/13/enacted/data.xml",
+        "sha256": "6694f61f19c7169273568fb717d8b483be198930c5a8e13e03fda4727655a016"
+      },
+      "body": {
+        "sections": 206,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 206,
+        "references": {
+          "0": "default",
+          "1": "section/206/1"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            200,
+            1
+          ],
+          [
+            201,
+            0,
+            2,
+            0
+          ],
+          [
+            203,
+            0,
+            1,
+            1
+          ],
+          [
+            204,
+            0,
+            3,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/14": {
+      "title": "Crofting Reform (Scotland) Act 2010",
+      "day": "2010-08-06",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [
+          "section/53",
+          "section/54",
+          "section/57"
+        ],
+        "day": "2010-08-07",
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/57/2": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "This Act (other than this section and sections 53 and 54) comes into force on such day as the Scottish Ministers may by order appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/14/enacted/data.xml",
+        "sha256": "8faaca04492a8b79208fdb8e138c7e4bc690ea71bcfbc3c240e0b258c3fd6424"
+      },
+      "body": {
+        "sections": 57,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 57,
+        "references": {
+          "0": "default",
+          "1": "section/57/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            52,
+            1
+          ],
+          [
+            53,
+            0,
+            2,
+            0
+          ],
+          [
+            55,
+            0,
+            2,
+            1
+          ],
+          [
+            57,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "asp/2010/15": {
+      "title": "Criminal Procedure (Legal Assistance, Detention and Appeals) (Scotland) Act 2010",
+      "day": "2010-10-29",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/9": {
+          "kind": "daysFromAssent",
+          "value": 1,
+          "role": "commencement",
+          "scope": [
+            "whole"
+          ],
+          "day": "2010-10-30",
+          "text": "This Act comes into force at the beginning of the day after the day on which the Bill for this Act receives Royal Assent."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/15/enacted/data.xml",
+        "sha256": "6c6856b36292037ab3e8d53e35802857290af1e65e9e1bab5a0e5305524d60e4"
+      },
+      "body": {
+        "sections": 10,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 10,
+        "references": {
+          "1": "section/9"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/16": {
+      "title": "Legal Services (Scotland) Act 2010",
+      "day": "2010-11-09",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/150/1": {
+          "kind": "daysFromAssent",
+          "value": 1,
+          "role": "commencement",
+          "scope": [
+            "section/146",
+            "section/147",
+            "section/148",
+            "section/149",
+            "section/150"
+          ],
+          "day": "2010-11-10",
+          "text": "This section and sections 146 to 149 come into force on the day after Royal Assent."
+        },
+        "section/150/2": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The other provisions of this Act come into force on the day that the Scottish Ministers by order made by statutory instrument appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/16/enacted/data.xml",
+        "sha256": "916eb2a5a8da19c5416821dafe2ec410f9f02d9d3247a253c88ccd9f9e9c8eb0"
+      },
+      "body": {
+        "sections": 150,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 150,
+        "references": {
+          "1": "section/150/1",
+          "2": "section/150/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            145,
+            2
+          ],
+          [
+            146,
+            0,
+            5,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/17": {
+      "title": "Housing (Scotland) Act 2010",
+      "day": "2010-12-09",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [],
+        "day": null,
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/166/1": {
+          "kind": "daysFromAssent",
+          "value": 0,
+          "role": "commencement",
+          "scope": [
+            "section/161",
+            "section/163",
+            "section/165",
+            "section/166",
+            "section/167"
+          ],
+          "day": "2010-12-09",
+          "text": "The following provisions come into force on Royal Assent— section 161 section 163 section 165 this section section 167"
+        },
+        "section/166/2": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "Ministers may by order appoint the day on which each other provision comes into force."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/17/enacted/data.xml",
+        "sha256": "f8cd0af92490dacd23b271601639aef8ffaa151120e871a2deaf9c115cb06b68"
+      },
+      "body": {
+        "sections": 167,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 167,
+        "references": {
+          "1": "section/166/1",
+          "2": "section/166/2"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            160,
+            2
+          ],
+          [
+            161,
+            0,
+            1,
+            1
+          ],
+          [
+            162,
+            0,
+            1,
+            2
+          ],
+          [
+            163,
+            0,
+            1,
+            1
+          ],
+          [
+            164,
+            0,
+            1,
+            2
+          ],
+          [
+            165,
+            0,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "asp/2010/18": {
+      "title": "Alcohol etc. (Scotland) Act 2010",
+      "day": "2010-12-15",
+      "regime": "scottishParliamentAct",
+      "default": {
+        "scope": [
+          "section/17",
+          "section/18"
+        ],
+        "day": "2010-12-16",
+        "authority": "asp/2010/10/section/2/2",
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml"
+      },
+      "clauses": {
+        "section/18/1": {
+          "kind": "byAppointment",
+          "value": "",
+          "role": "commencement",
+          "scope": [
+            "remainder"
+          ],
+          "day": null,
+          "text": "The provisions of this Act, except this section and section 17, come into force on such day as the Scottish Ministers may by order made by statutory instrument appoint."
+        }
+      },
+      "limits": {},
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/18/enacted/data.xml",
+        "sha256": "f4c3e690f63eff4f3e3906e48b959d154f49d6ce6513951b0b0b66bfa8a3b495"
+      },
+      "body": {
+        "sections": 18,
+        "split_at": 0,
+        "subsections": 0,
+        "units": 18,
+        "references": {
+          "0": "default",
+          "1": "section/18/1"
+        },
+        "bands": [
+          [
+            1,
+            0,
+            16,
+            1
+          ],
+          [
+            17,
+            0,
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "intake_sha256": "2283a9b820c253a86af36578414482ac4ab7941fc5853711ee82e32497b2d4a2",
+  "summary": {
+    "sections": 1155,
+    "units": 1164,
+    "units_by_route": {
+      "appointment": 982,
+      "dated": 148,
+      "default": 34
+    },
+    "clauses": 28,
+    "appointment_clauses": 12,
+    "acts_using_default": 7
+  },
+  "earlier_order_controls": {
+    "changes_page": {
+      "url": "https://www.legislation.gov.uk/changes/affected/uksi/1999/1379/data.feed?results-count=100",
+      "sha256": "94a26db2cabcb2e33f45630937bee15c836ddf4203a2cf178be81b8dd60f4cd3",
+      "start": 1,
+      "entries": 10,
+      "updated": "2026-12-12T18:40:48.246441Z",
+      "effect_entries": 10
+    },
+    "definitions": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2002/3135/made/data.xml",
+        "provision": "schedule-1-paragraph-43",
+        "subject": "registered medical practitioner"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2006/51/section/26/enacted/data.xml",
+        "provision": "section-26-3",
+        "subject": "EEA agreement"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2004/1771/made/data.xml",
+        "provision": "schedule-paragraph-38",
+        "subject": "nurses, midwives and health visitors"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2002/881/made/data.xml",
+        "provision": "schedule-paragraph-17",
+        "subject": "nurses, midwives and health visitors"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ssi/2005/572/article/35/made/data.xml",
+        "provision": "article-35",
+        "subject": "civil partnership"
+      }
+    ],
+    "entries": [
+      {
+        "id": "key-d8660e4030ac8aeeedf550b8189006fe",
+        "target": "Sch. 2",
+        "type": "words substituted",
+        "source": "uksi/2002/3135",
+        "location": "Sch. 1 para. 43"
+      },
+      {
+        "id": "key-0038b9678c015211ade200439f4487e4",
+        "target": "Sch. 1 para. 4",
+        "type": "applied",
+        "source": "ssi/2005/348",
+        "location": "reg. 53"
+      },
+      {
+        "id": "key-45541954756056d3cb5bd45d3fd2cb09",
+        "target": "Sch. 1 para. 16",
+        "type": "inserted",
+        "source": "ukpga/2006/51",
+        "location": "s. 25(4)"
+      },
+      {
+        "id": "key-d56a49aa202e0d5e4b735e58f85d52d8",
+        "target": "Sch. 2",
+        "type": "words inserted",
+        "source": "ukpga/2006/51",
+        "location": "s. 26(3)"
+      },
+      {
+        "id": "key-bbd4b77fc9e8550c45be4448fbbf0225",
+        "target": "Sch 1, para 13",
+        "type": "saved",
+        "source": "ssi/2002/118",
+        "location": "art 3(2)"
+      },
+      {
+        "id": "key-c4e02ad7a5310080cfd3615c07a00770",
+        "target": "Sch 1, para 13",
+        "type": "saved in pt",
+        "source": "ssi/2001/467",
+        "location": "art 3(3)"
+      },
+      {
+        "id": "key-b929c4493f708de440a1ba9b4c99ed49",
+        "target": "Order",
+        "type": "ceases to have effect",
+        "source": "uksi/1999/1379",
+        "location": "art. 8"
+      },
+      {
+        "id": "key-83e82b1a3a34eb64573145540ffd304f",
+        "target": "Sch. 2",
+        "type": "words substituted",
+        "source": "uksi/2004/1771",
+        "location": "Sch. para. 38"
+      },
+      {
+        "id": "key-27740962df75b719b6d4f67e2d5a4a34",
+        "target": "Sch. 2",
+        "type": "words substituted",
+        "source": "uksi/2002/881",
+        "location": "Sch. para. 17"
+      },
+      {
+        "id": "key-25d96e805b3dd194d1225f1d936113f1",
+        "target": "Sch. 2",
+        "type": "words inserted",
+        "source": "ssi/2005/572",
+        "location": "art. 35"
+      }
+    ]
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/asp/2010/1/enacted/data.xml": "8aa8f461bee231d39da1c270ccf690e740b9e6cece9779315586a52a7478e44a",
+    "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml": "eabab7ec9050c0653748fae684076fb993f50387e157cc22909246dab0cc7f3c",
+    "https://www.legislation.gov.uk/asp/2010/11/enacted/data.xml": "9988b4019e8c73f5390e66efea0cde29d290d592ec31babb138922d44fc21c94",
+    "https://www.legislation.gov.uk/asp/2010/12/enacted/data.xml": "0ce2b8dbdaacfe4190b38e3e2b1b78e58b0509457c89b83b2476e53b1a304ff4",
+    "https://www.legislation.gov.uk/asp/2010/13/enacted/data.xml": "6694f61f19c7169273568fb717d8b483be198930c5a8e13e03fda4727655a016",
+    "https://www.legislation.gov.uk/asp/2010/14/enacted/data.xml": "8faaca04492a8b79208fdb8e138c7e4bc690ea71bcfbc3c240e0b258c3fd6424",
+    "https://www.legislation.gov.uk/asp/2010/15/enacted/data.xml": "6c6856b36292037ab3e8d53e35802857290af1e65e9e1bab5a0e5305524d60e4",
+    "https://www.legislation.gov.uk/asp/2010/16/enacted/data.xml": "916eb2a5a8da19c5416821dafe2ec410f9f02d9d3247a253c88ccd9f9e9c8eb0",
+    "https://www.legislation.gov.uk/asp/2010/17/enacted/data.xml": "f8cd0af92490dacd23b271601639aef8ffaa151120e871a2deaf9c115cb06b68",
+    "https://www.legislation.gov.uk/asp/2010/18/enacted/data.xml": "f4c3e690f63eff4f3e3906e48b959d154f49d6ce6513951b0b0b66bfa8a3b495",
+    "https://www.legislation.gov.uk/asp/2010/2/enacted/data.xml": "09cddb95d4725a1e39ea5d681067ede87c36923d70900cba9c4edc3434f18893",
+    "https://www.legislation.gov.uk/asp/2010/3/enacted/data.xml": "efb77a047d02696f2ae33181647ee8c8f4b8f37bb833e171bc9da13562f68511",
+    "https://www.legislation.gov.uk/asp/2010/4/enacted/data.xml": "b2e6c0643b76d3f51f7571e65a79efe0b06974be33e6d33abfd9e1db7e9e8a4c",
+    "https://www.legislation.gov.uk/asp/2010/5/enacted/data.xml": "803a6932300e594023422e7aa36e87a406d9e8a121e22f105ff173cbb7f269ab",
+    "https://www.legislation.gov.uk/asp/2010/6/enacted/data.xml": "285c1d89da48e8c8ca549dd30d421374c21dc2384f385859ebcf56253c86c336",
+    "https://www.legislation.gov.uk/asp/2010/7/enacted/data.xml": "13b8daf9f97bb380f8c1db3d73b42d9b2d37766ddb68650428af3387a4b6f146",
+    "https://www.legislation.gov.uk/asp/2010/8/enacted/data.xml": "b740661af60a5c8d4fe2cbb01e24f3c2f038aa3b01fb193f6485f9adbc33aa70",
+    "https://www.legislation.gov.uk/asp/2010/9/enacted/data.xml": "ab590abd97857eab9d6341629803d36dbcdd5baa32b617044d216e2f512a92d5",
+    "https://www.legislation.gov.uk/changes/affected/uksi/1999/1379/data.feed?results-count=100": "94a26db2cabcb2e33f45630937bee15c836ddf4203a2cf178be81b8dd60f4cd3",
+    "https://www.legislation.gov.uk/ssi/2005/572/article/35/made/data.xml": "d819faa9b6bf32375f8c8c2ba17c9d2fdf0cf1f683504c08000da1c0511e8e04",
+    "https://www.legislation.gov.uk/ukpga/1998/46/section/28/2010-01-05/data.xml": "1255a53dae8a47857a0e7867bb4abb50e1b3c183b9ec94be0484c94a46e19f33",
+    "https://www.legislation.gov.uk/ukpga/1998/46/section/28/enacted/data.xml": "ffcce37a78d36efe2ef5c4ed41953be7c3adc65e88bb1ea391fa600d77b9b8f6",
+    "https://www.legislation.gov.uk/ukpga/2006/51/section/26/enacted/data.xml": "1373980df84303224cfe3b411d74f021bfa747af4009518bbed412882369c3e6",
+    "https://www.legislation.gov.uk/uksi/1998/3178/made/data.xml": "a9136b43e77a104657f395cb9c893d226beb3d9dbb9b82dab86776aea7a90d7f",
+    "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml": "88efd387ae69b6b4c92807d10dcc78d9ea427f8e746d9aa3006606215ef801d1",
+    "https://www.legislation.gov.uk/uksi/2002/3135/made/data.xml": "5a95d04a9237ec04b7f5c2cb5f5a9a8172ff90d47990670c9f213bb75d966158",
+    "https://www.legislation.gov.uk/uksi/2002/881/made/data.xml": "0171f9a53e3d518dfcdd7babd32018ffcca4fc3e797bb30fb4b51383fb40b0ae",
+    "https://www.legislation.gov.uk/uksi/2004/1771/made/data.xml": "01b038d0dd87a1f16f07c4a77a1f28cd936185b7b9d5015f223d85ee8d1d3270"
+  },
+  "dependencies": {
+    "audit/scottish_timing_2010.py": "19079a9c1fda6341a3d5e206195d5f5ab708f957b90cca8d636e97abc671f007",
+    "audit/originals_2010.py": "3b64b9b1219467118af3d09fa9cf859fa170a771de5debfb11453d5fcc1fa0ff",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "UKLaw/Interpretation/ScottishTiming2010.lean": "878eb3513a7b6e848dff1d77d67630211c63db477c4e1f48c4228a216e9f6aa8",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "UKLaw/Interpretation/Scope.lean": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/SourceDates.lean": "3d66d38579037dcf454801f8e811bbb453b46f87395b17fec448f3f6bfee9829",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  },
+  "proof_sha256": "8846419d0cf736e2f494f8019875745f0368504b4898cf9436a19ca9f80383dd"
+}

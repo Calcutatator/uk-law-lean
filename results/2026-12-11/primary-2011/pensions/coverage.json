@@ -1,0 +1,80 @@
+{
+  "days": {
+    "section99_power_scope": "2008-11-26",
+    "section99_otherwise": "2010-07-05",
+    "section29_actual": "2014-07-24",
+    "section29_1_2_deemed": "1997-01-01",
+    "section29_3_4_deemed": "2010-07-05"
+  },
+  "orders": {
+    "uksi/2010/10": {
+      "path": "/changes/affected/uksi/2010/10/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/10/data.feed?results-count=100",
+          "sha256": "ed92e6d486dbc62f1d921baea33b1b31f84dbc2c2e6d9924dff4bcb68edc8e97",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T17:16:31.077916Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2014/1683": {
+      "path": "/changes/affected/uksi/2014/1683/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/1683/data.feed?results-count=100",
+          "sha256": "8648458249788113674ac96bfb4b5f9a385536058b90df973ecfda9c97854a8d",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T17:16:46.310678Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "annotations": {
+    "99": "Words in s. 99 substituted (retrospective to 5.7.2010) by Pensions Act 2011 (c. 19) , s. 29(3)(8) ; S.I. 2010/10 , art. 2(c)",
+    "scope": "S. 99 wholly in force at 5.7.2010; s. 99 in force for certain purposes at Royal Assent see s. 149(2)(k); s. 99 otherwise in force at 5.7.2010 by S.I. 2010/10 , art. 2(c)",
+    "99A": "S. 99A inserted (retrospective to 5.7.2010) by Pensions Act 2011 (c. 19) , s. 29(4)(8) ; S.I. 2010/10 , art. 2(c)"
+  },
+  "scope": "Non-power definition amendments only. Section 30 transitional application reserved.",
+  "as_of": "2026-12-11",
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/ukpga/2008/30/enacted/data.xml": "58cae440c35a3ec0a1d9d09306c9ec49b14161e5ba5f73281da8ea630805f96f",
+    "https://www.legislation.gov.uk/ukpga/2011/19/enacted/data.xml": "2e4a902ba3aa5da2e854e5f5536d5b7b2224060726dd29f5354a19a088e49986",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2026-12-11/data.xml": "3fb5570ea5b09cad7996d72337d9a71928acbcaffe9045b77998443cb965c4a4",
+    "https://www.legislation.gov.uk/uksi/2010/10/made/data.xml": "16a3a9accacf031ffde5abd079e300b3216cdb3f894b11faeb54aa7abab672e5",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/10/data.feed?results-count=100": "ed92e6d486dbc62f1d921baea33b1b31f84dbc2c2e6d9924dff4bcb68edc8e97",
+    "https://www.legislation.gov.uk/uksi/2014/1683/made/data.xml": "db6e0a33297c85ce40e1f75ceff7bf81048be95669e40017b2271795d57d0b0b",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/1683/data.feed?results-count=100": "8648458249788113674ac96bfb4b5f9a385536058b90df973ecfda9c97854a8d",
+    "https://www.legislation.gov.uk/ukpga/2008/30/section/99/2026-12-11/data.xml": "1429854a6f60931bf9e6f06fefe0a74e18e5f3812e53ee4b5fddbb4b719671e4",
+    "https://www.legislation.gov.uk/ukpga/2008/30/section/99A/2026-12-11/data.xml": "088f8ecc42ca432092abfdf0a728ed149cb510abd5b90ac34b730034703d8ea7"
+  },
+  "proof_sha256": "802c930a1c84159709d00b6df9213c4e3cdff153d5b39cdc15a96fa04d14dd78",
+  "reader_hashes": {
+    "audit/pensions_reference_2011.py": "601f8d2f472fa754806dd4c0b91a73be9a386f1f515d9c8b25c485bc3123cc34",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  }
+}

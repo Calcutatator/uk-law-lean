@@ -1,0 +1,86 @@
+{
+  "address": "ukpga/2017/32/schedule/17/paragraph/57",
+  "classification": "missingFinalLetter",
+  "phrase": "“marketing contact” has the meaning give by paragraph 10(2);",
+  "comparator": "“makes a marketing contact” has the meaning given by paragraph 10(2);",
+  "referent": "ukpga/2017/32/schedule/17/paragraph/10/2",
+  "review_day": "2026-12-11",
+  "as_of": "2026-12-11",
+  "extent": "E+W+S+N.I.",
+  "authority": "ukpga/2017/32/section/66/4",
+  "assent": "2017-11-16",
+  "whole_by": "2018-01-01",
+  "commencement_note": "Sch. 17 para. 57 in force at Royal Assent for specified purposes and at 1.1.2018 otherwise, see s. 66(4)",
+  "listed_correction_slips": 0,
+  "print": {
+    "url": "https://www.legislation.gov.uk/ukpga/2017/32/pdfs/ukpga_20170032_en.pdf",
+    "sha256": "593eea4c394a3417899631d9f790ecad3743ffd632ce02434336a40ae4d7a874",
+    "printed_page": 644,
+    "pdf_page": 652,
+    "phrase": "“marketing contact” has the meaning give by paragraph 10(2);",
+    "metadata_bytes": 2715612,
+    "downloaded_bytes": 2714989
+  },
+  "history": {
+    "entries": 301,
+    "pages": 4,
+    "schedule_17": 79,
+    "other_unapplied_xml_entries": 51,
+    "scope_unapplied": 0,
+    "related": [
+      {
+        "id": "key-eb9d359b0192fda185ef5c21c832be1f",
+        "affected_label": "Sch. 17 para. 10(1)",
+        "affecting_act": "ukpga/2021/26",
+        "affecting_label": "Sch. 31 para. 21",
+        "type": "word omitted"
+      },
+      {
+        "id": "key-f19ed0d8776c92637218d74e6e0269b2",
+        "affected_label": "Sch. 17 para. 57",
+        "affecting_act": "ukpga/2021/26",
+        "affecting_label": "Sch. 31 para. 41",
+        "type": "words substituted"
+      },
+      {
+        "id": "key-024dcf79f52011cb704f8bd5e2df965b",
+        "affected_label": "Sch. 17",
+        "affecting_act": "ukpga/2020/26",
+        "affecting_label": "Sch. 2 para. 2",
+        "type": "modified by 1994 c. 23, Sch. 9ZA para. 80 (as inserted)"
+      }
+    ],
+    "changed_definition": "reference number",
+    "target_changed": false
+  },
+  "resource_listing": "https://www.legislation.gov.uk/ukpga/2017/32/resources",
+  "enacted": "“marketing contact” has the meaning give by paragraph 10(2);",
+  "dated": "“marketing contact” has the meaning give by paragraph 10(2);",
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2017/32/data.feed?results-count=100": "83bbcea701cbaa53bb26e12c72bb3c84c8f1f5321175afc978f056d1d8cdf564",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2017/32/data.feed?results-count=100&sort=modified&page=2": "28729bec4221a414982c5b14c728404a95197dcee9d5312237b4714f41278418",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2017/32/data.feed?results-count=100&sort=modified&page=3": "388f0d5424136bb000b89cfdf0090a54f54b480607357c7fad94f58f25052648",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2017/32/data.feed?results-count=100&sort=modified&page=4": "c54405637af3528498c5ae6954c04282d3b5c79e6aee587da378664040e61217",
+    "https://www.legislation.gov.uk/ukpga/2017/32/2026-12-11/data.xml": "8560684276d7204ce3d974cb28c21cfb69bdb45fc3c0cc4fc37e8ad6afbaa6f4",
+    "https://www.legislation.gov.uk/ukpga/2017/32/enacted/data.xml": "24118b8f41650bc33abb14a9138fece8aafaf981502493c837f59f98603599e4",
+    "https://www.legislation.gov.uk/ukpga/2017/32/resources": "0f907e0655a4bd2f5d84cd9a0afe23ef39ebb53495d6c763e68bf1d112b2f505",
+    "https://www.legislation.gov.uk/ukpga/2020/26/enacted/data.xml": "f6800c68d6b28cf6e5b798d53d49482ddf90a9f8a147eb6127fa2737386b4983",
+    "https://www.legislation.gov.uk/ukpga/2021/26/enacted/data.xml": "bd0c5a9a45a9a357d84df6b68b597109b3ee4e19368bdd237170a23afd1d0160"
+  },
+  "dependencies": {
+    "audit/marketing_wording_2017.py": "3f37bd3f4b97d141fd4e3a48cf8e260afdd5ed0d508b74fa4fbcc0dcbcc09fca",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "outputs": {
+    "Checked.lean": "8f16cafa0a8480e69ca3084a9dcc76c1bb3024056a4b1889e7fb6990c50d5fb1",
+    "REPORT.md": "e77ffb3f29c624c0ca1fa448b8cae60f726ae86f6c6ef0b50bc5cfe880daad49"
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "catalogue_ledger_sha256": "0543ac4833c303f8786a5aeeeb5031868bd3a38fc12e997a4070b7ff04ceb00f",
+  "target_registrations": 3047,
+  "target_prints": 3047,
+  "recovered_registrations": 4,
+  "recovered_prints": 4,
+  "target_prints_with_recorded_failure": 0,
+  "page_evidence": {
+    "embedded_layer": 10,
+    "ocr_draft": 12
+  },
+  "alphanumeric_layer_threshold": 80,
+  "ocr_dpi": 300,
+  "legal_text_reviewed": false,
+  "force_assessed": false,
+  "receipts": [
+    {
+      "act": "nisro/1947/211",
+      "title": "The Building and Improvement Grants (Voluntary Schools) (Emergency) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-211--nisro_19470211_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/211/pdfs/nisro_19470211_en.pdf",
+      "print_sha256": "76874db6e1aa0f490cb3101bcc4ec049a7c81245b14c7a19fd6cb0aec04fe8c3",
+      "bytes": 141766,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "8fd5b5e2883d0029b6e2e2fd451bd71af66ae339fc2183aee18c0921cb916f56",
+            "alphanumeric_characters": 1695
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "1e52575cce26e926b1ea2b0fff3564754a98cd0a038ab65f14e7efb97a2ade66",
+            "alphanumeric_characters": 1990
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "66446abc4113eb28a0da68b04023d09d45d1c68aec9708119ba43c21014d8d3a",
+            "alphanumeric_characters": 1450
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "uksro/1947/2662",
+      "title": "The House to House Collections Regulations, 1947",
+      "key": "uksro-1947-2662--uksro_19472662_en",
+      "print_url": "https://www.legislation.gov.uk/uksro/1947/2662/pdfs/uksro_19472662_en.pdf",
+      "print_sha256": "46b918e9f8ffa8c76c755d956b3dfec01a509542852054517c75f15566b0e2c4",
+      "bytes": 2476453,
+      "page_count": 12,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 1,
+            "filename": "page-001.txt",
+            "sha256": "9f1f3abc3e412e1f845616d0e49dfbd22fd5d325eecf84d35d1813f2aa928df7",
+            "alphanumeric_characters": 1206
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 2,
+            "filename": "page-002.txt",
+            "sha256": "e0ea744250a760863a3ae6e6dc077f8e4f6587cd689295f17731e5002b411e1b",
+            "alphanumeric_characters": 2348
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 3,
+            "filename": "page-003.txt",
+            "sha256": "5db544e507e072f28ab08b5e0815477649e986d92997e65bb3a731c9011451b2",
+            "alphanumeric_characters": 2351
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 4,
+          "layer": {
+            "filename": "layer-004.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 4,
+            "filename": "page-004.txt",
+            "sha256": "fd936366b725eff248f0a66f7337382fa38ff998d4f47266d0f9856abc7b0e3c",
+            "alphanumeric_characters": 2285
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 5,
+          "layer": {
+            "filename": "layer-005.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 5,
+            "filename": "page-005.txt",
+            "sha256": "bf9db2bb646dfdf212c6e72d1729a9545b11e3bf40c3988039f40992fd8313d8",
+            "alphanumeric_characters": 2466
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 6,
+          "layer": {
+            "filename": "layer-006.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 6,
+            "filename": "page-006.txt",
+            "sha256": "a76fb1bf3c245b9a19b0cd8902b1f7cdb1a3dd79cdfe007e098708cf6f347d3f",
+            "alphanumeric_characters": 2315
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 7,
+          "layer": {
+            "filename": "layer-007.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 7,
+            "filename": "page-007.txt",
+            "sha256": "170fd7ba18333bc3ab455e94b76b5e671fb793e69904fa4ed4128f6c01dd3652",
+            "alphanumeric_characters": 1264
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 8,
+          "layer": {
+            "filename": "layer-008.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 8,
+            "filename": "page-008.txt",
+            "sha256": "d272e7e6af51da5099491a04d4ce33552f81572006e7c5645c0784cfa72fcf06",
+            "alphanumeric_characters": 1127
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 9,
+          "layer": {
+            "filename": "layer-009.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 9,
+            "filename": "page-009.txt",
+            "sha256": "bb3702dce8e73f9b138be77a8bb101f0ded50e82a7e9ebfa13dddd5ed65eedb6",
+            "alphanumeric_characters": 818
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 10,
+          "layer": {
+            "filename": "layer-010.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 10,
+            "filename": "page-010.txt",
+            "sha256": "ec5f6fe5b8ba493b1d57a19d73fb84459c576128f94a54d947dd54aabd915168",
+            "alphanumeric_characters": 962
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 11,
+          "layer": {
+            "filename": "layer-011.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 11,
+            "filename": "page-011.txt",
+            "sha256": "dc735a982d1a97e9501a9fac9576c93c9067a5e0bdadea052e9bdc21e9052abe",
+            "alphanumeric_characters": 756
+          },
+          "text_evidence": "ocr_draft"
+        },
+        {
+          "page": 12,
+          "layer": {
+            "filename": "layer-012.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "alphanumeric_characters": 0
+          },
+          "ocr": {
+            "page": 12,
+            "filename": "page-012.txt",
+            "sha256": "3f6b8faee452b0efe26915735e85fb92c35f312797bf8d09278da492697fbbf4",
+            "alphanumeric_characters": 1807
+          },
+          "text_evidence": "ocr_draft"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1922/1",
+      "title": "The Aerated Waters Trade Board (Northern Ireland) 1922",
+      "key": "nisro-1922-1--nisro_19220001_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1922/1/pdfs/nisro_19220001_en.pdf",
+      "print_sha256": "de0a76c230787cfc36ebe01f77052220c7f9e7aae5b19e95d6edcb037dbab7da",
+      "bytes": 142955,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "8043bde57df6e96225d455a9baf43784c1fa8dad0416106ec6f8c0867a2ba814",
+            "alphanumeric_characters": 1319
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "750b52b0f4f36cfe85b6097affce30e1cd8cf2592c2db231bfb3899ccf5bda30",
+            "alphanumeric_characters": 1927
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "dfbaedc030c7ee2e4dddf7462f67e780506321ee4afd823c957af6785f8d0909",
+            "alphanumeric_characters": 1854
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "uksro/1823/513",
+      "title": "Order in Council regulating appeals to His Majesty in Council from Guernsey (1823)",
+      "key": "uksro-1823-513--uksro_18230513_en",
+      "print_url": "https://www.legislation.gov.uk/uksro/1823/513/pdfs/uksro_18230513_en.pdf",
+      "print_sha256": "09151c2d7aafbd3135525cee151cc75a78887b8334bf684c589b5cd2f5531da3",
+      "bytes": 190946,
+      "page_count": 4,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "6b698564bf5cf9413b37326594a85de66321c52dce92e28621cb9454cce8d2f8",
+            "alphanumeric_characters": 1399
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "e92765438eb11b59a1e0c8354b766113fe005cec8c249665f88f6446cf419b2a",
+            "alphanumeric_characters": 2580
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "bc499cf6e173b7b402b8ece0271bb251f2e20c76caa1fea75d019d85c1bb3a82",
+            "alphanumeric_characters": 2390
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 4,
+          "layer": {
+            "filename": "layer-004.txt",
+            "sha256": "2b780a5255149a3b0e7c921dd69436aa51f76760f8c9009399817f72f243ef47",
+            "alphanumeric_characters": 333
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    }
+  ],
+  "lean_proofs": {
+    "PageEvidence0001.lean": "9997de769b01af4157551fe8d588030b1acdf4b6e983239ea36cdbea78e5fffb"
+  }
+}

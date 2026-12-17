@@ -1,0 +1,605 @@
+{
+  "audit_day": "2026-12-11",
+  "catalogue_registration": {
+    "act": "nisr/2007/245",
+    "series": "nisr",
+    "year": 2007,
+    "date": "2007-04-18",
+    "title": "",
+    "catalogue": "secondary",
+    "source_url": "https://www.legislation.gov.uk/secondary/2005-2009/data.feed?results-count=1000&sort=created&page=7",
+    "source_sha256": "5baf85906c23e261426656bfbda32d6b21f1b9225211097462d47eda8e79fb82",
+    "identifier_kind": "numbered_registration",
+    "publication_links": {
+      "dated_clml": [
+        "https://www.legislation.gov.uk/nisr/2007/245/2014-01-07/data.xml"
+      ],
+      "other_clml": [],
+      "original_prints": [],
+      "unmatched": []
+    },
+    "alternative_numbers": [],
+    "advertised_text": "dated_clml_link",
+    "group": "2005-2009",
+    "facts": {
+      "dated_revised": false,
+      "other_whole": true,
+      "screened_provision": false,
+      "screened_item": true,
+      "fragment": false
+    },
+    "text_evidence": "other_whole_clml",
+    "screened": {
+      "rows": 2,
+      "provision_rows": 0,
+      "sources": [
+        "mirror"
+      ]
+    },
+    "official_text": [
+      {
+        "file": "0a6359bd9865f486fa97e513ba4111ad638d8cb9a5a6b701edd51992e176b1e4.xml",
+        "sha256": "dcc3d9373991f25bfea46a6f4a91118d85402d5b446e7ac90c48e03086e8556d",
+        "act": "nisr/2007/245",
+        "kind": "other_whole_clml",
+        "document_uri": "http://www.legislation.gov.uk/nisr/2007/245/made",
+        "self_uri": "http://www.legislation.gov.uk/nisr/2007/245/made/data.xml",
+        "edition": "original",
+        "language": "en",
+        "extent_selector": ""
+      }
+    ]
+  },
+  "catalogue_ledger_sha256": "2caa13154ec7c38230288db06cda4ec36c32c58a0f8f80fbd29a56b8f3b5fb67",
+  "originals": {
+    "nisr/2007/245": {
+      "url": "https://www.legislation.gov.uk/nisr/2007/245/made/data.xml",
+      "sha256": "dcc3d9373991f25bfea46a6f4a91118d85402d5b446e7ac90c48e03086e8556d"
+    },
+    "nisr/2012/453": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/453/made/data.xml",
+      "sha256": "ae054a080e92d629cc92992504250a8daf1aa7138c2bbc2d11b7b6fb07e63633"
+    },
+    "nisr/2013/160": {
+      "url": "https://www.legislation.gov.uk/nisr/2013/160/made/data.xml",
+      "sha256": "21e0afe77c1cb88676b9c5d76cce1913a93fd7cc8a3cc023bae0b37b9219ccac"
+    }
+  },
+  "citation": {
+    "regulation/1": "These Regulations may be cited as the Pollution Prevention and Control (Amendment) Regulations (Northern Ireland) 2007 and come into operation on 20th May 2007."
+  },
+  "replacement_clauses": {
+    "regulation/1": "These Regulations may be cited as the Pollution Prevention and Control (Industrial Emissions) Regulations (Northern Ireland) 2013 and shall, subject to Schedules 3 and 17, come into operation on 20th June 2013.",
+    "regulation/44": "Schedule 17 shall have effect."
+  },
+  "recovered_title": "The Pollution Prevention and Control (Amendment) Regulations (Northern Ireland) 2007",
+  "table_rows": {
+    "nisr/2012/453": [
+      [
+        "The Pollution Prevention and Control (Amendment) Regulations (Northern Ireland) 2007",
+        "S.R.2007 No.245",
+        "The whole Regulations from the 7th January 2014."
+      ]
+    ],
+    "nisr/2013/160": [
+      [
+        "The Pollution Prevention and Control (Amendment) Regulations (Northern Ireland) 2007",
+        "S.R.2007 No.245",
+        "The whole Regulations from 7th January 2014."
+      ],
+      [
+        "The Pollution Prevention and Control (Industrial Emissions) Regulations (Northern Ireland) 2012",
+        "S.R.2012 No.453",
+        "The whole Regulations."
+      ]
+    ]
+  },
+  "start": "2007-05-20",
+  "original_planned_end": "2014-01-07",
+  "original_authority_revoked": "2013-06-20",
+  "replacement_end": "2014-01-07",
+  "effects": {
+    "nisr/2007/245": {
+      "feed": {
+        "path": "/changes/affected/nisr/2007/245/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2007/245/data.feed?results-count=100",
+            "sha256": "064c180fb971a624f638f3b613cc71faf20d547519ce7a5e886adf2fabd804d3",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-12T12:27:21.623757Z",
+            "effect_entries": 5
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "rows": [
+        {
+          "type": "revoked",
+          "attributes": {
+            "AffectingNumber": "453",
+            "EffectId": "key-5b8222ee3da77cf288ad32d7f5da234b",
+            "Applied": "false",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2012/453",
+            "AffectingYear": "2012",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "Modified": "2025-11-26T08:59:59Z",
+            "AffectedYear": "2007",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-5b8222ee3da77cf288ad32d7f5da234b",
+            "Type": "revoked",
+            "AffectingEffectsExtent": "N.I.",
+            "AffectedProvisions": "Regulations",
+            "Notes": "This amendment not applied to legislation.gov.uk. S.R. 2012/453 revoked (20.6.2013) by S.R. 2013/160, reg. 1, Sch. 17 (with reg. 5)",
+            "AffectedNumber": "245",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "AffectingProvisions": "Sch. 17",
+            "RequiresApplied": "false",
+            "Row": "23",
+            "AffectingClass": "NorthernIrelandStatutoryRule"
+          },
+          "id": "key-5b8222ee3da77cf288ad32d7f5da234b",
+          "affected_act": "nisr/2007/245",
+          "affecting_act": "nisr/2012/453",
+          "affected_label": "Regulations",
+          "affecting_label": "Sch. 17",
+          "affected_refs": [],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 17",
+              "path": "nisr/2012/453/schedule/17",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-17",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2012/453/schedule/17"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "nisr/2012/453/schedule/17",
+          "savings": [
+            {
+              "tag": "Section",
+              "text": "reg. 5",
+              "path": "nisr/2012/453/regulation/5",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-5",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2012/453/regulation/5"
+              }
+            }
+          ],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "Date": "2014-01-07",
+                "Qualification": "wholly in force"
+              },
+              "day": "2014-01-07",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "revoked",
+          "attributes": {
+            "Type": "revoked",
+            "Modified": "2015-11-02T14:59:20Z",
+            "EffectId": "key-f0ab261bdd1d7fcd45b2b669692ba0bb",
+            "AffectedProvisions": "Regulations",
+            "AffectingClass": "NorthernIrelandStatutoryRule",
+            "AffectedNumber": "245",
+            "AffectingEffectsExtent": "N.I.",
+            "AffectingNumber": "160",
+            "Row": "22",
+            "Applied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "AppliedModified": "2023-09-13T08:11:47.52854+01:00",
+            "RequiresApplied": "true",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "AffectingYear": "2013",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-f0ab261bdd1d7fcd45b2b669692ba0bb",
+            "AffectingProvisions": "Sch. 17",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2013/160",
+            "AffectedYear": "2007"
+          },
+          "id": "key-f0ab261bdd1d7fcd45b2b669692ba0bb",
+          "affected_act": "nisr/2007/245",
+          "affecting_act": "nisr/2013/160",
+          "affected_label": "Regulations",
+          "affecting_label": "Sch. 17",
+          "affected_refs": [],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 17",
+              "path": "nisr/2013/160/schedule/17",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-17",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2013/160/schedule/17"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "nisr/2013/160/schedule/17",
+          "savings": [
+            {
+              "tag": "Section",
+              "text": "reg. 5",
+              "path": "nisr/2013/160/regulation/5",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-5",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2013/160/regulation/5"
+              }
+            }
+          ],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "true",
+                "Date": "2014-01-07",
+                "Qualification": "wholly in force"
+              },
+              "day": "2014-01-07",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "AffectingClass": "NorthernIrelandStatutoryRule",
+            "URI": "http://www.legislation.gov.uk/id/effect/nisr-2007-245-jpl3q2z5-12",
+            "Row": "12",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "Applied": "true",
+            "AffectedNumber": "245",
+            "AffectedExtent": "N.I.",
+            "RequiresApplied": "true",
+            "AffectedYear": "2007",
+            "AffectingNumber": "245",
+            "Created": "2024-10-10T11:43:43Z",
+            "AffectingProvisions": "reg. 1",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "EffectId": "key-0c58c94a93222769276987e5e0d4e238",
+            "affectingLegislation": "2007 SR0245",
+            "AffectedProvisions": "reg. 1",
+            "Type": "coming into force",
+            "AffectingYear": "2007"
+          },
+          "id": "key-0c58c94a93222769276987e5e0d4e238",
+          "affected_act": "nisr/2007/245",
+          "affecting_act": "nisr/2007/245",
+          "affected_label": "reg. 1",
+          "affecting_label": "reg. 1",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "nisr/2007/245/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/regulation/1"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "nisr/2007/245/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/regulation/1"
+              }
+            }
+          ],
+          "affected_path": "nisr/2007/245/regulation/1",
+          "affecting_path": "nisr/2007/245/regulation/1",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "true",
+                "Date": "2007-05-20",
+                "Qualification": "wholly in force"
+              },
+              "day": "2007-05-20",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "RequiresApplied": "true",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "Applied": "true",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "AffectingClass": "NorthernIrelandStatutoryRule",
+            "AffectedNumber": "245",
+            "affectingLegislation": "2007 SR0245",
+            "AffectedExtent": "N.I.",
+            "URI": "http://www.legislation.gov.uk/id/effect/nisr-2007-245-jpl3q2z5-13",
+            "AffectingNumber": "245",
+            "Created": "2024-10-10T11:43:43Z",
+            "AffectedProvisions": "reg. 2",
+            "AffectedYear": "2007",
+            "AffectingProvisions": "reg. 1",
+            "EffectId": "key-b2c41a72533a0b49ba9003873670e3ba",
+            "Type": "coming into force",
+            "AffectingYear": "2007",
+            "Row": "13"
+          },
+          "id": "key-b2c41a72533a0b49ba9003873670e3ba",
+          "affected_act": "nisr/2007/245",
+          "affecting_act": "nisr/2007/245",
+          "affected_label": "reg. 2",
+          "affecting_label": "reg. 1",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 2",
+              "path": "nisr/2007/245/regulation/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-2",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/regulation/2"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "nisr/2007/245/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/regulation/1"
+              }
+            }
+          ],
+          "affected_path": "nisr/2007/245/regulation/2",
+          "affecting_path": "nisr/2007/245/regulation/1",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "true",
+                "Date": "2007-05-20",
+                "Qualification": "wholly in force"
+              },
+              "day": "2007-05-20",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "attributes": {
+            "EffectId": "key-ee91de9a75f0ae781c027a2dea86ceda",
+            "Row": "14",
+            "URI": "http://www.legislation.gov.uk/id/effect/nisr-2007-245-jpl3q2z5-14",
+            "AffectedYear": "2007",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "Applied": "true",
+            "AffectedExtent": "N.I.",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2007/245",
+            "Created": "2024-10-10T11:43:43Z",
+            "RequiresApplied": "true",
+            "affectingLegislation": "2007 SR0245",
+            "AffectingYear": "2007",
+            "AffectedProvisions": "Sch.",
+            "AffectingClass": "NorthernIrelandStatutoryRule",
+            "AffectingProvisions": "reg. 1",
+            "AffectingNumber": "245",
+            "Type": "coming into force",
+            "AffectedNumber": "245"
+          },
+          "id": "key-ee91de9a75f0ae781c027a2dea86ceda",
+          "affected_act": "nisr/2007/245",
+          "affecting_act": "nisr/2007/245",
+          "affected_label": "Sch.",
+          "affecting_label": "reg. 1",
+          "affected_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch.",
+              "path": "nisr/2007/245/schedule",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/schedule"
+              }
+            }
+          ],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "nisr/2007/245/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2007/245/regulation/1"
+              }
+            }
+          ],
+          "affected_path": "nisr/2007/245/schedule",
+          "affecting_path": "nisr/2007/245/regulation/1",
+          "savings": [],
+          "commencement_authority_refs": [],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "true",
+                "Date": "2007-05-20",
+                "Qualification": "wholly in force"
+              },
+              "day": "2007-05-20",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": false,
+              "result": "recordedWholeByDay",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        }
+      ]
+    },
+    "nisr/2012/453": {
+      "feed": {
+        "path": "/changes/affected/nisr/2012/453/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2012/453/data.feed?results-count=100",
+            "sha256": "d8f660827376977253a0624aae7809873d48b43a89cff32b2b021f48169d398b",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T12:28:27.920717Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "rows": [
+        {
+          "type": "revoked",
+          "attributes": {
+            "Applied": "true",
+            "AffectedProvisions": "Regulations",
+            "URI": "http://www.legislation.gov.uk/id/effect/key-509ded185ac48ead954313b700865f6d",
+            "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2013/160",
+            "AffectedClass": "NorthernIrelandStatutoryRule",
+            "Modified": "2015-11-02T14:59:20Z",
+            "AppliedModified": "2019-02-06T09:17:44.346772Z",
+            "EffectId": "key-509ded185ac48ead954313b700865f6d",
+            "Type": "revoked",
+            "AffectingYear": "2013",
+            "AffectedNumber": "453",
+            "Row": "28",
+            "AffectingClass": "NorthernIrelandStatutoryRule",
+            "RequiresApplied": "true",
+            "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2012/453",
+            "AffectedYear": "2012",
+            "AffectingNumber": "160",
+            "AffectingEffectsExtent": "N.I.",
+            "AffectingProvisions": "Sch. 17"
+          },
+          "id": "key-509ded185ac48ead954313b700865f6d",
+          "affected_act": "nisr/2012/453",
+          "affecting_act": "nisr/2013/160",
+          "affected_label": "Regulations",
+          "affecting_label": "Sch. 17",
+          "affected_refs": [],
+          "affecting_refs": [
+            {
+              "tag": "Section",
+              "text": "Sch. 17",
+              "path": "nisr/2013/160/schedule/17",
+              "up_to": "",
+              "attributes": {
+                "Ref": "schedule-17",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2013/160/schedule/17"
+              }
+            }
+          ],
+          "affected_path": null,
+          "affecting_path": "nisr/2013/160/schedule/17",
+          "savings": [
+            {
+              "tag": "Section",
+              "text": "reg. 5",
+              "path": "nisr/2013/160/regulation/5",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-5",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2013/160/regulation/5"
+              }
+            }
+          ],
+          "commencement_authority_refs": [
+            {
+              "tag": "Section",
+              "text": "reg. 1",
+              "path": "nisr/2013/160/regulation/1",
+              "up_to": "",
+              "attributes": {
+                "Ref": "regulation-1",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2013/160/regulation/1"
+              }
+            }
+          ],
+          "stages": [
+            {
+              "attributes": {
+                "Applied": "true",
+                "Date": "2013-06-20",
+                "Qualification": "wholly in force"
+              },
+              "day": "2013-06-20",
+              "invalid_date": false,
+              "prospective": false,
+              "qualification": "whole",
+              "additional_scope": true,
+              "result": "datedQualifiedStage",
+              "commencing_refs": [],
+              "commencing_savings": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "model_sha256": "d8e5f0692d38eb90bcf3261c9f7d74ad1d4a56dba1af0e4691ad1857b7284b8b",
+  "proof_sha256": "82eb42391a7755ca219576840853d98b7acb3655f9f5cfe624d7d13859b75863"
+}

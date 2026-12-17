@@ -1,0 +1,67 @@
+{
+  "path": "/changes/affected/ukpga/2017/30/data.feed",
+  "total_reported": 655,
+  "unique_entries": 655,
+  "complete": true,
+  "access_blocked": false,
+  "error": "",
+  "pages": [
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100",
+      "sha256": "c1ca8d177dc82f2fd83ffdf8f768560893988b6c8c41c846a47c9b50ef684f31",
+      "start": 1,
+      "entries": 100,
+      "updated": "2026-12-12T06:37:33.486209Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "c734d628c1a37848b58c2fe3ee2cd60283a9b62a69302bac9bf125ec15deb965",
+      "start": 101,
+      "entries": 100,
+      "updated": "2026-12-12T06:37:47.987999Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "0ffbfc4eff69e2ce1cfddbad6ac74984c8bbe0658c4a9fab4c8df5c8b1bb112b",
+      "start": 201,
+      "entries": 100,
+      "updated": "2026-12-12T06:38:03.429973Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=4",
+      "sha256": "fd9790ff6b6f326ef909f132c438c3e0d4c6d1da2cb1460f1913a7e5276c6c21",
+      "start": 301,
+      "entries": 100,
+      "updated": "2026-12-12T06:38:18.059117Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=5",
+      "sha256": "98e89b30d7edd82ed55cc07dc6c2bd9772bc5975c349f9c65ce845b1cede8788",
+      "start": 401,
+      "entries": 100,
+      "updated": "2026-12-12T06:38:33.417897Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=6",
+      "sha256": "acc2f446b86269adda4d9f8e8a80ac47d8790e63b5839fbd0cc7c008c77ccdb2",
+      "start": 501,
+      "entries": 100,
+      "updated": "2026-12-12T06:38:48.785945Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=7",
+      "sha256": "53e7a45f10a41f6e529096b0b11f5dd4b048a7eb14ceb167a9599f8ed644714e",
+      "start": 601,
+      "entries": 55,
+      "updated": "2026-12-12T06:39:03.754217Z",
+      "effect_entries": 55
+    }
+  ],
+  "entry_identity": "atom_id_and_official_effect_uri"
+}

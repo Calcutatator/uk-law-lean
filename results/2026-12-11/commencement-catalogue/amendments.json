@@ -1,0 +1,195 @@
+{
+  "as_of": "2026-12-11",
+  "parent": {
+    "url": "https://www.legislation.gov.uk/ukpga/2026/20/enacted/data.xml",
+    "sha256": "1cd7696180431b02df44736395f5c5aa40c6ca0176b35e693cc6caa7c537469b"
+  },
+  "withdrawn": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/960/made/data.xml",
+      "sha256": "b46753c877c19bc292fcd20b7e0d2431042285fe13e6075fc0eec75019bc6e70"
+    },
+    "before": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/960/2026-09-02/data.xml",
+      "sha256": "c5a3332d9329282b4e1527e0dc2f551819d40679abf52eea57f140eb480ce121"
+    },
+    "revised": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/960/2026-12-11/data.xml",
+      "sha256": "20341f0069dc7d738ddc5319407fd2c828b9d8e4afdfe54c823d69374fad8192"
+    },
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1111/made/data.xml",
+      "sha256": "b918531026fdda184dcee48964e92c1d07c1cae285a420c58f6a7dfb1574feaa"
+    },
+    "amendment_clause": "In regulation 4, omit sub-paragraphs (f) and (i).",
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/uksi/2026/960/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/960/data.feed?results-count=100",
+            "sha256": "47406436a349a7de09d45dbe58fafce8b8fd205f36bff5ea56116e364b531ad5",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:35:27.206186Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "effects": [
+        {
+          "target": "reg. 4(f)",
+          "type": "omitted",
+          "day": "2026-10-21",
+          "effect_id": "key-69168866b384fa80d13efc2729305aa1",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/960/data.feed?results-count=100",
+          "sha256": "47406436a349a7de09d45dbe58fafce8b8fd205f36bff5ea56116e364b531ad5"
+        },
+        {
+          "target": "reg. 4(i)",
+          "type": "omitted",
+          "day": "2026-10-21",
+          "effect_id": "key-3e39f1dc96f179731553de662131a0d1",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/960/data.feed?results-count=100",
+          "sha256": "47406436a349a7de09d45dbe58fafce8b8fd205f36bff5ea56116e364b531ad5"
+        }
+      ]
+    },
+    "retained_clauses": [
+      "regulation/4/a",
+      "regulation/4/b",
+      "regulation/4/c",
+      "regulation/4/d",
+      "regulation/4/e",
+      "regulation/4/g",
+      "regulation/4/h"
+    ],
+    "omitted_appointments": [
+      {
+        "clause": "regulation/4/f",
+        "target": "section/6",
+        "stated_day": "2026-10-26",
+        "operative_omission_day": "2026-10-21",
+        "wording": "section 6 (reviews of responses to complaints about anti-social behaviour);",
+        "earlier_orders_row": [
+          "section 6",
+          "26th October 2026",
+          "2026/960"
+        ],
+        "dated_target": {
+          "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/6/2026-12-11/data.xml",
+          "sha256": "76586c34071daf1306842cb8ac7829b4bb1652ce1965a02f6c3ea61f74efa064"
+        },
+        "dated_target_commencement_notes": [
+          "S. 6 not in force at Royal Assent, see s. 255(1)"
+        ]
+      },
+      {
+        "clause": "regulation/4/i",
+        "target": "schedule/3",
+        "stated_day": "2026-10-26",
+        "operative_omission_day": "2026-10-21",
+        "wording": "Schedule 3 (LPB case reviews: supplementary provision).",
+        "earlier_orders_row": [
+          "Schedule 3",
+          "26th October 2026",
+          "2026/960"
+        ],
+        "dated_target": {
+          "url": "https://www.legislation.gov.uk/ukpga/2026/20/schedule/3/2026-12-11/data.xml",
+          "sha256": "2c41134dd9d781cb78e8547b6661cdb90c05513c512292c3818131c69e391d2c"
+        },
+        "dated_target_commencement_notes": [
+          "Sch. 3 not in force at Royal Assent, see s. 255(1)"
+        ]
+      }
+    ],
+    "later_explanatory_table": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1158/made/data.xml",
+      "sha256": "cf9fa0f74ee19e29c63654e6bece56b5f72b781adc0d12fc7607be8ff168178d"
+    },
+    "revised_explanatory_table": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1158/2026-12-11/data.xml",
+      "sha256": "bfc591830293f0511e9b5fdd891ddbfefc54a10a487d68f0580c265a013d759b"
+    },
+    "table_order_made": "2026-11-03"
+  },
+  "substituted": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1158/made/data.xml",
+      "sha256": "cf9fa0f74ee19e29c63654e6bece56b5f72b781adc0d12fc7607be8ff168178d"
+    },
+    "revised": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1158/2026-12-11/data.xml",
+      "sha256": "bfc591830293f0511e9b5fdd891ddbfefc54a10a487d68f0580c265a013d759b"
+    },
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1230/made/data.xml",
+      "sha256": "d87454dc95ccff67fbac435ed8bf039bc9a809b202cb666f918bb2a5db7993ca"
+    },
+    "effects": {
+      "feed": {
+        "path": "/changes/affected/uksi/2026/1158/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/1158/data.feed?results-count=100",
+            "sha256": "6626504207e8182963b54c2688c2f1b65f67e431dd6d653bbdc2dd1e64ab697d",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:34:27.096047Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "effects": [
+        {
+          "target": "reg. 3(2)(a)-(c)",
+          "type": "substituted for reg. 3(2)(a)(b)",
+          "day": "2026-11-23",
+          "effect_id": "key-ac55f6636849318a3949adb63c288493",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/1158/data.feed?results-count=100",
+          "sha256": "6626504207e8182963b54c2688c2f1b65f67e431dd6d653bbdc2dd1e64ab697d"
+        }
+      ]
+    },
+    "target": "section/142/2",
+    "clause": "regulation/3/2",
+    "appointment_day": "2026-11-25",
+    "replacement_day": "2026-11-23",
+    "old_list": [
+      "civil proceedings (as referred to in section 31 of the Domestic Abuse Act 2021), and",
+      "family proceedings (as referred to in section 31 and defined in section 56(1) of the Domestic Abuse Act 2021)."
+    ],
+    "new_list": [
+      "civil proceedings as referred to in section 31(7) of the Domestic Abuse Act 2021,",
+      "domestic abuse protection order proceedings in the family court under Part 3 of the Domestic Abuse Act 2021, and",
+      "family proceedings as referred to in section 31(2) of the Domestic Abuse Act 2021."
+    ],
+    "defined_proceedings": {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/17/section/31/2026-12-11/data.xml",
+      "sha256": "1b1791193d179153073e05411ed491bc8c8edaaba3c1af9cf2ae3e89298a75a9",
+      "civil": "The county court may make a domestic abuse protection order against a person (“P”) in any relevant proceedings to which both P and the person for whose protection the order would be made are parties.",
+      "family": "The High Court or the family court may make a domestic abuse protection order against a person (“P”) in any family proceedings to which both P and the person for whose protection the order would be made are parties."
+    },
+    "dated_primary": {
+      "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/142/2026-12-11/data.xml",
+      "sha256": "faae02d25be8d1ace561e2c39af1244fb672cc0cff27b3b185a52bcc4b1982f6",
+      "commencement_notes": [
+        "S. 142(1)(3)(4) in force at 25.11.2026 by S.I. 2026/1158, reg. 3(1)",
+        "S. 142(2) in force at 25.11.2026 for specified purposes by S.I. 2026/1158, reg. 3(2) (as amended by S.I. 2026/1230, reg. 2(2))",
+        "S. 142 not in force at Royal Assent, see s. 255(1)"
+      ]
+    }
+  },
+  "lean_facts_sha256": "3a2094f1c6c8068c66a01f87ae2d0f719ab2dfce2df1ebcdfdff0c39607e1be3"
+}

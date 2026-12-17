@@ -1,0 +1,896 @@
+{
+  "audit_date": "2026-12-11",
+  "primary_identifier_candidates": 20632,
+  "scope_classified": 9590,
+  "scope_classified_with_official_dates": 254,
+  "identifiers_with_official_evidence": 256,
+  "distinct_official_captures_used": 327,
+  "unlinked_primary_lex_records": 13510,
+  "unlinked_by_reason": {
+    "identifier_format": 10053,
+    "series_disagrees": 3457
+  },
+  "route_counts": {
+    "interpretation_act_1978_section_23b": 62,
+    "interpretation_act_1978_section_4": 8517,
+    "northern_ireland_act_1954": 571,
+    "outside_model": 3488,
+    "requires_assent_date": 1638,
+    "requires_identity": 5725,
+    "requires_maker": 191,
+    "scottish_act_2010": 246,
+    "scottish_order_1999": 156,
+    "welsh_act_2019": 38
+  },
+  "date_basis_counts": {
+    "lex_conflict": 46,
+    "lex_metadata": 3380,
+    "lex_ocr_metadata": 10576,
+    "missing": 6374,
+    "official_conflict": 2,
+    "official_metadata": 24,
+    "official_metadata_and_preliminaries": 230
+  },
+  "route_time_input_basis_counts": {
+    "assent_date": 11871,
+    "assent_date_missing": 2767,
+    "identifier_year": 269,
+    "identity_unresolved": 5725
+  },
+  "issues": {
+    "implausible_lex_date": 20,
+    "implausible_official_date": 2,
+    "lex_dates_disagree": 4,
+    "lex_year_disagrees_with_date": 48,
+    "official_and_lex_dates_differ": 1,
+    "official_dates_disagree": 1,
+    "series_disagrees": 3457
+  },
+  "route_counts_by_series": {
+    "aep": {
+      "outside_model": 665
+    },
+    "aip": {
+      "outside_model": 11
+    },
+    "anaw": {
+      "interpretation_act_1978_section_23b": 40,
+      "welsh_act_2019": 4
+    },
+    "aosp": {
+      "outside_model": 109
+    },
+    "apgb": {
+      "outside_model": 58
+    },
+    "apni": {
+      "northern_ireland_act_1954": 288
+    },
+    "asc": {
+      "welsh_act_2019": 34
+    },
+    "asp": {
+      "scottish_act_2010": 246,
+      "scottish_order_1999": 156
+    },
+    "gbla": {
+      "outside_model": 1
+    },
+    "mnia": {
+      "outside_model": 2
+    },
+    "mwa": {
+      "interpretation_act_1978_section_23b": 22
+    },
+    "nia": {
+      "northern_ireland_act_1954": 283
+    },
+    "ukcm": {
+      "interpretation_act_1978_section_4": 1,
+      "requires_identity": 3,
+      "requires_maker": 191
+    },
+    "ukla": {
+      "interpretation_act_1978_section_4": 3656,
+      "outside_model": 1397,
+      "requires_assent_date": 12,
+      "requires_identity": 205
+    },
+    "ukpga": {
+      "interpretation_act_1978_section_4": 4831,
+      "outside_model": 1174,
+      "requires_assent_date": 1626,
+      "requires_identity": 5517
+    },
+    "ukppa": {
+      "interpretation_act_1978_section_4": 29,
+      "outside_model": 71
+    }
+  },
+  "rows_checked_in_lean": 20632,
+  "kernel_proofs": [
+    {
+      "file": "Routes0000.lean",
+      "sha256": "d3383dfc4887e4269312f1c760e46f3ef1df647b5c8d85c984a0bfde4075c7e3",
+      "rows": 192,
+      "first": "aep/Ann/1/1",
+      "last": "aep/Cha2/22/12"
+    },
+    {
+      "file": "Routes0001.lean",
+      "sha256": "7e322e70597368d0fe453f00ee00f4d05a43b8cace86c5e1e3f06f46946c75e4",
+      "rows": 192,
+      "first": "aep/Cha2/22/13",
+      "last": "aep/Will3/12-13/9"
+    },
+    {
+      "file": "Routes0002.lean",
+      "sha256": "7807ebb36fbeb2e22822aa02201068b8aea4600d447df9a781b5c3a38d2734a7",
+      "rows": 192,
+      "first": "aep/Will3/13-14/1",
+      "last": "aep/WillandMar/4/14"
+    },
+    {
+      "file": "Routes0003.lean",
+      "sha256": "5797b5954fe23d3dcaaae5245c7fd573c67867b5eca35fd30d8a74d5dd6411b2",
+      "rows": 192,
+      "first": "aep/WillandMar/4/15",
+      "last": "aosp/1600/23"
+    },
+    {
+      "file": "Routes0004.lean",
+      "sha256": "3c52000371b6c95f879ab8cd8aa6bf0862a457ff864a7d90e7d753dfb5a3e7b4",
+      "rows": 192,
+      "first": "aosp/1606/1",
+      "last": "apni/1948/15"
+    },
+    {
+      "file": "Routes0005.lean",
+      "sha256": "71bb7a8be92b9589f3d879d7d9fef058cff6fe42ce1e9cda6d19643decfb86c9",
+      "rows": 192,
+      "first": "apni/1948/22",
+      "last": "apni/1971/21"
+    },
+    {
+      "file": "Routes0006.lean",
+      "sha256": "5d919b6df7f6bb3960b9bd3b838c23ec368a11984660368c075af1a10f720d57",
+      "rows": 192,
+      "first": "apni/1971/23",
+      "last": "asp/2008/7"
+    },
+    {
+      "file": "Routes0007.lean",
+      "sha256": "3c5c677842dc79478d55e26bb7ece42d793bea7ee9fd0979576f8f4ba789c1f7",
+      "rows": 192,
+      "first": "asp/2009/1",
+      "last": "asp/2021/18"
+    },
+    {
+      "file": "Routes0008.lean",
+      "sha256": "961890e954549efdcdd09c03387008aa82f3c615788a9756fd74092f77b957c0",
+      "rows": 192,
+      "first": "asp/2021/19",
+      "last": "nia/2008/6"
+    },
+    {
+      "file": "Routes0009.lean",
+      "sha256": "52bab583493e760cb60207da385d35a981597ec57f7b7a3863a713452f1aa496",
+      "rows": 192,
+      "first": "nia/2008/7",
+      "last": "ukcm/1926/6"
+    },
+    {
+      "file": "Routes0010.lean",
+      "sha256": "17888d8ff19c261e1e44259142b7998cfb5c403ff2ebd45c382291c1e62afc6d",
+      "rows": 192,
+      "first": "ukcm/1929/1",
+      "last": "ukcm/Geo6/9-10/1"
+    },
+    {
+      "file": "Routes0011.lean",
+      "sha256": "b9842a55c56d43d6406dc2fb08c94ca1545361044061160f02276a5cb23dc5f8",
+      "rows": 192,
+      "first": "ukcm/Geo6/9-10/2",
+      "last": "ukla/1931/72"
+    },
+    {
+      "file": "Routes0012.lean",
+      "sha256": "86a9caf3891993e5efb7a9ab1fa0efb4dcde9aad65e4575bcb975ce643dd837e",
+      "rows": 192,
+      "first": "ukla/1931/76",
+      "last": "ukla/1967/26"
+    },
+    {
+      "file": "Routes0013.lean",
+      "sha256": "d328778e85645c9733141725cedb6c98209e58bd64b6e6d46eb79296d43e1861",
+      "rows": 192,
+      "first": "ukla/1967/27",
+      "last": "ukla/1970/84"
+    },
+    {
+      "file": "Routes0014.lean",
+      "sha256": "7920e69fe6b933ab5447c1035b358b2df4acdd97bbb02bc642702f11ee97bc3c",
+      "rows": 192,
+      "first": "ukla/1970/85",
+      "last": "ukla/1975/23"
+    },
+    {
+      "file": "Routes0015.lean",
+      "sha256": "4dd7ce3abf247207a9eae163498ce76d776e1e6abee27e63f9672646e617b9ae",
+      "rows": 192,
+      "first": "ukla/1975/24",
+      "last": "ukla/1981/9"
+    },
+    {
+      "file": "Routes0016.lean",
+      "sha256": "fe5076bdc686c46c1a7e358290942d1dac47bdbd309753d839562553d51c6fb4",
+      "rows": 192,
+      "first": "ukla/1982/1",
+      "last": "ukla/1988/7"
+    },
+    {
+      "file": "Routes0017.lean",
+      "sha256": "9bd77dea202545eef24c9a35a33e25125d6b9c330e779de50713a83a66b43ef0",
+      "rows": 192,
+      "first": "ukla/1988/8",
+      "last": "ukla/2004/1"
+    },
+    {
+      "file": "Routes0018.lean",
+      "sha256": "4ba1fd6c436f90df9af560d7993c6d44a02643079b540023ed3a74df3cde28f3",
+      "rows": 192,
+      "first": "ukla/2004/2",
+      "last": "ukla/Edw7and1Geo5/10/116"
+    },
+    {
+      "file": "Routes0019.lean",
+      "sha256": "c80f831db34e5d7d8105ea14b20bf376dce5bc792479bccf9193e0db96a349ed",
+      "rows": 192,
+      "first": "ukla/Edw7and1Geo5/10/117",
+      "last": "ukla/Eliz2/4-5/85"
+    },
+    {
+      "file": "Routes0020.lean",
+      "sha256": "24bf162498a5192e3b5691f482bdf9344885b6f9a0c5e42aba987ec6398d5d9c",
+      "rows": 192,
+      "first": "ukla/Eliz2/4-5/86",
+      "last": "ukla/Eliz2/9-10/28"
+    },
+    {
+      "file": "Routes0021.lean",
+      "sha256": "a36fdb99e97e1d5c9a1f4d618ce5c9713c64b8249e983323b72eaf180a611d6c",
+      "rows": 192,
+      "first": "ukla/Eliz2/9-10/29",
+      "last": "ukla/Geo5/14-15/95"
+    },
+    {
+      "file": "Routes0022.lean",
+      "sha256": "86af7cfe506d75a468318934f94d13e87ab85316ae1721dcf43ab6ef44fd987d",
+      "rows": 192,
+      "first": "ukla/Geo5/14-15/97",
+      "last": "ukla/Geo5/16-17/62"
+    },
+    {
+      "file": "Routes0023.lean",
+      "sha256": "ba0a6de3fdc8a14b257d58bab0452758434871bc9227b5759d183772c86474be",
+      "rows": 192,
+      "first": "ukla/Geo5/16-17/63",
+      "last": "ukla/Geo5/19-20/61"
+    },
+    {
+      "file": "Routes0024.lean",
+      "sha256": "f232807d527c0de74cef1c27608154661d001e53f877efde4b4be79e1066c332",
+      "rows": 192,
+      "first": "ukla/Geo5/19-20/63",
+      "last": "ukla/Geo5/4-5/159"
+    },
+    {
+      "file": "Routes0025.lean",
+      "sha256": "c483b0439bec1689d946aa3908967c8105c7f9048efdce1414cabc85dfdd7e6d",
+      "rows": 192,
+      "first": "ukla/Geo5/4-5/16",
+      "last": "ukla/Geo6/14/47"
+    },
+    {
+      "file": "Routes0026.lean",
+      "sha256": "d0598e3813f69b4e4e74d6108805727e5b6cd5f3fbd67436af52bfa19102c4a1",
+      "rows": 192,
+      "first": "ukla/Geo6/14/48",
+      "last": "ukla/Vict/16-17/144"
+    },
+    {
+      "file": "Routes0027.lean",
+      "sha256": "25cfd2726f3f30eeff016ab07b8a134cb7a834330423d82e9498b367df7facc8",
+      "rows": 192,
+      "first": "ukla/Vict/16-17/145",
+      "last": "ukla/Vict/19-20/68"
+    },
+    {
+      "file": "Routes0028.lean",
+      "sha256": "ed984d97a8d58de6a956be12c16841d6f2e7fb536c643f4f2b3d5beafcb58631",
+      "rows": 192,
+      "first": "ukla/Vict/19-20/69",
+      "last": "ukla/Vict/23-24/151"
+    },
+    {
+      "file": "Routes0029.lean",
+      "sha256": "63dbc3a5fd7f5d36d9bef0f4d2bed1e97e169f82bd4c9c6e48514fa050dc4a55",
+      "rows": 192,
+      "first": "ukla/Vict/23-24/152",
+      "last": "ukla/Vict/34-35/196"
+    },
+    {
+      "file": "Routes0030.lean",
+      "sha256": "e402937a088ae793ade9b5bf468a22cc4b2dfe49faa46d3bac34897ef33ef62b",
+      "rows": 192,
+      "first": "ukla/Vict/34-35/197",
+      "last": "ukla/Vict/36-37/95"
+    },
+    {
+      "file": "Routes0031.lean",
+      "sha256": "41e46505b9cd2af805d00c6a44cd14d6694bc7b4e8348489a3ebf0f7839ef911",
+      "rows": 192,
+      "first": "ukla/Vict/36-37/96",
+      "last": "ukla/Vict/38-39/186"
+    },
+    {
+      "file": "Routes0032.lean",
+      "sha256": "bed6629d1bf8bc7cc833ec7baaf45acbef755ef2f09c7e56f59674efebaf5fa8",
+      "rows": 192,
+      "first": "ukla/Vict/38-39/187",
+      "last": "ukla/Vict/40-41/179"
+    },
+    {
+      "file": "Routes0033.lean",
+      "sha256": "625df21b17057e4360cf6899d76d8be4754529e712e4a07e56d90e43f7ca9829",
+      "rows": 192,
+      "first": "ukla/Vict/40-41/180",
+      "last": "ukla/Vict/52-53/205"
+    },
+    {
+      "file": "Routes0034.lean",
+      "sha256": "f622998617bf5768b63007df1c7446b9e1b4d28eb9399884be5bfa30a35acb5a",
+      "rows": 192,
+      "first": "ukla/Vict/52-53/208",
+      "last": "ukla/Vict/54-55/45"
+    },
+    {
+      "file": "Routes0035.lean",
+      "sha256": "27659c6791215d8eaacc6928e0152043c803810c533f7724336ba7d172266215",
+      "rows": 192,
+      "first": "ukla/Vict/54-55/46",
+      "last": "ukla/Vict/56-57/12"
+    },
+    {
+      "file": "Routes0036.lean",
+      "sha256": "d8b5810f7425865c8082b197f72562e53763656011c352d360ea15fa79ff9e2f",
+      "rows": 192,
+      "first": "ukla/Vict/56-57/121",
+      "last": "ukla/Vict/57-58/100"
+    },
+    {
+      "file": "Routes0037.lean",
+      "sha256": "83d7219becbb1fd0b0beb7025b315d62c45b08ca9eef21433e975b2f1ae19f1f",
+      "rows": 192,
+      "first": "ukla/Vict/57-58/101",
+      "last": "ukla/Vict/58-59/136"
+    },
+    {
+      "file": "Routes0038.lean",
+      "sha256": "0ce44b74e4790530f61e31584c11c6c46cc6341269adfbab45f07d61b86252b8",
+      "rows": 192,
+      "first": "ukla/Vict/58-59/148",
+      "last": "ukpga/1851/69"
+    },
+    {
+      "file": "Routes0039.lean",
+      "sha256": "c631f8f6c6cfc334ebc18a906a9e4f39232c21bb28e4d2f487aa28708b640b1c",
+      "rows": 192,
+      "first": "ukpga/1851/7",
+      "last": "ukpga/1854/29"
+    },
+    {
+      "file": "Routes0040.lean",
+      "sha256": "6e057126a715f26e5fa281293b2386a832ac1f27974d38c42fbec8e25bd0b790",
+      "rows": 192,
+      "first": "ukpga/1854/3",
+      "last": "ukpga/1857/29"
+    },
+    {
+      "file": "Routes0041.lean",
+      "sha256": "a27be65b06cc86631822c8a3e1beb6093f5b46f30b2cc884a055af92a622c00c",
+      "rows": 192,
+      "first": "ukpga/1857/35",
+      "last": "ukpga/1862/89"
+    },
+    {
+      "file": "Routes0042.lean",
+      "sha256": "dfa5dfb8d23b446130062bbd81a553b00aa92188bcff7dec196aeded327257cf",
+      "rows": 192,
+      "first": "ukpga/1862/96",
+      "last": "ukpga/1865/61"
+    },
+    {
+      "file": "Routes0043.lean",
+      "sha256": "1e350c962e8b297734109bb1402b7612bcb0d42fd3cc2bf8edda04cffedf3cc1",
+      "rows": 192,
+      "first": "ukpga/1865/7",
+      "last": "ukpga/1868/85"
+    },
+    {
+      "file": "Routes0044.lean",
+      "sha256": "ba7528c9bce002114a2be7182f7650dd50503b12f42d157df1c6dfe180acd56a",
+      "rows": 192,
+      "first": "ukpga/1868/86",
+      "last": "ukpga/1872/89"
+    },
+    {
+      "file": "Routes0045.lean",
+      "sha256": "0c24fe59c718c420cd81e3e6973e5222bb320aa4ae6aa6dd9ff5b3cb84d4ca9d",
+      "rows": 192,
+      "first": "ukpga/1872/90",
+      "last": "ukpga/1875/79"
+    },
+    {
+      "file": "Routes0046.lean",
+      "sha256": "b05ab01ef1ee3fe4bf8e9cc21bf7a42ecec7fde973c3f3fc54157b4277885ca4",
+      "rows": 192,
+      "first": "ukpga/1875/8",
+      "last": "ukpga/1879/181"
+    },
+    {
+      "file": "Routes0047.lean",
+      "sha256": "11d18d6218b479548baf87c694a6295f5f7af05e6bde99fca20a7a6b2cb9682f",
+      "rows": 192,
+      "first": "ukpga/1879/182",
+      "last": "ukpga/1882/1"
+    },
+    {
+      "file": "Routes0048.lean",
+      "sha256": "11b84a289b55039ff69ea9ed2def13e3b7879528483ed6765e6cc426bbfcaee8",
+      "rows": 192,
+      "first": "ukpga/1882/102",
+      "last": "ukpga/1886/16"
+    },
+    {
+      "file": "Routes0049.lean",
+      "sha256": "8a0b71bec2239bcc3f686535c46d2909f89b4d2efded0baf1d3f4d2a5ed924db",
+      "rows": 192,
+      "first": "ukpga/1886/18",
+      "last": "ukpga/1889/66"
+    },
+    {
+      "file": "Routes0050.lean",
+      "sha256": "cd4a860260a94e7251716e71771642c7f1a6eb8aeb62e62d9453f46af21f31e0",
+      "rows": 192,
+      "first": "ukpga/1889/7",
+      "last": "ukpga/1892/71"
+    },
+    {
+      "file": "Routes0051.lean",
+      "sha256": "fe2b44d08bd7a21d1835f969d12f5a6c56bdaa45a92ede6d055dfeadbc6333e0",
+      "rows": 192,
+      "first": "ukpga/1892/72",
+      "last": "ukpga/1895/23"
+    },
+    {
+      "file": "Routes0052.lean",
+      "sha256": "049ece22481ddf20c6c5a171434ed6037b07b88cc0f293d94424d6ee4b899cb0",
+      "rows": 192,
+      "first": "ukpga/1895/25",
+      "last": "ukpga/1897/64"
+    },
+    {
+      "file": "Routes0053.lean",
+      "sha256": "db83a2d652353503bcde4d1332b400e4111d3341892abfd20f470903a40479ef",
+      "rows": 192,
+      "first": "ukpga/1897/65",
+      "last": "ukpga/1900/50"
+    },
+    {
+      "file": "Routes0054.lean",
+      "sha256": "017cbfb007e568e6194709775499dc8339ea8b08d5ca260a4998208bca231018",
+      "rows": 192,
+      "first": "ukpga/1900/51",
+      "last": "ukpga/1905/76"
+    },
+    {
+      "file": "Routes0055.lean",
+      "sha256": "f5123743d3deecf75be0620efe92cb355f9727158e5d5cb91b7b9d9b101a7f0b",
+      "rows": 192,
+      "first": "ukpga/1905/78",
+      "last": "ukpga/1911/22"
+    },
+    {
+      "file": "Routes0056.lean",
+      "sha256": "bc456855125b245d4a55fb9515824c1651a63433d0d66ab3dc6be27873df49b8",
+      "rows": 192,
+      "first": "ukpga/1911/24",
+      "last": "ukpga/1914/82"
+    },
+    {
+      "file": "Routes0057.lean",
+      "sha256": "e8927e5e8ae8fded6e53742ae66f582822bfca5dc7b413ba3a05d5bb2f6b0907",
+      "rows": 192,
+      "first": "ukpga/1914/83",
+      "last": "ukpga/1920/120"
+    },
+    {
+      "file": "Routes0058.lean",
+      "sha256": "7067d3cc592f07f99f42df825816a23374058d52f2eab4c362e68b221d97d32a",
+      "rows": 192,
+      "first": "ukpga/1920/133",
+      "last": "ukpga/1928/37"
+    },
+    {
+      "file": "Routes0059.lean",
+      "sha256": "f8ba3ee52af177bebdf65788a8413ed8d711766ac536b864ffcf5b755e4e20c5",
+      "rows": 192,
+      "first": "ukpga/1928/4",
+      "last": "ukpga/1935/7"
+    },
+    {
+      "file": "Routes0060.lean",
+      "sha256": "dd3c15dcaa0af68e86faf5a8c6ec92b0420f37f05596830eec4a8b2066ce0cf3",
+      "rows": 192,
+      "first": "ukpga/1935/72",
+      "last": "ukpga/1950/20"
+    },
+    {
+      "file": "Routes0061.lean",
+      "sha256": "7e24054d46cd65b58396fb5f95199bb5db5236db97e6c19685c1c19401a8bc6a",
+      "rows": 192,
+      "first": "ukpga/1950/22",
+      "last": "ukpga/1964/57"
+    },
+    {
+      "file": "Routes0062.lean",
+      "sha256": "e425d04d8832add262133ef2270469e4fce889dd2f54c73dbb39b125672c72a1",
+      "rows": 192,
+      "first": "ukpga/1964/58",
+      "last": "ukpga/1967/39"
+    },
+    {
+      "file": "Routes0063.lean",
+      "sha256": "279a06d47422c89420a8904aa50a045543d62fbae980935b313faacebbbea361",
+      "rows": 192,
+      "first": "ukpga/1967/4",
+      "last": "ukpga/1970/21"
+    },
+    {
+      "file": "Routes0064.lean",
+      "sha256": "5d7adddb7435cdc90127ce0fa73f52039e38e5afd547c6b9524cb226968b63d7",
+      "rows": 192,
+      "first": "ukpga/1970/22",
+      "last": "ukpga/1972/7"
+    },
+    {
+      "file": "Routes0065.lean",
+      "sha256": "a1ff7b71eb4ba732576548b640eb13543678a0a7fa36e5d3c0917feba8e4e8d2",
+      "rows": 192,
+      "first": "ukpga/1972/70",
+      "last": "ukpga/1975/56"
+    },
+    {
+      "file": "Routes0066.lean",
+      "sha256": "88afa37204ffc49af1df48daf216848f018dbd6b4244c5135ff8c03d116abc55",
+      "rows": 192,
+      "first": "ukpga/1975/57",
+      "last": "ukpga/1978/29"
+    },
+    {
+      "file": "Routes0067.lean",
+      "sha256": "82aefebaf94ed86c692f0b5c41780afa813504ce32c93fdc174864eff4e80ef3",
+      "rows": 192,
+      "first": "ukpga/1978/3",
+      "last": "ukpga/1981/33"
+    },
+    {
+      "file": "Routes0068.lean",
+      "sha256": "05a32212cc482319fb2943bd3cc64fe364fd4cd6437573593b5318e1585422ff",
+      "rows": 192,
+      "first": "ukpga/1981/34",
+      "last": "ukpga/1984/37"
+    },
+    {
+      "file": "Routes0069.lean",
+      "sha256": "e4467d714b0ded7b0a23e9a5973ffcb92f7cca9fb1819213096b280d35ff9ea0",
+      "rows": 192,
+      "first": "ukpga/1984/38",
+      "last": "ukpga/1987/24"
+    },
+    {
+      "file": "Routes0070.lean",
+      "sha256": "37d07b7591aa0e8a04665080d3eddea7845c9208e422524a447d525e10861524",
+      "rows": 192,
+      "first": "ukpga/1987/25",
+      "last": "ukpga/1991/13"
+    },
+    {
+      "file": "Routes0071.lean",
+      "sha256": "b1ee2a1fc067253405292697920b7f2ca119525a1f6c297cd4697790bcc05a23",
+      "rows": 192,
+      "first": "ukpga/1991/14",
+      "last": "ukpga/1994/22"
+    },
+    {
+      "file": "Routes0072.lean",
+      "sha256": "4ef688e2f024f51ceda6281a7feecc27ce5d555b8fefa325e0989f36727c0904",
+      "rows": 192,
+      "first": "ukpga/1994/23",
+      "last": "ukpga/1997/53"
+    },
+    {
+      "file": "Routes0073.lean",
+      "sha256": "62c750974d297b11cbf921d0d55ab8904d19f36651f44ee61716ecd32728c098",
+      "rows": 192,
+      "first": "ukpga/1997/54",
+      "last": "ukpga/2002/25"
+    },
+    {
+      "file": "Routes0074.lean",
+      "sha256": "bb907faff44622532b110e95f1663093f764bccaaa257d83e5e4b6000231f74b",
+      "rows": 192,
+      "first": "ukpga/2002/26",
+      "last": "ukpga/2007/12"
+    },
+    {
+      "file": "Routes0075.lean",
+      "sha256": "8865ab7187bc472dccbc1849d3bbe50f677b003c0620c19987d17210e8346bc0",
+      "rows": 192,
+      "first": "ukpga/2007/13",
+      "last": "ukpga/2013/23"
+    },
+    {
+      "file": "Routes0076.lean",
+      "sha256": "f4795ac231adb518c9c31600541f4736e55bd70d52fa664dd1c10a933be3207e",
+      "rows": 192,
+      "first": "ukpga/2013/24",
+      "last": "ukpga/2019/21"
+    },
+    {
+      "file": "Routes0077.lean",
+      "sha256": "1be616a98a8bde6013844bbc60e62cc4ac2ab265eb8c9b73eeabb0697c7621e2",
+      "rows": 192,
+      "first": "ukpga/2019/22",
+      "last": "ukpga/2024/14"
+    },
+    {
+      "file": "Routes0078.lean",
+      "sha256": "d6dffcfce37e0d4350dfc8499435526b16f17553cf8e713fe3f3ac00634d7c17",
+      "rows": 192,
+      "first": "ukpga/2024/15",
+      "last": "ukpga/Edw7/4/129"
+    },
+    {
+      "file": "Routes0079.lean",
+      "sha256": "0a74d497ae882fcfb27b26a3be6e2a9092e53b30c1ffa134253ae09f9deda9d8",
+      "rows": 192,
+      "first": "ukpga/Edw7/4/130",
+      "last": "ukpga/Eliz2/1-2/10"
+    },
+    {
+      "file": "Routes0080.lean",
+      "sha256": "662d3a7a6dcfa52311eca434b7266e07d937a47a89c837c0018dec810a28f615",
+      "rows": 192,
+      "first": "ukpga/Eliz2/1-2/11",
+      "last": "ukpga/Eliz2/3-4/21"
+    },
+    {
+      "file": "Routes0081.lean",
+      "sha256": "487b875fcbd94c4dce221044c9dd3de20a40399feba5fdfcd2d06c27f8644bc1",
+      "rows": 192,
+      "first": "ukpga/Eliz2/3-4/22",
+      "last": "ukpga/Eliz2/6-7/49"
+    },
+    {
+      "file": "Routes0082.lean",
+      "sha256": "35da4187d31a725dd014b8f1e4ee412a65e3eca9ee7fc60250f37693d8d103a3",
+      "rows": 192,
+      "first": "ukpga/Eliz2/6-7/5",
+      "last": "ukpga/Eliz2/9-10/37"
+    },
+    {
+      "file": "Routes0083.lean",
+      "sha256": "1c481e1fedc6d774bf3e6dbd20f0e66f0bf58b6bdd6c1711b8f4ec5953ad4fa7",
+      "rows": 192,
+      "first": "ukpga/Eliz2/9-10/38",
+      "last": "ukpga/Geo5/10-11/25"
+    },
+    {
+      "file": "Routes0084.lean",
+      "sha256": "65d1c2cbbbc3977228a65cf556ddd1c6c8095722a999bad6c3e2496a9436010f",
+      "rows": 192,
+      "first": "ukpga/Geo5/10-11/28",
+      "last": "ukpga/Geo5/14-15/63"
+    },
+    {
+      "file": "Routes0085.lean",
+      "sha256": "668d9de9789929ed297e58b002df806193b3390bd2124975a3cf9d52bfdcfb64",
+      "rows": 192,
+      "first": "ukpga/Geo5/14-15/64",
+      "last": "ukpga/Geo5/17-18/15"
+    },
+    {
+      "file": "Routes0086.lean",
+      "sha256": "6259776d0cc478c3260bea4393126b450c8f994255cb21bc930937253b9b6b75",
+      "rows": 192,
+      "first": "ukpga/Geo5/17-18/16",
+      "last": "ukpga/Geo5/20-21/50"
+    },
+    {
+      "file": "Routes0087.lean",
+      "sha256": "651122aedce8d91539fef663070d2cfe139f3dd84cae85e12b9af4321689cdee",
+      "rows": 192,
+      "first": "ukpga/Geo5/20-21/67",
+      "last": "ukpga/Geo5/25-26/40"
+    },
+    {
+      "file": "Routes0088.lean",
+      "sha256": "53bc987f18ca24b239a3130a0ab85c6c28f77c5dca38fe6166142ab5013a1ca3",
+      "rows": 192,
+      "first": "ukpga/Geo5/25-26/41",
+      "last": "ukpga/Geo5/7/1"
+    },
+    {
+      "file": "Routes0089.lean",
+      "sha256": "74cdd8f5386fd773ffc49390e33e2f17dd732663a3fb0c50d4810df658062529",
+      "rows": 192,
+      "first": "ukpga/Geo5/7/7",
+      "last": "ukpga/Geo6/11-12/23"
+    },
+    {
+      "file": "Routes0090.lean",
+      "sha256": "e5b5821b02aea198b8f03ae5f100fd2a00f50fb431f6bce8fe271e9ba586bc13",
+      "rows": 192,
+      "first": "ukpga/Geo6/11-12/25",
+      "last": "ukpga/Geo6/14/3"
+    },
+    {
+      "file": "Routes0091.lean",
+      "sha256": "5c89e2d5250f46015c4abf276242db428d6beb6fe11b65be963651d5c785da98",
+      "rows": 192,
+      "first": "ukpga/Geo6/14/30",
+      "last": "ukpga/Geo6/6-7/13"
+    },
+    {
+      "file": "Routes0092.lean",
+      "sha256": "0e906c88e89058695b611483341f31b2a46287db6fdcc92357891747d7557f61",
+      "rows": 192,
+      "first": "ukpga/Geo6/6-7/14",
+      "last": "ukpga/Geo6/9-10/6"
+    },
+    {
+      "file": "Routes0093.lean",
+      "sha256": "5c9a1eedac271cc9e811954e9e20a075fab3815cdcb510ef0cec11d8295c1671",
+      "rows": 192,
+      "first": "ukpga/Geo6/9-10/60",
+      "last": "ukpga/Vict/16-17/121"
+    },
+    {
+      "file": "Routes0094.lean",
+      "sha256": "85fe64147649729030e489f3ff7ae72ec2bba78a3afa8088d3cab04ee9c5edfd",
+      "rows": 192,
+      "first": "ukpga/Vict/16-17/124",
+      "last": "ukpga/Vict/19-20/104"
+    },
+    {
+      "file": "Routes0095.lean",
+      "sha256": "8e6424cdd1986bbe2596b799a91c2b364dfc47231d86a37ce2d6e7c63d3eefd0",
+      "rows": 192,
+      "first": "ukpga/Vict/19-20/106",
+      "last": "ukpga/Vict/20-21/7"
+    },
+    {
+      "file": "Routes0096.lean",
+      "sha256": "47433d59d328f327dd3925eab6fe89a3d6a1e190c33e6a94f6c2287ab12d71ad",
+      "rows": 192,
+      "first": "ukpga/Vict/20-21/70",
+      "last": "ukpga/Vict/22-23/49"
+    },
+    {
+      "file": "Routes0097.lean",
+      "sha256": "be86328c9fda404177b6305fdcb718719281868a8071445e29739d723a793312",
+      "rows": 192,
+      "first": "ukpga/Vict/22-23/5",
+      "last": "ukpga/Vict/24-25/124"
+    },
+    {
+      "file": "Routes0098.lean",
+      "sha256": "15009b370ebd82a08329f7943bb57b18f8bf673915a018da9c778f498c823153",
+      "rows": 192,
+      "first": "ukpga/Vict/24-25/125",
+      "last": "ukpga/Vict/30-31/157"
+    },
+    {
+      "file": "Routes0099.lean",
+      "sha256": "f1f989283f250ff3530c94cc7ee13ff8d94227d9f8235560d65acb4e809cb3fa",
+      "rows": 192,
+      "first": "ukpga/Vict/30-31/158",
+      "last": "ukpga/Vict/35-36/3"
+    },
+    {
+      "file": "Routes0100.lean",
+      "sha256": "c58301e5c73209b1e115662e354d09b8ff1ce518274efbefba707faec090723c",
+      "rows": 192,
+      "first": "ukpga/Vict/35-36/36",
+      "last": "ukpga/Vict/37-38/84"
+    },
+    {
+      "file": "Routes0101.lean",
+      "sha256": "2f16406931020d36d70ef5189879be68d2a703cc79515061bf9c4aee1057d216",
+      "rows": 192,
+      "first": "ukpga/Vict/37-38/85",
+      "last": "ukpga/Vict/40-41/13"
+    },
+    {
+      "file": "Routes0102.lean",
+      "sha256": "4aa395f2d65309983671f4991039c76e9eedc819111d8338a7fa557f2d38b3ef",
+      "rows": 192,
+      "first": "ukpga/Vict/40-41/2",
+      "last": "ukpga/Vict/51-52/40"
+    },
+    {
+      "file": "Routes0103.lean",
+      "sha256": "fd297ee0c5c559f81ba28f9fa93f86c9c81aa9eda092ce138c6d3abc80306ce0",
+      "rows": 192,
+      "first": "ukpga/Vict/51-52/41",
+      "last": "ukpga/Vict/55-56/24"
+    },
+    {
+      "file": "Routes0104.lean",
+      "sha256": "89fe8a2e2484e349f7b44ccd99ac2a4aad847456548ab84b37b4c4f6dbc970c2",
+      "rows": 192,
+      "first": "ukpga/Vict/55-56/25",
+      "last": "ukpga/Vict/60-61/12"
+    },
+    {
+      "file": "Routes0105.lean",
+      "sha256": "d71a48d1f838744366894e2c94bfafd63a71d607ddc40a50f289cb49a6100047",
+      "rows": 192,
+      "first": "ukpga/Vict/60-61/13",
+      "last": "ukpga/Victoria/25-26/169"
+    },
+    {
+      "file": "Routes0106.lean",
+      "sha256": "c875d7c0c045a0a4197663573d9fd5177728c2e531d8b4fc4e658e4d6a4ed2b4",
+      "rows": 192,
+      "first": "ukpga/Victoria/25-26/171",
+      "last": "ukppa/Eliz2/4-5/1"
+    },
+    {
+      "file": "Routes0107.lean",
+      "sha256": "eee3c9a628cfd9570c0a745e0f1c345c21667b26021a19304cdfd00b0cf45cc6",
+      "rows": 88,
+      "first": "ukppa/Eliz2/4-5/2",
+      "last": "ukppa/Victun2/49-50/2"
+    }
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "rule_sources_sha256": {
+    "ScopeAudit.lean": "0a7970b3b927942341e50f1fc90c25c515e9a53dacb3b75b640180ec42b5a0ec",
+    "UKLaw/Core.lean": "79f42d3dbbf74cc8963515044a973dbeeacd8d30629391748bc464948541642c",
+    "UKLaw/SourceDates.lean": "4918a220437daf6e21ab7594a13415ce854bf3a774f3da3bcc4d76664bfd41ae",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/Interpretation/Scope.lean": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72"
+  },
+  "inventory_database_sha256": "d6c31062dd84e0e85b899f4c43851b20e3de46dbc09a2c6310aecb799bf90252",
+  "stage_receipt_sha256": "6d75ec0669bea4275f18f0e83c484a4ee265870036f6b911d3948545b6c68e82",
+  "official_manifests_sha256": {
+    "results/2026-12-06/sources.json": "0bd98769d00ea5b33a7bf5f9c6a1515984506fefe5f3e460f87c1452fdc043be",
+    "results/2026-12-10/official-sources.json": "9d75b3e9828e0fb392353535a5ef8351bcc9d69fddb656626757396e37a05f1c",
+    "results/2026-12-11/dated-sources.json": "9b957027b6b02b2be2199a03969c496c7e8073a289adbca75183003672ca4aa3",
+    "results/2026-12-11/official-sources.json": "dce176fcf80e9f6e846240a82afde0e78795a634857ab47fb957d7d870956f9c",
+    "results/2026-12-11/model-review/official-sources.json": "fda82232c39d6fe260166c179d278acb312030f8c9f81b3ad575c2c16ff9f1e7",
+    "research/semantic-source-receipts.json": "0aa9657aef527a6e714a0f8b876c390a371bbc49e4adf0f48fd1080b16f6a50a"
+  },
+  "results_sha256": {
+    "decisions.jsonl.gz": "92b00723b19e796887f8ef942790c2acf0abb0cebc47a4ee21b4e1dad80ad3f7",
+    "unlinked-lex.jsonl.gz": "029b2d18453961b456948d3ea19a6dbc176fd981f519c907177d58a0bca34670",
+    "date-issues.csv": "ded65eb6f01622bbed3c55902329986c0ce2a79036c55e1dc97f2f567aa37bf0"
+  },
+  "all_uk_provisions_in_force": null,
+  "determines_actual_commencement": false
+}

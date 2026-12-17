@@ -1,0 +1,5178 @@
+{
+  "acts": {
+    "mwa/2009/1": {
+      "act": "mwa/2009/1",
+      "addresses_bound": 38,
+      "addresses_withheld": 177,
+      "approval": "2009-05-13",
+      "approval_source": "bilingual_xml",
+      "authority_text": {
+        "section/49/1": "Sections 46, 48, 50 and this section come into force at the end of a period of two months beginning with the day on which this Measure is approved by Her Majesty in Council.",
+        "section/49/2": "The remaining provisions of this Measure are to come into force on such day as the Welsh Ministers may by order appoint. Different days may be appointed for different purposes."
+      },
+      "bindings": [
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/1/section/49/1",
+          "day": "2009-07-13",
+          "roots": [
+            "section/46",
+            "section/48",
+            "section/49",
+            "section/50"
+          ]
+        }
+      ],
+      "clocks": {
+        "section/46": "twoMonths",
+        "section/48": "twoMonths",
+        "section/49": "twoMonths",
+        "section/50": "twoMonths"
+      },
+      "dated": [
+        "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/data.xml",
+        "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/welsh/data.xml"
+      ],
+      "day": "2009-05-13",
+      "deferred": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "section/24",
+        "section/25",
+        "section/26",
+        "section/27",
+        "section/28",
+        "section/29",
+        "section/30",
+        "section/31",
+        "section/32",
+        "section/33",
+        "section/34",
+        "section/35",
+        "section/36",
+        "section/37",
+        "section/38",
+        "section/39",
+        "section/40",
+        "section/41",
+        "section/42",
+        "section/43",
+        "section/44",
+        "section/45",
+        "section/47",
+        "schedule/paragraph/1",
+        "schedule/paragraph/2",
+        "schedule/paragraph/3",
+        "schedule/paragraph/4",
+        "schedule/paragraph/5",
+        "schedule/paragraph/6",
+        "schedule/paragraph/7",
+        "schedule/paragraph/8",
+        "schedule/paragraph/9",
+        "schedule/paragraph/10",
+        "schedule/paragraph/11",
+        "schedule/paragraph/12",
+        "schedule/paragraph/13",
+        "schedule/paragraph/14",
+        "schedule/paragraph/15",
+        "schedule/paragraph/16",
+        "schedule/paragraph/17",
+        "schedule/paragraph/18",
+        "schedule/paragraph/19",
+        "schedule/paragraph/20",
+        "schedule/paragraph/21",
+        "schedule/paragraph/22"
+      ],
+      "domain": {
+        "schedule": "order",
+        "schedule/paragraph/1": "order",
+        "schedule/paragraph/10": "order",
+        "schedule/paragraph/11": "order",
+        "schedule/paragraph/12": "order",
+        "schedule/paragraph/13": "order",
+        "schedule/paragraph/14": "order",
+        "schedule/paragraph/15": "order",
+        "schedule/paragraph/16": "order",
+        "schedule/paragraph/17": "order",
+        "schedule/paragraph/18": "order",
+        "schedule/paragraph/19": "order",
+        "schedule/paragraph/2": "order",
+        "schedule/paragraph/20": "order",
+        "schedule/paragraph/21": "order",
+        "schedule/paragraph/22": "order",
+        "schedule/paragraph/3": "order",
+        "schedule/paragraph/4": "order",
+        "schedule/paragraph/5": "order",
+        "schedule/paragraph/6": "order",
+        "schedule/paragraph/7": "order",
+        "schedule/paragraph/8": "order",
+        "schedule/paragraph/9": "order",
+        "section/1": "order",
+        "section/10": "order",
+        "section/11": "order",
+        "section/12": "order",
+        "section/13": "order",
+        "section/14": "order",
+        "section/15": "order",
+        "section/16": "order",
+        "section/17": "order",
+        "section/18": "order",
+        "section/19": "order",
+        "section/2": "order",
+        "section/20": "order",
+        "section/21": "order",
+        "section/22": "order",
+        "section/23": "order",
+        "section/24": "order",
+        "section/25": "order",
+        "section/26": "order",
+        "section/27": "order",
+        "section/28": "order",
+        "section/29": "order",
+        "section/3": "order",
+        "section/30": "order",
+        "section/31": "order",
+        "section/32": "order",
+        "section/33": "order",
+        "section/34": "order",
+        "section/35": "order",
+        "section/36": "order",
+        "section/37": "order",
+        "section/38": "order",
+        "section/39": "order",
+        "section/4": "order",
+        "section/40": "order",
+        "section/41": "order",
+        "section/42": "order",
+        "section/43": "order",
+        "section/44": "order",
+        "section/45": "order",
+        "section/46": "twoMonths",
+        "section/47": "order",
+        "section/48": "twoMonths",
+        "section/49": "twoMonths",
+        "section/5": "order",
+        "section/50": "twoMonths",
+        "section/6": "order",
+        "section/7": "order",
+        "section/8": "order",
+        "section/9": "order"
+      },
+      "effect_check": {
+        "gaps": [],
+        "other_commencement_records": {
+          "wsi/2009/3174": 43,
+          "wsi/2011/97": 32
+        },
+        "records": [
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-ba9a2e609c8c702d123a7465fbb0a424",
+            "paths": [
+              "section/1"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-53e64d56ef351bad17fbad9a0af0f4fb",
+            "paths": [
+              "section/2"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-59d624d19f1fcaf24dbd2a336c8a6680",
+            "paths": [
+              "section/3"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-6a8c3a229505638f2c95b598f4f0a182",
+            "paths": [
+              "section/4"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-79a99b24815c663ec0176d8935e7b78b",
+            "paths": [
+              "section/5"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-15c9df0d9fca533b664acdb035fa0ea2",
+            "paths": [
+              "section/6"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-b89d73394d601c7b461d26b5c4cb8f99",
+            "paths": [
+              "section/7"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-f79ba2ac4eb05b92f05cd0d14fc3f1da",
+            "paths": [
+              "section/8"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-1b639956abdfcab3eeaa27bb9ee50fdc",
+            "paths": [
+              "section/9"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-528f1115893d8d86aa4b5283f9648081",
+            "paths": [
+              "section/10"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-3693147a3786ff5610acc4a762178621",
+            "paths": [
+              "section/11"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-041ddbcc13d4c228b8eae4e89f13aea3",
+            "paths": [
+              "section/12"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-a492310979e24c8a0383a936a9694e55",
+            "paths": [
+              "section/13"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-69d8ce9aefc1a51e314e68f7730226e9",
+            "paths": [
+              "section/14"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-aa6cc711cf525715fa19a847bfb34a3f",
+            "paths": [
+              "section/15"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-bdc8dbde38966b25a2461c70b9e485e4",
+            "paths": [
+              "section/16"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-7e8e4aa087a4d9ebe6e9c63ae17ef97d",
+            "paths": [
+              "section/17"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-f8c605aa8cdd7078aedd6ef4f6a142fb",
+            "paths": [
+              "section/18"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-b0904f9f8c68743897e73be5fc66c861",
+            "paths": [
+              "section/19"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-ae2e7abb392b0c694619c87b96249ee1",
+            "paths": [
+              "section/20"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-638dff6a22e2c4d9ca4f986df24ab3b7",
+            "paths": [
+              "section/21"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-688f8cdc4e06a8a09fa6bc37bc282e5c",
+            "paths": [
+              "section/22"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 22"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-23adf81e40c997302c8d1b58268f2ff7",
+            "paths": [
+              "section/23"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 23"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-521d8c80521730176a21ddc85b47cdc3",
+            "paths": [
+              "section/24"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 24"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-231d377ac7ed4b8ec76ef5514d49012d",
+            "paths": [
+              "section/25"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 25"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-93f70d65ee604676975b92e51fd006d1",
+            "paths": [
+              "section/26"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 26"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-69991170e9688c51da1c2f4664d27b74",
+            "paths": [
+              "section/27"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 27"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-7bf428b2b0f427ccbd8e2f6825d3f795",
+            "paths": [
+              "section/28"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 28"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-2681906b48ec5699264b5e0722e439bd",
+            "paths": [
+              "section/29"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 29"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-d8b02a9dcd9f19f75e344bb83637f96e",
+            "paths": [
+              "section/30"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 30"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-f3fe6398d04c67f57ae6303c44a7bbc9",
+            "paths": [
+              "section/31"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 31"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-8cc9cf6b640e4dd27a06da81dc728e55",
+            "paths": [
+              "section/32"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 32"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-d8903dec528b743bd27d612ef860b336",
+            "paths": [
+              "section/33"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 33"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-c05375450aa4e6a29994c8ec7ec5c32b",
+            "paths": [
+              "section/34"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 34"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-19dad5912c75cd2fcb891c398bb11792",
+            "paths": [
+              "section/35"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 35"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-a0f11fd850f78c3ce2829abc428f2452",
+            "paths": [
+              "section/36"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 36"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-0cf7f28bdcf4bbb0e03e264c71730774",
+            "paths": [
+              "section/37"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 37"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-b19f8685abd686980005410b4c248035",
+            "paths": [
+              "section/38"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 38"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-38f189f0d641d79818a8e4f73b64624c",
+            "paths": [
+              "section/39"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 39"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-f00ddf39f8ccff61f0be06d53d2390de",
+            "paths": [
+              "section/40"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 40"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-946117fc7c6bdf67c50e9eb2cc8295ac",
+            "paths": [
+              "section/41"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 41"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-fff559c55b57f3a2639f7acf6901505e",
+            "paths": [
+              "section/42"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 42"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-d165d86b073d0d26aca997160e6e5f4c",
+            "paths": [
+              "section/43"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 43"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-588aca1a1bbfd949db5c30ff3a15fb3c",
+            "paths": [
+              "section/44"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 44"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-cc9875b0318ba54695fa3b6bd62cdc61",
+            "paths": [
+              "section/45"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 45"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/1"
+            ],
+            "feed_day": "2009-07-13",
+            "governing": "mwa/2009/1/section/49/1",
+            "id": "key-5587c1b9d48a889f0337ed8cdf7038aa",
+            "paths": [
+              "section/46"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 46"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-bc6848a68f3bddf8bbe8b9a9fd10ca33",
+            "paths": [
+              "section/47"
+            ],
+            "qualification": "unspecified",
+            "status": "indirectGateway",
+            "target": "s. 47"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/1"
+            ],
+            "feed_day": "2009-07-13",
+            "governing": "mwa/2009/1/section/49/1",
+            "id": "key-08ec64d38eee810304fe4a248d42f264",
+            "paths": [
+              "section/48"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 48"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/1"
+            ],
+            "feed_day": "2009-07-13",
+            "governing": "mwa/2009/1/section/49/1",
+            "id": "key-e143e26e6834798552d3b1bc63fe8862",
+            "paths": [
+              "section/49"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 49"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/1"
+            ],
+            "feed_day": "2009-07-13",
+            "governing": "mwa/2009/1/section/49/1",
+            "id": "key-e9f3a560553580921519cc6c150d117c",
+            "paths": [
+              "section/50"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 50"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-c2f248060ce252f5151cd4dc25b3b88d",
+            "paths": [
+              "schedule/paragraph/1"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-e4e93d5be36d8d8efffdf05697e04687",
+            "paths": [
+              "schedule/paragraph/2"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-22795b69c2057dd29136fc88107b2ad7",
+            "paths": [
+              "schedule/paragraph/3"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-8e1f5d78a9cc24d8885f0657538a1bc0",
+            "paths": [
+              "schedule/paragraph/4"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-8fa606af208550b7654c3753d5589d22",
+            "paths": [
+              "schedule/paragraph/5"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-6821ae502fe9353f854a93e0dd128392",
+            "paths": [
+              "schedule/paragraph/6"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-1cdd4e3d56a44f0ff9c903e3dd4d05d1",
+            "paths": [
+              "schedule/paragraph/7"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-0c3a3fc5cabbcd36b23e16537138747b",
+            "paths": [
+              "schedule/paragraph/8"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-d5649f26264bd0a4f80da2cba60dbdad",
+            "paths": [
+              "schedule/paragraph/9"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-dac58702aa1c84438f45e6ab722cce1e",
+            "paths": [
+              "schedule/paragraph/10"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-81783263bf5f8860d495515316777e23",
+            "paths": [
+              "schedule/paragraph/11"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-6f4b006978aa086523987f8e1527f490",
+            "paths": [
+              "schedule/paragraph/12"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-5e8c09ec535b5dc6dcaa7471dba1a3f6",
+            "paths": [
+              "schedule/paragraph/13"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-f7e74224f39ccdd0b19f7b9e3372f751",
+            "paths": [
+              "schedule/paragraph/14"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-738e1456c27f80661ade6f1a19d1b4db",
+            "paths": [
+              "schedule/paragraph/15"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-80c5f9fe8bbb53ff5092818b6063fb9f",
+            "paths": [
+              "schedule/paragraph/16"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-b0864b0588cf4d425a0301bdc8eb496a",
+            "paths": [
+              "schedule/paragraph/17"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-a39384cdf5a01b13ab16c38d298f8e8f",
+            "paths": [
+              "schedule/paragraph/18"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-d72f1947be7d5f2a8549b34b972eb916",
+            "paths": [
+              "schedule/paragraph/19"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-b82c21e3a8cd42293c5c148371d9de0b",
+            "paths": [
+              "schedule/paragraph/20"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-9c66ef0cd1cd668a2451d67597f24855",
+            "paths": [
+              "schedule/paragraph/21"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/1/section/49/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/1/section/49/2",
+            "id": "key-805420585b39d4e143f91da4a755aeac",
+            "paths": [
+              "schedule/paragraph/22"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 22"
+          }
+        ],
+        "statuses": {
+          "appointmentRequired": 67,
+          "directDayAgrees": 4,
+          "indirectGateway": 1
+        }
+      },
+      "event": "approvalInCouncil",
+      "feed": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "484bc00851b84d30b3285e94700743ae2b2df15d99b87bf76c68af8e44f6b7db",
+            "start": 1,
+            "updated": "2026-12-12T20:13:51.781406Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100"
+          },
+          {
+            "effect_entries": 64,
+            "entries": 64,
+            "sha256": "0313d134f4ac523c80b3f9269285f0d395ec5428647b7db3664b86bebd61d0ec",
+            "start": 101,
+            "updated": "2026-12-12T20:13:59.33885Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100&sort=modified&page=2"
+          }
+        ],
+        "path": "/changes/affected/mwa/2009/1/data.feed",
+        "total_reported": 164,
+        "unique_entries": 164
+      },
+      "headings": {
+        "section/49": "Commencement"
+      },
+      "maker": "welshPrimaryUnder1978",
+      "metadata_date": "2009-06-08",
+      "orders_required": [
+        "mwa/2009/1/section/49/2"
+      ],
+      "original_addresses": 215,
+      "originals": {
+        "original": {
+          "sha256": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+          "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml"
+        },
+        "original_cy": {
+          "sha256": "bf4a23f84c9616f8afc7de1a52fd0460f09b2acd2b8b1ddfd97b99f1e91ab954",
+          "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/welsh/data.xml"
+        }
+      },
+      "other_timing_references": {},
+      "passed": "2009-03-17",
+      "qualifications": {
+        "section/49/2": "different days may apply to different purposes"
+      },
+      "readings": [
+        {
+          "clause": "section/49/1",
+          "clock": "twoMonths",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2009-07-13"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading1_1",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "monthsAndDaysBeginningFromAssent",
+            "value": [
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "clause": "section/49/2",
+          "clock": "order",
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading1_2",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers"
+          }
+        }
+      ],
+      "scope_counts": {
+        "order": 177,
+        "twoMonths": 38
+      },
+      "title": "Learning and Skills (Wales) Measure 2009",
+      "unparsed": [],
+      "welsh_authority_text": {
+        "section/49/1": "Daw adrannau 46, 48, 50 a'r adran hon i rym ar ddiwedd cyfnod o ddau fis sy'n dechrau ar y diwrnod y cymeradwyir y Mesur hwn gan Ei Mawrhydi yn Ei Chyngor.",
+        "section/49/2": "Daw gweddill darpariaethau'r Mesur hwn i rym ar y diwrnod y bydd Gweinidogion Cymru yn ei bennu drwy orchymyn. Caniateir i ddiwrnodau gwahanol gael eu pennu at ddibenion gwahanol."
+      }
+    },
+    "mwa/2009/2": {
+      "act": "mwa/2009/2",
+      "addresses_bound": 41,
+      "addresses_withheld": 642,
+      "approval": "2009-06-10",
+      "approval_source": "bilingual_xml",
+      "authority_text": {
+        "section/53/1": "Sections 48 to 50, 51(4) to (7), 54 and this section come into force on the day on which this Measure is approved by Her Majesty in Council.",
+        "section/53/2": "The other provisions of this Measure come into force on such day as the Welsh Ministers may by order appoint.",
+        "section/53/3": "An order under subsection (2) may appoint different days for different purposes."
+      },
+      "bindings": [
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/2/section/53/1",
+          "day": "2009-06-10",
+          "roots": [
+            "section/48",
+            "section/49",
+            "section/50",
+            "section/51/4",
+            "section/51/5",
+            "section/51/6",
+            "section/51/7",
+            "section/53",
+            "section/54"
+          ]
+        }
+      ],
+      "clocks": {
+        "section/48": "approval",
+        "section/49": "approval",
+        "section/50": "approval",
+        "section/51/4": "approval",
+        "section/51/5": "approval",
+        "section/51/6": "approval",
+        "section/51/7": "approval",
+        "section/53": "approval",
+        "section/54": "approval"
+      },
+      "dated": [
+        "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/data.xml",
+        "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/welsh/data.xml"
+      ],
+      "day": "2009-06-10",
+      "deferred": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "section/24",
+        "section/25",
+        "section/26",
+        "section/27",
+        "section/28",
+        "section/29",
+        "section/30",
+        "section/31",
+        "section/32",
+        "section/33",
+        "section/34",
+        "section/35",
+        "section/36",
+        "section/37",
+        "section/38",
+        "section/39",
+        "section/40",
+        "section/41",
+        "section/42",
+        "section/43",
+        "section/44",
+        "section/45",
+        "section/46",
+        "section/47",
+        "section/52",
+        "schedule/1/paragraph/1",
+        "schedule/1/paragraph/2",
+        "schedule/1/paragraph/3",
+        "schedule/1/paragraph/4",
+        "schedule/1/paragraph/5",
+        "schedule/1/paragraph/6",
+        "schedule/1/paragraph/7",
+        "schedule/1/paragraph/8",
+        "schedule/1/paragraph/9",
+        "schedule/1/paragraph/10",
+        "schedule/1/paragraph/11",
+        "schedule/1/paragraph/12",
+        "schedule/1/paragraph/13",
+        "schedule/1/paragraph/14",
+        "schedule/1/paragraph/15",
+        "schedule/1/paragraph/16",
+        "schedule/1/paragraph/17",
+        "schedule/1/paragraph/18",
+        "schedule/1/paragraph/19",
+        "schedule/1/paragraph/20",
+        "schedule/1/paragraph/21",
+        "schedule/1/paragraph/22",
+        "schedule/1/paragraph/23",
+        "schedule/1/paragraph/24",
+        "schedule/1/paragraph/25",
+        "schedule/1/paragraph/26",
+        "schedule/1/paragraph/27",
+        "schedule/1/paragraph/28",
+        "schedule/1/paragraph/29",
+        "schedule/1/paragraph/30",
+        "schedule/1/paragraph/31",
+        "schedule/1/paragraph/32",
+        "schedule/1/paragraph/33",
+        "schedule/1/paragraph/34",
+        "schedule/1/paragraph/35",
+        "schedule/1/paragraph/36",
+        "schedule/2/paragraph/1",
+        "schedule/2/paragraph/2",
+        "schedule/2/paragraph/3",
+        "schedule/2/paragraph/4",
+        "schedule/2/paragraph/5",
+        "schedule/2/paragraph/6",
+        "schedule/3/paragraph/1",
+        "schedule/3/paragraph/2",
+        "schedule/3/paragraph/3",
+        "schedule/3/paragraph/4",
+        "schedule/3/paragraph/5",
+        "schedule/3/paragraph/6",
+        "schedule/3/paragraph/7",
+        "schedule/3/paragraph/8",
+        "schedule/3/paragraph/9",
+        "section/51/1",
+        "section/51/2",
+        "section/51/3",
+        "schedule/4"
+      ],
+      "domain": {
+        "schedule/1": "order",
+        "schedule/1/paragraph/1": "order",
+        "schedule/1/paragraph/10": "order",
+        "schedule/1/paragraph/11": "order",
+        "schedule/1/paragraph/12": "order",
+        "schedule/1/paragraph/13": "order",
+        "schedule/1/paragraph/14": "order",
+        "schedule/1/paragraph/15": "order",
+        "schedule/1/paragraph/16": "order",
+        "schedule/1/paragraph/17": "order",
+        "schedule/1/paragraph/18": "order",
+        "schedule/1/paragraph/19": "order",
+        "schedule/1/paragraph/2": "order",
+        "schedule/1/paragraph/20": "order",
+        "schedule/1/paragraph/21": "order",
+        "schedule/1/paragraph/22": "order",
+        "schedule/1/paragraph/23": "order",
+        "schedule/1/paragraph/24": "order",
+        "schedule/1/paragraph/25": "order",
+        "schedule/1/paragraph/26": "order",
+        "schedule/1/paragraph/27": "order",
+        "schedule/1/paragraph/28": "order",
+        "schedule/1/paragraph/29": "order",
+        "schedule/1/paragraph/3": "order",
+        "schedule/1/paragraph/30": "order",
+        "schedule/1/paragraph/31": "order",
+        "schedule/1/paragraph/32": "order",
+        "schedule/1/paragraph/33": "order",
+        "schedule/1/paragraph/34": "order",
+        "schedule/1/paragraph/35": "order",
+        "schedule/1/paragraph/36": "order",
+        "schedule/1/paragraph/4": "order",
+        "schedule/1/paragraph/5": "order",
+        "schedule/1/paragraph/6": "order",
+        "schedule/1/paragraph/7": "order",
+        "schedule/1/paragraph/8": "order",
+        "schedule/1/paragraph/9": "order",
+        "schedule/2": "order",
+        "schedule/2/paragraph/1": "order",
+        "schedule/2/paragraph/2": "order",
+        "schedule/2/paragraph/3": "order",
+        "schedule/2/paragraph/4": "order",
+        "schedule/2/paragraph/5": "order",
+        "schedule/2/paragraph/6": "order",
+        "schedule/3": "order",
+        "schedule/3/paragraph/1": "order",
+        "schedule/3/paragraph/2": "order",
+        "schedule/3/paragraph/3": "order",
+        "schedule/3/paragraph/4": "order",
+        "schedule/3/paragraph/5": "order",
+        "schedule/3/paragraph/6": "order",
+        "schedule/3/paragraph/7": "order",
+        "schedule/3/paragraph/8": "order",
+        "schedule/3/paragraph/9": "order",
+        "schedule/4": "order",
+        "section/1": "order",
+        "section/10": "order",
+        "section/11": "order",
+        "section/12": "order",
+        "section/13": "order",
+        "section/14": "order",
+        "section/15": "order",
+        "section/16": "order",
+        "section/17": "order",
+        "section/18": "order",
+        "section/19": "order",
+        "section/2": "order",
+        "section/20": "order",
+        "section/21": "order",
+        "section/22": "order",
+        "section/23": "order",
+        "section/24": "order",
+        "section/25": "order",
+        "section/26": "order",
+        "section/27": "order",
+        "section/28": "order",
+        "section/29": "order",
+        "section/3": "order",
+        "section/30": "order",
+        "section/31": "order",
+        "section/32": "order",
+        "section/33": "order",
+        "section/34": "order",
+        "section/35": "order",
+        "section/36": "order",
+        "section/37": "order",
+        "section/38": "order",
+        "section/39": "order",
+        "section/4": "order",
+        "section/40": "order",
+        "section/41": "order",
+        "section/42": "order",
+        "section/43": "order",
+        "section/44": "order",
+        "section/45": "order",
+        "section/46": "order",
+        "section/47": "order",
+        "section/48": "approval",
+        "section/49": "approval",
+        "section/5": "order",
+        "section/50": "approval",
+        "section/51": "mixed",
+        "section/51/1": "order",
+        "section/51/2": "order",
+        "section/51/3": "order",
+        "section/51/4": "approval",
+        "section/51/5": "approval",
+        "section/51/6": "approval",
+        "section/51/7": "approval",
+        "section/52": "order",
+        "section/53": "approval",
+        "section/54": "approval",
+        "section/6": "order",
+        "section/7": "order",
+        "section/8": "order",
+        "section/9": "order"
+      },
+      "effect_check": {
+        "gaps": [
+          "section/51/1",
+          "section/51/2",
+          "section/51/3"
+        ],
+        "other_commencement_records": {
+          "wsi/2009/1796": 17,
+          "wsi/2009/3272": 97
+        },
+        "records": [
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c31ce014024f14dcf53f53feafa8d729",
+            "paths": [
+              "section/1"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-52ed3d84e128f16a7e1bc827bfb88d1c",
+            "paths": [
+              "section/2"
+            ],
+            "qualification": "whole",
+            "status": "indirectGateway",
+            "target": "s. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-999a67f3fb3ab56290119e6d6af8b68f",
+            "paths": [
+              "section/3"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ef64973a5a1efa1e505f5a1324a77246",
+            "paths": [
+              "section/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-5a353f4196ad415cfa6394264b6bbe7f",
+            "paths": [
+              "section/5"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-f886edf4baad52b798e9520f1abead9c",
+            "paths": [
+              "section/6"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-28a5018d45dfdd77dc300cb50ab46f07",
+            "paths": [
+              "section/7"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ef591c701d5430a87ccb36f3c3d0fe7e",
+            "paths": [
+              "section/8"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-329b1bde8f809c3f48d7801048e49497",
+            "paths": [
+              "section/9"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3edada7eca8370a0ef472028feb3e75d",
+            "paths": [
+              "section/10"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-5f0575961f10e436e8fffecd8c2a8de2",
+            "paths": [
+              "section/11"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-623c3233ef0f822066536b6f401bdb5e",
+            "paths": [
+              "section/12"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-b27fe7685f2b657dd82aa57c5cee72d9",
+            "paths": [
+              "section/13"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-7cc70d61d327b77398cf7c71032dc9d1",
+            "paths": [
+              "section/14"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-af510f6e6db404eb22eac7d06ca5b7c7",
+            "paths": [
+              "section/15"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-2d31e7202004a4fce6b1c7f0f1818687",
+            "paths": [
+              "section/16"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-30f56c68e70ed0467759087b2b8296e4",
+            "paths": [
+              "section/17"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-aebc3f68a8aaf581db76e3da2e824cf8",
+            "paths": [
+              "section/18"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-cb7fec1d52e289a706b66cd08e2fd3f4",
+            "paths": [
+              "section/19"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-608626cf90a82ed0d88d43ce8e777dfb",
+            "paths": [
+              "section/20"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-eb4b47703df0b36c0f0cd440d7667eee",
+            "paths": [
+              "section/21"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-012a19077fdc10d9681a04944974c5a0",
+            "paths": [
+              "section/22"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 22"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ac3f7999f8b82d4d43128b8154fb33b9",
+            "paths": [
+              "section/23"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 23"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e2933f29996351103c0a5c242394f68a",
+            "paths": [
+              "section/24"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 24"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3250488c995b612e1048714059705507",
+            "paths": [
+              "section/25"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 25"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c287e80d1019b5be1ebc46d424727e4a",
+            "paths": [
+              "section/26"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 26"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-95c3bf673e5138426928d2b7a8679bab",
+            "paths": [
+              "section/27"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 27"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-6f44e90d70218fcfcc35bccd0f2a8a4c",
+            "paths": [
+              "section/28"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 28"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3cf526700b0c7d2788024674fa167afe",
+            "paths": [
+              "section/29"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 29"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-20167d8abf3e116d6d28fd1cfbfdf8ff",
+            "paths": [
+              "section/30"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 30"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-0296701544748e3f12580a2f05b1ef25",
+            "paths": [
+              "section/31"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 31"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c0c0a6a6f3583d334eba773953db03f0",
+            "paths": [
+              "section/32"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 32"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-65a28d2176e99ebd5bb3e1ecf66b41f7",
+            "paths": [
+              "section/33"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 33"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ea610a9f41c177f43982ab37df8ed98e",
+            "paths": [
+              "section/34"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 34"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-2f5a817700bbfdca0f86a69145846d9b",
+            "paths": [
+              "section/35"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 35"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-6a0bb08efaf09ac118ddb63f2638fbef",
+            "paths": [
+              "section/36"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 36"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-d8db32272a8ff869c037fa26d7a96316",
+            "paths": [
+              "section/37"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 37"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e6effb39b359daf077f664432ef6963a",
+            "paths": [
+              "section/38"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 38"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-7a394b67a4be792a05fce1fce43edffd",
+            "paths": [
+              "section/39"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 39"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3bbd9d787cffc8123ff730a29e4058ee",
+            "paths": [
+              "section/40"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 40"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e63951373a6984e3c35d8548c96b62e2",
+            "paths": [
+              "section/41"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 41"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-b8e107ad3ae44b5dfca1ec63c3aff50f",
+            "paths": [
+              "section/42"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 42"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-4e2654c49182410623e0823d215dd36c",
+            "paths": [
+              "section/43"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 43"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-f050febe9935d1ec816e10fd786d6fc4",
+            "paths": [
+              "section/44"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 44"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-7100c72f1fafc69c25fa5d7ba2a5d42d",
+            "paths": [
+              "section/45"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 45"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-33845c249439533948be75f1ccad0e8b",
+            "paths": [
+              "section/46"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 46"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-6cd59098d570a097731ec3a2015f4f34",
+            "paths": [
+              "section/47"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 47"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-320921af80e3ef8cec490083d5be5f3f",
+            "paths": [
+              "section/48"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 48"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-3372470bec4c010f8ad6f599a495c597",
+            "paths": [
+              "section/49"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 49"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-0f30b27f01db8caf5f74805c3e48b77d",
+            "paths": [
+              "section/50"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 50"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-7bc022401356927a94140f7f673d851c",
+            "paths": [
+              "section/51/4",
+              "section/51/5",
+              "section/51/6",
+              "section/51/7"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 51(4)-(7)"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-b1ac8464752e8880b928fcb0bf36a53b",
+            "paths": [
+              "section/52"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 52"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-90866ca0956162a9b47f8f1165dc1677",
+            "paths": [
+              "section/53"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 53"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/1"
+            ],
+            "feed_day": "2009-06-10",
+            "governing": "mwa/2009/2/section/53/1",
+            "id": "key-7f81c81a877376b4ca66e88db6062a6d",
+            "paths": [
+              "section/54"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 54"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-5f755b90b7dc369de6fd78aca720a773",
+            "paths": [
+              "schedule/1/paragraph/1"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-797ad69ecf51cc3db594e93b92c56467",
+            "paths": [
+              "schedule/1/paragraph/2"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-9a48eed8852054247d383e306888ad03",
+            "paths": [
+              "schedule/1/paragraph/3"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-de83b463c96d3cce96f576577058c21f",
+            "paths": [
+              "schedule/1/paragraph/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ac028bdcab871583f67d97571f26cf52",
+            "paths": [
+              "schedule/1/paragraph/5"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-deeef5df8ee1d19d0c5604721a3705be",
+            "paths": [
+              "schedule/1/paragraph/6"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-4727512345320325f4d0828b8408f5cd",
+            "paths": [
+              "schedule/1/paragraph/7"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-36b5f3ce849b8efc722445395e4091ce",
+            "paths": [
+              "schedule/1/paragraph/8"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-fe02ba706bdb39d02f3ffcca48d76ff6",
+            "paths": [
+              "schedule/1/paragraph/9"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-26dbc195fa0f988fc5cdb8b67353669c",
+            "paths": [
+              "schedule/1/paragraph/10"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-a3e30a8c448d298fb9280f8d2f49bb2a",
+            "paths": [
+              "schedule/1/paragraph/11"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-24d96f369b314453479070b228e25030",
+            "paths": [
+              "schedule/1/paragraph/12"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-a1b8cf08ff80438cf542f3b6549dae47",
+            "paths": [
+              "schedule/1/paragraph/13"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-504231d549e413d0a1b24d311f869caa",
+            "paths": [
+              "schedule/1/paragraph/14"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-16da5dcac067de0a3e2452338060ae0a",
+            "paths": [
+              "schedule/1/paragraph/15"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-b88d66672f7998319c1b136a7c6d6582",
+            "paths": [
+              "schedule/1/paragraph/16"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-acc57a8d0650de4424e034ac357f5a45",
+            "paths": [
+              "schedule/1/paragraph/17"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-1740dedf76fc76b21750c8835295dff5",
+            "paths": [
+              "schedule/1/paragraph/18"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e031f49e72d0fbf35471cc3c52c394e6",
+            "paths": [
+              "schedule/1/paragraph/19"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-ee74972dae23e863e4a4da821d288705",
+            "paths": [
+              "schedule/1/paragraph/20"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-155ac549c88b5399281bad18b37dd0ae",
+            "paths": [
+              "schedule/1/paragraph/21"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-036b7413020fa53f8779078fe4ed266e",
+            "paths": [
+              "schedule/1/paragraph/22"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 22"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-0776b6c7a7a46deecdac4454e69b503b",
+            "paths": [
+              "schedule/1/paragraph/23"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 23"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c21be77052ea16f2c7894e40ca0586bd",
+            "paths": [
+              "schedule/1/paragraph/24"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 24"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3862dd65a14331e246dff2c093733648",
+            "paths": [
+              "schedule/1/paragraph/25"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 25"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-618db9d3a462806b51fe5c0c7a579d28",
+            "paths": [
+              "schedule/1/paragraph/26"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 26"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-4aa870894719ee5b92132c0c65a07323",
+            "paths": [
+              "schedule/1/paragraph/27"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 27"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-d8b62fda41c4d06edf6e8149333cddef",
+            "paths": [
+              "schedule/1/paragraph/28"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 28"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-f09e02603d7297f6cab540aefb0c68b4",
+            "paths": [
+              "schedule/1/paragraph/29"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 29"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c9838977f22511d38565db6c22bacf92",
+            "paths": [
+              "schedule/1/paragraph/30"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 30"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-4005054b90211806781885be8980949e",
+            "paths": [
+              "schedule/1/paragraph/31"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 31"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c051c4ac950e49e59fca3c9adcb5101f",
+            "paths": [
+              "schedule/1/paragraph/32"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 32"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e83ea2acca24f5c49621d2a2b5a55492",
+            "paths": [
+              "schedule/1/paragraph/33"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 33"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-bb746e80dcacee99b21568521e0113a7",
+            "paths": [
+              "schedule/1/paragraph/34"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 34"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-e4a50ea57a422c95ac3b486cfa3d9832",
+            "paths": [
+              "schedule/1/paragraph/35"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 35"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-9e0579fa438a41fc0d8d640aaa3f851b",
+            "paths": [
+              "schedule/1/paragraph/36"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 1 para. 36"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-eff400cb0d900ec06696ca856ef613c8",
+            "paths": [
+              "schedule/2/paragraph/1"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-274b20a364f8ec70240c4b0a00a2a24f",
+            "paths": [
+              "schedule/2/paragraph/2"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-9fe5335582ea809e8f71ee8374febcf3",
+            "paths": [
+              "schedule/2/paragraph/3"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3ba8bd5c4f362e90e0a382009a00a7d6",
+            "paths": [
+              "schedule/2/paragraph/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-1579cb3632a08726f4583bdff3642c96",
+            "paths": [
+              "schedule/2/paragraph/5"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-57401a0fb9e8f4c5e6da8e16346d78c3",
+            "paths": [
+              "schedule/2/paragraph/6"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 2 para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-964d4a174fdea78faccf460e03ca5640",
+            "paths": [
+              "schedule/3/paragraph/1"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-1a9c10c78bef5b5a48b3d5e5428e6b54",
+            "paths": [
+              "schedule/3/paragraph/2"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-5ab3cf167dd3f5d4872b8fbe87c170ba",
+            "paths": [
+              "schedule/3/paragraph/3"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-51b31445479a015f62c5d9c6a2a0bed5",
+            "paths": [
+              "schedule/3/paragraph/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-f15408f38888b1a0768e196ca637d535",
+            "paths": [
+              "schedule/3/paragraph/5"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-1511bd2d9b55daeaa4fc04a5ce1cb38c",
+            "paths": [
+              "schedule/3/paragraph/6"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-3c973c502d80c9154040886d9e98cc3c",
+            "paths": [
+              "schedule/3/paragraph/7"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-cbdb1c9eec94241c3ec1c9f1efe75f26",
+            "paths": [
+              "schedule/3/paragraph/8"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-bb627444aff8dcd0b895b49390847ed8",
+            "paths": [
+              "schedule/3/paragraph/9"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 3 para. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/2/section/53/2"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/2/section/53/2",
+            "id": "key-c15058f2f506cd7e13fd84644ad830d1",
+            "paths": [
+              "schedule/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "Sch. 4"
+          }
+        ],
+        "statuses": {
+          "appointmentRequired": 99,
+          "directDayAgrees": 6,
+          "indirectGateway": 1
+        }
+      },
+      "event": "approvalInCouncil",
+      "feed": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "71975126733d13dd32a37ca68a64f96ef5b44744947365e98ade4fe67224f00f",
+            "start": 1,
+            "updated": "2026-12-12T20:14:12.29836Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "2db79fc6a611d1aac165195ba4438a3837353ad59459862a02d534f91611b721",
+            "start": 101,
+            "updated": "2026-12-12T20:14:26.000537Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=2"
+          },
+          {
+            "effect_entries": 80,
+            "entries": 80,
+            "sha256": "c368c5c5b428a2126439922ee914804360d3f48c9ecccb44647fd57e672f888d",
+            "start": 201,
+            "updated": "2026-12-12T20:14:32.031072Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=3"
+          }
+        ],
+        "path": "/changes/affected/mwa/2009/2/data.feed",
+        "total_reported": 280,
+        "unique_entries": 280
+      },
+      "headings": {
+        "section/53": "Commencement"
+      },
+      "maker": "welshPrimaryUnder1978",
+      "metadata_date": "2009-07-23",
+      "orders_required": [
+        "mwa/2009/2/section/53/2"
+      ],
+      "original_addresses": 683,
+      "originals": {
+        "original": {
+          "sha256": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+          "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml"
+        },
+        "original_cy": {
+          "sha256": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770",
+          "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml"
+        }
+      },
+      "other_timing_references": {
+        "section/51/5/a": {
+          "cy": "darparu bod unrhyw ddiwygiad neu unrhyw ddarpariaeth arall a wneir drwy'r Mesur hwn ac sy'n dod i rym cyn y bydd unrhyw ddarpariaeth arall wedi dod i rym yn cael effaith, hyd nes y bydd y ddarpariaeth arall honno wedi dod i rym, gydag addasiadau penodedig, a",
+          "en": "provide for any amendment or other provision made by this Measure which comes into force before any other provision has come into force to have effect, until that other provision has come into force, with specified modifications, and",
+          "interpretation": "power to modify during staggered operation"
+        }
+      },
+      "passed": "2009-04-28",
+      "qualifications": {
+        "section/53/3": "different days may apply to different purposes"
+      },
+      "readings": [
+        {
+          "clause": "section/53/1",
+          "clock": "approval",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2009-06-10"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading2_1",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0
+          }
+        },
+        {
+          "clause": "section/53/2",
+          "clock": "order",
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading2_2",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers"
+          }
+        }
+      ],
+      "scope_counts": {
+        "approval": 41,
+        "mixed": 1,
+        "order": 641
+      },
+      "title": "Local Government (Wales) Measure 2009",
+      "unparsed": [],
+      "welsh_authority_text": {
+        "section/53/1": "Daw adrannau 48 i 50, 51(4) i (7), 54 a'r adran hon i rym ar y diwrnod y caiff y Mesur hwn ei gymeradwyo gan ei Mawrhydi yn Ei Chyngor.",
+        "section/53/2": "Daw darpariaethau eraill y Mesur hwn i rym ar y diwrnod y bydd Gweinidogion Cymru yn ei bennu drwy orchymyn.",
+        "section/53/3": "Caiff gorchymyn o dan is-adran (2) bennu gwahanol ddiwrnodau at wahanol ddibenion."
+      }
+    },
+    "mwa/2009/3": {
+      "act": "mwa/2009/3",
+      "addresses_bound": 5,
+      "addresses_withheld": 69,
+      "approval": "2009-10-15",
+      "approval_source": "bilingual_xml",
+      "authority_text": {
+        "section/12/1": "This Measure may be referred to as the Healthy Eating in Schools (Wales) Measure 2009.",
+        "section/12/2": "This section comes into force on the day on which this Measure is approved by Her Majesty in Council.",
+        "section/12/3": "The remaining provisions of this Measure come into force on such day or days as the Welsh Ministers may appoint by order.",
+        "section/12/4": "This Measure is to be included in the list of Education Acts set out in section 578 of the Education Act 1996."
+      },
+      "bindings": [
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/3/section/12/2",
+          "day": "2009-10-15",
+          "roots": [
+            "section/12"
+          ]
+        }
+      ],
+      "clocks": {
+        "section/12": "approval"
+      },
+      "dated": [
+        "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/data.xml",
+        "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/welsh/data.xml"
+      ],
+      "day": "2009-10-15",
+      "deferred": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11"
+      ],
+      "domain": {
+        "section/1": "order",
+        "section/10": "order",
+        "section/11": "order",
+        "section/12": "approval",
+        "section/2": "order",
+        "section/3": "order",
+        "section/4": "order",
+        "section/5": "order",
+        "section/6": "order",
+        "section/7": "order",
+        "section/8": "order",
+        "section/9": "order"
+      },
+      "effect_check": {
+        "gaps": [],
+        "other_commencement_records": {
+          "wsi/2013/1985": 11
+        },
+        "records": [
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-227e97a803ddcf8e5942705845efafe4",
+            "paths": [
+              "section/1"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-cbd9ee006dffc1ec0736b9c785e22e45",
+            "paths": [
+              "section/2"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-4a57d5bd5ce0505db92a7192847d16f9",
+            "paths": [
+              "section/3"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-1f5fafcd00ae7a0e5bef728579baa872",
+            "paths": [
+              "section/4"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-dd9cb19503e057082871b06c669a6599",
+            "paths": [
+              "section/5"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-fa9dbba89312a8bfbd68cb9242a473c3",
+            "paths": [
+              "section/6"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-5576d1c0aecd19a6201f201440ba1e02",
+            "paths": [
+              "section/7"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-529f80f27e54e70ba7e277b404143447",
+            "paths": [
+              "section/8"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-1e82c7b5d3bc3f7ab847c4b055bafe39",
+            "paths": [
+              "section/9"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-5b1861c40341d71137469a0a928e632b",
+            "paths": [
+              "section/10"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/3/section/12/3",
+            "id": "key-a5cfbf0ddeafca47bfcd04389f568695",
+            "paths": [
+              "section/11"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/3/section/12/2"
+            ],
+            "feed_day": "2009-10-15",
+            "governing": "mwa/2009/3/section/12/2",
+            "id": "key-d6083ae0f70b7e648164505f79c60b17",
+            "paths": [
+              "section/12"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 12"
+          }
+        ],
+        "statuses": {
+          "appointmentRequired": 11,
+          "directDayAgrees": 1
+        }
+      },
+      "event": "approvalInCouncil",
+      "feed": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 28,
+            "entries": 28,
+            "sha256": "75ff06993fb105260061e19232a508613733a259668dcf69560fb83892bf91fd",
+            "start": 1,
+            "updated": "2026-12-12T20:35:51.702914Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/3/data.feed?results-count=500"
+          }
+        ],
+        "path": "/changes/affected/mwa/2009/3/data.feed",
+        "total_reported": 28,
+        "unique_entries": 28
+      },
+      "headings": {
+        "section/12": "Short title and commencement"
+      },
+      "maker": "welshPrimaryUnder1978",
+      "metadata_date": "2009-10-28",
+      "orders_required": [
+        "mwa/2009/3/section/12/3"
+      ],
+      "original_addresses": 74,
+      "originals": {
+        "original": {
+          "sha256": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+          "url": "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml"
+        },
+        "original_cy": {
+          "sha256": "8a122e90cc74e963d44dae9bb1e3e04e577b0cf2bea8d71d9381cdfec5fd8aae",
+          "url": "https://www.legislation.gov.uk/mwa/2009/3/enacted/welsh/data.xml"
+        }
+      },
+      "other_timing_references": {
+        "section/9": {
+          "cy": "Mae unrhyw reoliadau a wnaed o dan adran 114A o Ddeddf 1998 gan y Cynulliad a gyfansoddwyd gan Ddeddf Llywodraeth Cymru 1998 neu gan Weinidogion Cymru neu sy'n effeithiol fel pe baent wedi'u gwneud o dan yr adran honno yn rhinwedd adran 86(3) o Ddeddf Addysg ac Arolygiadau 2006 ac sy'n effeithiol yn union cyn i'r adran hon gychwyn yn effeithiol o ran Cymru ar ôl iddi gychwyn fel pe baent wedi'u gwneud gan Weinidogion Cymru o dan adran 7 o'r Mesur hwn.",
+          "en": "Any regulations made under section 114A of the 1998 Act by the Assembly constituted by the Government of Wales Act 1998 or by the Welsh Ministers or which have effect as if made under that section by virtue of section 86(3) of the Education and Inspections Act 2006 and which have effect immediately before the commencement of this section have effect in relation to Wales after that commencement as if made by the Welsh Ministers under section 4 of this Measure.",
+          "interpretation": "saving for earlier regulations"
+        }
+      },
+      "passed": "2009-07-08",
+      "qualifications": {},
+      "readings": [
+        {
+          "clause": "section/12/2",
+          "clock": "approval",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2009-10-15"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading3_1",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0
+          }
+        },
+        {
+          "clause": "section/12/3",
+          "clock": "order",
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading3_2",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers"
+          }
+        }
+      ],
+      "scope_counts": {
+        "approval": 5,
+        "order": 69
+      },
+      "title": "Healthy Eating in Schools (Wales) Measure 2009",
+      "unparsed": [],
+      "welsh_authority_text": {
+        "section/12/1": "Enw'r Mesur hwn yw Mesur Bwyta'n Iach mewn Ysgolion (Cymru) 2009.",
+        "section/12/2": "Daw'r adran hon i rym ar y diwrnod y cymeradwyir y Mesur hwn gan Ei Mawrhydi yn Ei Chyngor.",
+        "section/12/3": "Daw gweddill darpariaethau'r Mesur hwn i rym ar y cyfryw ddydd neu ddyddiau a benodir gan Weinidogion Cymru drwy orchymyn.",
+        "section/12/4": "Mae'r Mesur hwn i'w gynnwys yn y rhestr o Ddeddfau Addysg a geir yn adran 578 o Ddeddf Addysg 1996."
+      }
+    },
+    "mwa/2009/4": {
+      "act": "mwa/2009/4",
+      "addresses_bound": 71,
+      "addresses_withheld": 128,
+      "approval": "2009-12-09",
+      "approval_source": "bilingual_xml",
+      "authority_text": {
+        "section/21/1": "This Measure may be referred to as the National Assembly for Wales Commissioner for Standards Measure 2009.",
+        "section/21/2": "This Measure comes into force as follows—",
+        "section/21/2/a": "this section and sections 1, 3 (including the Schedule) and 20 come into force on the day after that on which this Measure is approved by Her Majesty in Council, and",
+        "section/21/2/b": "the remaining provisions of this Measure come into force on the day after that on which notice under subsection (3) is published.",
+        "section/21/3": "The Clerk must, as soon as is reasonably practicable after the first appointment of a Commissioner under this Measure takes effect, cause to be published, in at least one newspaper circulating in Wales, notice of—",
+        "section/21/3/a": "the fact that the appointment in question has taken effect, and",
+        "section/21/3/b": "the fact that by reason of the publication of the notice all provisions of this Measure (other than those already in force) will come into force on the day after the day on which it is published."
+      },
+      "bindings": [
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/4/section/21/2/a",
+          "day": "2009-12-10",
+          "roots": [
+            "section/1",
+            "section/3",
+            "section/20",
+            "section/21",
+            "schedule"
+          ]
+        }
+      ],
+      "clocks": {
+        "schedule": "nextDay",
+        "section/1": "nextDay",
+        "section/20": "nextDay",
+        "section/21": "nextDay",
+        "section/3": "nextDay"
+      },
+      "dated": [
+        "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/data.xml",
+        "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/welsh/data.xml"
+      ],
+      "day": "2009-12-09",
+      "deferred": [
+        "section/2",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19"
+      ],
+      "domain": {
+        "schedule": "nextDay",
+        "schedule/paragraph/1": "nextDay",
+        "schedule/paragraph/2": "nextDay",
+        "schedule/paragraph/3": "nextDay",
+        "schedule/paragraph/4": "nextDay",
+        "schedule/paragraph/5": "nextDay",
+        "schedule/paragraph/6": "nextDay",
+        "schedule/paragraph/7": "nextDay",
+        "section/1": "nextDay",
+        "section/10": "afterNotice",
+        "section/11": "afterNotice",
+        "section/12": "afterNotice",
+        "section/13": "afterNotice",
+        "section/14": "afterNotice",
+        "section/15": "afterNotice",
+        "section/16": "afterNotice",
+        "section/17": "afterNotice",
+        "section/18": "afterNotice",
+        "section/19": "afterNotice",
+        "section/2": "afterNotice",
+        "section/20": "nextDay",
+        "section/21": "nextDay",
+        "section/3": "nextDay",
+        "section/4": "afterNotice",
+        "section/5": "afterNotice",
+        "section/6": "afterNotice",
+        "section/7": "afterNotice",
+        "section/8": "afterNotice",
+        "section/9": "afterNotice"
+      },
+      "effect_check": {
+        "gaps": [],
+        "other_commencement_records": {},
+        "records": [
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-6e63bf2200454a68d1d77c5197932bff",
+            "paths": [
+              "section/1"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-ca430a3e4826a9f4e72cddd5cfb7d30b",
+            "paths": [
+              "section/2"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-e5d0cf86ea1349979c8a73e91920f881",
+            "paths": [
+              "section/3"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-0e6feec52b5eaec1bfe508b467f0d151",
+            "paths": [
+              "section/4"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-cf4a763fde19fed39f5c7e5e13b4c079",
+            "paths": [
+              "section/5"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-3973d68cdc73d42794c01e06ee5b496c",
+            "paths": [
+              "section/6"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-7af2e8f36c0a298a9910f10d144cd544",
+            "paths": [
+              "section/7"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-7a83c196c51bf194b5bda6ec5ce2d906",
+            "paths": [
+              "section/8"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-f11f9c4a126dfc5449f4bcbf3b027484",
+            "paths": [
+              "section/9"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-3e7e86caec283911e959332dce083de8",
+            "paths": [
+              "section/10"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-5d42a4fd0002fcd88ff5aaa5ac00baca",
+            "paths": [
+              "section/11"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-48536f933316f57f2b339283e6538a3c",
+            "paths": [
+              "section/12"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-210951426cb1d8dd3ffb6eb5c1dce97a",
+            "paths": [
+              "section/13"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-5278e3cba442fb7e9bab3bcd2f833f7f",
+            "paths": [
+              "section/14"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-de055ed31e34423f3d9b9c53c917aab7",
+            "paths": [
+              "section/15"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-f62c3cc6dec9c36c42e02a83043955dc",
+            "paths": [
+              "section/16"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-290f0edd7ac3868e7feb5e14b99947b9",
+            "paths": [
+              "section/17"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-b0de8493651ac0aba10b5536b849b1ef",
+            "paths": [
+              "section/18"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/b",
+              "mwa/2009/4/section/21/3"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/b",
+            "id": "key-b33c08af510f4419f9b08ab60c4d05bc",
+            "paths": [
+              "section/19"
+            ],
+            "qualification": "qualified",
+            "status": "noticeConditionOnly",
+            "target": "s. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-1f5eabafbd71a86f897b84834a8986c0",
+            "paths": [
+              "section/20"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-91f562095c15d09cbe6039f58ed886c9",
+            "paths": [
+              "section/21"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-e5e99fe7b18fd372282d3b2a1e52eef5",
+            "paths": [
+              "schedule/paragraph/1"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-6ef77b25b99986134202ce7ef4654b22",
+            "paths": [
+              "schedule/paragraph/2"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-f49f6c8bdd32e89c5f0c74b8792cd712",
+            "paths": [
+              "schedule/paragraph/3"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-0149dfcddcc4cfb5187ea1b19c2d94a6",
+            "paths": [
+              "schedule/paragraph/4"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-9f21934197c63f56a8e7d79dc97d6885",
+            "paths": [
+              "schedule/paragraph/5"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-0551b2e2d287a0247b65abf8ac7f74cf",
+            "paths": [
+              "schedule/paragraph/6"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/4/section/21/2/a"
+            ],
+            "feed_day": "2009-12-10",
+            "governing": "mwa/2009/4/section/21/2/a",
+            "id": "key-2671ac9245e241305494c5c3e6e40297",
+            "paths": [
+              "schedule/paragraph/7"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 7"
+          }
+        ],
+        "statuses": {
+          "directDayAgrees": 11,
+          "noticeConditionOnly": 17
+        }
+      },
+      "event": "approvalInCouncil",
+      "feed": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 102,
+            "entries": 102,
+            "sha256": "48f8f7a6c61a562692862a156adea4cc8db747f87806c3f84326bc83a3c5813a",
+            "start": 1,
+            "updated": "2026-12-12T20:38:09.295838Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/4/data.feed?results-count=500"
+          }
+        ],
+        "path": "/changes/affected/mwa/2009/4/data.feed",
+        "total_reported": 102,
+        "unique_entries": 102
+      },
+      "headings": {
+        "section/21": "Short title and commencement"
+      },
+      "maker": "welshPrimaryUnder1978",
+      "metadata_date": "2009-12-15",
+      "orders_required": [],
+      "original_addresses": 199,
+      "originals": {
+        "original": {
+          "sha256": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+          "url": "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml"
+        },
+        "original_cy": {
+          "sha256": "ad9303c92f448f9b5b0a8e7824232c81b1873f08cc1e3cabb210b2a8bd8e2462",
+          "url": "https://www.legislation.gov.uk/mwa/2009/4/enacted/welsh/data.xml"
+        }
+      },
+      "other_timing_references": {
+        "section/1/3/b": {
+          "cy": "wedi bod yn Aelod Cynulliad ar unrhyw adeg yn ystod y cyfnod o 2 flynedd cyn y dyddiad y mae'r penodiad i ddod i rym,",
+          "en": "has been an Assembly Member at any time during the period of 2 years prior to the date when the appointment is to take effect,",
+          "interpretation": "eligibility for appointment"
+        },
+        "section/1/3/d": {
+          "cy": "wedi bod yn aelod o staff y Cynulliad ar unrhyw adeg yn ystod y cyfnod o 2 flynedd cyn y dyddiad y mae'r penodiad i ddod i rym,",
+          "en": "has been a member of the staff of the Assembly at any time during the period of 2 years prior to the date when the appointment is to take effect,",
+          "interpretation": "eligibility for appointment"
+        },
+        "section/1/3/f": {
+          "cy": "wedi bod yn aelod o staff Llywodraeth Cynulliad Cymru ar unrhyw adeg yn ystod y cyfnod o 2 flynedd cyn y dyddiad y mae'r penodiad i ddod i rym.",
+          "en": "has been a member of the staff of the Welsh Assembly Government at any time during the period of 2 years prior to the date when the appointment is to take effect.",
+          "interpretation": "eligibility for appointment"
+        },
+        "section/18/1": {
+          "cy": "Caiff y Cynulliad ei gwneud yn ofynnol i'r Comisiynydd gynnal ymchwiliad i unrhyw gŵyn sydd, ar y diwrnod y daw'r adran hon i rym, wedi dod i law, neu'n destun ymchwiliad, o dan reolau y cyfeirir atynt yn adran 10(1)(b).",
+          "en": "The Assembly may require the Commissioner to undertake an investigation into any complaint which, on the day when this section comes into force, has been received, or is under investigation, under rules referred to in section 10(1)(b).",
+          "interpretation": "existing complaints"
+        },
+        "section/6/2": {
+          "cy": "Ystyr “adeg berthnasol” yw adeg pan oedd y gofyniad o dan sylw mewn grym ond nid yw'n berthnasol a honnir bod yr ymddygiad o dan sylw wedi digwydd cyn i'r adran hon ddod i rym neu ar ôl hynny.",
+          "en": "A “relevant time” means a time when the requirement in question was in force but it is irrelevant whether the conduct in question is alleged to have taken place before or after this section comes into force.",
+          "interpretation": "temporal application to conduct"
+        },
+        "section/6/4": {
+          "cy": "Nid yw'n berthnasol a ddaeth darpariaeth berthnasol i rym cyn i'r adran hon ddod i rym neu ar ôl hynny.",
+          "en": "It is irrelevant whether a relevant provision came into force before or after this section comes into force.",
+          "interpretation": "temporal application to requirements"
+        }
+      },
+      "passed": "2009-10-14",
+      "qualifications": {
+        "section/21/2": "introductory words",
+        "section/21/3": "duty to publish",
+        "section/21/3/a": "first appointment has taken effect",
+        "section/21/3/b": "notice records the following-day rule"
+      },
+      "readings": [
+        {
+          "clause": "section/21/2/a",
+          "clock": "nextDay",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2009-12-10"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading4_1",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 1
+          }
+        },
+        {
+          "clause": "section/21/2/b",
+          "clock": "afterNotice",
+          "outcome": [
+            "eventUnobserved"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading4_2",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "mwa/2009/4/section/21/3",
+            "role": "commencement",
+            "timing": "statutoryEvent",
+            "value": ""
+          }
+        }
+      ],
+      "scope_counts": {
+        "afterNotice": 128,
+        "nextDay": 71
+      },
+      "title": "National Assembly for Wales Commissioner for Standards Measure 2009",
+      "unparsed": [],
+      "welsh_authority_text": {
+        "section/21/1": "Enw'r Mesur hwn yw Mesur Comisiynydd Safonau Cynulliad Cenedlaethol Cymru 2009.",
+        "section/21/2": "Daw'r Mesur hwn i rym fel a ganlyn —",
+        "section/21/2/a": "daw'r adran hon ac adrannau 1, 3 (gan gynnwys yr Atodlen) a 20 i rym drannoeth y diwrnod y cymeradwyir y Mesur hwn gan Ei Mawrhydi yn y Cyfrin Gyngor, a",
+        "section/21/2/b": "daw gweddill darpariaethau'r Mesur hwn i rym drannoeth y diwrnod y cyhoeddir hysbysiad o dan is-adran (3).",
+        "section/21/3": "Rhaid i'r Clerc, cyn gynted ag y bo'n rhesymol ymarferol ar ôl i benodiad cyntaf Comisiynydd o dan y Mesur hwn ddod i rym, beri cyhoeddi, mewn o leiaf un papur newydd sy'n cylchredeg yng Nghymru, hysbysiad —",
+        "section/21/3/a": "o'r ffaith bod y penodiad o dan sylw wedi dod i rym, a",
+        "section/21/3/b": "o'r ffaith y bydd holl ddarpariaethau'r Mesur hwn (heblaw'r rhai sydd eisoes mewn grym) oherwydd cyhoeddi'r hysbysiad yn dod i rym drannoeth y diwrnod y cyhoeddir yr hysbysiad."
+      }
+    },
+    "mwa/2009/5": {
+      "act": "mwa/2009/5",
+      "addresses_bound": 30,
+      "addresses_withheld": 153,
+      "approval": "2009-12-09",
+      "approval_source": "bilingual_print",
+      "authority_text": {
+        "section/26/1": "The following provisions come into force at the end of a period of two months beginning on the day on which this Measure is approved by Her Majesty in Council— section 24, section 25, this section, section 27.",
+        "section/26/2": "Paragraphs 10 to 12 of the Schedule come into force on the day on which this Measure is approved by Her Majesty in Council.",
+        "section/26/3": "The remaining provisions of this Measure come into force in accordance with provision made by the Welsh Ministers by order."
+      },
+      "bindings": [
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/5/section/26/1",
+          "day": "2010-02-09",
+          "roots": [
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27"
+          ]
+        },
+        {
+          "basis": "enactedClause",
+          "clause": "mwa/2009/5/section/26/2",
+          "day": "2009-12-09",
+          "roots": [
+            "schedule/paragraph/10",
+            "schedule/paragraph/11",
+            "schedule/paragraph/12"
+          ]
+        }
+      ],
+      "clocks": {
+        "schedule/paragraph/10": "approval",
+        "schedule/paragraph/11": "approval",
+        "schedule/paragraph/12": "approval",
+        "section/24": "twoMonths",
+        "section/25": "twoMonths",
+        "section/26": "twoMonths",
+        "section/27": "twoMonths"
+      },
+      "dated": [
+        "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/data.xml",
+        "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/welsh/data.xml"
+      ],
+      "day": "2009-12-09",
+      "deferred": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "schedule/paragraph/1",
+        "schedule/paragraph/2",
+        "schedule/paragraph/3",
+        "schedule/paragraph/4",
+        "schedule/paragraph/5",
+        "schedule/paragraph/6",
+        "schedule/paragraph/7",
+        "schedule/paragraph/8",
+        "schedule/paragraph/9"
+      ],
+      "domain": {
+        "schedule": "mixed",
+        "schedule/paragraph/1": "order",
+        "schedule/paragraph/10": "approval",
+        "schedule/paragraph/11": "approval",
+        "schedule/paragraph/12": "approval",
+        "schedule/paragraph/2": "order",
+        "schedule/paragraph/3": "order",
+        "schedule/paragraph/4": "order",
+        "schedule/paragraph/5": "order",
+        "schedule/paragraph/6": "order",
+        "schedule/paragraph/7": "order",
+        "schedule/paragraph/8": "order",
+        "schedule/paragraph/9": "order",
+        "section/1": "order",
+        "section/10": "order",
+        "section/11": "order",
+        "section/12": "order",
+        "section/13": "order",
+        "section/14": "order",
+        "section/15": "order",
+        "section/16": "order",
+        "section/17": "order",
+        "section/18": "order",
+        "section/19": "order",
+        "section/2": "order",
+        "section/20": "order",
+        "section/21": "order",
+        "section/22": "order",
+        "section/23": "order",
+        "section/24": "twoMonths",
+        "section/25": "twoMonths",
+        "section/26": "twoMonths",
+        "section/27": "twoMonths",
+        "section/3": "order",
+        "section/4": "order",
+        "section/5": "order",
+        "section/6": "order",
+        "section/7": "order",
+        "section/8": "order",
+        "section/9": "order"
+      },
+      "effect_check": {
+        "gaps": [],
+        "other_commencement_records": {
+          "wsi/2011/1468": 1,
+          "wsi/2011/1951": 2,
+          "wsi/2012/320": 26
+        },
+        "records": [
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-329dc973d51285e510d4efa73ecd645b",
+            "paths": [
+              "section/1"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-a9866fcdb13ff420fd2457ec3c851fc7",
+            "paths": [
+              "section/2"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-99911422ad36ee7fb5a3f2e021ecb50a",
+            "paths": [
+              "section/3"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-7ccb69a272cd110ecddfe7ca212902d9",
+            "paths": [
+              "section/4"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-03ac1c10b4a030b9f454cb3d6200e8ed",
+            "paths": [
+              "section/5"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-09063f2e03140381757fa7698b1e74e4",
+            "paths": [
+              "section/6"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-61763d7fc4d8715414e74e54ef5b7769",
+            "paths": [
+              "section/7"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-d27d9c5689dffa83582fb9dec3d0e8af",
+            "paths": [
+              "section/8"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-9073e5c0ae5efb13ca165bb2abb20ebf",
+            "paths": [
+              "section/9"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 9"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-da7d1b54ed5a622e3930a44d3d852243",
+            "paths": [
+              "section/10"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-8aff7dfe8c3fa0ec88c06ee4fe54ff58",
+            "paths": [
+              "section/11"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-eb6ff703f70464641d480c799e15810e",
+            "paths": [
+              "section/12"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-7ab63585c683abd10c33628d9fd63897",
+            "paths": [
+              "section/13"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 13"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-8c55fba02494177fc6344dae241d5d08",
+            "paths": [
+              "section/14"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 14"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-62471651e776271fe3e8362147494e01",
+            "paths": [
+              "section/15"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 15"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-1a1dec80479c208b7fbf37faa3a1b544",
+            "paths": [
+              "section/16"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 16"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-d3c41d0a55a7035a4ad71447256afaac",
+            "paths": [
+              "section/17"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 17"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-c73f9864dac699def7347cd0e8badc5c",
+            "paths": [
+              "section/18"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 18"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-3dae863783b3b51f769eca1a6e68339e",
+            "paths": [
+              "section/19"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 19"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-f18a016b358139accd493aca82793231",
+            "paths": [
+              "section/20"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 20"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-807414b72d384b3494becc4de8f8789f",
+            "paths": [
+              "section/21"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 21"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-1af59ec4ac555ebd50f1b64af60ef432",
+            "paths": [
+              "section/22"
+            ],
+            "qualification": "whole",
+            "status": "appointmentRequired",
+            "target": "s. 22"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-bb96cafbe71b029611a23f2c69d461f6",
+            "paths": [
+              "section/23"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "s. 23"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/1"
+            ],
+            "feed_day": "2010-02-09",
+            "governing": "mwa/2009/5/section/26/1",
+            "id": "key-1c7adaae56cd668c424143753f527ac8",
+            "paths": [
+              "section/24"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 24"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/1"
+            ],
+            "feed_day": "2010-02-09",
+            "governing": "mwa/2009/5/section/26/1",
+            "id": "key-920a526c00ec096729dd7d94ae3a6329",
+            "paths": [
+              "section/25"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 25"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/1"
+            ],
+            "feed_day": "2010-02-09",
+            "governing": "mwa/2009/5/section/26/1",
+            "id": "key-7563a930588b5d9b0c4191afa20d08a9",
+            "paths": [
+              "section/26"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 26"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/1"
+            ],
+            "feed_day": "2010-02-09",
+            "governing": "mwa/2009/5/section/26/1",
+            "id": "key-99bf44fbafc50a9e7fc75f7cde886e2c",
+            "paths": [
+              "section/27"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "s. 27"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/2"
+            ],
+            "feed_day": "2009-12-09",
+            "governing": "mwa/2009/5/section/26/2",
+            "id": "key-456df1c8b362d2a3bcec5310d8e32d43",
+            "paths": [
+              "schedule/paragraph/10"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 10"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/2"
+            ],
+            "feed_day": "2009-12-09",
+            "governing": "mwa/2009/5/section/26/2",
+            "id": "key-84cc6cbc5933968116abfab7a199e40a",
+            "paths": [
+              "schedule/paragraph/11"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 11"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/2"
+            ],
+            "feed_day": "2009-12-09",
+            "governing": "mwa/2009/5/section/26/2",
+            "id": "key-fb589e74ebadaf0065a30deb9349c283",
+            "paths": [
+              "schedule/paragraph/12"
+            ],
+            "qualification": "whole",
+            "status": "directDayAgrees",
+            "target": "Sch. para. 12"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-878356a149ea6cc9c3c2e35b407ad3bb",
+            "paths": [
+              "schedule/paragraph/1"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 1"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-b1e6f03848e24373c7548a686c8433d8",
+            "paths": [
+              "schedule/paragraph/2"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 2"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-a9fa2decff399bcd84e5710fb6d3c821",
+            "paths": [
+              "schedule/paragraph/3"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 3"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-caba54de3cd119e9e5bce369d466811d",
+            "paths": [
+              "schedule/paragraph/4"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 4"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-788db344b0d8aa74b71253a4d73231c0",
+            "paths": [
+              "schedule/paragraph/5"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 5"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-0155c9eb626cf867e6b0a5f5708576ea",
+            "paths": [
+              "schedule/paragraph/6"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 6"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-00e3cf32fa913f2e568e54a3912f9263",
+            "paths": [
+              "schedule/paragraph/7"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 7"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-931e1365c54e15634345b38e71d0d92c",
+            "paths": [
+              "schedule/paragraph/8"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 8"
+          },
+          {
+            "cited": [
+              "mwa/2009/5/section/26/3"
+            ],
+            "feed_day": null,
+            "governing": "mwa/2009/5/section/26/3",
+            "id": "key-c7ec245995ab7181f40958d7102c73df",
+            "paths": [
+              "schedule/paragraph/9"
+            ],
+            "qualification": "unspecified",
+            "status": "appointmentRequired",
+            "target": "Sch. para. 9"
+          }
+        ],
+        "statuses": {
+          "appointmentRequired": 32,
+          "directDayAgrees": 7
+        }
+      },
+      "event": "approvalInCouncil",
+      "feed": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 97,
+            "entries": 97,
+            "sha256": "dcf2a1d7bc715db48d852311338e79f8fe9899cd31acae8eae9d0495dad831fe",
+            "start": 1,
+            "updated": "2026-12-12T20:37:44.293254Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2009/5/data.feed?results-count=500"
+          }
+        ],
+        "path": "/changes/affected/mwa/2009/5/data.feed",
+        "total_reported": 97,
+        "unique_entries": 97
+      },
+      "headings": {
+        "section/26": "Commencement"
+      },
+      "maker": "welshPrimaryUnder1978",
+      "metadata_date": "2010-03-08",
+      "orders_required": [
+        "mwa/2009/5/section/26/3"
+      ],
+      "original_addresses": 183,
+      "originals": {
+        "original": {
+          "sha256": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+          "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml"
+        },
+        "original_cy": {
+          "sha256": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c",
+          "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml"
+        }
+      },
+      "other_timing_references": {
+        "section/17/5": {
+          "cy": "Rhaid i adroddiad o dan is-adran (3) gael ei osod gerbron Cynulliad Cenedlaethol Cymru heb fod yn hwyrach na 30 o fisoedd ar ôl i reoliadau o dan yr adran hon ddod i rym.",
+          "en": "A report under subsection (3) must be laid before the National Assembly for Wales no later than 30 months after regulations under this section come into force.",
+          "interpretation": "deadline for a report measured from regulations"
+        },
+        "section/20/2": {
+          "cy": "Yn is-adran (1) mae'r ymadrodd “diddymir ac ail-ddeddfir” yn cynnwys diddymu ac ailddeddfu cyn cychwyn y diddymiad ac ailddeddfiad.",
+          "en": "In subsection (1) “repealed and re-enacted” includes repeal and re-enactment prior to commencement of the repeal and re-enactment.",
+          "interpretation": "meaning of repeal and re-enactment"
+        }
+      },
+      "passed": "2009-11-03",
+      "qualifications": {},
+      "readings": [
+        {
+          "clause": "section/26/1",
+          "clock": "twoMonths",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2010-02-09"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading5_1",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "monthsAndDaysBeginningFromAssent",
+            "value": [
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "clause": "section/26/2",
+          "clock": "approval",
+          "outcome": [
+            "dated",
+            "commencement",
+            "2009-12-09"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading5_2",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "daysFromAssent",
+            "value": 0
+          }
+        },
+        {
+          "clause": "section/26/3",
+          "clock": "order",
+          "outcome": [
+            "delegatedAppointment"
+          ],
+          "proof_file": "Checked.lean",
+          "proof_name": "reading5_3",
+          "rule": {
+            "assent_boundary": "",
+            "assent_condition": "unconditional",
+            "day_evidence": "",
+            "role": "commencement",
+            "timing": "byAppointment",
+            "value": "Welsh Ministers"
+          }
+        }
+      ],
+      "scope_counts": {
+        "approval": 3,
+        "mixed": 1,
+        "order": 152,
+        "twoMonths": 27
+      },
+      "title": "Education (Wales) Measure 2009",
+      "unparsed": [],
+      "welsh_authority_text": {
+        "section/26/1": "Daw'r darpariaethau a ganlyn i rym ar ddiwedd cyfnod o ddeufis yn cychwyn ar y diwrnod y cymeradwyir y Mesur hwn gan Ei Mawrhydi yn y Cyngor— adran 24, adran 25, yr adran hon, adran 27.",
+        "section/26/2": "Daw paragraffau 10 i 12 o'r Atodlen i rym ar y diwrnod pan gymeradwyir y Mesur hwn gan Ei Mawrhydi yn Ei Chyngor.",
+        "section/26/3": "Daw gweddill darpariaethau'r Mesur hwn i rym yn unol â darpariaeth a wneir gan Weinidogion Cymru drwy orchymyn."
+      }
+    }
+  },
+  "address_counts": {
+    "afterNotice": 128,
+    "approval": 49,
+    "mixed": 2,
+    "nextDay": 71,
+    "order": 1039,
+    "twoMonths": 65
+  },
+  "as_of": "2026-12-11",
+  "dependencies": {
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "audit/editions_2009.py": "ed332c0947ef22300c0ea0456fe22af0a84019b4b40f201648cd198c0ab9d34c",
+    "audit/originals_2009.py": "33041aa3a60cfa15f9960d4669c2711d11272658cbdadde62f492f7884fdecfd",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/welsh_measures.py": "16f011c13aade390c2013ef010001c2888ae32d92a425192b72bc43e9cf3e3fe",
+    "audit/welsh_timing_2009.py": "83d2bcfb9da2d990ce2a638ddedba5afa33a7ccf151b691e0e3472db0598a613"
+  },
+  "in_force_denominator": null,
+  "inputs": {
+    "editions/dated-sources.json": "e1bb0ad7a7ed5d71102feaa39e37d1960646a3ce73a63d883bbc40a0f077db48",
+    "effects/coverage.json": "92c3b8c38b750e9b94244a17dc8b7df0142eb2ca704f0354fc477191995df282",
+    "originals/coverage.json": "0c55a18e98c4dd16f2362a46131d62dbae120c8ce65db9d3b5371f7a0c82b556",
+    "originals/sources.json": "7e200e7aedcb5d7badb2627e1b52f9ae0c0f8d962b69455af5132aea13b8792c",
+    "welsh-curriculum/sources.json": "50ec0f3c7759297eac7164ccc7c6030cfb801d496fc51b671963f5fab2407fb9"
+  },
+  "official_sources": {
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100": "484bc00851b84d30b3285e94700743ae2b2df15d99b87bf76c68af8e44f6b7db",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100&sort=modified&page=2": "0313d134f4ac523c80b3f9269285f0d395ec5428647b7db3664b86bebd61d0ec",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100": "71975126733d13dd32a37ca68a64f96ef5b44744947365e98ade4fe67224f00f",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=2": "2db79fc6a611d1aac165195ba4438a3837353ad59459862a02d534f91611b721",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=3": "c368c5c5b428a2126439922ee914804360d3f48c9ecccb44647fd57e672f888d",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/3/data.feed?results-count=500": "75ff06993fb105260061e19232a508613733a259668dcf69560fb83892bf91fd",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/4/data.feed?results-count=500": "48f8f7a6c61a562692862a156adea4cc8db747f87806c3f84326bc83a3c5813a",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/5/data.feed?results-count=500": "dcf2a1d7bc715db48d852311338e79f8fe9899cd31acae8eae9d0495dad831fe",
+    "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/data.xml": "0c29a762890ff194ae103646b69b5e93a498bb54eea4a09a6119a99eda4796cf",
+    "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/welsh/data.xml": "1b7365f518b5c9e37a5b1e3b88673714cf75d251ac759ef4c6bef3c128e83fd3",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/welsh/data.xml": "bf4a23f84c9616f8afc7de1a52fd0460f09b2acd2b8b1ddfd97b99f1e91ab954",
+    "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/data.xml": "1893728fc8a0f4a739ac0e39b9fb67a72cfdd48c9a0a2fea21b4ba1cdfc1cd0f",
+    "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/welsh/data.xml": "2d56119b67156570c63948d8c205377f64ffdeb61a47e74407de4f1e7c4398a4",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770",
+    "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/data.xml": "18ccd8dcf765f8048745a73dfdbafcc1b9d8cad2436feb5d7023501bcb614aea",
+    "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/welsh/data.xml": "02e2ed04ab7452e0809dd33feb8bf0a4479368257317d361504ccca21a5475c3",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/welsh/data.xml": "8a122e90cc74e963d44dae9bb1e3e04e577b0cf2bea8d71d9381cdfec5fd8aae",
+    "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/data.xml": "3e35777ee30f95b4a4f29ee6f586e63656255d0b7c5e5734763a1828c21ae47a",
+    "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/welsh/data.xml": "2f5156e41f886ea75afff412fd5081570bfe7f891eee4d90a5128a1ff9e5fe47",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/welsh/data.xml": "ad9303c92f448f9b5b0a8e7824232c81b1873f08cc1e3cabb210b2a8bd8e2462",
+    "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/data.xml": "b5aa8acbc205750b8af6700b4136f2789cd7bf3102060c04dd6349a1023bc988",
+    "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/welsh/data.xml": "640e995fd464dc4c5dd17f185c3ad3763ad7d5c6a9386c80bebea6d14bdba9cc",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c",
+    "https://www.legislation.gov.uk/primary/2009/data.feed?results-count=200": "c86a9010c829298a5f27b477a81c876c7d886443afb6eaabb6cbace711571eb0",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-05-13/data.xml": "5129fa0dc9357b8e16dd8c2e15d4d0ed21a13ab8245ead17001395e5879ae1de",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-06-10/data.xml": "5fcda8a51dfc7dc02d678e4fb48ac5c84b4fb50f77fc2f147099a54a75b9d4c9",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-10-15/data.xml": "852b73fc727eb989d39c2cfd26fc9aa1ecb4c13d3738a8f58d9f30e662549e9a",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-12-09/data.xml": "a4dd27d4c9bb78103e822c9ff2d6efc55be351b46e115c9cf078c38ac33020a5",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-05-13/data.xml": "c87cf936ca10ec7d94039746fc52a698667f448d11f8b26dd0977feef6331bf2",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-12-09/data.xml": "7acc58f5cb6fb4f2a4c132a872be17628ada30f478c6ed98e3ac1a8c96e03eda",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-05-13/data.xml": "d8a7ae30e8d11c85107b6c4078866a5affcc1b741ba4b9c72100fa95894a730c",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-06-10/data.xml": "82f72c73370036d588f5321bd5b6b71adc231df6ea2de2bc4fa7f2e420d1d963",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-10-15/data.xml": "690f9827a35a1b87ae5688c6ad572db440bceb664061ea7d7ee87673a5c2eb78",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-12-09/data.xml": "e87e73a50743d646188d0cab5b0c304552ee29638478217f3ac3854406bfcc2c",
+    "https://www.legislation.gov.uk/ukpga/2006/40/section/162/2009-12-09/data.xml": "46fb938e48bede4703f18a3cb87394c4e7101ece255f3e03c5b4ed7c56383ece",
+    "https://www.legislation.gov.uk/wsi/2011/1651/made/data.xml": "994fe33f0fc5730b2c94df40e1a106fcfcf06ef3331f6a518917ca11529c7c1e",
+    "https://www.legislation.gov.uk/wsi/2011/1651/made/welsh/data.xml": "ab01aff56317d278ae7fcd5941dae79148693cbb67801d901c78ebd80fb81ffa"
+  },
+  "proof_sha256": "3447cbe26d208f1ba14585d8a8a09f73055469571bcd11fd797c18a0bee33321",
+  "references": {
+    "commissioner": {
+      "noticePublication": null,
+      "plenaryAppointment": "2010-11-17",
+      "remainingStart": null,
+      "sources": [
+        {
+          "pdfPage": 16,
+          "sha256": "66d88b76712ac7f6f3a8a8e72d215ea605874b33d42781f96e245bf7334a72a1",
+          "url": "https://research.senedd.wales/media/et5ejr0w/12-049-english.pdf"
+        },
+        {
+          "pdfPage": 64,
+          "sha256": "3ee08a16ec2394471803ea33bfb351654a50d7842a04ee69f2778b89c513ef1b",
+          "url": "https://senedd.wales/media/szbp1pd5/gen-ld8609-e-english.pdf"
+        }
+      ]
+    },
+    "education": {
+      "appointmentPower": {
+        "enablingOrderFeedOnly": {
+          "clause": "wsi/2011/1468/article/2",
+          "conditionsChecked": false,
+          "day": "2011-06-11",
+          "effect": "key-258ad93462905bf3121b495a53a7fe87"
+        },
+        "independentAppointment": false,
+        "languages": {
+          "cy": {
+            "datedText": "Daw gweddill darpariaethau'r Mesur hwn (gan gynnwys, yn achos darpariaethau a ddiwygiwyd gan Gorchymyn Hawl Plentyn i Wneud Hawliad Gwahaniaethu ar sail Anabledd (Ysgolion) (Cymru) 2011, y darpariaethau hynny fel y'u diwygiwyd) i rym yn unol â darpariaeth a wneir gan Weinidogion Cymru drwy orchymyn.",
+            "direction": "2 Yn adran 26 o'r Mesur, yn is-adran (3), ar ôl “gweddill darpariaethau'r Mesur hwn” mewnosoder “(gan gynnwys, yn achos darpariaethau a ddiwygiwyd gan Gorchymyn Hawl Plentyn i Wneud Hawliad Gwahaniaethu ar sail Anabledd (Ysgolion) (Cymru) 2011, y darpariaethau hynny fel y'u diwygiwyd)”.",
+            "spaceRestoredForComparison": false,
+            "url": "https://www.legislation.gov.uk/wsi/2011/1651/made/welsh/data.xml"
+          },
+          "en": {
+            "datedText": "The remaining provisions of this Measure (including, in the case of provisions amended by the Right of a Child to Make a Disability Discrimination Claim (Schools) (Wales) Order 2011, those provisions as amended)come into force in accordance with provision made by the Welsh Ministers by order.",
+            "direction": "2 In section 26 of the Measure, in subsection (3), after “the remaining provisions of this Measure” insert “(including, in the case of provisions amended by the Right of a Child to Make a Disability Discrimination Claim (Schools) (Wales) Order 2011, those provisions as amended)”.",
+            "spaceRestoredForComparison": true,
+            "url": "https://www.legislation.gov.uk/wsi/2011/1651/made/data.xml"
+          }
+        },
+        "publishedDay": "2011-07-06",
+        "record": "key-c1738b84f15144a4d9d568e60b962783"
+      },
+      "publication": {
+        "address": "mwa/2009/5/schedule/paragraph/12",
+        "classification": "xmlOmissionOnly",
+        "receivingProvision": "https://www.legislation.gov.uk/ukpga/2006/40/section/162/2009-12-09/data.xml",
+        "versions": {
+          "cy": {
+            "dated": "Ar ôl is-adran (6) mewnosoder—",
+            "instruction": "Ar ôl is-adran (6) mewnosoder—",
+            "original": "Ar ôl is-adran (6) mewnosoder—",
+            "page": 19,
+            "print": {
+              "pdf_page": 21,
+              "sha256": "6bb717661a29367ebb4aae78e0ec04907b6092968737d5b35753ca5241c5461d",
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_we.pdf"
+            }
+          },
+          "en": {
+            "dated": null,
+            "instruction": "After subsection (6) insert—",
+            "original": null,
+            "page": 19,
+            "print": {
+              "pdf_page": 21,
+              "sha256": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf"
+            }
+          }
+        }
+      }
+    },
+    "regime": {
+      "2009-05-13": {
+        "assemblyMeasures": "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-05-13/data.xml",
+        "interpretation": "https://www.legislation.gov.uk/ukpga/1978/30/2009-05-13/data.xml",
+        "language": "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-05-13/data.xml"
+      },
+      "2009-06-10": {
+        "assemblyMeasures": "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-06-10/data.xml",
+        "interpretation": "https://www.legislation.gov.uk/ukpga/1978/30/2009-06-10/data.xml"
+      },
+      "2009-10-15": {
+        "assemblyMeasures": "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-10-15/data.xml",
+        "interpretation": "https://www.legislation.gov.uk/ukpga/1978/30/2009-10-15/data.xml"
+      },
+      "2009-12-09": {
+        "assemblyMeasures": "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-12-09/data.xml",
+        "interpretation": "https://www.legislation.gov.uk/ukpga/1978/30/2009-12-09/data.xml",
+        "language": "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-12-09/data.xml"
+      }
+    }
+  },
+  "report_sha256": "db33e6353b9f730391810fcc48315654b6f0d529ef3ef313c38475055edcfa6e",
+  "self_effects": {
+    "appointmentRequired": 209,
+    "directDayAgrees": 29,
+    "indirectGateway": 2,
+    "noticeConditionOnly": 17
+  },
+  "totals": {
+    "addresses_bound": 185,
+    "addresses_withheld": 1169,
+    "bindings": 6,
+    "deferred_orders": 4,
+    "original_addresses": 1354,
+    "publication_flags_checked_separately": 28,
+    "readings": 11,
+    "roots": 26
+  },
+  "year": 2009
+}

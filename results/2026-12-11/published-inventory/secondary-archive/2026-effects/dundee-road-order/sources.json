@@ -1,0 +1,107 @@
+{
+  "audit_day": "2026-12-11",
+  "order": "ssi/2026/339",
+  "printed_source": "https://www.legislation.gov.uk/ssi/2026/339/pdfs/ssi_20260339_en.pdf",
+  "printed_sha256": "c0759c4ff1eddc3eda9907dff28b5917748b9ccae8bb85cccc27bf14edd50f0e",
+  "opening_clause": "1. This Order may be cited as the A92/A972 Trunk Road (Dundee) (Temporary 30mph and 40mph Speed Restrictions) Order 2026, comes into force on 19 November 2026 and ceases to have effect on 19 May 2028.",
+  "start": "2026-11-19",
+  "end": "2028-05-19",
+  "schedule_wording": "a total distance of 746 metres of thereby.",
+  "publisher_record": {
+    "type": "ceases to have effect",
+    "attributes": {
+      "AffectingNumber": "339",
+      "URI": "http://www.legislation.gov.uk/id/effect/ssi-2026-339-e1bki8o6-5",
+      "AffectedYear": "2026",
+      "AffectingEffectsExtent": "S",
+      "RequiresApplied": "false",
+      "AffectingClass": "ScottishStatutoryInstrument",
+      "AffectingURI": "http://www.legislation.gov.uk/id/ssi/2026/339",
+      "AffectedProvisions": "Order",
+      "AffectingYear": "2026",
+      "Affected": "Affected legislation isn't present in database",
+      "AffectedNumber": "3369",
+      "Notes": "This amendment not applied to legislation.gov.uk. The A92/A972 Trunk Road (Dundee) (Temporary 30mph and 40mph Speed Restrictions) Order 2026 (S.S.I. 2026/339) is held on legislation.gov.uk in pdf format only and it is not possible to revise the text.",
+      "Row": "5",
+      "EffectId": "key-f4fcde19fc6adfddfaf888e94438664e",
+      "Created": "2026-11-13T14:19:21Z",
+      "Applied": "false",
+      "AffectingProvisions": "art. 1",
+      "AffectedClass": "ScottishStatutoryInstrument",
+      "AffectedURI": "http://www.legislation.gov.uk/id/ssi/2026/3369",
+      "Type": "ceases to have effect"
+    },
+    "id": "key-f4fcde19fc6adfddfaf888e94438664e",
+    "affected_act": "ssi/2026/3369",
+    "affecting_act": "ssi/2026/339",
+    "affected_label": "Order",
+    "affecting_label": "art. 1",
+    "affected_refs": [],
+    "affecting_refs": [
+      {
+        "tag": "Section",
+        "text": "art. 1",
+        "path": "ssi/2026/339/article/1",
+        "up_to": "",
+        "attributes": {
+          "Ref": "article-1",
+          "URI": "http://www.legislation.gov.uk/id/ssi/2026/339/article/1",
+          "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation",
+          "Missing": "true"
+        }
+      }
+    ],
+    "affected_path": null,
+    "affecting_path": "ssi/2026/339/article/1",
+    "savings": [],
+    "commencement_authority_refs": [],
+    "stages": [
+      {
+        "attributes": {
+          "Date": "2028-05-19",
+          "Qualification": "wholly in force"
+        },
+        "day": "2028-05-19",
+        "invalid_date": false,
+        "prospective": false,
+        "qualification": "whole",
+        "additional_scope": true,
+        "result": "futureDatedStage",
+        "commencing_refs": [],
+        "commencing_savings": []
+      }
+    ],
+    "registered": false,
+    "feed": "/changes/affected/ssi/2026/data.feed",
+    "page": "https://www.legislation.gov.uk/changes/affected/ssi/2026/data.feed?results-count=500",
+    "page_sha256": "736af3462cb40709a655cd403ad501e07ec9e89e3c0a48a23b52d5f1cbf8b6dd",
+    "page_row": 24,
+    "entry": "http://www.legislation.gov.uk/changes/affected/ssi/2026/3369/affecting/ssi/2026/339/key-f4fcde19fc6adfddfaf888e94438664e/modified",
+    "removal": {
+      "target": "wholeInstrument",
+      "identity_evidence": "explicitWholeItem",
+      "reading": "futureOrProspectiveRecord"
+    }
+  },
+  "scottish_changes_feed": {
+    "path": "/changes/affected/ssi/2026/data.feed",
+    "total_reported": 375,
+    "unique_entries": 375,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/data.feed?results-count=500",
+        "sha256": "736af3462cb40709a655cd403ad501e07ec9e89e3c0a48a23b52d5f1cbf8b6dd",
+        "start": 1,
+        "entries": 375,
+        "updated": "2026-12-12T12:47:21.229703Z",
+        "effect_entries": 375
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "model_sha256": "f2e076343436e12c5913aafec4acb294162778b0f082133cd7a9908b3a94f8c2",
+  "proof_sha256": "d03269fcc220f9bafa4425e63ca9a80abeab4d4da0c3aec7ef9d13ef0b754a08"
+}

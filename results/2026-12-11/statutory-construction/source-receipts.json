@@ -1,0 +1,464 @@
+{
+  "dates": {
+    "hraSections3And4From": "2000-10-02",
+    "courtOfProtectionInSection4From": "2007-10-01",
+    "supremeCourtInSection4From": "2009-10-01",
+    "chancellorInSection4From": "2013-10-01",
+    "businessPresidentInSection4From": "2026-10-01",
+    "industrialPrimaryRuleFrom": "2026-02-18",
+    "industrialDetrimentPrescriptionFrom": "2026-10-30"
+  },
+  "numbers": {
+    "industrialDeadlineMonths": 6
+  },
+  "judgments": [
+    {
+      "file": "davies.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2012_0048_judgment_a0af99eaa3.pdf",
+      "citation": "[2013] UKSC 12",
+      "printed_date": "27 February 2013",
+      "sha256": "02c8b189536eb0c0dc857b5bdbbb9829c9319a8187b046023529af3d756ac3b7",
+      "pins": [
+        {
+          "page": 14,
+          "location": "[35]",
+          "phrase": "The court must be able to correct obvious drafting errors too"
+        },
+        {
+          "page": 14,
+          "location": "[36]",
+          "phrase": "abundantly sure of three matters"
+        },
+        {
+          "page": 15,
+          "location": "[37]",
+          "phrase": "the substance of the provision that would have been written in"
+        }
+      ]
+    },
+    {
+      "file": "enviroco.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2010_0008_judgment_679fc28137.pdf",
+      "citation": "[2011] UKSC 16",
+      "printed_date": "6 April 2011",
+      "sha256": "1f5ad3c7ecc0612161f25e079e8e8a401754f90760492a4c835c883af7319961",
+      "pins": [
+        {
+          "page": 16,
+          "location": "[47]",
+          "phrase": "a result which is certainly odd and possibly absurd"
+        },
+        {
+          "page": 16,
+          "location": "[49]",
+          "phrase": "an impermissible form of judicial legislation"
+        }
+      ]
+    },
+    {
+      "file": "ro.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2021_0062_judgment_29f9f2297e.pdf",
+      "citation": "[2022] UKSC 3",
+      "printed_date": "2 February 2022",
+      "sha256": "7b1aeaf268d3622a05e5bfb8bed2f25a1cee8a96fbd171a3eb9ce96ca3bc970c",
+      "pins": [
+        {
+          "page": 11,
+          "location": "[29]",
+          "phrase": "the primary source by which meaning is ascertained"
+        },
+        {
+          "page": 12,
+          "location": "[32]",
+          "phrase": "clear and unequivocal on the point of interpretation"
+        }
+      ]
+    },
+    {
+      "file": "canadasquare.pdf",
+      "url": "https://supremecourt.uk/uploads/uksc_2021_0139_judgment_f2cb397dbd.pdf",
+      "citation": "[2023] UKSC 41",
+      "printed_date": "15 November 2023",
+      "sha256": "8c522c37f2d45177cdbdb1a49b0908cbcbd5dad489a86501f0afa06d4569b04a",
+      "pins": [
+        {
+          "page": 49,
+          "location": "[138]",
+          "phrase": "There is a further reason why it is impermissible to rely on the Parliamentary materials"
+        },
+        {
+          "page": 49,
+          "location": "[139]",
+          "phrase": "third condition laid down in Pepper v Hart"
+        }
+      ]
+    },
+    {
+      "file": "mercer.html",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2022-0080",
+      "citation": "[2024] UKSC 12",
+      "printed_date": "17 April 2024",
+      "sha256": "d6334ae59985f6e489fbfd882507a9ce19649e6e72129dd9fc7574ea63a612c1",
+      "pins": [
+        {
+          "location": "[94]",
+          "phrase": "adopt a meaning inconsistent with a fundamental feature of legislation"
+        },
+        {
+          "location": "[102]",
+          "phrase": "a Convention compatible interpretation of section 146 of TULRCA is not possible"
+        },
+        {
+          "location": "[109]",
+          "phrase": "a Convention-compliant construction is not possible"
+        },
+        {
+          "location": "[121]",
+          "phrase": "I would make a declaration under section 4 of the HRA that section 146 of TULRCA is incompatible"
+        }
+      ]
+    }
+  ],
+  "official_xml": [
+    {
+      "item": "uksi/2000/1851/article/2",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2000/1851/article/2/made/data.xml",
+      "sha256": "07bce7814a55a7348d3177c5c87ada3f84af433d8ac65a321a9abc6b3441e681",
+      "pins": [
+        {
+          "id": "article-2",
+          "phrase": "is 2nd October 2000"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/3",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/3/2026-12-11/data.xml",
+      "sha256": "964929fe9b4c99e2e7a2071cbe4ffdcda174e399a997cfc9bcd3b74cfa40dcca",
+      "pins": [
+        {
+          "id": "section-3-1",
+          "phrase": "so far as it is possible to do so"
+        },
+        {
+          "id": "section-3-2",
+          "phrase": "whenever enacted"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2007-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2007-09-30/data.xml",
+      "sha256": "7ec5b4c3c61bff1931f2ce2439ca7539cf551a565cd6fe7e5e906e68c75d7a8b",
+      "pins": [
+        {
+          "id": "section-4-5-a",
+          "phrase": "the House of Lords"
+        }
+      ],
+      "absent_ids": [
+        "section-4-5-f"
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2007-10-01",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2007-10-01/data.xml",
+      "sha256": "546a514eeb9748e9ddd2e1d85d2fe4499d658a83f14c375a6a93121f6cb72709",
+      "pins": [
+        {
+          "id": "section-4-5-f",
+          "phrase": "The Court of Protection"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2009-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2009-09-30/data.xml",
+      "sha256": "e41843cae09ef81a61fc1a6f6fc8c5b1947c644a34ce6f3fcdbb85f1ef06026d",
+      "pins": [
+        {
+          "id": "section-4-5-a",
+          "phrase": "the House of Lords"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2009-10-01",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2009-10-01/data.xml",
+      "sha256": "4bc3d5723b98d31ee2d21f9411493616732d3903db2800c7dfe966e77dbc5e75",
+      "pins": [
+        {
+          "id": "section-4-5-a",
+          "phrase": "the Supreme Court"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2013-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2013-09-30/data.xml",
+      "sha256": "4bb8eeae92d68b4ea17e130433fc0403ba91e052c956194e9c33ee6605922f59",
+      "pins": [
+        {
+          "id": "section-4-5-f",
+          "phrase": "the Vice-Chancellor"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2013-10-01",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2013-10-01/data.xml",
+      "sha256": "226c638e84fe30a74f05b6a308b2d9a0b2f15c63611e99810f4715e7b2c90ed6",
+      "pins": [
+        {
+          "id": "section-4-5-f",
+          "phrase": "the Chancellor of the High Court"
+        },
+        {
+          "id": "key-fae7b25c2b0294456ada96e491496dfa",
+          "phrase": "substituted (1.10.2013)"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2026-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2026-09-30/data.xml",
+      "sha256": "06ed6684136ca4ad8a9bbe8b56adf7dea4e74013dca9b59a808a51fa81329f81",
+      "pins": [
+        {
+          "id": "section-4-5-f",
+          "phrase": "the Chancellor of the High Court"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/4",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4/2026-12-11/data.xml",
+      "sha256": "fe5666d80c265abe754a5eb6246e2cb077aa6d8f34856e9f2246b5e67296e5ed",
+      "pins": [
+        {
+          "id": "section-4-4",
+          "phrase": "the primary legislation concerned prevents removal of the incompatibility"
+        },
+        {
+          "id": "section-4-5",
+          "phrase": "the high court of justiciary sitting otherwise than as a trial court or the court of session"
+        },
+        {
+          "id": "section-4-5-f",
+          "phrase": "the president of the business and property division"
+        },
+        {
+          "id": "section-4-6-a",
+          "phrase": "does not affect the validity, continuing operation or enforcement"
+        },
+        {
+          "id": "section-4-6-b",
+          "phrase": "is not binding on the parties"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2026/723",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2026/723/made/data.xml",
+      "sha256": "074f825b8275e63fbcb6f65fe138cf0d9e7bb024e5a71522a521db48044fec8e",
+      "pins": [
+        {
+          "id": "article-1-2",
+          "phrase": "comes into force on 1st October 2026"
+        },
+        {
+          "id": "schedule-1-paragraph-19",
+          "phrase": "“President of the Business and Property Division”"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1998/42/section/21",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/21/2026-12-11/data.xml",
+      "sha256": "8a76a95ec5665ea812f8cc839c12e93953cf7a8d4b5d583ea014a8e6c6ebfc06",
+      "pins": [
+        {
+          "id": "section-21-1",
+          "phrase": "Act of the Scottish Parliament"
+        },
+        {
+          "id": "section-21-1",
+          "phrase": "under legislation mentioned in paragraph (b), (c), (d) or (e)"
+        },
+        {
+          "id": "section-21-1",
+          "phrase": "made under primary legislation (otherwise than by"
+        },
+        {
+          "id": "section-21-1",
+          "phrase": "Act of the Northern Ireland Assembly"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/2006/32/schedule/10/paragraph/56",
+      "edition": "enacted",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/32/schedule/10/paragraph/56/enacted/data.xml",
+      "sha256": "3622b53545d654d811a5403f855a1eaa45c10b94043c246b8070577bf20b3cac",
+      "pins": [
+        {
+          "id": "schedule-10-paragraph-56-3",
+          "phrase": "Measure of the National Assembly for Wales"
+        },
+        {
+          "id": "schedule-10-paragraph-56-4",
+          "phrase": "In paragraph (h)"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2026/3",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2026/3/made/data.xml",
+      "sha256": "39740643ef2e4e6764eb33359c613869bd2cb3ca5470ad8e39b0167d4d5e6ce2",
+      "date_after_making": "industrialRegulationPowerFrom",
+      "pins": [
+        {
+          "id": "regulation-2-1",
+          "phrase": "on the day after the day on which these Regulations are made"
+        },
+        {
+          "id": "regulation-2-23-b",
+          "phrase": "for the purposes of making regulations under section 236A"
+        },
+        {
+          "id": "regulation-3-1",
+          "phrase": "18th February 2026"
+        },
+        {
+          "id": "regulation-3-7",
+          "phrase": "Section 76"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1992/52/section/236A",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/236A/2026-12-11/data.xml",
+      "sha256": "3b2f273567d0b9a8f18d6101d7787bd080ac3ab18f4cb5b835f2a4e097565f21",
+      "pins": [
+        {
+          "id": "section-236A-1",
+          "phrase": "sole or main purpose of preventing or deterring"
+        },
+        {
+          "id": "section-236A-2",
+          "phrase": "act which by virtue of section 219 is not actionable in tort"
+        },
+        {
+          "id": "section-236A-3",
+          "phrase": "before the end of the next working day"
+        },
+        {
+          "id": "section-236A-5",
+          "phrase": "the detriment in question amounts to dismissal"
+        },
+        {
+          "id": "section-236A-8",
+          "phrase": "good friday or a bank holiday under the banking and financial dealings act 1971"
+        }
+      ]
+    },
+    {
+      "item": "uksi/2026/1099",
+      "edition": "made",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1099/made/data.xml",
+      "sha256": "0c9f40d125725a26ebd4e0afd0d88cc800a63f9bbdac027fbf450f137afe19ce",
+      "pins": [
+        {
+          "id": "regulation-1-2",
+          "phrase": "come into force on 30th October 2026"
+        },
+        {
+          "id": "regulation-3",
+          "phrase": "any detriment is a prescribed detriment"
+        },
+        {
+          "id": "regulation-4",
+          "phrase": "common law rules enabling the deduction of pay"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/2025/36/section/76",
+      "edition": "enacted",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/76/enacted/data.xml",
+      "sha256": "71e0f5ec0f817fc7a6024f4dbe7bca702d2e5bb804b9a9c23ef5d2e09129223a",
+      "pins": [
+        {
+          "id": "p10709",
+          "phrase": "period of six months beginning with the date of the act or failure"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1992/52/section/236B",
+      "edition": "2026-09-30",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/236B/2026-09-30/data.xml",
+      "sha256": "0bd7f6f6216999979a2039decdd9c2423fe66c217f1bbd16a99baa6282d6a037",
+      "pins": [
+        {
+          "id": "section-236B-1-a",
+          "phrase": "period of six months"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1992/52/section/236B",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/236B/2026-12-11/data.xml",
+      "sha256": "3f137ec568f192efe36d50d0cfb89b1c07ff3799d33fa7d287996eb3e2c51e92",
+      "pins": [
+        {
+          "id": "section-236B-1-a",
+          "phrase": "part of a series of similar acts or failures (or both), the last of them"
+        },
+        {
+          "id": "section-236B-2-a",
+          "phrase": "the last day of that period"
+        },
+        {
+          "id": "section-236B-3-a",
+          "phrase": "an act inconsistent with doing the failed act"
+        },
+        {
+          "id": "section-236B-4",
+          "phrase": "section 292a (extension of time limits"
+        }
+      ]
+    },
+    {
+      "item": "ukpga/1992/52/section/292A",
+      "edition": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/292A/2026-12-11/data.xml",
+      "sha256": "9e191592bbc347069ad1aa200dc0cc81d115b9fedf1d9bb3c3a56ec25bdd1252",
+      "pins": [
+        {
+          "id": "section-292A-3",
+          "phrase": "day after day a and ending with day b is not to be counted"
+        },
+        {
+          "id": "section-292A-4",
+          "phrase": "ending one month after day b"
+        }
+      ]
+    }
+  ]
+}

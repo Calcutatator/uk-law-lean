@@ -1,0 +1,134 @@
+{
+  "audit_day": "2026-12-11",
+  "different_day_record": {
+    "authority": "nisr/2025/64",
+    "date_agreement": "differentDay",
+    "effect_uri": "http://www.legislation.gov.uk/id/effect/nisr-2025-64-v0ntib15-182",
+    "finding": "date_from_original",
+    "original": {
+      "edition": "made",
+      "making_day": "2025-03-26",
+      "making_evidence": "metadata_and_printed_preliminaries",
+      "scope": "whole",
+      "sha256": "509c1c52c868fb171fcca15bdbb217eeaedacad04685f9a13aa1ecea8b80c87b",
+      "url": "https://www.legislation.gov.uk/nisr/2025/64/made/data.xml"
+    },
+    "publisher_ending_day": "2025-04-07",
+    "publisher_page": "https://www.legislation.gov.uk/changes/affected/nisr/2024-2025/data.feed?results-count=500&sort=modified&page=4",
+    "publisher_page_sha256": "da77c5bdfbe00eb0885983a115566569a0f6ab0d6155061cfc4e1ecf68445263",
+    "recorded_savings": [],
+    "reported_dates": [
+      "2025-04-07"
+    ],
+    "reported_scope": "wholeRecordNeedsReview",
+    "source_authority": {
+      "clause": "article/34",
+      "shape": "named_revocation",
+      "wording": "The Social Security Benefits Up-rating Order (Northern Ireland) 2024 is revoked.",
+      "written_day": ""
+    },
+    "source_boundary": {
+      "boundary": "onDay",
+      "clause": "article/1/1/o",
+      "day": "2025-05-06",
+      "source": "provision_start_as_made",
+      "wording": "Article 34, on 6th May 2025."
+    },
+    "source_clause": "article/34",
+    "subject": "nisr/2024/73"
+  },
+  "incoming_effects_for_revoking_authority": {
+    "path": "/changes/affected/nisr/2025/64/data.feed",
+    "total_reported": 1,
+    "unique_entries": 1,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/nisr/2025/64/data.feed?results-count=100",
+        "sha256": "cbcd72526510bcf931c5c92283f06371524bd89cbe8764b58a24c4ee4e2785aa",
+        "start": 1,
+        "entries": 1,
+        "updated": "2026-12-12T12:31:36.035394Z",
+        "effect_entries": 1
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "later_revocation_of_authority": {
+    "type": "revoked",
+    "attributes": {
+      "EffectId": "key-1b200c0f60fbcd5bbd8cef03797d477b",
+      "AffectingNumber": "59",
+      "AffectedNumber": "64",
+      "Type": "revoked",
+      "RequiresApplied": "true",
+      "Created": "2026-04-10T09:30:12Z",
+      "AppliedModified": "2026-05-20T10:02:51.425832+01:00",
+      "Applied": "true",
+      "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2025/64",
+      "AffectingClass": "NorthernIrelandStatutoryRule",
+      "AffectingEffectsExtent": "N.I.",
+      "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2026/59",
+      "AffectedClass": "NorthernIrelandStatutoryRule",
+      "AffectedYear": "2025",
+      "AffectingProvisions": "art. 34",
+      "AffectingYear": "2026",
+      "AffectedProvisions": "Order",
+      "Row": "184",
+      "URI": "http://www.legislation.gov.uk/id/effect/nisr-2026-59-5uu6lfu6-184"
+    },
+    "id": "key-1b200c0f60fbcd5bbd8cef03797d477b",
+    "affected_act": "nisr/2025/64",
+    "affecting_act": "nisr/2026/59",
+    "affected_label": "Order",
+    "affecting_label": "art. 34",
+    "affected_refs": [],
+    "affecting_refs": [
+      {
+        "tag": "Section",
+        "text": "art. 34",
+        "path": "nisr/2026/59/article/34",
+        "up_to": "",
+        "attributes": {
+          "Ref": "article-34",
+          "URI": "http://www.legislation.gov.uk/id/nisr/2026/59/article/34"
+        }
+      }
+    ],
+    "affected_path": null,
+    "affecting_path": "nisr/2026/59/article/34",
+    "savings": [],
+    "commencement_authority_refs": [
+      {
+        "tag": "Section",
+        "text": "art. 1(1)(o)",
+        "path": "nisr/2026/59/article/1/1/o",
+        "up_to": "",
+        "attributes": {
+          "Ref": "article-1-1-o",
+          "URI": "http://www.legislation.gov.uk/id/nisr/2026/59/article/1/1/o"
+        }
+      }
+    ],
+    "stages": [
+      {
+        "attributes": {
+          "Applied": "true",
+          "Date": "2026-05-05",
+          "Qualification": "wholly in force"
+        },
+        "day": "2026-05-05",
+        "invalid_date": false,
+        "prospective": false,
+        "qualification": "whole",
+        "additional_scope": false,
+        "result": "recordedWholeByDay",
+        "commencing_refs": [],
+        "commencing_savings": []
+      }
+    ]
+  },
+  "original_authorities_ledger_sha256": "92725b4d1404bc9c03a2a2ef7c3df6518b823251c5387fdc252bfb1fe595258e"
+}

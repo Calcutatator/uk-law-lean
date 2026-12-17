@@ -1,0 +1,92 @@
+{
+  "assent": "2013-12-18",
+  "ordinary_day": "2014-02-18",
+  "wording": {
+    "clause": "section/4/9",
+    "kind": "xmlPageJoin",
+    "printed_pages": [
+      4,
+      5
+    ],
+    "pdf_pages": [
+      7,
+      8
+    ]
+  },
+  "notices": {
+    "tfl": {
+      "notice": "2469308",
+      "area": "tflHighways",
+      "routes": [
+        "attachment"
+      ],
+      "gazetted": "2016-01-29",
+      "announced": "2016-04-01",
+      "local_newspaper_verified": false,
+      "prior_code_verified": false,
+      "independent_day": null,
+      "finding": "missingDecision"
+    },
+    "hackney": {
+      "notice": "2662990",
+      "area": "hackney",
+      "routes": [
+        "attachment",
+        "sectionFive"
+      ],
+      "gazetted": "2016-12-12",
+      "announced": "2017-01-16",
+      "local_newspaper_verified": false,
+      "prior_code_verified": false,
+      "independent_day": "2017-01-15",
+      "independent_day_source": {
+        "url": "https://hackney.moderngov.co.uk/ieListDocuments.aspx?CId=112&MId=3801",
+        "meeting": "2016-11-30",
+        "fixed_day": "2017-01-15",
+        "status": "manualTranscriptionOnly",
+        "extract": "To fix the Appointed Day, from which the adopted provisions in paragraph 3.1(i) above take effect, as 15 January 2017"
+      },
+      "finding": "conflictingDays"
+    },
+    "barnet": {
+      "notice": "4457179",
+      "area": "barnet",
+      "routes": [
+        "skips"
+      ],
+      "gazetted": "2023-10-05",
+      "announced": "2023-11-06",
+      "local_newspaper_verified": false,
+      "prior_code_verified": false,
+      "independent_day": "2023-11-06",
+      "independent_day_source": {
+        "url": "https://barnet.moderngov.co.uk/ieListDocuments.aspx?CId=162&MId=11444",
+        "meeting": "2023-07-11",
+        "fixed_day": "2023-11-06",
+        "status": "manualTranscriptionOnly",
+        "extract": "will come into operation (‘the appointed day’), namely Monday 6 November 2023"
+      },
+      "finding": "missingLocalNotice"
+    }
+  },
+  "established_local_starts": [],
+  "scope": "original sections and three named Gazette notices",
+  "capture_sha256": "9931397a08355e0900e602584de94fba23d8c1912cbc7be60c7ce6623ea0ac06",
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/ukla/2013/5/enacted/data.xml": "ed09da805f01373ebca88413b80750cc58bd051cdaf32e7df9426d9918fd6cd5",
+    "https://www.legislation.gov.uk/ukla/2013/5/pdfs/ukla_20130005_en.pdf": "08a0f483c43d7674779822f70377bd6c6d7e55a09ceff339a98e9e9c4cd39f70",
+    "https://www.thegazette.co.uk/notice/2469308": "069af90d039841342fbd14f84a12707c9239fd74d36e5f4bb572c878b655de9d",
+    "https://www.thegazette.co.uk/notice/2662990": "9c103e6246deb9d60f1faf593a78779e1f35cabdd7032cf92f39f2ef12b56e00",
+    "https://www.thegazette.co.uk/notice/4457179": "3c00c4e1ab71032c564dcb926785c921a976faa072c9dc27ccb9c97532c58264"
+  },
+  "model_and_parser_hashes": {
+    "UKLaw/Legislation/LondonAppointments2013.lean": "a4ef97e765bea0bec26b7fab13da5241f0ad9fa6abd2001d88698709cfaa6742",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "audit/london_appointments_2013.py": "57b6c2b3af3914a4d5ee02085b8a202c3117399a8c109a7b10c903b30f46cc9a",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f"
+  },
+  "proof_sha256": "61e25342d5f67882380d01f22265831f7d073ecf714ae2aeec533812fa1966e1",
+  "checks": 53
+}

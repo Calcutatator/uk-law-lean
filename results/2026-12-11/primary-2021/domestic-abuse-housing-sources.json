@@ -1,0 +1,277 @@
+{
+  "as_of": "2026-12-11",
+  "act_sources": {
+    "title": "Domestic Abuse (Protection) (Scotland) Act 2021",
+    "source": "https://www.legislation.gov.uk/primary/2021/data.feed?results-count=200",
+    "catalogue_page_sha256": "c7618ba25fa372dc1478963ae5b4738900d31494f1b27cb61c012193b96266fc",
+    "original": {
+      "url": "https://www.legislation.gov.uk/asp/2021/16/enacted/data.xml",
+      "sha256": "be1506799df4ef7a702abacc3f0644fd697234aab09d0105b1d47941c3b6b5ba"
+    },
+    "effects": {
+      "path": "/changes/affected/asp/2021/16/data.feed",
+      "total_reported": 3,
+      "unique_entries": 3,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2021/16/data.feed?results-count=100",
+          "sha256": "9a85e75c3c7d71cb6708203a1e9fbe826c5cd0e2c46f6cc03641d4cea99be920",
+          "start": 1,
+          "entries": 3,
+          "updated": "2026-12-12T04:03:39.707303Z",
+          "effect_entries": 3
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/asp/2021/16/2026-12-11/data.xml",
+      "sha256": "3eeb18d4c300bd884b864e1f2f44218ff0378eb0cd5a10f6a140a67f878e85a5"
+    }
+  },
+  "related_sources": {
+    "ssi/2025/400": {
+      "ssi/2025/400": {
+        "url": "https://www.legislation.gov.uk/ssi/2025/400/made/data.xml",
+        "sha256": "84eb825cd8b1df37f3138d9b4e2c656fbd143a8b7f8bc44ce02a29a7b4f01397"
+      },
+      "changes": {
+        "path": "/changes/affected/ssi/2025/400/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ssi/2025/400/data.feed?results-count=100",
+            "sha256": "ccc5da0d7aad2e5607c716ef01a54aba529bd8e1b493258ff5e905f7ba359929",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:35:05.005933Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2001/10": {
+      "asp/2001/10/section/14": {
+        "url": "https://www.legislation.gov.uk/asp/2001/10/section/14/2026-12-11/data.xml",
+        "sha256": "94086d6d22217d51d1ee6b116b434333f6c3569730aae094222a5f0a99d0055c"
+      },
+      "asp/2001/10/section/16": {
+        "url": "https://www.legislation.gov.uk/asp/2001/10/section/16/2026-12-11/data.xml",
+        "sha256": "46f3780d89d6499f785412f6f64ce7429124a2a9e722079460d5e05cb59d9078"
+      },
+      "asp/2001/10/schedule/2/paragraph/15A": {
+        "url": "https://www.legislation.gov.uk/asp/2001/10/schedule/2/paragraph/15A/2026-12-11/data.xml",
+        "sha256": "7af6994033e04c3a5d5e79d46b9e3758d50dcbc25a0a694243bef41d08bafb4f"
+      },
+      "changes": {
+        "path": "/changes/affected/asp/2001/10/data.feed",
+        "total_reported": 288,
+        "unique_entries": 288,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2001/10/data.feed?results-count=100",
+            "sha256": "c569c507c2bf847206e7b66d16146bb7246cf62db85de0816451a0232c197d8d",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T04:37:48.857915Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2001/10/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "a53af4b214087785f279acedf7cf8610b2fdd7aa631dbc69c35f27400a60dda3",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T04:37:58.898554Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2001/10/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "238cad6dbbc48370da026f04439dcdceff782d1f1a48afc8d8f4e0e9242cccf4",
+            "start": 201,
+            "entries": 88,
+            "updated": "2026-12-12T04:38:08.896411Z",
+            "effect_entries": 88
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ssi/2026/133": {
+      "ssi/2026/133": {
+        "url": "https://www.legislation.gov.uk/ssi/2026/133/made/data.xml",
+        "sha256": "d9f687364eafb04c68448e3bc7effae2a7c632ee02a6e6da8cb6e325fc5ebd00"
+      },
+      "changes": {
+        "path": "/changes/affected/ssi/2026/133/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/133/data.feed?results-count=100",
+            "sha256": "47ff9f2b168f48b4e85987a852b010b04e339a0ac2ce3d6d027ba63f20875366",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:36:57.791213Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ssi/2026/253": {
+      "ssi/2026/253": {
+        "url": "https://www.legislation.gov.uk/ssi/2026/253/made/data.xml",
+        "sha256": "8f37fe5047cdca212b3c4ae66a018d83e75518b6c27f4e1420c221d263fe110d"
+      },
+      "changes": {
+        "path": "/changes/affected/ssi/2026/253/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/253/data.feed?results-count=100",
+            "sha256": "bc99bc2337caf497cc41c7ad1890da31a303218dc94dff21f3ddddec0975b430",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:41:34.190403Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  },
+  "commencement": {
+    "act_terms": {
+      "section/2/2": "Behaviour by person A is abusive of person B if a reasonable person would consider the behaviour to be likely to cause person B to suffer physical or psychological harm.",
+      "section/2/3/b": "intentionally failing—",
+      "section/2/4/b": "through making use of a third party,",
+      "section/2/5": "In subsection (2), the reference to psychological harm includes fear, alarm and distress.",
+      "section/2/6": "Behaviour may consist of a single incident or a course of conduct.",
+      "section/3/2/a": "behaviour directed at person B that is violent, threatening or intimidating,",
+      "section/3/2/b": "behaviour directed at person B, at a child of person B or at another person that either—",
+      "section/3/2/b/i": "has as its purpose (or among its purposes) one or more of the relevant effects set out in subsection (3), or",
+      "section/3/2/b/ii": "would be considered by a reasonable person to be likely to have one or more of the relevant effects set out in subsection (3).",
+      "section/22/1": "The Housing (Scotland) Act 2001 is amended as follows.",
+      "section/24/1": "Section 21 and this Part come into force on the day after Royal Assent.",
+      "section/24/2": "The other provisions of this Act come into force on such day as the Scottish Ministers may by regulations appoint."
+    },
+    "order_terms": {
+      "regulation/1": "These Regulations may be cited as the Domestic Abuse (Protection) (Scotland) Act 2021 (Commencement No. 1) Regulations 2025 and come into force on 1 August 2026.",
+      "regulation/2": "1 August 2026 is the day appointed for the coming into force of the following provisions of the Domestic Abuse (Protection) (Scotland) Act 2021—",
+      "regulation/2/a": "sections 2 and 3 for the purposes of Part 2,",
+      "regulation/2/b": "section 22."
+    },
+    "recorded_appointments": [
+      [
+        "s. 2",
+        "reg. 2(a)",
+        "qualified",
+        "for the purposes of Part 2"
+      ],
+      [
+        "s. 22",
+        "reg. 2(b)",
+        "whole",
+        ""
+      ],
+      [
+        "s. 3",
+        "reg. 2(a)",
+        "qualified",
+        "for the purposes of Part 2"
+      ]
+    ]
+  },
+  "housing_act": {
+    "section/14": {
+      "section/14/1/b": "where subsection (1A) applies, termination of a tenant's interest in the tenancy.",
+      "section/14/1A/a": "the tenancy is a joint tenancy, and",
+      "section/14/2/a": "the landlord has served on the tenant and any qualifying occupier a notice complying with subsection (4),",
+      "section/14/2/c": "the notice is in force at the time when the proceedings are raised.",
+      "section/14/4/b/i": "4 weeks from the date of service of the notice, or",
+      "section/14/4/b/ii": "the date on which the tenancy could have been brought to an end by a notice to quit had it not been a Scottish secure tenancy,",
+      "section/14/5": "A notice under subsection (2) ceases to be in force 6 months after the date specified in it in accordance with subsection (4)(b) or when it is withdrawn by the landlord, whichever is earlier.",
+      "section/14/5C": "Where a landlord raises proceedings under subsection (1) which include the ground set out in paragraph 15A of schedule 2, the landlord must, as soon as reasonably practicable after raising the proceedings, give the tenant and any qualifying occupier advice and assistance in relation to the finding of alternative accommodation in the event that an order is made under section 16(2) or (3ZA).",
+      "section/14/6/aa": "in relation to proceedings raised or to be raised under this section on the ground set out in paragraph 15A of schedule 2, person P within the meaning of that paragraph,"
+    },
+    "section/16": {
+      "section/16/1": "The court may, as it thinks fit, adjourn proceedings under section 14 on a ground set out in any of paragraphs 1 to 7, 15 and 15A of schedule 2 for a period or periods, with or without imposing conditions as to payment of outstanding rent or otherwise.",
+      "section/16/2/d/ii": "the tenant is the sole tenant, and",
+      "section/16/2/e": "whether or not paragraph (d) applies, that—",
+      "section/16/2/e/iv": "the landlord served the notice under section 14(2) before the day which is 12 months after—",
+      "section/16/2/e/iv/B": "where that conviction was appealed, the day on which the appeal was dismissed or abandoned.",
+      "section/16/3ZA": "Subject to subsection (1), in proceedings under section 14(1)(b) the court must make an order for termination of the tenant's interest in the tenancy if it appears to the court—",
+      "section/16/3ZA/a/ii": "it is reasonable to make the order,",
+      "section/16/3ZA/b/ii/B": "which is punishable by imprisonment, and",
+      "section/16/3ZA/b/iii": "the landlord served the notice under section 14(2) before the day which is 12 months after—",
+      "section/16/3ZB": "For the purposes of subsections (2)(d)(iii) and (3ZA)(a)(ii), the court is to have regard, in particular, to any risk that the tenant will engage in further behaviour of the kind mentioned in paragraph 15A of schedule 2.",
+      "section/16/3A": "Subsections (2) and (3ZA) do not affect any other rights that the tenant may have by virtue of any other enactment or rule of law.",
+      "section/16/5C": "An order under subsection (3ZA) has the effect of bringing to an end the tenant's interest in the tenancy on the date specified in the order.",
+      "section/16/7": "The landlord must, no later than 28 days after the date of termination of a tenancy which is terminated on the ground set out in paragraph 15A of schedule 2 (or on grounds including that ground), offer a tenancy of the house (beginning as soon as reasonably practicable) to person P.",
+      "section/16/8": "But the landlord need not comply with the duty imposed by subsection (7) if it is impossible or inappropriate to do so because of circumstances relating to person P."
+    },
+    "schedule/2/paragraph/15A": {
+      "schedule/2/paragraph/15A/1": "A person (“person T”) who is the tenant or one of the joint tenants has engaged in behaviour which is abusive of a person (“person P”) who is a partner or ex-partner of person T, and the conditions in sub-paragraph (2) are met.",
+      "schedule/2/paragraph/15A/2/a": "person T is the sole tenant, or person T and person P are joint tenants (whether or not with others),",
+      "schedule/2/paragraph/15A/2/b": "the house is person P's only or principal home,",
+      "schedule/2/paragraph/15A/2/c": "person P wishes to continue living in the house,",
+      "schedule/2/paragraph/15A/2/d/i": "where person T is the sole tenant, to recover possession of the house from person T for the purpose of entering into a tenancy with person P instead,",
+      "schedule/2/paragraph/15A/2/d/ii": "where person T is a joint tenant, to bring person T's interest in the tenancy to an end.",
+      "schedule/2/paragraph/15A/3/a/iii": "a person with whom person T has, in the period of 12 months ending with the date on which the proceedings are raised under section 14(1), lived in the house as if a spouse of person T for a period of, or more than one period amounting in total to, at least 6 months,",
+      "schedule/2/paragraph/15A/3/b": "the reference to behaviour by person T which is abusive of person P is to be construed in accordance with sections 2 and 3 of the Domestic Abuse (Protection) (Scotland) Act 2021, as if the references in those sections to—"
+    }
+  },
+  "procedures": {
+    "supplementary": {
+      "regulation/1": "These Regulations may be cited as the Domestic Abuse (Protection) (Scotland) Act 2021 (Consequential and Supplementary Amendments) Regulations 2026 and come into force on 1 August 2026.",
+      "regulation/4": "In section 216 of the Bankruptcy and Diligence etc. (Scotland) Act 2007, after subsection (2B) insert—",
+      "regulation/5": "In section 14(6) of the Housing (Scotland) Act 2001, after paragraph (a) insert—"
+    },
+    "insertions": [
+      "e proceedings under section 14(1)(b) of the Housing (Scotland) Act 2001 for termination of a tenant’s interest in a tenancy, other than proceedings in which there is claimed, in addition or as an alternative to an order for such termination, a decree for payment of money exceeding £5,000 in amount (exclusive of interest and expenses);",
+      "f proceedings under section 14(1)(b) of the Housing (Scotland) Act 2001 for termination of a tenant’s interest in a tenancy, other than proceedings in which there is claimed, in addition or as an alternative to an order for such termination, a decree for payment of a sum of money exceeding £5,000.",
+      "2C Subsection (2) does not apply to an occupant, or any effects of the occupant, if— a the decree for removing from heritable property is— i an order for recovery of possession made under section 16(2)(d) or (e) of the Housing (Scotland) Act 2001, or ii a warrant of ejection obtained in connection with an order for termination of a tenant’s interest in a tenancy made under section 16(3ZA) of that Act, and b the occupant is— i in relation to the subjects or premises, person P within the meaning of paragraph 15A of schedule 2 of the Housing (Scotland) Act 2001, or ii a relevant member of person P’s family. 2D In subsection (2C)(b)(ii), a “relevant member of person P’s family” means a member of person P’s family (construed in accordance with section 108(1) and (2) of the Housing (Scotland) Act 2001), other than a member of the family— a who is named (or otherwise identified) in the order for recovery of possession or, as the case may be, the warrant of ejection mentioned in subsection (2C)(a), and b in relation to whom, the order or warrant (or an extract of the order or warrant) authorises the removing or ejection of the member from the subjects or premises.",
+      "aa in relation to proceedings raised or to be raised under this section on the ground set out in paragraph 15A of schedule 2, person P within the meaning of that paragraph,"
+    ],
+    "court_rules": {
+      "rule/1/2": "It comes into force on 5th October 2026.",
+      "rule/2/2": "In rule 4.1 (form of summons), in paragraph (2), after “3,” insert “3za, 3zb,”.",
+      "rule/2/3": "In rule 23.6 (extract of decree), in paragraph (3)(b), for “28k” substitute “28l”.",
+      "rule/2/4/a": "after Form 3 (form of claim in a summons for recovery of possession of heritable property), insert Form 3za (form of claim in a summons in proceedings for recovery of possession on the ground set out in paragraph 15A of schedule 2 of the Housing (Scotland) Act 2001) and Form3zb (form of claim in a summons in proceedings for termination of joint tenant’s interest on the ground set out in paragraph 15A of schedule 2 of the Housing (Scotland) Act 2001), as set out in schedule 1 of this Act of Sederunt;",
+      "rule/2/4/b": "after Form 28k (form of extract decree – dismissal), insert Form 28l (form of extract decree in proceedings for recovery of possession or termination of joint tenant’s interest on the ground set out in paragraph 15A of schedule 2 of the Housing (Scotland) Act 2001) as set out in schedule 2 of this Act of Sederunt."
+    },
+    "court_print": {
+      "file": "ScottishHousingCourtForms.pdf",
+      "sha256": "336537b121d4543ad7c6e1824c76914a76fff515790490f4166298a5853fd0cb",
+      "url": "https://www.legislation.gov.uk/ssi/2026/253/pdfs/ssi_20260253_en.pdf"
+    },
+    "rule_2_4_a_spacing": {
+      "xml": "Form3zb",
+      "print": "Form 3zb"
+    }
+  },
+  "model_sha256": "5fb6a83faa9f8fcd48c622f6733bd316993e12b41b0dd808320831c6dd6de4c0",
+  "proof": {
+    "file": "ScottishDomesticAbuseHousing.lean",
+    "sha256": "490ecc20285024a2457c7d79fab8eefaa644ece9cb753345d5e13839461fc9bb",
+    "examples": 10
+  }
+}

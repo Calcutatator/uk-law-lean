@@ -1,0 +1,536 @@
+{
+  "as_of": "2026-12-11",
+  "visitor_levy": {
+    "dated": {
+      "url": "https://www.legislation.gov.uk/asc/2025/5/2026-12-11/data.xml",
+      "sha256": "72e879588174bd46eca8af2ad23c85101a512cfb10f26d3a0ca1e6d6a28e4c89"
+    },
+    "order": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/1305/made/data.xml",
+      "sha256": "e983009d88a73f63846adaa4949d491218017f23ee5984127bce1ad627792fe0"
+    },
+    "appointment_day": "2027-04-01",
+    "appointment_clauses": {
+      "article/3": "The following provisions of the Act come into force on 1 April 2027—",
+      "article/3/a": "section 6(5) (applications to be registered);",
+      "article/3/d": "section 11(4) (power to change the register where no notice has been given to WRA);",
+      "article/3/g": "section 16(4) (power to remove a person from the register when no application has been made);",
+      "article/3/o": "section 25(c) (interpretation of Part);"
+    },
+    "edition_observations": {
+      "section/6/5": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/asc/2025/5/section/6/5",
+          "alternate": [],
+          "readings": [
+            "displayedWording",
+            "displayedWording",
+            "outsideExtent",
+            "outsideExtent"
+          ],
+          "extent": [
+            "england",
+            "wales"
+          ],
+          "retained_repeals": []
+        }
+      ],
+      "section/11/4": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/asc/2025/5/section/11/4",
+          "alternate": [],
+          "readings": [
+            "displayedWording",
+            "displayedWording",
+            "outsideExtent",
+            "outsideExtent"
+          ],
+          "extent": [
+            "england",
+            "wales"
+          ],
+          "retained_repeals": []
+        }
+      ],
+      "section/16/4": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/asc/2025/5/section/16/4",
+          "alternate": [],
+          "readings": [
+            "displayedWording",
+            "displayedWording",
+            "outsideExtent",
+            "outsideExtent"
+          ],
+          "extent": [
+            "england",
+            "wales"
+          ],
+          "retained_repeals": []
+        }
+      ],
+      "section/25/c": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/asc/2025/5/section/25/c",
+          "alternate": [],
+          "readings": [
+            "displayedWording",
+            "displayedWording",
+            "outsideExtent",
+            "outsideExtent"
+          ],
+          "extent": [
+            "england",
+            "wales"
+          ],
+          "retained_repeals": []
+        }
+      ]
+    },
+    "effects": [
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Row": "50",
+          "URI": "http://www.legislation.gov.uk/id/effect/wsi-2025-1305-1nk6rqk6-50",
+          "Created": "2025-12-19T13:03:51Z",
+          "AffectingProvisions": "art. 3(a)",
+          "AffectedYear": "2025",
+          "Type": "coming into force",
+          "RequiresWelshApplied": "true",
+          "AffectingYear": "2025",
+          "AffectedClass": "WelshParliamentAct",
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2025/5",
+          "AffectedExtent": "E+W",
+          "AffectingNumber": "1305",
+          "WelshApplied": "false",
+          "AffectedNumber": "5",
+          "EffectId": "key-7dd101205037e399154d63d87819ebf2",
+          "RequiresApplied": "true",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/1305",
+          "Applied": "false",
+          "AffectedProvisions": "s. 6(5)"
+        },
+        "id": "key-7dd101205037e399154d63d87819ebf2",
+        "affected_act": "asc/2025/5",
+        "affecting_act": "wsi/2025/1305",
+        "affected_label": "s. 6(5)",
+        "affecting_label": "art. 3(a)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 6(5)",
+            "path": "asc/2025/5/section/6/5",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-6-5",
+              "URI": "http://www.legislation.gov.uk/id/asc/2025/5/section/6/5"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 3(a)",
+            "path": "wsi/2025/1305/article/3/a",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-3-a",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/1305/article/3/a"
+            }
+          }
+        ],
+        "affected_path": "asc/2025/5/section/6/5",
+        "affecting_path": "wsi/2025/1305/article/3/a",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "false",
+              "WelshApplied": "false",
+              "Date": "2027-04-01",
+              "Qualification": "wholly in force"
+            },
+            "day": "2027-04-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "futureDatedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Type": "coming into force",
+          "AffectedExtent": "E+W",
+          "URI": "http://www.legislation.gov.uk/id/effect/wsi-2025-1305-1nk6rqk6-53",
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2025/5",
+          "AffectedClass": "WelshParliamentAct",
+          "AffectingYear": "2025",
+          "RequiresApplied": "true",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "AffectedNumber": "5",
+          "EffectId": "key-1379df14f0047a93a16ed94f822f5125",
+          "AffectingProvisions": "art. 3(d)",
+          "Row": "53",
+          "AffectedProvisions": "s. 11(4)",
+          "AffectingNumber": "1305",
+          "WelshApplied": "false",
+          "Applied": "false",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/1305",
+          "Created": "2025-12-19T13:03:51Z",
+          "AffectedYear": "2025",
+          "RequiresWelshApplied": "true"
+        },
+        "id": "key-1379df14f0047a93a16ed94f822f5125",
+        "affected_act": "asc/2025/5",
+        "affecting_act": "wsi/2025/1305",
+        "affected_label": "s. 11(4)",
+        "affecting_label": "art. 3(d)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 11(4)",
+            "path": "asc/2025/5/section/11/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-11-4",
+              "URI": "http://www.legislation.gov.uk/id/asc/2025/5/section/11/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 3(d)",
+            "path": "wsi/2025/1305/article/3/d",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-3-d",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/1305/article/3/d"
+            }
+          }
+        ],
+        "affected_path": "asc/2025/5/section/11/4",
+        "affecting_path": "wsi/2025/1305/article/3/d",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "false",
+              "WelshApplied": "false",
+              "Date": "2027-04-01",
+              "Qualification": "wholly in force"
+            },
+            "day": "2027-04-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "futureDatedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Created": "2025-12-19T13:03:51Z",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/1305",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Type": "coming into force",
+          "AffectedYear": "2025",
+          "AffectedClass": "WelshParliamentAct",
+          "Row": "56",
+          "AffectedProvisions": "s. 16(4)",
+          "WelshApplied": "false",
+          "URI": "http://www.legislation.gov.uk/id/effect/wsi-2025-1305-1nk6rqk6-56",
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2025/5",
+          "AffectedNumber": "5",
+          "EffectId": "key-bd709bda02465e02dee005d9b9d11b89",
+          "AffectingNumber": "1305",
+          "AffectingYear": "2025",
+          "AffectingProvisions": "art. 3(g)",
+          "Applied": "false",
+          "AffectedExtent": "E+W",
+          "RequiresWelshApplied": "true",
+          "RequiresApplied": "true"
+        },
+        "id": "key-bd709bda02465e02dee005d9b9d11b89",
+        "affected_act": "asc/2025/5",
+        "affecting_act": "wsi/2025/1305",
+        "affected_label": "s. 16(4)",
+        "affecting_label": "art. 3(g)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 16(4)",
+            "path": "asc/2025/5/section/16/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-16-4",
+              "URI": "http://www.legislation.gov.uk/id/asc/2025/5/section/16/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 3(g)",
+            "path": "wsi/2025/1305/article/3/g",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-3-g",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/1305/article/3/g"
+            }
+          }
+        ],
+        "affected_path": "asc/2025/5/section/16/4",
+        "affecting_path": "wsi/2025/1305/article/3/g",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "false",
+              "WelshApplied": "false",
+              "Date": "2027-04-01",
+              "Qualification": "wholly in force"
+            },
+            "day": "2027-04-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "futureDatedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "RequiresWelshApplied": "true",
+          "AffectingYear": "2025",
+          "Created": "2025-12-19T13:03:51Z",
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2025/5",
+          "RequiresApplied": "true",
+          "AffectingNumber": "1305",
+          "URI": "http://www.legislation.gov.uk/id/effect/wsi-2025-1305-1nk6rqk6-64",
+          "WelshApplied": "false",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Row": "64",
+          "AffectedProvisions": "s. 25(c)",
+          "Applied": "false",
+          "AffectedYear": "2025",
+          "AffectedExtent": "E+W",
+          "Type": "coming into force",
+          "EffectId": "key-dc19d2b54e50f7520cac43bfed63e5fb",
+          "AffectingProvisions": "art. 3(o)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/1305",
+          "AffectedClass": "WelshParliamentAct",
+          "AffectedNumber": "5"
+        },
+        "id": "key-dc19d2b54e50f7520cac43bfed63e5fb",
+        "affected_act": "asc/2025/5",
+        "affecting_act": "wsi/2025/1305",
+        "affected_label": "s. 25(c)",
+        "affecting_label": "art. 3(o)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 25(c)",
+            "path": "asc/2025/5/section/25/c",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-25-c",
+              "URI": "http://www.legislation.gov.uk/id/asc/2025/5/section/25/c"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 3(o)",
+            "path": "wsi/2025/1305/article/3/o",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-3-o",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/1305/article/3/o"
+            }
+          }
+        ],
+        "affected_path": "asc/2025/5/section/25/c",
+        "affecting_path": "wsi/2025/1305/article/3/o",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "false",
+              "WelshApplied": "false",
+              "Date": "2027-04-01",
+              "Qualification": "wholly in force"
+            },
+            "day": "2027-04-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "futureDatedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      }
+    ]
+  },
+  "child_support": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/nia/2025/3/enacted/data.xml",
+      "sha256": "b54a7493fd8970feca467594d23818fe1d6620cea843f7b78027ce21a0a4f086"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/nia/2025/3/2026-12-11/data.xml",
+      "sha256": "813b3b1a48bf361ce325e7a709eb6d3807b49f9b31e79172ef81e04ce52ca395"
+    },
+    "commencement_day": "2025-06-24",
+    "annotation": "S. 1(2) in operation at 24.6.2025, see s. 2(1)(a)",
+    "edition_observation": {
+      "uri": "http://www.legislation.gov.uk/id/nia/2025/3/section/1/2",
+      "alternate": [],
+      "readings": [
+        "outsideExtent",
+        "outsideExtent",
+        "outsideExtent",
+        "prospective"
+      ],
+      "extent": [
+        "northernIreland"
+      ],
+      "retained_repeals": []
+    }
+  },
+  "scottish_renting": {
+    "dated": {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-11/data.xml",
+      "sha256": "e3ae9611c0883b948373f40f33879f17ceffe13b160ca76df21184c6a521738b"
+    },
+    "editorial_extent": {
+      "section/50": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/50",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ],
+      "section/51": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/51",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ],
+      "section/52": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/52",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ],
+      "section/53": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/53",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ],
+      "section/54": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/54",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ],
+      "section/55": [
+        {
+          "uri": "http://www.legislation.gov.uk/id/ukpga/2025/26/section/55",
+          "alternate": [],
+          "readings": [
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence",
+            "requiresEvidence"
+          ],
+          "extent": [],
+          "retained_repeals": []
+        }
+      ]
+    },
+    "extent_authority": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/26/2026-12-11/data.xml",
+        "sha256": "e3ae9611c0883b948373f40f33879f17ceffe13b160ca76df21184c6a521738b"
+      },
+      "clause": "ukpga/2025/26/section/144/2",
+      "included": [
+        "ukpga/2025/26/part/1/chapter/5",
+        "ukpga/2025/26/section/50",
+        "ukpga/2025/26/section/51",
+        "ukpga/2025/26/section/52",
+        "ukpga/2025/26/section/53",
+        "ukpga/2025/26/section/54",
+        "ukpga/2025/26/section/55"
+      ],
+      "territories": [
+        "scotland"
+      ],
+      "addresses": 30
+    }
+  },
+  "lean_proof_sha256": "96d3f55b959e8715ec9dd1d16a3fca9b46bdcc535e9a538cb4f6734d750c9700"
+}

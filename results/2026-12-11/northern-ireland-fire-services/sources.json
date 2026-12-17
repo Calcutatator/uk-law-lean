@@ -1,0 +1,628 @@
+{
+  "as_of": "2026-12-11",
+  "historical": {
+    "appointment": {
+      "url": "https://www.legislation.gov.uk/nisro/1947/206/pdfs/nisro_19470206_en.pdf",
+      "sha256": "f6025686a648e113e60e49be075563c79ae203a25f4809816a6b15be077d1743",
+      "file": "nisro-1947-206--nisro_19470206_en.pdf",
+      "page": 2,
+      "clause": 2,
+      "day": "1948-01-01",
+      "provisions": [
+        "section/29/3",
+        "section/30"
+      ],
+      "following_instrument": "nisro/1947/168"
+    },
+    "repeals": [
+      {
+        "url": "https://www.legislation.gov.uk/nisro/1951/63/pdfs/nisro_19510063_en.pdf",
+        "sha256": "2e8ca3ac81d889ba98049701542d6d9af74a30788109744a02c5ce8a82f49915",
+        "file": "nisro-1951-63--nisro_19510063_en.pdf",
+        "page": 3,
+        "clause": 4,
+        "timing_clause": 3,
+        "day": "1951-04-19",
+        "numbers_reviewed_in_print": [
+          [
+            1947,
+            207
+          ],
+          [
+            1947,
+            208
+          ],
+          [
+            1947,
+            209
+          ],
+          [
+            1949,
+            25
+          ],
+          [
+            1950,
+            4
+          ],
+          [
+            1950,
+            5
+          ],
+          [
+            1950,
+            6
+          ]
+        ]
+      },
+      {
+        "url": "https://www.legislation.gov.uk/nisro/1957/77/pdfs/nisro_19570077_en.pdf",
+        "sha256": "4fac2125f5254850527a0f8de2f55c578b8ccb067b1b2a8b92f1cf7a524cba16",
+        "file": "nisro-1957-77--nisro_19570077_en.pdf",
+        "page": 2,
+        "clause": 4,
+        "timing_clause": 3,
+        "day": "1957-06-01",
+        "numbers_reviewed_in_print": [
+          [
+            1951,
+            63
+          ]
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/25",
+        "sha256": "26ca636447ed481f4cc2b8ece24c2ae01192e09b423e2ad119d514c224ed9407",
+        "years": [
+          1947
+        ],
+        "keys": 211,
+        "unaddressed_blocks": [],
+        "reviewed_numbers": [
+          207,
+          208,
+          209
+        ]
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/28",
+        "sha256": "f3163e5445b4c2734a06ac55f09f125be2cc62461d1e24aab8ed7c7898cda006",
+        "years": [
+          1950
+        ],
+        "keys": 234,
+        "unaddressed_blocks": [],
+        "reviewed_numbers": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/29",
+        "sha256": "36b50004d19908e0c8cf77d768807c2e7d7a52d7cc4a7617448d8bc3a187a26c",
+        "years": [
+          1951
+        ],
+        "keys": 228,
+        "unaddressed_blocks": [],
+        "reviewed_numbers": [
+          63
+        ]
+      }
+    ]
+  },
+  "modern": {
+    "order": {
+      "url": "https://www.legislation.gov.uk/nisi/2006/1254/2026-12-11/data.xml",
+      "sha256": "9870b04235d29186137e1dac1fa4a4e1ba88c3f5e24cade5c2803d8d262e205b",
+      "checked_clauses": [
+        "article/3/2",
+        "article/3/4",
+        "schedule/2/paragraph/2/1",
+        "schedule/2/paragraph/2/2",
+        "schedule/2/paragraph/5/3",
+        "schedule/2/paragraph/5/4",
+        "article/25/1",
+        "article/25/2/a",
+        "article/25/3/a",
+        "article/26/1",
+        "article/26/2/b",
+        "article/26/3",
+        "article/26/3/a",
+        "article/26/3/b",
+        "article/26/4",
+        "article/26/4/a",
+        "article/26/4/b",
+        "article/26/5/a",
+        "article/50/1/a",
+        "article/50/1/b",
+        "article/50/1/c",
+        "article/50/1/d",
+        "article/50/1/e",
+        "article/50/1/f",
+        "article/50/1/g",
+        "article/50/1/h",
+        "article/50/3",
+        "article/50",
+        "article/52",
+        "article/52/2",
+        "article/60/1",
+        "article/60/2",
+        "article/60/3",
+        "article/60/4",
+        "article/63/2"
+      ]
+    },
+    "regulations": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/325/2026-12-11/data.xml",
+      "sha256": "53e4dc3d32e815ba59b75b9346147bcc416287bb8e8a280fae4483b762d29a46",
+      "checked_clauses": [
+        "regulation/1",
+        "regulation/2/3",
+        "regulation/3/1",
+        "regulation/3/2/a",
+        "regulation/3/2/b",
+        "regulation/16/1",
+        "regulation/16/5",
+        "regulation/23/1",
+        "regulation/24/1",
+        "regulation/24/2/a",
+        "regulation/24/2/b",
+        "regulation/24/2/c"
+      ]
+    },
+    "appointments": [
+      {
+        "url": "https://www.legislation.gov.uk/nisr/2006/257/made/data.xml",
+        "sha256": "62fc3b7126fca8d56c1802d780803ccdf75fcb0700de885c9a8e2e36fb113fee",
+        "day": "2006-07-01",
+        "article_ranges": [
+          [
+            3,
+            24
+          ],
+          [
+            53,
+            63
+          ]
+        ]
+      },
+      {
+        "url": "https://www.legislation.gov.uk/nisr/2010/328/made/data.xml",
+        "sha256": "d53a36e1e791d37a52c1536de84c962c34d8aee8719102f50507fd11c35ee198",
+        "day": "2010-11-15",
+        "article_ranges": [
+          [
+            25,
+            52
+          ]
+        ]
+      }
+    ],
+    "changes": {
+      "nisi/2006/1254": {
+        "path": "/changes/affected/nisi/2006/1254/data.feed",
+        "total_reported": 157,
+        "unique_entries": 157,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisi/2006/1254/data.feed?results-count=100",
+            "sha256": "8409fc7b1ec254d359e054cd710a812c58d01c76b4a4d48531bbeb2b49c55d6b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T09:50:37.629249Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisi/2006/1254/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "98c19a18f1a91bbc020eec1c55b6217942f01aaf4eaa657572a7a266fc48975c",
+            "start": 101,
+            "entries": 57,
+            "updated": "2026-12-12T09:51:17.846645Z",
+            "effect_entries": 57
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "nisi/1984/1821": {
+        "path": "/changes/affected/nisi/1984/1821/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisi/1984/1821/data.feed?results-count=100",
+            "sha256": "a48f8e7a1f33abf83a167ce996cc62999e7c9d3b3b6a0f201b6726b257d0c804",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-12T09:53:10.31173Z",
+            "effect_entries": 8
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "nisr/2006/257": {
+        "path": "/changes/affected/nisr/2006/257/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2006/257/data.feed?results-count=100",
+            "sha256": "47f0bf67974932a00dc044dbf18c248e4fa9478b09a1a0295b54957c9ef64698",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T09:50:12.66331Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "nisr/2010/328": {
+        "path": "/changes/affected/nisr/2010/328/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2010/328/data.feed?results-count=100",
+            "sha256": "ab476be3114c9f4605c5db0cfcc4d6074cf0a92df7ba9e7d0cfdbfd7bedd35a8",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T09:51:37.851385Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "nisr/2010/325": {
+        "path": "/changes/affected/nisr/2010/325/data.feed",
+        "total_reported": 35,
+        "unique_entries": 35,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2010/325/data.feed?results-count=100",
+            "sha256": "b2a70a154e1dc792b5848059e7a8b49c67f4ed5ba53ccd7548be89afedbff0ab",
+            "start": 1,
+            "entries": 35,
+            "updated": "2026-12-12T09:55:32.313064Z",
+            "effect_entries": 35
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "former_order_repeal": {
+      "type": "repealed",
+      "attributes": {
+        "AffectingNumber": "1254",
+        "EffectId": "key-e5a874c94b9d1b80e8718725e7ac5515",
+        "AffectedYear": "1984",
+        "Type": "repealed",
+        "RequiresApplied": "true",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisi/1984/1821",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-e5a874c94b9d1b80e8718725e7ac5515",
+        "AffectingClass": "NorthernIrelandOrderInCouncil",
+        "Modified": "2018-03-20T15:20:13Z",
+        "AffectingYear": "2006",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisi/2006/1254",
+        "AffectedProvisions": "Order",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectedNumber": "1821",
+        "AffectingProvisions": "Sch. 4",
+        "AffectedClass": "NorthernIrelandOrderInCouncil",
+        "Applied": "true",
+        "Row": "6"
+      },
+      "id": "key-e5a874c94b9d1b80e8718725e7ac5515",
+      "affected_act": "nisi/1984/1821",
+      "affecting_act": "nisi/2006/1254",
+      "affected_label": "Order",
+      "affecting_label": "Sch. 4",
+      "affected_refs": [],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 4",
+          "path": "nisi/2006/1254/schedule/4",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4",
+            "URI": "http://www.legislation.gov.uk/id/nisi/2006/1254/schedule/4"
+          }
+        }
+      ],
+      "affected_path": null,
+      "affecting_path": "nisi/2006/1254/schedule/4",
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "art. 60(1)",
+          "path": "nisi/2006/1254/article/60/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-60-1",
+            "URI": "http://www.legislation.gov.uk/id/nisi/2006/1254/article/60/1"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 1(3)",
+          "path": "nisi/2006/1254/article/1/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-1-3",
+            "URI": "http://www.legislation.gov.uk/id/nisi/2006/1254/article/1/3"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Prospective": "true",
+            "Qualification": ""
+          },
+          "day": "",
+          "invalid_date": false,
+          "prospective": true,
+          "qualification": "unspecified",
+          "additional_scope": true,
+          "result": "undatedProspective",
+          "commencing_refs": [],
+          "commencing_savings": []
+        },
+        {
+          "attributes": {
+            "CommencingURI": "http://www.legislation.gov.uk/id/nisr/2006/257",
+            "CommencingClass": "NorthernIrelandStatutoryRule",
+            "Date": "2006-07-01",
+            "Qualification": "Other",
+            "CommencingYear": "2006",
+            "CommencingNumber": "257",
+            "Applied": "true",
+            "OtherQualification": "for the repeal of arts. 3-20, 49A-52, Schs. 1, 2, 3, 5"
+          },
+          "day": "2006-07-01",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "qualified",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 2(e)(ii)",
+              "path": "nisr/2006/257/article/2/e/ii",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-2-e-ii",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2006/257/article/2/e/ii"
+              }
+            }
+          ],
+          "commencing_savings": []
+        },
+        {
+          "attributes": {
+            "CommencingURI": "http://www.legislation.gov.uk/id/nisr/2010/328",
+            "CommencingClass": "NorthernIrelandStatutoryRule",
+            "Date": "2010-11-15",
+            "Qualification": "in force in so far as not already in force",
+            "CommencingYear": "2010",
+            "CommencingNumber": "328",
+            "Applied": "true"
+          },
+          "day": "2010-11-15",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "remainder",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 2",
+              "path": "nisr/2010/328/article/2",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-2",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2010/328/article/2"
+              }
+            }
+          ],
+          "commencing_savings": []
+        }
+      ]
+    },
+    "former_pension_provision_amendment": {
+      "type": "inserted",
+      "attributes": {
+        "AffectingProvisions": "Sch. 8 para. 16",
+        "Modified": "2018-03-20T15:20:13Z",
+        "AffectingEffectsExtent": "N.I.",
+        "EffectId": "key-d93ebe84dc5831b3ce15a726f3342842",
+        "AffectedProvisions": "art. 10(3A)",
+        "AffectingYear": "2014",
+        "AffectingClass": "NorthernIrelandAct",
+        "AppliedModified": "2018-03-20T15:20:13Z",
+        "Applied": "true",
+        "Type": "inserted",
+        "AffectingNumber": "2",
+        "AffectedNumber": "1821",
+        "Row": "7",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nia/2014/2",
+        "RequiresApplied": "true",
+        "AffectedClass": "NorthernIrelandOrderInCouncil",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-d93ebe84dc5831b3ce15a726f3342842",
+        "AffectedURI": "http://www.legislation.gov.uk/id/nisi/1984/1821",
+        "AffectedYear": "1984"
+      },
+      "id": "key-d93ebe84dc5831b3ce15a726f3342842",
+      "affected_act": "nisi/1984/1821",
+      "affecting_act": "nia/2014/2",
+      "affected_label": "art. 10(3A)",
+      "affecting_label": "Sch. 8 para. 16",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 10(3A)",
+          "path": "nisi/1984/1821/article/10/3A",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-10-3A",
+            "URI": "http://www.legislation.gov.uk/id/nisi/1984/1821/article/10/3A"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 8",
+          "path": "nia/2014/2/schedule/8",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-8",
+            "URI": "http://www.legislation.gov.uk/id/nia/2014/2/schedule/8"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 16",
+          "path": "nia/2014/2/schedule/8/paragraph/16",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-8-paragraph-16",
+            "URI": "http://www.legislation.gov.uk/id/nia/2014/2/schedule/8/paragraph/16"
+          }
+        }
+      ],
+      "affected_path": "nisi/1984/1821/article/10/3A",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 37(2)",
+          "path": "nia/2014/2/section/37/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-37-2",
+            "URI": "http://www.legislation.gov.uk/id/nia/2014/2/section/37/2"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Prospective": "true",
+            "Qualification": ""
+          },
+          "day": "",
+          "invalid_date": false,
+          "prospective": true,
+          "qualification": "unspecified",
+          "additional_scope": false,
+          "result": "undatedProspective",
+          "commencing_refs": [],
+          "commencing_savings": []
+        },
+        {
+          "attributes": {
+            "CommencingURI": "http://www.legislation.gov.uk/id/nisr/2014/123",
+            "CommencingClass": "NorthernIrelandStatutoryRule",
+            "Date": "2014-04-28",
+            "Qualification": "wholly in force",
+            "CommencingYear": "2014",
+            "CommencingNumber": "123",
+            "Applied": "true"
+          },
+          "day": "2014-04-28",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 2(1)(r)",
+              "path": "nisr/2014/123/article/2/1/r",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-2-1-r",
+                "URI": "http://www.legislation.gov.uk/id/nisr/2014/123/article/2/1/r"
+              }
+            }
+          ],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "pension_saving": {
+    "amending_act": {
+      "url": "https://www.legislation.gov.uk/nia/2014/2/enacted/data.xml",
+      "sha256": "f737470583314aabd4ffa81f5ac2d74db1e33896e9152028bad472fdb4068385",
+      "checked_clauses": [
+        "schedule/8/paragraph/16"
+      ]
+    },
+    "commencement_order": {
+      "url": "https://www.legislation.gov.uk/nisr/2014/123/made/data.xml",
+      "sha256": "ca81190bdc277d0505c66b8e4b9fd5124b46fa8e9c9919bfc91e96ebbb03929c",
+      "checked_clauses": [
+        "article/2/1",
+        "article/2/1/r"
+      ]
+    },
+    "amending_order": {
+      "url": "https://www.legislation.gov.uk/nisr/2014/57/made/data.xml",
+      "sha256": "59a55cf21c59a34b108458770dbcfb4ceb58e36c0a5180b3d782638d5e664bb6"
+    },
+    "insertion_day": "2014-04-28",
+    "legacy_restrictions": {
+      "url": "https://www.legislation.gov.uk/nia/2014/2/2026-12-11/data.xml",
+      "sha256": "efc312a13d8f5bf46814ba2378622beb2c7a70a8a0d051b953db0606e200683c",
+      "checked_clauses": [
+        "section/18/1",
+        "section/18/3/a",
+        "section/18/3/b",
+        "section/18/4",
+        "section/18/4A",
+        "section/18/4A/a",
+        "section/18/4A/b",
+        "section/18/10",
+        "section/19/1",
+        "section/19/2",
+        "section/19/3",
+        "schedule/5/paragraph/6",
+        "schedule/6/paragraph/5"
+      ],
+      "closing_day": "2015-03-31",
+      "additional_savings": {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/7/2026-12-11/data.xml",
+        "sha256": "fc61200f5610a98ce60a471eedffa16424bb685fadda8e197006e8b149ca9b07"
+      }
+    }
+  },
+  "model_sha256": "efc18c7428e68aecb204deaea20c9070e5ef53a4ea6e77072bf11d654ca8d916",
+  "lean_proof_sha256": "22b6a547b874c23121d695af6785e331398cc18bd686380af337786e3d473fa1"
+}

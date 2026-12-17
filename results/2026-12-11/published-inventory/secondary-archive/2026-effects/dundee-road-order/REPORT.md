@@ -1,0 +1,7 @@
+# Dundee road order wording and expiry record
+
+The signed S.S.I. 2026/339 says **“746 metres of thereby”** in schedule paragraph 1. The neighbouring descriptions use **“or thereby”**. The wording is visible on the original page. Article 1 makes the order effective from **19 November 2026** and specifies **19 May 2028** as its cessation day. The 11 December audit date falls within the written period. [Original schedule, p. 3](https://www.legislation.gov.uk/ssi/2026/339/pdfs/ssi_20260339_en.pdf#page=3) · [Original article 1](https://www.legislation.gov.uk/ssi/2026/339/pdfs/ssi_20260339_en.pdf#page=1)
+
+The complete Scottish changes search records the same cessation day under affected number **3369**. The effect's authority and editorial note both identify **339**. The 2026 Scottish catalogue contains 339 and has no registration numbered 3369. Lean checks the identifier mismatch and the agreement on the printed date. [Source receipts](sources.json) · [Lean proofs](Checked.lean)
+
+Articles 2 and 3 set 30 mph for lengths in part 1 and 40 mph for lengths in part 2 where the specified traffic sign applies. Article 4 exempts the vehicles it describes. The model takes the specific road length, sign and exemption facts as inputs. [Signed articles, pp. 1–2](https://www.legislation.gov.uk/ssi/2026/339/pdfs/ssi_20260339_en.pdf#page=1) · [Lean model](../../../../../../UKLaw/Legislation/DundeeSpeedRestrictions.lean)

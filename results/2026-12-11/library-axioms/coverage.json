@@ -1,0 +1,2816 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "inputs": {
+    "audit/LibraryAxioms.lean": "4df25a36c6f1f8db6fbf522cf651d4dca0a3c0e9a800a8615a76ad6c276d940b",
+    "audit/library_axioms.py": "017a6e52c54c1926a9fd6c82e3c5f08b6ac1818de42d83f768fcf961897a71d7",
+    "lakefile.toml": "193e3f882aa7a1db68280aa678cd095f48c57ef9da57237969d14619c2ae8f17",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "module_count": 310,
+  "modules": {
+    "UKLaw": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 0,
+      "path": "UKLaw.lean",
+      "propext": 0,
+      "source_sha256": "f36a3ad1efada50d7914a88318bc94ec57a448dc64cc503923b8141bb2c0a9c5",
+      "theorems": 0
+    },
+    "UKLaw.Arbitration.Appeals": {
+      "Classical.choice": 0,
+      "Quot.sound": 96,
+      "declarations": 252,
+      "path": "UKLaw/Arbitration/Appeals.lean",
+      "propext": 106,
+      "source_sha256": "8b3753f6251dbcbf06f415ba8f7065dc7d5b32b85eef6cbc44363f9609ed1c05",
+      "theorems": 72
+    },
+    "UKLaw.Core": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 319,
+      "path": "UKLaw/Core.lean",
+      "propext": 38,
+      "source_sha256": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+      "theorems": 98
+    },
+    "UKLaw.Evidence": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 2,
+      "path": "UKLaw/Evidence.lean",
+      "propext": 0,
+      "source_sha256": "a4a287d30685fba960fed6b13dc3f0363f14c3a81f22f0dd67cfcafba593af2c",
+      "theorems": 0
+    },
+    "UKLaw.Interpretation.AppointedCommencement": {
+      "Classical.choice": 3,
+      "Quot.sound": 175,
+      "declarations": 354,
+      "path": "UKLaw/Interpretation/AppointedCommencement.lean",
+      "propext": 192,
+      "source_sha256": "68be989113bf31b7b169b87af73191ebcada3914ca353eda81291e7c465cc91a",
+      "theorems": 129
+    },
+    "UKLaw.Interpretation.AppointmentAmendment": {
+      "Classical.choice": 0,
+      "Quot.sound": 164,
+      "declarations": 197,
+      "path": "UKLaw/Interpretation/AppointmentAmendment.lean",
+      "propext": 167,
+      "source_sha256": "a7a365bbba3fe773d5328eb503d701c0844f840675eb5cc3f95ef2c66a798903",
+      "theorems": 81
+    },
+    "UKLaw.Interpretation.AuthorityEvidence": {
+      "Classical.choice": 0,
+      "Quot.sound": 58,
+      "declarations": 58,
+      "path": "UKLaw/Interpretation/AuthorityEvidence.lean",
+      "propext": 58,
+      "source_sha256": "340fda38d4eadb19cb3ed630948ecd58f9e01a50fc4f9ce9e0c09f8897b6dd46",
+      "theorems": 16
+    },
+    "UKLaw.Interpretation.Commencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 67,
+      "declarations": 94,
+      "path": "UKLaw/Interpretation/Commencement.lean",
+      "propext": 68,
+      "source_sha256": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+      "theorems": 37
+    },
+    "UKLaw.Interpretation.CommencementClock": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 33,
+      "path": "UKLaw/Interpretation/CommencementClock.lean",
+      "propext": 0,
+      "source_sha256": "fb927ae3c1fabbc44fddd00372f62deefb2f988be937df92c5b2cf514b6a6774",
+      "theorems": 8
+    },
+    "UKLaw.Interpretation.Continuity": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 111,
+      "path": "UKLaw/Interpretation/Continuity.lean",
+      "propext": 15,
+      "source_sha256": "5853fcfd0894668eea7f24f69dcb096dca2aeff669fabecad41dc8d4b48d4854",
+      "theorems": 33
+    },
+    "UKLaw.Interpretation.ConventionRights": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 330,
+      "path": "UKLaw/Interpretation/ConventionRights.lean",
+      "propext": 33,
+      "source_sha256": "92046498cf1516e602e49ad30b452c1c8b5e53275adadaf90d702d987b39035f",
+      "theorems": 142
+    },
+    "UKLaw.Interpretation.ConventionSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 17,
+      "path": "UKLaw/Interpretation/ConventionSources.lean",
+      "propext": 16,
+      "source_sha256": "4d9c41a34bdae7674c92993ff4ccbf3cea006d0b95d57e902c1b159a3495138a",
+      "theorems": 8
+    },
+    "UKLaw.Interpretation.CouncilSuccession": {
+      "Classical.choice": 0,
+      "Quot.sound": 37,
+      "declarations": 124,
+      "path": "UKLaw/Interpretation/CouncilSuccession.lean",
+      "propext": 59,
+      "source_sha256": "c4c8ebc20df92900d81fbc509deb50e7e47602b1c42e4a0ed4885948a2b58292",
+      "theorems": 49
+    },
+    "UKLaw.Interpretation.EventCommencement": {
+      "Classical.choice": 4,
+      "Quot.sound": 208,
+      "declarations": 330,
+      "path": "UKLaw/Interpretation/EventCommencement.lean",
+      "propext": 217,
+      "source_sha256": "d8e5f0692d38eb90bcf3261c9f7d74ad1d4a56dba1af0e4691ad1857b7284b8b",
+      "theorems": 100
+    },
+    "UKLaw.Interpretation.HistoricalExtent": {
+      "Classical.choice": 0,
+      "Quot.sound": 26,
+      "declarations": 29,
+      "path": "UKLaw/Interpretation/HistoricalExtent.lean",
+      "propext": 29,
+      "source_sha256": "80cd88c40fd03c411e48dadb8e4021d7f6466ad4a41e9a513c3bcf4d3dd7126f",
+      "theorems": 9
+    },
+    "UKLaw.Interpretation.HistoricalRuleIdentity": {
+      "Classical.choice": 1,
+      "Quot.sound": 1,
+      "declarations": 79,
+      "path": "UKLaw/Interpretation/HistoricalRuleIdentity.lean",
+      "propext": 10,
+      "source_sha256": "710328ec788d0358db756409c5149167d2edb35e57453b32a39fa36c2743069b",
+      "theorems": 29
+    },
+    "UKLaw.Interpretation.HistoricalRuleRegister": {
+      "Classical.choice": 2,
+      "Quot.sound": 2,
+      "declarations": 65,
+      "path": "UKLaw/Interpretation/HistoricalRuleRegister.lean",
+      "propext": 5,
+      "source_sha256": "cd1957b7703ab4b4d3ff93c049225f24c9e00249616990fbd9592d1e6ac7162a",
+      "theorems": 15
+    },
+    "UKLaw.Interpretation.HistoricalRuleTables": {
+      "Classical.choice": 17,
+      "Quot.sound": 17,
+      "declarations": 101,
+      "path": "UKLaw/Interpretation/HistoricalRuleTables.lean",
+      "propext": 22,
+      "source_sha256": "9edb082fc03be11579f23f271884c9762feaa59fccf862fcfad01215803d9426",
+      "theorems": 22
+    },
+    "UKLaw.Interpretation.InstrumentDates": {
+      "Classical.choice": 1,
+      "Quot.sound": 183,
+      "declarations": 222,
+      "path": "UKLaw/Interpretation/InstrumentDates.lean",
+      "propext": 184,
+      "source_sha256": "98871849bfafbb39414aa70f77e8f848f93efb771aa2440afed71bad27d6224d",
+      "theorems": 104
+    },
+    "UKLaw.Interpretation.InstrumentEffects": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 125,
+      "path": "UKLaw/Interpretation/InstrumentEffects.lean",
+      "propext": 30,
+      "source_sha256": "6559349ccb478458bb68e51660207ad86ed99aed4bb9d0ed3d656f067c87e363",
+      "theorems": 29
+    },
+    "UKLaw.Interpretation.InstrumentScope": {
+      "Classical.choice": 0,
+      "Quot.sound": 37,
+      "declarations": 235,
+      "path": "UKLaw/Interpretation/InstrumentScope.lean",
+      "propext": 49,
+      "source_sha256": "aabe0698e9fbe6779ca120a2ffe764d20a4d80d6d78ba36cc3a2e0aadcca0255",
+      "theorems": 45
+    },
+    "UKLaw.Interpretation.NorthernIreland": {
+      "Classical.choice": 0,
+      "Quot.sound": 77,
+      "declarations": 365,
+      "path": "UKLaw/Interpretation/NorthernIreland.lean",
+      "propext": 93,
+      "source_sha256": "0bb6e940b7cc6e3b2b3d4b3ca07a4303f59488394b31e05573d74bb69dee497a",
+      "theorems": 145
+    },
+    "UKLaw.Interpretation.NorthernIrelandPeriods": {
+      "Classical.choice": 0,
+      "Quot.sound": 36,
+      "declarations": 105,
+      "path": "UKLaw/Interpretation/NorthernIrelandPeriods.lean",
+      "propext": 42,
+      "source_sha256": "c14e3cd77d1d03473ad5e352951aa7c2d09bd1d47ddebc61ed0f7c9cce103fb8",
+      "theorems": 20
+    },
+    "UKLaw.Interpretation.OriginalScope": {
+      "Classical.choice": 7,
+      "Quot.sound": 109,
+      "declarations": 111,
+      "path": "UKLaw/Interpretation/OriginalScope.lean",
+      "propext": 109,
+      "source_sha256": "fbb72e4a925cf36faf2c412c21ec85ad50e8a637434565bceec680357a4505e4",
+      "theorems": 54
+    },
+    "UKLaw.Interpretation.ParliamentaryScrutiny": {
+      "Classical.choice": 0,
+      "Quot.sound": 102,
+      "declarations": 205,
+      "path": "UKLaw/Interpretation/ParliamentaryScrutiny.lean",
+      "propext": 104,
+      "source_sha256": "da83f46dc48a804277cae1e91a5a018568aa3e56c00d9cef4e1cbc0e008dec6f",
+      "theorems": 49
+    },
+    "UKLaw.Interpretation.Periods": {
+      "Classical.choice": 0,
+      "Quot.sound": 1,
+      "declarations": 1,
+      "path": "UKLaw/Interpretation/Periods.lean",
+      "propext": 1,
+      "source_sha256": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+      "theorems": 0
+    },
+    "UKLaw.Interpretation.PreparatoryExercise": {
+      "Classical.choice": 0,
+      "Quot.sound": 1,
+      "declarations": 32,
+      "path": "UKLaw/Interpretation/PreparatoryExercise.lean",
+      "propext": 1,
+      "source_sha256": "e8b9a3f3973f4defe6038def2eb16167021a9c1bd49d0183046250e5e6181299",
+      "theorems": 6
+    },
+    "UKLaw.Interpretation.PrimaryCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 262,
+      "declarations": 324,
+      "path": "UKLaw/Interpretation/PrimaryCommencement.lean",
+      "propext": 264,
+      "source_sha256": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+      "theorems": 163
+    },
+    "UKLaw.Interpretation.PrimaryInventory": {
+      "Classical.choice": 1,
+      "Quot.sound": 1,
+      "declarations": 33,
+      "path": "UKLaw/Interpretation/PrimaryInventory.lean",
+      "propext": 4,
+      "source_sha256": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+      "theorems": 6
+    },
+    "UKLaw.Interpretation.PrintedTextEvidence": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 65,
+      "path": "UKLaw/Interpretation/PrintedTextEvidence.lean",
+      "propext": 1,
+      "source_sha256": "de6e8726a0ad52da2faf5ecaa102d84340bdae5393c728fc96509f54e67b2287",
+      "theorems": 17
+    },
+    "UKLaw.Interpretation.ProvisionAssessment": {
+      "Classical.choice": 4,
+      "Quot.sound": 57,
+      "declarations": 216,
+      "path": "UKLaw/Interpretation/ProvisionAssessment.lean",
+      "propext": 58,
+      "source_sha256": "6dbe59b519da70b7da3c0e2e3c57d779795da601549640efb3c7f38bd0473c54",
+      "theorems": 49
+    },
+    "UKLaw.Interpretation.ProvisionChanges": {
+      "Classical.choice": 0,
+      "Quot.sound": 35,
+      "declarations": 242,
+      "path": "UKLaw/Interpretation/ProvisionChanges.lean",
+      "propext": 43,
+      "source_sha256": "69b743acc6b89141cc7f1e820b059cbdaae52a2400f8e196c4183ebaf91aceca",
+      "theorems": 61
+    },
+    "UKLaw.Interpretation.ProvisionCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 35,
+      "declarations": 117,
+      "path": "UKLaw/Interpretation/ProvisionCommencement.lean",
+      "propext": 35,
+      "source_sha256": "23a3b9f67bc9b1bdfc99dd41035c6b01aaf069548570025cceb0ddcc4ab50bf0",
+      "theorems": 31
+    },
+    "UKLaw.Interpretation.ProvisionForce": {
+      "Classical.choice": 0,
+      "Quot.sound": 43,
+      "declarations": 72,
+      "path": "UKLaw/Interpretation/ProvisionForce.lean",
+      "propext": 43,
+      "source_sha256": "7778c4e0b0c344de0d31c73f1052e4b77a80d0fd3f43b7b90748553769892406",
+      "theorems": 14
+    },
+    "UKLaw.Interpretation.ProvisionLifecycle": {
+      "Classical.choice": 2,
+      "Quot.sound": 293,
+      "declarations": 382,
+      "path": "UKLaw/Interpretation/ProvisionLifecycle.lean",
+      "propext": 298,
+      "source_sha256": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+      "theorems": 218
+    },
+    "UKLaw.Interpretation.ProvisionVersions": {
+      "Classical.choice": 0,
+      "Quot.sound": 31,
+      "declarations": 125,
+      "path": "UKLaw/Interpretation/ProvisionVersions.lean",
+      "propext": 31,
+      "source_sha256": "f1b552b41f24ef685d0b4ab95fec65948c348987ff6c0aef8a8e3d2be55f139e",
+      "theorems": 29
+    },
+    "UKLaw.Interpretation.PublishedInventory": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 167,
+      "path": "UKLaw/Interpretation/PublishedInventory.lean",
+      "propext": 2,
+      "source_sha256": "7ff3506047d2454a81f08db7ec0196ecf894fd569ad193d9dfd72e50b885fa2f",
+      "theorems": 66
+    },
+    "UKLaw.Interpretation.PurposeCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 5,
+      "declarations": 5,
+      "path": "UKLaw/Interpretation/PurposeCommencement.lean",
+      "propext": 5,
+      "source_sha256": "c8878ef10b91a0722e8759bfadaf71d9a52a33550871e50a41c6edadecc3b694",
+      "theorems": 2
+    },
+    "UKLaw.Interpretation.RecoveredInstrumentTexts": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 61,
+      "path": "UKLaw/Interpretation/RecoveredInstrumentTexts.lean",
+      "propext": 1,
+      "source_sha256": "9d91aa2dad89a9c795e7780f80ea5af1310e4bb199f5fedf6ac7ed88b14a2e5e",
+      "theorems": 17
+    },
+    "UKLaw.Interpretation.RemovalAuthority": {
+      "Classical.choice": 1,
+      "Quot.sound": 13,
+      "declarations": 47,
+      "path": "UKLaw/Interpretation/RemovalAuthority.lean",
+      "propext": 15,
+      "source_sha256": "f98c1ebf0a76e19e663c70742545de81755ca9c24438bcd15cbbf43237431be5",
+      "theorems": 18
+    },
+    "UKLaw.Interpretation.RemovalEvidence": {
+      "Classical.choice": 4,
+      "Quot.sound": 54,
+      "declarations": 109,
+      "path": "UKLaw/Interpretation/RemovalEvidence.lean",
+      "propext": 60,
+      "source_sha256": "979670b8ed47fa3fbf6a859086f35b26fed700102e5db18f4e8e0b6d8dcac9c6",
+      "theorems": 39
+    },
+    "UKLaw.Interpretation.Repeal": {
+      "Classical.choice": 0,
+      "Quot.sound": 154,
+      "declarations": 365,
+      "path": "UKLaw/Interpretation/Repeal.lean",
+      "propext": 159,
+      "source_sha256": "321d2bf6a5da2e6ea62b729b659a168e6fc7b9531fc12f4853303d53a815aa4b",
+      "theorems": 109
+    },
+    "UKLaw.Interpretation.Scope": {
+      "Classical.choice": 0,
+      "Quot.sound": 67,
+      "declarations": 165,
+      "path": "UKLaw/Interpretation/Scope.lean",
+      "propext": 72,
+      "source_sha256": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+      "theorems": 55
+    },
+    "UKLaw.Interpretation.Scotland": {
+      "Classical.choice": 0,
+      "Quot.sound": 167,
+      "declarations": 459,
+      "path": "UKLaw/Interpretation/Scotland.lean",
+      "propext": 171,
+      "source_sha256": "c81c7a268361d3b0f945826769ac3418a1ff37ed7ffbfff340eba1cb7761dbf7",
+      "theorems": 229
+    },
+    "UKLaw.Interpretation.ScottishAddresses2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 104,
+      "declarations": 149,
+      "path": "UKLaw/Interpretation/ScottishAddresses2009.lean",
+      "propext": 106,
+      "source_sha256": "54780119118143abeaecb9199b19be5e6da845c2410f257b03ab7a40345ff810",
+      "theorems": 79
+    },
+    "UKLaw.Interpretation.ScottishTiming2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 218,
+      "declarations": 295,
+      "path": "UKLaw/Interpretation/ScottishTiming2009.lean",
+      "propext": 234,
+      "source_sha256": "9a5180ebb8bd8429af1ad8a16f5a0aea821f697ec655fc995cc06d125e2e8ecb",
+      "theorems": 140
+    },
+    "UKLaw.Interpretation.ScottishTiming2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 74,
+      "declarations": 155,
+      "path": "UKLaw/Interpretation/ScottishTiming2010.lean",
+      "propext": 85,
+      "source_sha256": "878eb3513a7b6e848dff1d77d67630211c63db477c4e1f48c4228a216e9f6aa8",
+      "theorems": 65
+    },
+    "UKLaw.Interpretation.StatutoryConstruction": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 72,
+      "path": "UKLaw/Interpretation/StatutoryConstruction.lean",
+      "propext": 14,
+      "source_sha256": "1491b3a7787342af0ae4626408939945b319fae49f851989b09e00cae25be52e",
+      "theorems": 27
+    },
+    "UKLaw.Interpretation.TerritoryProfiles": {
+      "Classical.choice": 0,
+      "Quot.sound": 8,
+      "declarations": 193,
+      "path": "UKLaw/Interpretation/TerritoryProfiles.lean",
+      "propext": 51,
+      "source_sha256": "91e7969d757942daa89704188e18c667f6fa1b2b35e4b837e72047841e8c7fc6",
+      "theorems": 95
+    },
+    "UKLaw.Interpretation.TransitoryPeriod": {
+      "Classical.choice": 0,
+      "Quot.sound": 111,
+      "declarations": 148,
+      "path": "UKLaw/Interpretation/TransitoryPeriod.lean",
+      "propext": 111,
+      "source_sha256": "968f699ee6f8e66d0413cea662d7e7125cefc97ed0d4a6a79712fcf020ad225d",
+      "theorems": 50
+    },
+    "UKLaw.Interpretation.Wales": {
+      "Classical.choice": 0,
+      "Quot.sound": 76,
+      "declarations": 234,
+      "path": "UKLaw/Interpretation/Wales.lean",
+      "propext": 80,
+      "source_sha256": "32e78f06d171e50023e1b9afa465116c55b1ba5fd0881007a125a50173cfe16d",
+      "theorems": 79
+    },
+    "UKLaw.Interpretation.WelshAddresses2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 179,
+      "declarations": 297,
+      "path": "UKLaw/Interpretation/WelshAddresses2009.lean",
+      "propext": 191,
+      "source_sha256": "df49882cf275632645c1c4ef2f604017151e15eacf9aa028afc0b6c5a88fa330",
+      "theorems": 160
+    },
+    "UKLaw.Judgments.Authority": {
+      "Classical.choice": 0,
+      "Quot.sound": 57,
+      "declarations": 595,
+      "path": "UKLaw/Judgments/Authority.lean",
+      "propext": 110,
+      "source_sha256": "8920d3d071fa598c1cf6768a38c4979a48185a2ba39d95fd05b9fe512bc53c77",
+      "theorems": 183
+    },
+    "UKLaw.Judgments.AuthorityTests": {
+      "Classical.choice": 0,
+      "Quot.sound": 23,
+      "declarations": 29,
+      "path": "UKLaw/Judgments/AuthorityTests.lean",
+      "propext": 27,
+      "source_sha256": "973cdf9d3976b0ed5990784165fbcdc38d1bf22f60ad4f68bf557c9bc8af2262",
+      "theorems": 27
+    },
+    "UKLaw.Judgments.CaseStudies": {
+      "Classical.choice": 0,
+      "Quot.sound": 10,
+      "declarations": 314,
+      "path": "UKLaw/Judgments/CaseStudies.lean",
+      "propext": 24,
+      "source_sha256": "e476346d9f7efd5eb8ec86edde504c7295c4f69f81a645682a58d932eb55d702",
+      "theorems": 64
+    },
+    "UKLaw.Judgments.RenewableHeatAppeals": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 78,
+      "path": "UKLaw/Judgments/RenewableHeatAppeals.lean",
+      "propext": 3,
+      "source_sha256": "863e73b6169e1bd11079f0a4a0dc624eb3ec83e6d74868a23add2372a4b93740",
+      "theorems": 21
+    },
+    "UKLaw.Judgments.SourceDates": {
+      "Classical.choice": 0,
+      "Quot.sound": 28,
+      "declarations": 28,
+      "path": "UKLaw/Judgments/SourceDates.lean",
+      "propext": 28,
+      "source_sha256": "e6c3fb8f0b711de1dec5a2bb88b22df3cf7afc5e76128fdad3f8b986c2474e7f",
+      "theorems": 14
+    },
+    "UKLaw.Judgments.SupremeCourtCatalogue": {
+      "Classical.choice": 0,
+      "Quot.sound": 2,
+      "declarations": 70,
+      "path": "UKLaw/Judgments/SupremeCourtCatalogue.lean",
+      "propext": 7,
+      "source_sha256": "10ce44563d5970ee28f20c0e788cf8e3919d2277d9a651bca109ee1be540aad7",
+      "theorems": 15
+    },
+    "UKLaw.Judgments.SupremeCourtJudgments": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 60,
+      "path": "UKLaw/Judgments/SupremeCourtJudgments.lean",
+      "propext": 7,
+      "source_sha256": "996243ac7f8606ebb631634aca87140fd67ef95aa683b1e542b1ab5149c147aa",
+      "theorems": 12
+    },
+    "UKLaw.Judgments.Treatment": {
+      "Classical.choice": 0,
+      "Quot.sound": 80,
+      "declarations": 220,
+      "path": "UKLaw/Judgments/Treatment.lean",
+      "propext": 86,
+      "source_sha256": "1a47e4ce1f9462273817fcc05e44d340894d20a87468c23a27c7940debbe6239",
+      "theorems": 63
+    },
+    "UKLaw.Legislation.AlcoholExpiry2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 75,
+      "declarations": 230,
+      "path": "UKLaw/Legislation/AlcoholExpiry2010.lean",
+      "propext": 90,
+      "source_sha256": "5aa3ea1caf35c8a5c2bbd8164f4628e600effbe35a372e268f5f0e3f032cb416",
+      "theorems": 83
+    },
+    "UKLaw.Legislation.AnnualLeave": {
+      "Classical.choice": 22,
+      "Quot.sound": 33,
+      "declarations": 189,
+      "path": "UKLaw/Legislation/AnnualLeave.lean",
+      "propext": 40,
+      "source_sha256": "15694a110513533a40dabe1fb132baa19a3f75a7ff63da08a8bc65ac5087a8b0",
+      "theorems": 50
+    },
+    "UKLaw.Legislation.AppointmentChanges2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 24,
+      "declarations": 90,
+      "path": "UKLaw/Legislation/AppointmentChanges2009.lean",
+      "propext": 29,
+      "source_sha256": "e5fe396c69f2585b6e8cae0b0c2b7f53721e89300386b01d36b5b8f2898f9e90",
+      "theorems": 37
+    },
+    "UKLaw.Legislation.AppointmentTransitionSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 15,
+      "declarations": 18,
+      "path": "UKLaw/Legislation/AppointmentTransitionSources.lean",
+      "propext": 15,
+      "source_sha256": "c55555e32f36b6f4a44daf6b7cc45a409ec744a61b0c1c3b2980bb1f0043f443",
+      "theorems": 7
+    },
+    "UKLaw.Legislation.AppointmentTransitionTests": {
+      "Classical.choice": 16,
+      "Quot.sound": 33,
+      "declarations": 33,
+      "path": "UKLaw/Legislation/AppointmentTransitionTests.lean",
+      "propext": 33,
+      "source_sha256": "0311d70098191a38d7830682e842a52f4e7a01a5ab48e43137f6a87decef0323",
+      "theorems": 33
+    },
+    "UKLaw.Legislation.AppointmentTransitions": {
+      "Classical.choice": 3,
+      "Quot.sound": 103,
+      "declarations": 192,
+      "path": "UKLaw/Legislation/AppointmentTransitions.lean",
+      "propext": 113,
+      "source_sha256": "c72d1d4a279ff7a1e640b35b0daf17400e644d60491a2d40f02eeaf1a14dde7f",
+      "theorems": 52
+    },
+    "UKLaw.Legislation.AssimilatedLaw": {
+      "Classical.choice": 0,
+      "Quot.sound": 23,
+      "declarations": 548,
+      "path": "UKLaw/Legislation/AssimilatedLaw.lean",
+      "propext": 69,
+      "source_sha256": "42637a3a34930cff591850ffba1c2484de59d9df250418d54e239e4a00c95907",
+      "theorems": 141
+    },
+    "UKLaw.Legislation.AssimilatedLawCatalogue": {
+      "Classical.choice": 0,
+      "Quot.sound": 5,
+      "declarations": 97,
+      "path": "UKLaw/Legislation/AssimilatedLawCatalogue.lean",
+      "propext": 6,
+      "source_sha256": "a342b04f3f81043a1080ff6320c5ded1a1819e9749aee4c318fa93b7f159b548",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.BakingWages1963": {
+      "Classical.choice": 0,
+      "Quot.sound": 3,
+      "declarations": 4,
+      "path": "UKLaw/Legislation/BakingWages1963.lean",
+      "propext": 3,
+      "source_sha256": "39933d61b06a5c74cf39281bf1e5c759a59311f9d934ab4ceec0e5579cf5579f",
+      "theorems": 0
+    },
+    "UKLaw.Legislation.BankingNumbering2009": {
+      "Classical.choice": 1,
+      "Quot.sound": 26,
+      "declarations": 83,
+      "path": "UKLaw/Legislation/BankingNumbering2009.lean",
+      "propext": 52,
+      "source_sha256": "54d0ca8a8eb23ae72ebb04991000505e0ca3d2f7c52fbb59f8b701569d4a9a6f",
+      "theorems": 38
+    },
+    "UKLaw.Legislation.Bribery2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 483,
+      "path": "UKLaw/Legislation/Bribery2010.lean",
+      "propext": 87,
+      "source_sha256": "42c5ff6e746ecd7f2057c01d3476d4d985b726ff581b0c1f063381805708c175",
+      "theorems": 169
+    },
+    "UKLaw.Legislation.BuildingDefects": {
+      "Classical.choice": 0,
+      "Quot.sound": 411,
+      "declarations": 572,
+      "path": "UKLaw/Legislation/BuildingDefects.lean",
+      "propext": 418,
+      "source_sha256": "ac2568c323b183197b108937d13d63bc9dcf1863d7c18c292431dc23e960d3ec",
+      "theorems": 259
+    },
+    "UKLaw.Legislation.BuildingSafetyLevyExpiry": {
+      "Classical.choice": 0,
+      "Quot.sound": 85,
+      "declarations": 112,
+      "path": "UKLaw/Legislation/BuildingSafetyLevyExpiry.lean",
+      "propext": 87,
+      "source_sha256": "bcdff7a879b180bd464d4d047d5d496dae781c6339060051e292159b42022d2f",
+      "theorems": 37
+    },
+    "UKLaw.Legislation.CareCharging": {
+      "Classical.choice": 0,
+      "Quot.sound": 96,
+      "declarations": 183,
+      "path": "UKLaw/Legislation/CareCharging.lean",
+      "propext": 96,
+      "source_sha256": "eb819bdfea3556b7d419758a014adb06fa967d979ebcb530228fe882493e1683",
+      "theorems": 40
+    },
+    "UKLaw.Legislation.ChampionshipExpiry": {
+      "Classical.choice": 0,
+      "Quot.sound": 106,
+      "declarations": 251,
+      "path": "UKLaw/Legislation/ChampionshipExpiry.lean",
+      "propext": 107,
+      "source_sha256": "7fbf6af0910f7732e3e8584349b7684b1f5053594fb3d801be1991d2d24f47d7",
+      "theorems": 80
+    },
+    "UKLaw.Legislation.ChildrenMissingEducation": {
+      "Classical.choice": 0,
+      "Quot.sound": 52,
+      "declarations": 268,
+      "path": "UKLaw/Legislation/ChildrenMissingEducation.lean",
+      "propext": 64,
+      "source_sha256": "33771d9d72ad587776999d651457f735b4d1e6056800e2a21ed3cd4dd58f1b7f",
+      "theorems": 54
+    },
+    "UKLaw.Legislation.ChurchAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 120,
+      "declarations": 393,
+      "path": "UKLaw/Legislation/ChurchAppointments2009.lean",
+      "propext": 145,
+      "source_sha256": "2f8acb4612cfce624dca52f328f92069fa2006722c298dc9116060c7dcdd0e67",
+      "theorems": 183
+    },
+    "UKLaw.Legislation.ChurchAppointments2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 108,
+      "declarations": 283,
+      "path": "UKLaw/Legislation/ChurchAppointments2010.lean",
+      "propext": 116,
+      "source_sha256": "d8a0a75c6a1f97434f39b9435862e02d0d1b249938db3f4ba655d5e71dffcfee",
+      "theorems": 147
+    },
+    "UKLaw.Legislation.ChurchAppointments2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 32,
+      "declarations": 67,
+      "path": "UKLaw/Legislation/ChurchAppointments2013.lean",
+      "propext": 32,
+      "source_sha256": "bfa05e0cf1bb1b47473003f388ae16f82833c16819c0c29890a698246cd06a8f",
+      "theorems": 18
+    },
+    "UKLaw.Legislation.CivilPartnershipCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 100,
+      "path": "UKLaw/Legislation/CivilPartnershipCommencement.lean",
+      "propext": 13,
+      "source_sha256": "2808d9b4e347f9adc801f04bf1092c238fd11e2c456ea7c139b8d805bc552bb9",
+      "theorems": 23
+    },
+    "UKLaw.Legislation.CollectiveInvestments2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 47,
+      "path": "UKLaw/Legislation/CollectiveInvestments2011.lean",
+      "propext": 17,
+      "source_sha256": "1264f07a974b09519e9155ad4a9840f6fd118b8cbef30c67a436f48853a92d4b",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.ConstructionPayments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 222,
+      "declarations": 331,
+      "path": "UKLaw/Legislation/ConstructionPayments2009.lean",
+      "propext": 227,
+      "source_sha256": "8a51dfdd78217b8fb7b484bc1e459bbb5aca1c0dc6cf8de88bd76caa6e84e01c",
+      "theorems": 104
+    },
+    "UKLaw.Legislation.ConsumerGoods": {
+      "Classical.choice": 0,
+      "Quot.sound": 126,
+      "declarations": 478,
+      "path": "UKLaw/Legislation/ConsumerGoods.lean",
+      "propext": 168,
+      "source_sha256": "155db7f50373c3b7f81f1e4d0552b7921ca21d60b2054cd5aa71cd7079640195",
+      "theorems": 123
+    },
+    "UKLaw.Legislation.ConsumerInsert2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 124,
+      "path": "UKLaw/Legislation/ConsumerInsert2010.lean",
+      "propext": 41,
+      "source_sha256": "7563cbe0ae3b16aa3ff4ad507ceabbe3a0aef8995d65d3d5dc56310d50b2de4b",
+      "theorems": 45
+    },
+    "UKLaw.Legislation.ConsumerInsurance2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 100,
+      "declarations": 546,
+      "path": "UKLaw/Legislation/ConsumerInsurance2012.lean",
+      "propext": 145,
+      "source_sha256": "057d3ef91a7e3087fbf08ac4109da88e560f3fd6e44c734f93d1f348f35d6813",
+      "theorems": 141
+    },
+    "UKLaw.Legislation.ControlledForeignCompanies": {
+      "Classical.choice": 9,
+      "Quot.sound": 52,
+      "declarations": 124,
+      "path": "UKLaw/Legislation/ControlledForeignCompanies.lean",
+      "propext": 72,
+      "source_sha256": "312b864eeef7950d4975a5304700909617ff77431d87090db09a4d331664a3ff",
+      "theorems": 30
+    },
+    "UKLaw.Legislation.CoronavirusMentalHealth": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 102,
+      "path": "UKLaw/Legislation/CoronavirusMentalHealth.lean",
+      "propext": 17,
+      "source_sha256": "4a60aafc1904993653f2862970db9820e29d86baa1bb5153c8118240ff4f7652",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.CoronersAppointments2009": {
+      "Classical.choice": 1,
+      "Quot.sound": 16,
+      "declarations": 164,
+      "path": "UKLaw/Legislation/CoronersAppointments2009.lean",
+      "propext": 22,
+      "source_sha256": "019667b7faff00f589d3126d2278b7d44070a3c2409f2ce419856060c4b283a6",
+      "theorems": 66
+    },
+    "UKLaw.Legislation.CorporateInterest2017": {
+      "Classical.choice": 36,
+      "Quot.sound": 50,
+      "declarations": 316,
+      "path": "UKLaw/Legislation/CorporateInterest2017.lean",
+      "propext": 78,
+      "source_sha256": "1dd969d33a83c5b57b79dbc365a08975562e1967cbf569237d88573689d8bb89",
+      "theorems": 119
+    },
+    "UKLaw.Legislation.CourtsRepetition2013": {
+      "Classical.choice": 6,
+      "Quot.sound": 15,
+      "declarations": 54,
+      "path": "UKLaw/Legislation/CourtsRepetition2013.lean",
+      "propext": 15,
+      "source_sha256": "c24a8916713a114827c044da37a62dda74be5aea97b2672abe54a86700c061a9",
+      "theorems": 21
+    },
+    "UKLaw.Legislation.CrimeAppointments2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 15,
+      "declarations": 21,
+      "path": "UKLaw/Legislation/CrimeAppointments2013.lean",
+      "propext": 15,
+      "source_sha256": "37defae927db2048c95a6206fd345b52dad7aba890a7ca301ef0693a088c50e3",
+      "theorems": 16
+    },
+    "UKLaw.Legislation.CrimePolicingCommencement": {
+      "Classical.choice": 3,
+      "Quot.sound": 16,
+      "declarations": 19,
+      "path": "UKLaw/Legislation/CrimePolicingCommencement.lean",
+      "propext": 16,
+      "source_sha256": "966f2e2147740f52d62be12267dfb3d1eec340bdd443c30898192b93bc7e04df",
+      "theorems": 8
+    },
+    "UKLaw.Legislation.CrimePolicingCommencementSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 15,
+      "path": "UKLaw/Legislation/CrimePolicingCommencementSources.lean",
+      "propext": 12,
+      "source_sha256": "3a2094f1c6c8068c66a01f87ae2d0f719ab2dfce2df1ebcdfdff0c39607e1be3",
+      "theorems": 6
+    },
+    "UKLaw.Legislation.CriminalFinancesCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 8,
+      "declarations": 41,
+      "path": "UKLaw/Legislation/CriminalFinancesCommencement.lean",
+      "propext": 8,
+      "source_sha256": "540030d1ddd59d2730325209e0d0faeaf8176312cb0164fc2d4f9ed41c227bb9",
+      "theorems": 9
+    },
+    "UKLaw.Legislation.CriminalJusticeWindows2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 59,
+      "declarations": 62,
+      "path": "UKLaw/Legislation/CriminalJusticeWindows2013.lean",
+      "propext": 60,
+      "source_sha256": "a2ada60d7e2277d8022fd5487f9846b0c204eb77e632adc875c80c126ae469de",
+      "theorems": 28
+    },
+    "UKLaw.Legislation.CriminalLibel": {
+      "Classical.choice": 0,
+      "Quot.sound": 8,
+      "declarations": 8,
+      "path": "UKLaw/Legislation/CriminalLibel.lean",
+      "propext": 8,
+      "source_sha256": "1e74e459f430f5cc34e421706abe47d680d3caeb19a7e5342a50b10caf517329",
+      "theorems": 5
+    },
+    "UKLaw.Legislation.CrossBorderTrade2018": {
+      "Classical.choice": 0,
+      "Quot.sound": 19,
+      "declarations": 379,
+      "path": "UKLaw/Legislation/CrossBorderTrade2018.lean",
+      "propext": 36,
+      "source_sha256": "a0cd89b5743ad5d315425b4c2c4cc55b540c565b1a31e8786dd8e876dc0602c3",
+      "theorems": 162
+    },
+    "UKLaw.Legislation.DataProtection2018": {
+      "Classical.choice": 1,
+      "Quot.sound": 152,
+      "declarations": 393,
+      "path": "UKLaw/Legislation/DataProtection2018.lean",
+      "propext": 179,
+      "source_sha256": "4f064cb687d1f1fac2d83c0302b98065df058b8268497b5fa2d3f5749663ae6f",
+      "theorems": 198
+    },
+    "UKLaw.Legislation.DebtRelief2010": {
+      "Classical.choice": 8,
+      "Quot.sound": 12,
+      "declarations": 176,
+      "path": "UKLaw/Legislation/DebtRelief2010.lean",
+      "propext": 27,
+      "source_sha256": "9d53f1a7972398eb575689498d287909da7836a164175515b913e03d44472113",
+      "theorems": 67
+    },
+    "UKLaw.Legislation.DebtReliefScope2010": {
+      "Classical.choice": 2,
+      "Quot.sound": 131,
+      "declarations": 579,
+      "path": "UKLaw/Legislation/DebtReliefScope2010.lean",
+      "propext": 164,
+      "source_sha256": "25230ff05ee96bf94cb5a71664fcf190137d397c76ed1ed531b95b2c25dc8125",
+      "theorems": 232
+    },
+    "UKLaw.Legislation.DigitalMarkets2024": {
+      "Classical.choice": 0,
+      "Quot.sound": 117,
+      "declarations": 249,
+      "path": "UKLaw/Legislation/DigitalMarkets2024.lean",
+      "propext": 122,
+      "source_sha256": "c29365ee14f61c5851727538560eddfeb3df80bc2ed4b84e5bef6c23d0061426",
+      "theorems": 80
+    },
+    "UKLaw.Legislation.DisclosureReports": {
+      "Classical.choice": 4,
+      "Quot.sound": 60,
+      "declarations": 110,
+      "path": "UKLaw/Legislation/DisclosureReports.lean",
+      "propext": 63,
+      "source_sha256": "1e7d3e09c5be5bd20381681088770c217144ce32edffda1ada3f60d3826d4fdf",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.Dissolution": {
+      "Classical.choice": 0,
+      "Quot.sound": 41,
+      "declarations": 76,
+      "path": "UKLaw/Legislation/Dissolution.lean",
+      "propext": 43,
+      "source_sha256": "cd539acc111a8124d29eac226a26705194dd67353d3dedf46c999f3322f8627f",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.DoubleJeopardy2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 55,
+      "path": "UKLaw/Legislation/DoubleJeopardy2010.lean",
+      "propext": 20,
+      "source_sha256": "81684980fc6f7bc2a96ded9897e5f71f6e1ee40567af0e8748547f3a68dfd9e7",
+      "theorems": 15
+    },
+    "UKLaw.Legislation.DundeeSpeedRestrictions": {
+      "Classical.choice": 0,
+      "Quot.sound": 26,
+      "declarations": 65,
+      "path": "UKLaw/Legislation/DundeeSpeedRestrictions.lean",
+      "propext": 31,
+      "source_sha256": "f2e076343436e12c5913aafec4acb294162778b0f082133cd7a9908b3a94f8c2",
+      "theorems": 13
+    },
+    "UKLaw.Legislation.EUDashboardTiming": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 57,
+      "path": "UKLaw/Legislation/EUDashboardTiming.lean",
+      "propext": 10,
+      "source_sha256": "1a11c4f2f62063d91cdd9c5425ccfeae809cb8d9a604048664d30820a9670de8",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.EUTransitionTiming": {
+      "Classical.choice": 0,
+      "Quot.sound": 214,
+      "declarations": 273,
+      "path": "UKLaw/Legislation/EUTransitionTiming.lean",
+      "propext": 219,
+      "source_sha256": "11e720169c93f27697071e6fcb37732f4e07993d057517b0d5ff349f70b718cb",
+      "theorems": 102
+    },
+    "UKLaw.Legislation.EdinburghBakersFund": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 15,
+      "path": "UKLaw/Legislation/EdinburghBakersFund.lean",
+      "propext": 12,
+      "source_sha256": "c1669dde97d335735f8010149b772d1abf293440b89aa1b41c6cd99442c13605",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.EmploymentDismissal": {
+      "Classical.choice": 6,
+      "Quot.sound": 280,
+      "declarations": 569,
+      "path": "UKLaw/Legislation/EmploymentDismissal.lean",
+      "propext": 287,
+      "source_sha256": "ac37eda5bbdf36a843e5b5bcdf3e55334e89330feb9f58f9f7729970a4bf79b2",
+      "theorems": 161
+    },
+    "UKLaw.Legislation.EmploymentDismissalSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 23,
+      "path": "UKLaw/Legislation/EmploymentDismissalSources.lean",
+      "propext": 16,
+      "source_sha256": "50d26a0f2a953d29d6a92d2505f1828f5d1237ab8a8e36282c778ad722541eec",
+      "theorems": 8
+    },
+    "UKLaw.Legislation.EmploymentEnforcement": {
+      "Classical.choice": 4,
+      "Quot.sound": 8,
+      "declarations": 77,
+      "path": "UKLaw/Legislation/EmploymentEnforcement.lean",
+      "propext": 13,
+      "source_sha256": "6b8f3bd9497fe61a634d67095536fc0f281c967df7c9a9c69ca8c8a4d9a451f6",
+      "theorems": 20
+    },
+    "UKLaw.Legislation.EmploymentEnforcementSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 4,
+      "declarations": 9,
+      "path": "UKLaw/Legislation/EmploymentEnforcementSources.lean",
+      "propext": 4,
+      "source_sha256": "4a9e2bb776eac866d6749f8e00bc16ab4302bbdf2fcf8fa095dff3225ef06c89",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.EmploymentLeave": {
+      "Classical.choice": 0,
+      "Quot.sound": 175,
+      "declarations": 308,
+      "path": "UKLaw/Legislation/EmploymentLeave.lean",
+      "propext": 182,
+      "source_sha256": "4d79f48d6bd71020173b83493391051f949980f42f1ca0e1f68c64a99791a63f",
+      "theorems": 119
+    },
+    "UKLaw.Legislation.EmploymentLeaveSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 16,
+      "path": "UKLaw/Legislation/EmploymentLeaveSources.lean",
+      "propext": 13,
+      "source_sha256": "d1c2958e74f6ea4347e01490cb29098944c6983fa7528209fd950a23ed6e8cc6",
+      "theorems": 6
+    },
+    "UKLaw.Legislation.EmploymentRecognition": {
+      "Classical.choice": 10,
+      "Quot.sound": 62,
+      "declarations": 184,
+      "path": "UKLaw/Legislation/EmploymentRecognition.lean",
+      "propext": 66,
+      "source_sha256": "adfe9045088d19d09371020ce9a5617cda2aef114467ab9aab2d4ef1b69b2579",
+      "theorems": 51
+    },
+    "UKLaw.Legislation.EmploymentRecognitionSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 28,
+      "path": "UKLaw/Legislation/EmploymentRecognitionSources.lean",
+      "propext": 7,
+      "source_sha256": "10991fd5f25524eaf1571fa9941f73842c4ef48e744327d34918c65500c7a781",
+      "theorems": 6
+    },
+    "UKLaw.Legislation.EmploymentSickPay": {
+      "Classical.choice": 7,
+      "Quot.sound": 124,
+      "declarations": 151,
+      "path": "UKLaw/Legislation/EmploymentSickPay.lean",
+      "propext": 129,
+      "source_sha256": "c25045b46c29efbefd47f51cbe7cc91365910ac055fb7375cc3bff2635abde33",
+      "theorems": 29
+    },
+    "UKLaw.Legislation.EmploymentSickPaySources": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 15,
+      "path": "UKLaw/Legislation/EmploymentSickPaySources.lean",
+      "propext": 6,
+      "source_sha256": "c7266a5b4d35f4fbd3b5e6746b3ee04141bec6663446f32456d45b731fcc6aa2",
+      "theorems": 3
+    },
+    "UKLaw.Legislation.Energy2023": {
+      "Classical.choice": 0,
+      "Quot.sound": 103,
+      "declarations": 422,
+      "path": "UKLaw/Legislation/Energy2023.lean",
+      "propext": 118,
+      "source_sha256": "d537338a7c12b52aee51f57c9fb8a3d1322fe1deeb4acad8a65dbec1db22e012",
+      "theorems": 153
+    },
+    "UKLaw.Legislation.EnterpriseAppointments2013": {
+      "Classical.choice": 1,
+      "Quot.sound": 23,
+      "declarations": 233,
+      "path": "UKLaw/Legislation/EnterpriseAppointments2013.lean",
+      "propext": 53,
+      "source_sha256": "8121ba74997427d21ecac3a330047575879d10770cad9628b1f08561c3b19120",
+      "theorems": 88
+    },
+    "UKLaw.Legislation.EnterpriseReform2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 46,
+      "declarations": 286,
+      "path": "UKLaw/Legislation/EnterpriseReform2013.lean",
+      "propext": 112,
+      "source_sha256": "0518c4ea16e14e39d215ae1c3a931eb98551aafdbeb693a0610a4e24879b850a",
+      "theorems": 99
+    },
+    "UKLaw.Legislation.EntryAndTribunalSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 9,
+      "path": "UKLaw/Legislation/EntryAndTribunalSources.lean",
+      "propext": 6,
+      "source_sha256": "4a75bcbaff86b68b53bd3e0ef7886cc399b1f03eb99b48efaf5d97e89d470a2b",
+      "theorems": 3
+    },
+    "UKLaw.Legislation.EnvironmentActCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 20,
+      "declarations": 181,
+      "path": "UKLaw/Legislation/EnvironmentActCommencement.lean",
+      "propext": 40,
+      "source_sha256": "41215d6b0b4c8f5577218f4109d91b849ee01ff415de05f6827f9819743f39d4",
+      "theorems": 48
+    },
+    "UKLaw.Legislation.EnvironmentAmendments2021": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 50,
+      "path": "UKLaw/Legislation/EnvironmentAmendments2021.lean",
+      "propext": 7,
+      "source_sha256": "51363719921bf917826fecabeb6bf21d5e1d49b39443d9b5f61c3e352ee9c6ea",
+      "theorems": 16
+    },
+    "UKLaw.Legislation.EqualityDirect2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 53,
+      "declarations": 591,
+      "path": "UKLaw/Legislation/EqualityDirect2010.lean",
+      "propext": 126,
+      "source_sha256": "760be8e79b704025a2aea5262e2caae0a23593e2bc9ced5e77add6788d9ec2fa",
+      "theorems": 233
+    },
+    "UKLaw.Legislation.EqualityEssop2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 513,
+      "path": "UKLaw/Legislation/EqualityEssop2010.lean",
+      "propext": 54,
+      "source_sha256": "674be0b57208ed9ade2b9093cfb3ab69c2f97fdfd4dedc051aa16329ffe501b3",
+      "theorems": 137
+    },
+    "UKLaw.Legislation.EqualityOrders2010": {
+      "Classical.choice": 1,
+      "Quot.sound": 68,
+      "declarations": 103,
+      "path": "UKLaw/Legislation/EqualityOrders2010.lean",
+      "propext": 70,
+      "source_sha256": "9facda9d9235efaf8defcb948bb79d66b1b54f4812e8f34edeffab08fa882738",
+      "theorems": 42
+    },
+    "UKLaw.Legislation.EuroCreditTransfers": {
+      "Classical.choice": 0,
+      "Quot.sound": 26,
+      "declarations": 240,
+      "path": "UKLaw/Legislation/EuroCreditTransfers.lean",
+      "propext": 34,
+      "source_sha256": "a6f7685f73a3884acd1fabc90219a43fac18ade1db6f9a1a9539069d5d86692c",
+      "theorems": 46
+    },
+    "UKLaw.Legislation.ExitDayCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 61,
+      "declarations": 207,
+      "path": "UKLaw/Legislation/ExitDayCommencement.lean",
+      "propext": 74,
+      "source_sha256": "7d510800873d7ab83830d26acc20c0173d0d443865de3dba67d04e8a3c7e776a",
+      "theorems": 54
+    },
+    "UKLaw.Legislation.ExitDayInstrumentStarts": {
+      "Classical.choice": 0,
+      "Quot.sound": 135,
+      "declarations": 318,
+      "path": "UKLaw/Legislation/ExitDayInstrumentStarts.lean",
+      "propext": 142,
+      "source_sha256": "42fe0275050a73778f5f3e7c50865e5b92522c4e40f2403bfc8fb0d30629172f",
+      "theorems": 169
+    },
+    "UKLaw.Legislation.FilmingOnHighways2014": {
+      "Classical.choice": 0,
+      "Quot.sound": 37,
+      "declarations": 388,
+      "path": "UKLaw/Legislation/FilmingOnHighways2014.lean",
+      "propext": 58,
+      "source_sha256": "2dcc159fc7266ab8b02d6e0a67856968c36cc9f46313fe1501eeb4b96de19ee6",
+      "theorems": 114
+    },
+    "UKLaw.Legislation.Finance2025PillarTwo": {
+      "Classical.choice": 0,
+      "Quot.sound": 301,
+      "declarations": 513,
+      "path": "UKLaw/Legislation/Finance2025PillarTwo.lean",
+      "propext": 314,
+      "source_sha256": "3f833d4d7bc594eba789224f127f88a37b3ebe6a9cda4d7655145ae08df96630",
+      "theorems": 155
+    },
+    "UKLaw.Legislation.FinanceAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 147,
+      "declarations": 562,
+      "path": "UKLaw/Legislation/FinanceAppointments2009.lean",
+      "propext": 177,
+      "source_sha256": "56b8116be3a423d071c8e64b6ca35fca8d480cc585c44e05832ba10d3f9d4a24",
+      "theorems": 224
+    },
+    "UKLaw.Legislation.FinanceFollowup2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 264,
+      "path": "UKLaw/Legislation/FinanceFollowup2013.lean",
+      "propext": 39,
+      "source_sha256": "a0b950e8294673e78eb88edc065183e1151de2d9781f653aa3e31cba9e5bbdab",
+      "theorems": 67
+    },
+    "UKLaw.Legislation.FinanceFollowup2014": {
+      "Classical.choice": 2,
+      "Quot.sound": 39,
+      "declarations": 314,
+      "path": "UKLaw/Legislation/FinanceFollowup2014.lean",
+      "propext": 52,
+      "source_sha256": "db7ff0ec23d8c36525e85e68fe5581a9c9c85ee803ee2c2f8902d703cdc31d2c",
+      "theorems": 96
+    },
+    "UKLaw.Legislation.FinanceFollowup2016": {
+      "Classical.choice": 3,
+      "Quot.sound": 24,
+      "declarations": 259,
+      "path": "UKLaw/Legislation/FinanceFollowup2016.lean",
+      "propext": 32,
+      "source_sha256": "5b4edb229aec775fdd40ab1ca1893312bcd6d6a1f880abc7266166aa05d78935",
+      "theorems": 117
+    },
+    "UKLaw.Legislation.FinanceFollowup2021": {
+      "Classical.choice": 0,
+      "Quot.sound": 74,
+      "declarations": 348,
+      "path": "UKLaw/Legislation/FinanceFollowup2021.lean",
+      "propext": 86,
+      "source_sha256": "356b4ba6601b68b86bd7b01449fea0d49d7e388decbb8fe55463efda2ffa1b94",
+      "theorems": 136
+    },
+    "UKLaw.Legislation.FinanceFollowup2023": {
+      "Classical.choice": 2,
+      "Quot.sound": 167,
+      "declarations": 369,
+      "path": "UKLaw/Legislation/FinanceFollowup2023.lean",
+      "propext": 173,
+      "source_sha256": "6659a5270f64f855cda804f37199470091fdbda88adbc59a1a147c7e0ff68891",
+      "theorems": 141
+    },
+    "UKLaw.Legislation.FinanceNo2_2017": {
+      "Classical.choice": 0,
+      "Quot.sound": 156,
+      "declarations": 553,
+      "path": "UKLaw/Legislation/FinanceNo2_2017.lean",
+      "propext": 175,
+      "source_sha256": "dc3619d757eb606a870d5d1132ebb9df4ff7116b1857159c494a1b5a17d15076",
+      "theorems": 165
+    },
+    "UKLaw.Legislation.FinanceTiming2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 39,
+      "declarations": 258,
+      "path": "UKLaw/Legislation/FinanceTiming2010.lean",
+      "propext": 61,
+      "source_sha256": "a8592825c220a87e7eef48f473c7c0c29012842d6a31ef9957f27aa945b5a3c3",
+      "theorems": 107
+    },
+    "UKLaw.Legislation.FinanceTiming2013": {
+      "Classical.choice": 1,
+      "Quot.sound": 113,
+      "declarations": 270,
+      "path": "UKLaw/Legislation/FinanceTiming2013.lean",
+      "propext": 137,
+      "source_sha256": "2949709859d2d244ff060f25aaada4e50433ace4fd265cd99167adb3a5c9be0b",
+      "theorems": 98
+    },
+    "UKLaw.Legislation.FinancialCollateral": {
+      "Classical.choice": 0,
+      "Quot.sound": 5,
+      "declarations": 127,
+      "path": "UKLaw/Legislation/FinancialCollateral.lean",
+      "propext": 12,
+      "source_sha256": "fa8a477ee5935c246436d86c672aedc191c431baf10f5b0c81e7d0a2c6f2fe65",
+      "theorems": 34
+    },
+    "UKLaw.Legislation.FinancialInstrumentReview": {
+      "Classical.choice": 0,
+      "Quot.sound": 64,
+      "declarations": 174,
+      "path": "UKLaw/Legislation/FinancialInstrumentReview.lean",
+      "propext": 66,
+      "source_sha256": "c52f78ac1276079cc442648c82710e3a001fd53de382b24220c738c4fb09367e",
+      "theorems": 47
+    },
+    "UKLaw.Legislation.FinancialMarkets2023": {
+      "Classical.choice": 4,
+      "Quot.sound": 88,
+      "declarations": 390,
+      "path": "UKLaw/Legislation/FinancialMarkets2023.lean",
+      "propext": 103,
+      "source_sha256": "20cfff79e26012af3ff548656cbf40b523ea2db0cc7edcb085d9728b3327b430",
+      "theorems": 116
+    },
+    "UKLaw.Legislation.FinancialServicesRevocations": {
+      "Classical.choice": 0,
+      "Quot.sound": 41,
+      "declarations": 131,
+      "path": "UKLaw/Legislation/FinancialServicesRevocations.lean",
+      "propext": 48,
+      "source_sha256": "9375259eedbddef46368b69f7013f05f52b1a29b09019638e89bed5b5d59b569",
+      "theorems": 29
+    },
+    "UKLaw.Legislation.FinancialServicesSavings": {
+      "Classical.choice": 0,
+      "Quot.sound": 71,
+      "declarations": 140,
+      "path": "UKLaw/Legislation/FinancialServicesSavings.lean",
+      "propext": 71,
+      "source_sha256": "72f7cc625175ba091245478187e85df30a2aab837fbcd6a1f44bf260854d15f7",
+      "theorems": 32
+    },
+    "UKLaw.Legislation.FireSafety": {
+      "Classical.choice": 0,
+      "Quot.sound": 49,
+      "declarations": 342,
+      "path": "UKLaw/Legislation/FireSafety.lean",
+      "propext": 61,
+      "source_sha256": "2f0512a0f4dcac75217484ed54a9935af59cbe1c770520c5ae7bfd4198070807",
+      "theorems": 82
+    },
+    "UKLaw.Legislation.Flood2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 3,
+      "declarations": 173,
+      "path": "UKLaw/Legislation/Flood2010.lean",
+      "propext": 27,
+      "source_sha256": "4f7b9dc9d32f8b2941ae2f913f0016e0000de709c71626bbfac6f682b988afc3",
+      "theorems": 57
+    },
+    "UKLaw.Legislation.FloodOrders2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 46,
+      "declarations": 312,
+      "path": "UKLaw/Legislation/FloodOrders2010.lean",
+      "propext": 79,
+      "source_sha256": "34e56869964ab438444253cfc3dedf20de1893a6357f9283db920278989982a6",
+      "theorems": 132
+    },
+    "UKLaw.Legislation.FootballEntry": {
+      "Classical.choice": 0,
+      "Quot.sound": 5,
+      "declarations": 200,
+      "path": "UKLaw/Legislation/FootballEntry.lean",
+      "propext": 22,
+      "source_sha256": "178c1de2ff6e327d62be8f62d93613c7e6f99c53fb5b5958603af0f3fc610d16",
+      "theorems": 44
+    },
+    "UKLaw.Legislation.GamblingContinuationLicences": {
+      "Classical.choice": 0,
+      "Quot.sound": 47,
+      "declarations": 130,
+      "path": "UKLaw/Legislation/GamblingContinuationLicences.lean",
+      "propext": 55,
+      "source_sha256": "5be223a5ef8094c7873dcbc60d7e31810dd4ee4ad30a953fb34209c55deb148a",
+      "theorems": 35
+    },
+    "UKLaw.Legislation.GibraltarFinancialSavings": {
+      "Classical.choice": 0,
+      "Quot.sound": 53,
+      "declarations": 112,
+      "path": "UKLaw/Legislation/GibraltarFinancialSavings.lean",
+      "propext": 57,
+      "source_sha256": "6e3a134afb57d9270a370e582c6dfa90344ea591003c30424b937aab9af711d8",
+      "theorems": 38
+    },
+    "UKLaw.Legislation.GroundRent": {
+      "Classical.choice": 0,
+      "Quot.sound": 275,
+      "declarations": 694,
+      "path": "UKLaw/Legislation/GroundRent.lean",
+      "propext": 290,
+      "source_sha256": "bb2c1d228e825a51e694d8a02418a0e12d828b1294cb917f54bbdbc4f417fda0",
+      "theorems": 213
+    },
+    "UKLaw.Legislation.HealthAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 52,
+      "declarations": 234,
+      "path": "UKLaw/Legislation/HealthAppointments2009.lean",
+      "propext": 60,
+      "source_sha256": "b93dcf309526535ee8c90343337de6a7f94a998ef67efc51b7e27ab459852e8c",
+      "theorems": 102
+    },
+    "UKLaw.Legislation.HealthProtectionMeasures": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 83,
+      "path": "UKLaw/Legislation/HealthProtectionMeasures.lean",
+      "propext": 5,
+      "source_sha256": "247a36b9c5e8c8177116d24d63128381e2d99ac3d6981e038453b0d7ccc2db7a",
+      "theorems": 25
+    },
+    "UKLaw.Legislation.HighSpeedRail": {
+      "Classical.choice": 0,
+      "Quot.sound": 142,
+      "declarations": 294,
+      "path": "UKLaw/Legislation/HighSpeedRail.lean",
+      "propext": 151,
+      "source_sha256": "8a2947a5c6f060efdbf0f849e0aac3b0ac5b5e122991230aeac712a40dc26159",
+      "theorems": 79
+    },
+    "UKLaw.Legislation.HistoricEnvironment": {
+      "Classical.choice": 0,
+      "Quot.sound": 154,
+      "declarations": 258,
+      "path": "UKLaw/Legislation/HistoricEnvironment.lean",
+      "propext": 163,
+      "source_sha256": "93f7f044703bcb36047b013d1d3f5d9e9fdbba14fb7c8e4ba3d64cd5df3a8e61",
+      "theorems": 74
+    },
+    "UKLaw.Legislation.HolidayPayClaims": {
+      "Classical.choice": 0,
+      "Quot.sound": 140,
+      "declarations": 247,
+      "path": "UKLaw/Legislation/HolidayPayClaims.lean",
+      "propext": 144,
+      "source_sha256": "15184cfe181faab8b20790e68315175984324fa2d7ce0f7b9c0215e60acda3b8",
+      "theorems": 94
+    },
+    "UKLaw.Legislation.HolidayPaySources": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 26,
+      "path": "UKLaw/Legislation/HolidayPaySources.lean",
+      "propext": 12,
+      "source_sha256": "5a2f0d5cbbf8e1b873698f01c09d2c0c0b4289edc5cf57da7e91ccf190f1f738",
+      "theorems": 6
+    },
+    "UKLaw.Legislation.HorizonRedress": {
+      "Classical.choice": 0,
+      "Quot.sound": 166,
+      "declarations": 1007,
+      "path": "UKLaw/Legislation/HorizonRedress.lean",
+      "propext": 220,
+      "source_sha256": "2ce167d7b49e48acb8e42924d42f41f30f32762045cf43e8c8273e2ee8296dd5",
+      "theorems": 260
+    },
+    "UKLaw.Legislation.HybridMismatches": {
+      "Classical.choice": 9,
+      "Quot.sound": 13,
+      "declarations": 144,
+      "path": "UKLaw/Legislation/HybridMismatches.lean",
+      "propext": 21,
+      "source_sha256": "51a4141e8ed8f83754641f59d5e45f3bff42e9bfd9e47d77f7ba1a128223ea77",
+      "theorems": 59
+    },
+    "UKLaw.Legislation.ImmigrationDataExemption": {
+      "Classical.choice": 0,
+      "Quot.sound": 9,
+      "declarations": 127,
+      "path": "UKLaw/Legislation/ImmigrationDataExemption.lean",
+      "propext": 14,
+      "source_sha256": "b63edc1ef28cfee6bbe18ddae97fb325bbab89f6d1f14f99f669f4b987070b57",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.IncomeTaxRates": {
+      "Classical.choice": 4,
+      "Quot.sound": 11,
+      "declarations": 154,
+      "path": "UKLaw/Legislation/IncomeTaxRates.lean",
+      "propext": 18,
+      "source_sha256": "fb85fe46aad294b14d791da7f0b64f8ec47b0f22afa90c1f707c2bd7b6229a53",
+      "theorems": 57
+    },
+    "UKLaw.Legislation.IndustrialActionDetriment": {
+      "Classical.choice": 0,
+      "Quot.sound": 106,
+      "declarations": 173,
+      "path": "UKLaw/Legislation/IndustrialActionDetriment.lean",
+      "propext": 107,
+      "source_sha256": "af3744eb11a08f27d2509e9d423f293a6add46d48782c0561bdec3361ae22a62",
+      "theorems": 84
+    },
+    "UKLaw.Legislation.JusticeCommencement2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 18,
+      "declarations": 81,
+      "path": "UKLaw/Legislation/JusticeCommencement2011.lean",
+      "propext": 20,
+      "source_sha256": "10f3a27561f7a7a180ee874f456fe759c51fdf10c3500baeb5a3b8d67db7a9a5",
+      "theorems": 25
+    },
+    "UKLaw.Legislation.LandRegistration2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 74,
+      "declarations": 111,
+      "path": "UKLaw/Legislation/LandRegistration2012.lean",
+      "propext": 74,
+      "source_sha256": "dec0e985130172c44a8b2ec985113e7d544839e4e5cc7c5b34c34a25192db549",
+      "theorems": 40
+    },
+    "UKLaw.Legislation.LateTiming2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 160,
+      "path": "UKLaw/Legislation/LateTiming2009.lean",
+      "propext": 36,
+      "source_sha256": "850478452d88401d7c8ae8cd3cd250971b16b87167a009bee23e8cbfc6f73ae9",
+      "theorems": 51
+    },
+    "UKLaw.Legislation.Leasehold": {
+      "Classical.choice": 0,
+      "Quot.sound": 2,
+      "declarations": 63,
+      "path": "UKLaw/Legislation/Leasehold.lean",
+      "propext": 4,
+      "source_sha256": "a69aee2fa00add27793dcd697fa08340d397663e021cab24495bcbe73acc14e3",
+      "theorems": 12
+    },
+    "UKLaw.Legislation.LeaseholdStages": {
+      "Classical.choice": 0,
+      "Quot.sound": 32,
+      "declarations": 571,
+      "path": "UKLaw/Legislation/LeaseholdStages.lean",
+      "propext": 65,
+      "source_sha256": "4093e37c4e12022282bad9206d4c1713d26d62cbf06fdae004071656e9dd96c8",
+      "theorems": 183
+    },
+    "UKLaw.Legislation.LocalAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 43,
+      "declarations": 260,
+      "path": "UKLaw/Legislation/LocalAppointments2009.lean",
+      "propext": 76,
+      "source_sha256": "3d7dd2678db3f917bb3642393913e5610f81f24a00c7df71cda3a80d2cd8ae60",
+      "theorems": 93
+    },
+    "UKLaw.Legislation.LocalPenalties2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 270,
+      "declarations": 499,
+      "path": "UKLaw/Legislation/LocalPenalties2013.lean",
+      "propext": 296,
+      "source_sha256": "65aa6be5cd705657a46881417caf056a1daaa22454ded1ab081f66006564b63c",
+      "theorems": 171
+    },
+    "UKLaw.Legislation.LondonAppointments2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 120,
+      "declarations": 195,
+      "path": "UKLaw/Legislation/LondonAppointments2013.lean",
+      "propext": 120,
+      "source_sha256": "a4ef97e765bea0bec26b7fab13da5241f0ad9fa6abd2001d88698709cfaa6742",
+      "theorems": 82
+    },
+    "UKLaw.Legislation.LossRelief2010": {
+      "Classical.choice": 1,
+      "Quot.sound": 8,
+      "declarations": 51,
+      "path": "UKLaw/Legislation/LossRelief2010.lean",
+      "propext": 18,
+      "source_sha256": "cfbf63e9e52b4d8d15c9e73d162c16447548f43d886590bef7402127063b7c5f",
+      "theorems": 16
+    },
+    "UKLaw.Legislation.MarineAppointments2009": {
+      "Classical.choice": 1,
+      "Quot.sound": 13,
+      "declarations": 186,
+      "path": "UKLaw/Legislation/MarineAppointments2009.lean",
+      "propext": 19,
+      "source_sha256": "6ccf885a4c37bae87f6f13e4352c0f148315586b0108670d92ca02e6b1a8fd5d",
+      "theorems": 95
+    },
+    "UKLaw.Legislation.MiddleLevelNavigation": {
+      "Classical.choice": 0,
+      "Quot.sound": 9,
+      "declarations": 35,
+      "path": "UKLaw/Legislation/MiddleLevelNavigation.lean",
+      "propext": 12,
+      "source_sha256": "e5201c8a581dde04eb52d85c250f03dce7985c0a6fa6e3922ad06a3ba3bcd7d0",
+      "theorems": 4
+    },
+    "UKLaw.Legislation.MinisterialOrders": {
+      "Classical.choice": 1,
+      "Quot.sound": 31,
+      "declarations": 77,
+      "path": "UKLaw/Legislation/MinisterialOrders.lean",
+      "propext": 38,
+      "source_sha256": "4ce4a0bb3123bf81d65da1d7c990faf708ae1d73d497c05072f6405b4f47c8aa",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.NationalityPastPractice": {
+      "Classical.choice": 0,
+      "Quot.sound": 24,
+      "declarations": 185,
+      "path": "UKLaw/Legislation/NationalityPastPractice.lean",
+      "propext": 57,
+      "source_sha256": "c3a1f8068dcb984e21b4420f5135bcd3c853c0af14c290bce14a813cb681be94",
+      "theorems": 69
+    },
+    "UKLaw.Legislation.NorthernIreland2026Commencements": {
+      "Classical.choice": 12,
+      "Quot.sound": 23,
+      "declarations": 24,
+      "path": "UKLaw/Legislation/NorthernIreland2026Commencements.lean",
+      "propext": 24,
+      "source_sha256": "426f40c9fe0b9eeb0fe1b768b7c186bf1ba413c6d437b7d857a5110f58bf4a56",
+      "theorems": 13
+    },
+    "UKLaw.Legislation.NorthernIrelandBudget2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 82,
+      "declarations": 351,
+      "path": "UKLaw/Legislation/NorthernIrelandBudget2010.lean",
+      "propext": 114,
+      "source_sha256": "eb549db249f2372cf7830f2911841c59e39eb7b34e6a867cd5c07fb98f7f2e9e",
+      "theorems": 108
+    },
+    "UKLaw.Legislation.NorthernIrelandBudget2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 298,
+      "path": "UKLaw/Legislation/NorthernIrelandBudget2011.lean",
+      "propext": 46,
+      "source_sha256": "229533871673729b0e93ac1cf3fe3301e0c981084287d96dd376ac9259f21a30",
+      "theorems": 83
+    },
+    "UKLaw.Legislation.NorthernIrelandBudget2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 75,
+      "declarations": 313,
+      "path": "UKLaw/Legislation/NorthernIrelandBudget2012.lean",
+      "propext": 86,
+      "source_sha256": "fec3274d576489ef82e741ed4e087097e3cd7b21900ec4aa3c6388c9904ab9b3",
+      "theorems": 95
+    },
+    "UKLaw.Legislation.NorthernIrelandBudget2021": {
+      "Classical.choice": 0,
+      "Quot.sound": 9,
+      "declarations": 102,
+      "path": "UKLaw/Legislation/NorthernIrelandBudget2021.lean",
+      "propext": 14,
+      "source_sha256": "b5689d343828c2fa3542565e47faf02910bc632f75e38904ca7b347ef253cbb2",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.NorthernIrelandEnvironmentalPrinciples": {
+      "Classical.choice": 0,
+      "Quot.sound": 134,
+      "declarations": 202,
+      "path": "UKLaw/Legislation/NorthernIrelandEnvironmentalPrinciples.lean",
+      "propext": 136,
+      "source_sha256": "8ad3bd162191a08305b98542d04f9b1cd08a70b274f531cddbbe8dabb35b9130",
+      "theorems": 66
+    },
+    "UKLaw.Legislation.NorthernIrelandExecutiveFormation2019": {
+      "Classical.choice": 0,
+      "Quot.sound": 3,
+      "declarations": 4,
+      "path": "UKLaw/Legislation/NorthernIrelandExecutiveFormation2019.lean",
+      "propext": 3,
+      "source_sha256": "c49f6a4abceb239441d70359aedd53f84794d38afcdf155778d7d866a8c75838",
+      "theorems": 1
+    },
+    "UKLaw.Legislation.NorthernIrelandFinancialAssistance2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 76,
+      "declarations": 486,
+      "path": "UKLaw/Legislation/NorthernIrelandFinancialAssistance2009.lean",
+      "propext": 108,
+      "source_sha256": "c9d4f70a3c5461b1628649885c7bddca982058c944196d8a2bf753ff675b9a34",
+      "theorems": 148
+    },
+    "UKLaw.Legislation.NorthernIrelandFireServices": {
+      "Classical.choice": 0,
+      "Quot.sound": 25,
+      "declarations": 315,
+      "path": "UKLaw/Legislation/NorthernIrelandFireServices.lean",
+      "propext": 39,
+      "source_sha256": "efc18c7428e68aecb204deaea20c9070e5ef53a4ea6e77072bf11d654ca8d916",
+      "theorems": 79
+    },
+    "UKLaw.Legislation.NorthernIrelandHMOs": {
+      "Classical.choice": 0,
+      "Quot.sound": 59,
+      "declarations": 239,
+      "path": "UKLaw/Legislation/NorthernIrelandHMOs.lean",
+      "propext": 68,
+      "source_sha256": "8a28b4771d4557191190122296c198c3f590140178d60494173fce09769f53e4",
+      "theorems": 61
+    },
+    "UKLaw.Legislation.NorthernIrelandHorseCompetitions": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 77,
+      "path": "UKLaw/Legislation/NorthernIrelandHorseCompetitions.lean",
+      "propext": 21,
+      "source_sha256": "867ee62d4989e390bcd9fdb42de3f2a772b36df5f848513efb393dd5abd471de",
+      "theorems": 18
+    },
+    "UKLaw.Legislation.NorthernIrelandJusticeCommencement": {
+      "Classical.choice": 2,
+      "Quot.sound": 9,
+      "declarations": 11,
+      "path": "UKLaw/Legislation/NorthernIrelandJusticeCommencement.lean",
+      "propext": 9,
+      "source_sha256": "01738398d0b6ce27a84062cb67e15bac0d05065188cfc3c67425fbc3ec24fc5e",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.NorthernIrelandNumbering2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 151,
+      "path": "UKLaw/Legislation/NorthernIrelandNumbering2009.lean",
+      "propext": 34,
+      "source_sha256": "21831c2e89e72f44f4cb9315218b3ab902d421d1d800abb994e6de0747e3cd24",
+      "theorems": 45
+    },
+    "UKLaw.Legislation.NorthernIrelandOrders2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 129,
+      "declarations": 146,
+      "path": "UKLaw/Legislation/NorthernIrelandOrders2010.lean",
+      "propext": 139,
+      "source_sha256": "b1283c41be1faa0e98c3af8b7889f6f114579a461dadcff3bbd267d210b66796",
+      "theorems": 54
+    },
+    "UKLaw.Legislation.NorthernIrelandRates": {
+      "Classical.choice": 7,
+      "Quot.sound": 24,
+      "declarations": 229,
+      "path": "UKLaw/Legislation/NorthernIrelandRates.lean",
+      "propext": 44,
+      "source_sha256": "20b623a6d9c6bb60e3bd458812ffc548c60f3906f57616d55c3c52fd82f7a547",
+      "theorems": 51
+    },
+    "UKLaw.Legislation.NorthernIrelandRatesSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 14,
+      "declarations": 14,
+      "path": "UKLaw/Legislation/NorthernIrelandRatesSources.lean",
+      "propext": 14,
+      "source_sha256": "e99e39b3044a22255c1c3fa0be22c1b4cd6162a5f4152ab01926cc34a122bd16",
+      "theorems": 7
+    },
+    "UKLaw.Legislation.NorthernIrelandRecordkeeping": {
+      "Classical.choice": 0,
+      "Quot.sound": 105,
+      "declarations": 392,
+      "path": "UKLaw/Legislation/NorthernIrelandRecordkeeping.lean",
+      "propext": 120,
+      "source_sha256": "ac20e01b73c129220826afcedb0f4affdc3b58b6672d605cd95f6e6fa629bd9e",
+      "theorems": 120
+    },
+    "UKLaw.Legislation.NorthernIrelandTiming2009": {
+      "Classical.choice": 1,
+      "Quot.sound": 180,
+      "declarations": 233,
+      "path": "UKLaw/Legislation/NorthernIrelandTiming2009.lean",
+      "propext": 190,
+      "source_sha256": "e85dcad25e71dd73e73cd585c50a5d8756988a48506f17de488a575718917a9a",
+      "theorems": 139
+    },
+    "UKLaw.Legislation.NorthernIrelandTiming2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 21,
+      "declarations": 142,
+      "path": "UKLaw/Legislation/NorthernIrelandTiming2010.lean",
+      "propext": 37,
+      "source_sha256": "fd49849e2cf2893d1f2d7e5e737669906b7ba6f026c8145882ace0bf51438cb3",
+      "theorems": 43
+    },
+    "UKLaw.Legislation.NorthernIrelandWaiting": {
+      "Classical.choice": 1,
+      "Quot.sound": 7,
+      "declarations": 123,
+      "path": "UKLaw/Legislation/NorthernIrelandWaiting.lean",
+      "propext": 20,
+      "source_sha256": "fe794656702bb720bf993c5195a56ce52c0e86bba23a5084f3f17f03e521fbde",
+      "theorems": 32
+    },
+    "UKLaw.Legislation.OlympicAmendment2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 176,
+      "path": "UKLaw/Legislation/OlympicAmendment2011.lean",
+      "propext": 27,
+      "source_sha256": "b1250e37351624a437e91346d45b1015196777775e716a4d6c5db59b42bafbf2",
+      "theorems": 41
+    },
+    "UKLaw.Legislation.OlympicTrading2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 57,
+      "declarations": 78,
+      "path": "UKLaw/Legislation/OlympicTrading2012.lean",
+      "propext": 72,
+      "source_sha256": "832dd3cfa75625c8c991cfe10530be9de2e8da76ef26ec7faebefd9a1a422d5b",
+      "theorems": 32
+    },
+    "UKLaw.Legislation.OnlineSafetyCommunications": {
+      "Classical.choice": 0,
+      "Quot.sound": 81,
+      "declarations": 502,
+      "path": "UKLaw/Legislation/OnlineSafetyCommunications.lean",
+      "propext": 108,
+      "source_sha256": "6c04951bc64e65229b23001b3998aa1e5c813a20ecbc66c659e0a1fc3b5effa1",
+      "theorems": 174
+    },
+    "UKLaw.Legislation.OriginalTiming2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 73,
+      "declarations": 166,
+      "path": "UKLaw/Legislation/OriginalTiming2009.lean",
+      "propext": 75,
+      "source_sha256": "37631ebacb42abef4864943eb2cf1be503bb908671fb6f3a923b0e0fe71c0c4c",
+      "theorems": 77
+    },
+    "UKLaw.Legislation.PatentBox": {
+      "Classical.choice": 4,
+      "Quot.sound": 71,
+      "declarations": 217,
+      "path": "UKLaw/Legislation/PatentBox.lean",
+      "propext": 83,
+      "source_sha256": "7c4fbc63d720999b7bf9e1da482f2d078dd8e51c183463b8a4ecbb1717b38257",
+      "theorems": 54
+    },
+    "UKLaw.Legislation.PensionSchemesSunsets": {
+      "Classical.choice": 0,
+      "Quot.sound": 68,
+      "declarations": 198,
+      "path": "UKLaw/Legislation/PensionSchemesSunsets.lean",
+      "propext": 72,
+      "source_sha256": "25bf1e39b00a3d56e25d8b59fa0706724baf9b87759a702b81c31cf6ba583874",
+      "theorems": 58
+    },
+    "UKLaw.Legislation.Perpetuities2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 184,
+      "declarations": 302,
+      "path": "UKLaw/Legislation/Perpetuities2009.lean",
+      "propext": 202,
+      "source_sha256": "a84b513c493a05ea4456ace193f586a077dc62aa577e8eb9531149da318c0dd2",
+      "theorems": 112
+    },
+    "UKLaw.Legislation.PoliceRepetition2011": {
+      "Classical.choice": 5,
+      "Quot.sound": 26,
+      "declarations": 64,
+      "path": "UKLaw/Legislation/PoliceRepetition2011.lean",
+      "propext": 26,
+      "source_sha256": "f75ba86ddd175a5004a78179f645616ce58f09b1d7cab7123ba60f816438914d",
+      "theorems": 28
+    },
+    "UKLaw.Legislation.PolicingAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 34,
+      "declarations": 119,
+      "path": "UKLaw/Legislation/PolicingAppointments2009.lean",
+      "propext": 34,
+      "source_sha256": "22faf249b40483f3a1a22c4d1d07282584053d4ddca3f663860acdc964613ca0",
+      "theorems": 62
+    },
+    "UKLaw.Legislation.PortsmouthHarbour": {
+      "Classical.choice": 3,
+      "Quot.sound": 11,
+      "declarations": 140,
+      "path": "UKLaw/Legislation/PortsmouthHarbour.lean",
+      "propext": 12,
+      "source_sha256": "ae73ba0b8446272fd2d01345c87101ca175a4da09daa5803e019d8f518a25fd9",
+      "theorems": 36
+    },
+    "UKLaw.Legislation.PortsmouthHarbourSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 2,
+      "declarations": 47,
+      "path": "UKLaw/Legislation/PortsmouthHarbourSources.lean",
+      "propext": 3,
+      "source_sha256": "7f3f3db29dedda5f48e89157fdff6b1aeb182d005283652cb97b62b3a345b43c",
+      "theorems": 9
+    },
+    "UKLaw.Legislation.Primary2024Events": {
+      "Classical.choice": 0,
+      "Quot.sound": 207,
+      "declarations": 472,
+      "path": "UKLaw/Legislation/Primary2024Events.lean",
+      "propext": 213,
+      "source_sha256": "8c4c4d2d62fae6429a017b73af520ed8d4fd95c069e57479d6a0fc4338d63196",
+      "theorems": 183
+    },
+    "UKLaw.Legislation.PrimaryCohortEvents": {
+      "Classical.choice": 0,
+      "Quot.sound": 67,
+      "declarations": 107,
+      "path": "UKLaw/Legislation/PrimaryCohortEvents.lean",
+      "propext": 67,
+      "source_sha256": "d4eb7305ab809dc2e6063a9bbac4a653642026d6d9d86293cf764ba05ca40b80",
+      "theorems": 33
+    },
+    "UKLaw.Legislation.PrivyCouncilProcedure": {
+      "Classical.choice": 0,
+      "Quot.sound": 211,
+      "declarations": 326,
+      "path": "UKLaw/Legislation/PrivyCouncilProcedure.lean",
+      "propext": 227,
+      "source_sha256": "3469812d737f5e454008461b8b3048713c1cf8eb63e9dd7728d97b94a9a70661",
+      "theorems": 129
+    },
+    "UKLaw.Legislation.Procurement": {
+      "Classical.choice": 0,
+      "Quot.sound": 128,
+      "declarations": 481,
+      "path": "UKLaw/Legislation/Procurement.lean",
+      "propext": 140,
+      "source_sha256": "5b9c089dc890db42f5a3aa41bb82452297b3a95111b979d325319a05a9833293",
+      "theorems": 143
+    },
+    "UKLaw.Legislation.ProductLiability": {
+      "Classical.choice": 0,
+      "Quot.sound": 4,
+      "declarations": 208,
+      "path": "UKLaw/Legislation/ProductLiability.lean",
+      "propext": 20,
+      "source_sha256": "4841c924bcbb37925cd488e15be0887981119c8f86999f54c050987a755f6eeb",
+      "theorems": 38
+    },
+    "UKLaw.Legislation.PropertyFactors2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 49,
+      "path": "UKLaw/Legislation/PropertyFactors2011.lean",
+      "propext": 9,
+      "source_sha256": "25fa7f484221a6f89c6d83fb276d757be382a566de744d3b7a4284300b166ad1",
+      "theorems": 17
+    },
+    "UKLaw.Legislation.ProtectedDisclosures": {
+      "Classical.choice": 0,
+      "Quot.sound": 45,
+      "declarations": 199,
+      "path": "UKLaw/Legislation/ProtectedDisclosures.lean",
+      "propext": 76,
+      "source_sha256": "54f38083e635b131358f2747752a3606e843e78b8c40a6aefcf7322f861d1ffb",
+      "theorems": 53
+    },
+    "UKLaw.Legislation.ProviderAgeAssurance": {
+      "Classical.choice": 0,
+      "Quot.sound": 9,
+      "declarations": 57,
+      "path": "UKLaw/Legislation/ProviderAgeAssurance.lean",
+      "propext": 12,
+      "source_sha256": "bed55b36ba94b9c261a4d7c52244313e1c20f9fd74671db3181b2d89e78f07f9",
+      "theorems": 9
+    },
+    "UKLaw.Legislation.ProvisionForceSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 16,
+      "declarations": 16,
+      "path": "UKLaw/Legislation/ProvisionForceSources.lean",
+      "propext": 16,
+      "source_sha256": "0440d37745e063594814f737d8d56ad599701a2d15d2e9e9dcc84e4ddf4d265a",
+      "theorems": 8
+    },
+    "UKLaw.Legislation.PublicRecords2011": {
+      "Classical.choice": 1,
+      "Quot.sound": 85,
+      "declarations": 354,
+      "path": "UKLaw/Legislation/PublicRecords2011.lean",
+      "propext": 132,
+      "source_sha256": "4c6343ca9b69eaa3541ccc9299014de853dd0098b7384a4de56e7a3ccbe204f0",
+      "theorems": 118
+    },
+    "UKLaw.Legislation.QualificationCharges": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 309,
+      "path": "UKLaw/Legislation/QualificationCharges.lean",
+      "propext": 39,
+      "source_sha256": "03590c8b006bc4a3c2db4ec6ff8c9260b2a5cdbe733610317fce07fb1e61e81a",
+      "theorems": 94
+    },
+    "UKLaw.Legislation.RecoveredAppointments": {
+      "Classical.choice": 1,
+      "Quot.sound": 50,
+      "declarations": 56,
+      "path": "UKLaw/Legislation/RecoveredAppointments.lean",
+      "propext": 50,
+      "source_sha256": "2ddffae7e152e8c9200ba88466d59232c62b31931b910f3e748070a6e95dac4d",
+      "theorems": 31
+    },
+    "UKLaw.Legislation.RecyclingCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 11,
+      "declarations": 67,
+      "path": "UKLaw/Legislation/RecyclingCommencement.lean",
+      "propext": 14,
+      "source_sha256": "15d3765bd86666cb98e3b6a3b900d89f5317670b1800f7160af2a17cb637803b",
+      "theorems": 15
+    },
+    "UKLaw.Legislation.RegisterScotland2010": {
+      "Classical.choice": 1,
+      "Quot.sound": 4,
+      "declarations": 70,
+      "path": "UKLaw/Legislation/RegisterScotland2010.lean",
+      "propext": 24,
+      "source_sha256": "ec55198049dadd4f4732810c0a53e644dab9574f64d9a6826d8e0589dcef7e05",
+      "theorems": 24
+    },
+    "UKLaw.Legislation.RemoteGambling2014": {
+      "Classical.choice": 0,
+      "Quot.sound": 15,
+      "declarations": 237,
+      "path": "UKLaw/Legislation/RemoteGambling2014.lean",
+      "propext": 43,
+      "source_sha256": "f04f6d613bf3ecf569d1a5b54a932a5742e0c3bf5f25b8e39b7de711efbca910",
+      "theorems": 76
+    },
+    "UKLaw.Legislation.RemunerationBoard2010": {
+      "Classical.choice": 2,
+      "Quot.sound": 41,
+      "declarations": 224,
+      "path": "UKLaw/Legislation/RemunerationBoard2010.lean",
+      "propext": 83,
+      "source_sha256": "08d2d08c1c52be834d697cfd86ceed5d90cfe6f650f4f5aaab998046416ce75d",
+      "theorems": 92
+    },
+    "UKLaw.Legislation.RenewableHeatClosure": {
+      "Classical.choice": 0,
+      "Quot.sound": 191,
+      "declarations": 236,
+      "path": "UKLaw/Legislation/RenewableHeatClosure.lean",
+      "propext": 197,
+      "source_sha256": "45e0a019cd996904a61ecb7c97221a5d90d45e98c6dc4329d111d1c83c512494",
+      "theorems": 92
+    },
+    "UKLaw.Legislation.RentRepaymentOrders": {
+      "Classical.choice": 0,
+      "Quot.sound": 243,
+      "declarations": 466,
+      "path": "UKLaw/Legislation/RentRepaymentOrders.lean",
+      "propext": 271,
+      "source_sha256": "54cda552bd8b6f1ca9efe1bba8fb90a91b58a9cb1c87dc1d9f869535508cc952",
+      "theorems": 139
+    },
+    "UKLaw.Legislation.RentersRights": {
+      "Classical.choice": 0,
+      "Quot.sound": 144,
+      "declarations": 277,
+      "path": "UKLaw/Legislation/RentersRights.lean",
+      "propext": 148,
+      "source_sha256": "50d6f480ab4979d87da7e41ce3a533d89c61a86ca6adb3825d75ebf36f2bf53e",
+      "theorems": 105
+    },
+    "UKLaw.Legislation.RentersRightsSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 46,
+      "declarations": 98,
+      "path": "UKLaw/Legislation/RentersRightsSources.lean",
+      "propext": 46,
+      "source_sha256": "275bf3f2c173efdcd623b0b5a909e4f3c929ef3b40c6d2da2a27e81812d47c29",
+      "theorems": 30
+    },
+    "UKLaw.Legislation.ReplacementCommencement": {
+      "Classical.choice": 3,
+      "Quot.sound": 116,
+      "declarations": 233,
+      "path": "UKLaw/Legislation/ReplacementCommencement.lean",
+      "propext": 126,
+      "source_sha256": "e71d98221e58e6f9993035ae3f219092fadf5c80fb0be125b0ad7c7ee8dabc0e",
+      "theorems": 127
+    },
+    "UKLaw.Legislation.ReplacementCommencementSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 52,
+      "declarations": 55,
+      "path": "UKLaw/Legislation/ReplacementCommencementSources.lean",
+      "propext": 52,
+      "source_sha256": "6d8f7c36d91dbd73b1973fc8c2a794664c2918076adeace7143ed9ff12d800a1",
+      "theorems": 23
+    },
+    "UKLaw.Legislation.ResidentialFireSafety": {
+      "Classical.choice": 2,
+      "Quot.sound": 60,
+      "declarations": 516,
+      "path": "UKLaw/Legislation/ResidentialFireSafety.lean",
+      "propext": 91,
+      "source_sha256": "448399b973fe86469da7af739f9e80d4a4a9794fbe986b6f7ee0c57bac20dca1",
+      "theorems": 149
+    },
+    "UKLaw.Legislation.Returns2010": {
+      "Classical.choice": 2,
+      "Quot.sound": 15,
+      "declarations": 83,
+      "path": "UKLaw/Legislation/Returns2010.lean",
+      "propext": 28,
+      "source_sha256": "7bd519bbbe31168aa77d8e742c476273e1c672a7e25efd7b23acabc7cb71676b",
+      "theorems": 28
+    },
+    "UKLaw.Legislation.ReviewedAppointments2014": {
+      "Classical.choice": 0,
+      "Quot.sound": 48,
+      "declarations": 84,
+      "path": "UKLaw/Legislation/ReviewedAppointments2014.lean",
+      "propext": 48,
+      "source_sha256": "cf18148f91976296d0a4efafe6278d1e763694919582c7a9a62fb9c3c72b4087",
+      "theorems": 29
+    },
+    "UKLaw.Legislation.RuralATMRates": {
+      "Classical.choice": 0,
+      "Quot.sound": 53,
+      "declarations": 122,
+      "path": "UKLaw/Legislation/RuralATMRates.lean",
+      "propext": 59,
+      "source_sha256": "495780d515cc36bda2c75994f462ad8463d530bfa8d40339c1eacbb39e1704e3",
+      "theorems": 21
+    },
+    "UKLaw.Legislation.ScotlandOrders2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 77,
+      "declarations": 180,
+      "path": "UKLaw/Legislation/ScotlandOrders2010.lean",
+      "propext": 79,
+      "source_sha256": "d47ac20c2c7ad4139685ff6735d885415816b57016a62f4ea7e3e06ef1df550f",
+      "theorems": 50
+    },
+    "UKLaw.Legislation.ScottishAsbestos2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 291,
+      "declarations": 732,
+      "path": "UKLaw/Legislation/ScottishAsbestos2009.lean",
+      "propext": 339,
+      "source_sha256": "45f6401ddfbba98bd21cca95bd96af6f7dc347fabcae959dea6053a396979ae8",
+      "theorems": 218
+    },
+    "UKLaw.Legislation.ScottishAssent2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 58,
+      "declarations": 142,
+      "path": "UKLaw/Legislation/ScottishAssent2013.lean",
+      "propext": 71,
+      "source_sha256": "9c4d3ac24407a8199f7354e2df581aa90b4b44fa54b0ae137d73488f708eb3fc",
+      "theorems": 52
+    },
+    "UKLaw.Legislation.ScottishDomesticAbuseHousing": {
+      "Classical.choice": 0,
+      "Quot.sound": 131,
+      "declarations": 424,
+      "path": "UKLaw/Legislation/ScottishDomesticAbuseHousing.lean",
+      "propext": 142,
+      "source_sha256": "5fb6a83faa9f8fcd48c622f6733bd316993e12b41b0dd808320831c6dd6de4c0",
+      "theorems": 126
+    },
+    "UKLaw.Legislation.ScottishEducation": {
+      "Classical.choice": 0,
+      "Quot.sound": 95,
+      "declarations": 306,
+      "path": "UKLaw/Legislation/ScottishEducation.lean",
+      "propext": 101,
+      "source_sha256": "9ba872ae01206dd5615899b8de8e518142ba7efaa8f198d09679b62ce4af6e80",
+      "theorems": 78
+    },
+    "UKLaw.Legislation.ScottishEducationSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 17,
+      "declarations": 20,
+      "path": "UKLaw/Legislation/ScottishEducationSources.lean",
+      "propext": 17,
+      "source_sha256": "7b1ed08d7cf0f498a4fb2784823542c3da7d06560864f2622c96618bbd92c8ff",
+      "theorems": 8
+    },
+    "UKLaw.Legislation.ScottishEqualProtection": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 6,
+      "path": "UKLaw/Legislation/ScottishEqualProtection.lean",
+      "propext": 6,
+      "source_sha256": "578724c13ace57bc49a27a6121cc28a46735e8dfd488feefe648e8d54fe7ae76",
+      "theorems": 1
+    },
+    "UKLaw.Legislation.ScottishExpirySources": {
+      "Classical.choice": 0,
+      "Quot.sound": 14,
+      "declarations": 15,
+      "path": "UKLaw/Legislation/ScottishExpirySources.lean",
+      "propext": 14,
+      "source_sha256": "5ac9f1103ea9a5dcc97cf0e28d4bad2e1ff8b8da4f0e584029f116aa629db52a",
+      "theorems": 7
+    },
+    "UKLaw.Legislation.ScottishForensicMedicalServices": {
+      "Classical.choice": 0,
+      "Quot.sound": 266,
+      "declarations": 588,
+      "path": "UKLaw/Legislation/ScottishForensicMedicalServices.lean",
+      "propext": 284,
+      "source_sha256": "862c32a7ae1a1c5682ddbaa427c0a4b4578a4346a1d298b51c50beb27a9bbd3f",
+      "theorems": 189
+    },
+    "UKLaw.Legislation.ScottishHospitalAppeals": {
+      "Classical.choice": 0,
+      "Quot.sound": 48,
+      "declarations": 212,
+      "path": "UKLaw/Legislation/ScottishHospitalAppeals.lean",
+      "propext": 48,
+      "source_sha256": "9133e726343d214d797432f464c3f72ab8c65ea62265a86a846f37838bdcedb2",
+      "theorems": 49
+    },
+    "UKLaw.Legislation.ScottishLegalServices": {
+      "Classical.choice": 0,
+      "Quot.sound": 10,
+      "declarations": 101,
+      "path": "UKLaw/Legislation/ScottishLegalServices.lean",
+      "propext": 13,
+      "source_sha256": "cc18e3784871aad0bb21e77dbdaa3a77f951b8ffd77307091a12c691bbf6f1bc",
+      "theorems": 26
+    },
+    "UKLaw.Legislation.ScottishLegalServicesSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 11,
+      "declarations": 11,
+      "path": "UKLaw/Legislation/ScottishLegalServicesSources.lean",
+      "propext": 11,
+      "source_sha256": "690c9c5b63e713efe880d0512e745b85ce6a5468b486c5c5aec5f19033d8c634",
+      "theorems": 5
+    },
+    "UKLaw.Legislation.ScottishMinimumPrice2012": {
+      "Classical.choice": 2,
+      "Quot.sound": 30,
+      "declarations": 326,
+      "path": "UKLaw/Legislation/ScottishMinimumPrice2012.lean",
+      "propext": 40,
+      "source_sha256": "b820e179528f75d49e609b511f8ca2da4ae8bb8675084058fb4bbbe0a288994b",
+      "theorems": 104
+    },
+    "UKLaw.Legislation.ScottishPrescription": {
+      "Classical.choice": 0,
+      "Quot.sound": 60,
+      "declarations": 99,
+      "path": "UKLaw/Legislation/ScottishPrescription.lean",
+      "propext": 62,
+      "source_sha256": "fae92c9cb2c101bd95aef01165bc42dac6aa79983d02d31027f27f31c2373ffd",
+      "theorems": 20
+    },
+    "UKLaw.Legislation.ScottishRentArrears": {
+      "Classical.choice": 0,
+      "Quot.sound": 4,
+      "declarations": 96,
+      "path": "UKLaw/Legislation/ScottishRentArrears.lean",
+      "propext": 10,
+      "source_sha256": "8d810551fd02f16359f5d4fbd1c4490dab720f8ebbd197d461db2f55168e7796",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.ScottishRetailerRegistration": {
+      "Classical.choice": 4,
+      "Quot.sound": 68,
+      "declarations": 121,
+      "path": "UKLaw/Legislation/ScottishRetailerRegistration.lean",
+      "propext": 71,
+      "source_sha256": "ae5d0bdf211b061c268c05c3301e8a6865b0f8c3257cb7f8c5849c218490b495",
+      "theorems": 54
+    },
+    "UKLaw.Legislation.ScottishTertiary": {
+      "Classical.choice": 6,
+      "Quot.sound": 6,
+      "declarations": 42,
+      "path": "UKLaw/Legislation/ScottishTertiary.lean",
+      "propext": 6,
+      "source_sha256": "a5fd11d7e201a83a1cff57bd8a96b047912db8c585eb5dcf96ade76bb86e8e08",
+      "theorems": 12
+    },
+    "UKLaw.Legislation.ScottishTertiarySources": {
+      "Classical.choice": 0,
+      "Quot.sound": 4,
+      "declarations": 6,
+      "path": "UKLaw/Legislation/ScottishTertiarySources.lean",
+      "propext": 4,
+      "source_sha256": "d85d8c853e85c859cdec593c88fa7837fcf5240e6c4ec9e5f4d01e32f0d93b9a",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.ScottishThirdPartyRights": {
+      "Classical.choice": 0,
+      "Quot.sound": 67,
+      "declarations": 243,
+      "path": "UKLaw/Legislation/ScottishThirdPartyRights.lean",
+      "propext": 83,
+      "source_sha256": "b0c98fbd1331ad031164f8c5aebf92e7da465cd6190e7dc91299f9f9a719e432",
+      "theorems": 33
+    },
+    "UKLaw.Legislation.ScottishTrusts": {
+      "Classical.choice": 10,
+      "Quot.sound": 23,
+      "declarations": 169,
+      "path": "UKLaw/Legislation/ScottishTrusts.lean",
+      "propext": 36,
+      "source_sha256": "a5d80cd4ae846e8956464a4093712edfe80811e0cb1ad6e6eb31b1e74d7933f7",
+      "theorems": 43
+    },
+    "UKLaw.Legislation.ScottishTrustsSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 8,
+      "declarations": 17,
+      "path": "UKLaw/Legislation/ScottishTrustsSources.lean",
+      "propext": 8,
+      "source_sha256": "010f6bc35217e3a69c3f5cc9adbf34ec8e93572f91e336c1781b6c434ab4a70d",
+      "theorems": 4
+    },
+    "UKLaw.Legislation.ScottishUNCRC": {
+      "Classical.choice": 0,
+      "Quot.sound": 18,
+      "declarations": 339,
+      "path": "UKLaw/Legislation/ScottishUNCRC.lean",
+      "propext": 33,
+      "source_sha256": "8383a6446ad19a47137a91e5a080c271cb88ded239dd3c01781667a59a481207",
+      "theorems": 158
+    },
+    "UKLaw.Legislation.ScottishVictimNotification": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 79,
+      "path": "UKLaw/Legislation/ScottishVictimNotification.lean",
+      "propext": 7,
+      "source_sha256": "6f5efb9e696f4419150eeb3f9080f493df7fe0e4047ebd2358bb78fb01f4da86",
+      "theorems": 18
+    },
+    "UKLaw.Legislation.ScottishVictimNotificationSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 4,
+      "declarations": 4,
+      "path": "UKLaw/Legislation/ScottishVictimNotificationSources.lean",
+      "propext": 4,
+      "source_sha256": "fbb2ce01acbab9ec047bb272a06428f5dbb589fcd095578b8cad8164542e53a3",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.SentencingCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 27,
+      "declarations": 172,
+      "path": "UKLaw/Legislation/SentencingCommencement.lean",
+      "propext": 28,
+      "source_sha256": "341713b5d779cc2e1e5848f954c0acc0b8b8599607f09d149b15035667572e11",
+      "theorems": 35
+    },
+    "UKLaw.Legislation.SentencingRecall": {
+      "Classical.choice": 2,
+      "Quot.sound": 81,
+      "declarations": 196,
+      "path": "UKLaw/Legislation/SentencingRecall.lean",
+      "propext": 102,
+      "source_sha256": "950147ecd774efb77ac5a367b68f0e06838157c81abe45024279b90b00ecfa3e",
+      "theorems": 105
+    },
+    "UKLaw.Legislation.SeriousHarm2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 95,
+      "declarations": 355,
+      "path": "UKLaw/Legislation/SeriousHarm2013.lean",
+      "propext": 161,
+      "source_sha256": "04a7a5a6bfbed95c510545a033987cacf7116736677ea43921addc39d4a65785",
+      "theorems": 149
+    },
+    "UKLaw.Legislation.SocialHousing2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 104,
+      "declarations": 398,
+      "path": "UKLaw/Legislation/SocialHousing2013.lean",
+      "propext": 123,
+      "source_sha256": "e99d632a0a24f4ece6c8a231ca9294f57c7e52590879a7d8540abf1f4464c32f",
+      "theorems": 146
+    },
+    "UKLaw.Legislation.Societies2014": {
+      "Classical.choice": 0,
+      "Quot.sound": 33,
+      "declarations": 347,
+      "path": "UKLaw/Legislation/Societies2014.lean",
+      "propext": 75,
+      "source_sha256": "1d89fb9f45533d8e725b63dbf698122133477c882a57701e542abcec9a30ddbc",
+      "theorems": 129
+    },
+    "UKLaw.Legislation.SpecialAdvisers2013": {
+      "Classical.choice": 2,
+      "Quot.sound": 20,
+      "declarations": 199,
+      "path": "UKLaw/Legislation/SpecialAdvisers2013.lean",
+      "propext": 30,
+      "source_sha256": "823bbd628cb023e1fe2501efca012e5463dcefaa3c5a67ca43fe26767aee615d",
+      "theorems": 72
+    },
+    "UKLaw.Legislation.StreetTrading2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 91,
+      "declarations": 365,
+      "path": "UKLaw/Legislation/StreetTrading2010.lean",
+      "propext": 139,
+      "source_sha256": "e1406ab59878e9048743f3d9c25480cd35fa19739ca7723fbd1a796709de21f1",
+      "theorems": 125
+    },
+    "UKLaw.Legislation.StudyTraining2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 145,
+      "declarations": 495,
+      "path": "UKLaw/Legislation/StudyTraining2009.lean",
+      "propext": 168,
+      "source_sha256": "b2410c537b99a66ea1b16ab17b8a5a952e25bec70c2fe29e6d3cd14cf8ec7892",
+      "theorems": 202
+    },
+    "UKLaw.Legislation.Superannuation2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 60,
+      "declarations": 87,
+      "path": "UKLaw/Legislation/Superannuation2010.lean",
+      "propext": 86,
+      "source_sha256": "094508197fef511a0c4ba435b5916cf587d8b0cde0962545fbfdfa50e507df13",
+      "theorems": 46
+    },
+    "UKLaw.Legislation.TaxRewrite2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 69,
+      "declarations": 199,
+      "path": "UKLaw/Legislation/TaxRewrite2010.lean",
+      "propext": 77,
+      "source_sha256": "c7e1c1d10c4e595c7ab22275ac7d98eaf08171a908c96e224d80dbd99b2d6554",
+      "theorems": 84
+    },
+    "UKLaw.Legislation.TaxTiming2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 136,
+      "declarations": 348,
+      "path": "UKLaw/Legislation/TaxTiming2009.lean",
+      "propext": 148,
+      "source_sha256": "2d371d8b7b9711b73769d411d527137de266e7d6a3d614d3918b716aea8c3f1f",
+      "theorems": 126
+    },
+    "UKLaw.Legislation.ThirdPartyRights1999": {
+      "Classical.choice": 0,
+      "Quot.sound": 35,
+      "declarations": 378,
+      "path": "UKLaw/Legislation/ThirdPartyRights1999.lean",
+      "propext": 66,
+      "source_sha256": "af13befd815c6ed03a25a8c9c0dbdf5baf713a467fbb769c82c5ac3dca3e6361",
+      "theorems": 64
+    },
+    "UKLaw.Legislation.TimingConditions2011": {
+      "Classical.choice": 0,
+      "Quot.sound": 48,
+      "declarations": 75,
+      "path": "UKLaw/Legislation/TimingConditions2011.lean",
+      "propext": 49,
+      "source_sha256": "e3a6d83d405e9cf1cc09e5cfd92723d70972dbfb6ca343cf60112cab6f9812ee",
+      "theorems": 25
+    },
+    "UKLaw.Legislation.TimingReferences2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 29,
+      "declarations": 62,
+      "path": "UKLaw/Legislation/TimingReferences2012.lean",
+      "propext": 29,
+      "source_sha256": "61d5a4fcfebf9c040e2990cc563a718e7c2a79ff9fe17c1d84b96051a8be8e04",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.TinsleyChord": {
+      "Classical.choice": 0,
+      "Quot.sound": 11,
+      "declarations": 103,
+      "path": "UKLaw/Legislation/TinsleyChord.lean",
+      "propext": 15,
+      "source_sha256": "d833e0e173d0aaed4962702f47173de3cb3ddaeebc6b8e111c40db0b9ad93e76",
+      "theorems": 28
+    },
+    "UKLaw.Legislation.TraffickingDefences": {
+      "Classical.choice": 2,
+      "Quot.sound": 21,
+      "declarations": 613,
+      "path": "UKLaw/Legislation/TraffickingDefences.lean",
+      "propext": 55,
+      "source_sha256": "0058e1e606c75db69904669765b7b7ca8ef9ce0d065d0117f1335f5022568a97",
+      "theorems": 257
+    },
+    "UKLaw.Legislation.TraffickingOffenceSchedule": {
+      "Classical.choice": 0,
+      "Quot.sound": 0,
+      "declarations": 2,
+      "path": "UKLaw/Legislation/TraffickingOffenceSchedule.lean",
+      "propext": 0,
+      "source_sha256": "93f32488242b04f0f459f94c51b20a094bf51c36b53769db60672b44109af015",
+      "theorems": 0
+    },
+    "UKLaw.Legislation.TribunalTimeLimits": {
+      "Classical.choice": 0,
+      "Quot.sound": 59,
+      "declarations": 280,
+      "path": "UKLaw/Legislation/TribunalTimeLimits.lean",
+      "propext": 73,
+      "source_sha256": "fec677a26bce228ca111ba415cbb4e649683f017707434c50c332da283f15941",
+      "theorems": 77
+    },
+    "UKLaw.Legislation.WelfareAppointments2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 92,
+      "declarations": 173,
+      "path": "UKLaw/Legislation/WelfareAppointments2009.lean",
+      "propext": 96,
+      "source_sha256": "ba9cb299b12a66dcd90518864323a5610dd869a0f0f6bf6078b642ed733de7c1",
+      "theorems": 77
+    },
+    "UKLaw.Legislation.WelfareAppointments2012": {
+      "Classical.choice": 0,
+      "Quot.sound": 29,
+      "declarations": 55,
+      "path": "UKLaw/Legislation/WelfareAppointments2012.lean",
+      "propext": 29,
+      "source_sha256": "70e3a4d3581c51d1b4feb6bcabfdfde40f16ff962f6ed20d2abb4ae4ac6b0307",
+      "theorems": 12
+    },
+    "UKLaw.Legislation.WelshClimateBudgets": {
+      "Classical.choice": 10,
+      "Quot.sound": 69,
+      "declarations": 344,
+      "path": "UKLaw/Legislation/WelshClimateBudgets.lean",
+      "propext": 82,
+      "source_sha256": "6043d0309570210b84f13c77863db0634791ff94535db6aaa4cdd520ef72b259",
+      "theorems": 75
+    },
+    "UKLaw.Legislation.WelshConsent2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 49,
+      "declarations": 198,
+      "path": "UKLaw/Legislation/WelshConsent2013.lean",
+      "propext": 81,
+      "source_sha256": "5949e3b714325eb4bd8ec31e5c1f35063884bb221264e55f69290f4f60929bd1",
+      "theorems": 72
+    },
+    "UKLaw.Legislation.WelshCurriculum2009": {
+      "Classical.choice": 0,
+      "Quot.sound": 35,
+      "declarations": 240,
+      "path": "UKLaw/Legislation/WelshCurriculum2009.lean",
+      "propext": 69,
+      "source_sha256": "7eb902df1b2432346ce7ab67883337a2a6e389477d1b0c27bcec7b3afb6cec96",
+      "theorems": 154
+    },
+    "UKLaw.Legislation.WelshEUContinuity": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 9,
+      "path": "UKLaw/Legislation/WelshEUContinuity.lean",
+      "propext": 8,
+      "source_sha256": "961155117256efd63f6b20826a10d8b5fc5b23bbf9c2ade6f34d2d03c46450a5",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.WelshEducationPeriodSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 7,
+      "declarations": 96,
+      "path": "UKLaw/Legislation/WelshEducationPeriodSources.lean",
+      "propext": 7,
+      "source_sha256": "47f7977ba09b34e6d629dda08b06ea479606b7dab50d18380ab0813db6363026",
+      "theorems": 26
+    },
+    "UKLaw.Legislation.WelshEducationPeriods": {
+      "Classical.choice": 0,
+      "Quot.sound": 21,
+      "declarations": 87,
+      "path": "UKLaw/Legislation/WelshEducationPeriods.lean",
+      "propext": 21,
+      "source_sha256": "3f21edbadd874c3d6b3d9d4181d8a1911d9f6efc7262a46c45f75b20c0d34852",
+      "theorems": 22
+    },
+    "UKLaw.Legislation.WelshEducationRepeal": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 39,
+      "path": "UKLaw/Legislation/WelshEducationRepeal.lean",
+      "propext": 6,
+      "source_sha256": "d142534e6c91e479e3b45d8c971a86c9a56f70cb7a7b10de04378b788cc27733",
+      "theorems": 11
+    },
+    "UKLaw.Legislation.WelshEducationRepealSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 6,
+      "path": "UKLaw/Legislation/WelshEducationRepealSources.lean",
+      "propext": 6,
+      "source_sha256": "0345d1d2d04b21b762d9d9dd4e77683683963ec77c9c6f8ac8c65985d063514d",
+      "theorems": 3
+    },
+    "UKLaw.Legislation.WelshEducationScope": {
+      "Classical.choice": 3,
+      "Quot.sound": 26,
+      "declarations": 28,
+      "path": "UKLaw/Legislation/WelshEducationScope.lean",
+      "propext": 26,
+      "source_sha256": "f8cc0508bdd9d3fa979e88049bcbc1c3690f289ea17ab7f54ba9d12c3feda3fb",
+      "theorems": 10
+    },
+    "UKLaw.Legislation.WelshEducationScopeSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 43,
+      "path": "UKLaw/Legislation/WelshEducationScopeSources.lean",
+      "propext": 16,
+      "source_sha256": "d320c89031905e9563ec7ff18dca71af7537cc109992b44c0f92a99eaf32c79a",
+      "theorems": 13
+    },
+    "UKLaw.Legislation.WelshInterpretationCommencement": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 38,
+      "path": "UKLaw/Legislation/WelshInterpretationCommencement.lean",
+      "propext": 6,
+      "source_sha256": "7f0114b57b1eac375dcce175d54953e8689db78191d4c2c01ad5c8246949ecc9",
+      "theorems": 8
+    },
+    "UKLaw.Legislation.WelshOccupationContracts": {
+      "Classical.choice": 0,
+      "Quot.sound": 131,
+      "declarations": 332,
+      "path": "UKLaw/Legislation/WelshOccupationContracts.lean",
+      "propext": 149,
+      "source_sha256": "b037cb5b064d4c0f90c20b0d00ccd85cc477e4bd7a165fae6d4d5a4566735727",
+      "theorems": 62
+    },
+    "UKLaw.Legislation.WelshOmbudsman": {
+      "Classical.choice": 0,
+      "Quot.sound": 9,
+      "declarations": 73,
+      "path": "UKLaw/Legislation/WelshOmbudsman.lean",
+      "propext": 13,
+      "source_sha256": "6627c5ae82182fb1ea6b80d14cb037c2d8d89dc0d77a68a5efca03cca1df3f00",
+      "theorems": 13
+    },
+    "UKLaw.Legislation.WelshOrders2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 31,
+      "declarations": 307,
+      "path": "UKLaw/Legislation/WelshOrders2010.lean",
+      "propext": 173,
+      "source_sha256": "9fe9a7cc9308d180a655066ee2178199f5efd97e4b2dbbf52094e88d60008eb0",
+      "theorems": 196
+    },
+    "UKLaw.Legislation.WelshPublicAudit2013": {
+      "Classical.choice": 0,
+      "Quot.sound": 60,
+      "declarations": 122,
+      "path": "UKLaw/Legislation/WelshPublicAudit2013.lean",
+      "propext": 82,
+      "source_sha256": "ba8c259c50fbc5c32f45732f70ef4ae5d19854a26ba8c70c77b394450564263a",
+      "theorems": 47
+    },
+    "UKLaw.Legislation.WelshRegistration": {
+      "Classical.choice": 5,
+      "Quot.sound": 10,
+      "declarations": 10,
+      "path": "UKLaw/Legislation/WelshRegistration.lean",
+      "propext": 10,
+      "source_sha256": "89a27497627b6eb1fad93f7c326abc1e65a484e61adc4e53855380aa81031ff9",
+      "theorems": 4
+    },
+    "UKLaw.Legislation.WelshRegistrationSources": {
+      "Classical.choice": 0,
+      "Quot.sound": 10,
+      "declarations": 11,
+      "path": "UKLaw/Legislation/WelshRegistrationSources.lean",
+      "propext": 10,
+      "source_sha256": "b01c6aa3c9a3201f0c166209128b007f27b64029b21452358d2d440ff3cc4ca3",
+      "theorems": 5
+    },
+    "UKLaw.Legislation.WelshRightToBuy": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 15,
+      "path": "UKLaw/Legislation/WelshRightToBuy.lean",
+      "propext": 13,
+      "source_sha256": "0b61bfdb8a4750ea147ceeac1ddf9dd9a130e5cbbe90c4987859c0a740eb5872",
+      "theorems": 2
+    },
+    "UKLaw.Legislation.WelshSchoolFunding": {
+      "Classical.choice": 0,
+      "Quot.sound": 49,
+      "declarations": 89,
+      "path": "UKLaw/Legislation/WelshSchoolFunding.lean",
+      "propext": 60,
+      "source_sha256": "45d418e0b1eb049dc2add4059112c68280943b0e7960fb1d94631c3bf9630beb",
+      "theorems": 32
+    },
+    "UKLaw.Legislation.WelshSmokeControl": {
+      "Classical.choice": 0,
+      "Quot.sound": 103,
+      "declarations": 419,
+      "path": "UKLaw/Legislation/WelshSmokeControl.lean",
+      "propext": 117,
+      "source_sha256": "2c8558abfe3b8edc9933ef5bc8cc69007a838b9a4a0414fafa62a985faf2cae9",
+      "theorems": 128
+    },
+    "UKLaw.Legislation.WelshTaxPower": {
+      "Classical.choice": 0,
+      "Quot.sound": 51,
+      "declarations": 92,
+      "path": "UKLaw/Legislation/WelshTaxPower.lean",
+      "propext": 51,
+      "source_sha256": "9e94e8b6b4cf63bfce7397c62f90d0be7ec0c2186ebc9ff2c89177d74b54c720",
+      "theorems": 23
+    },
+    "UKLaw.Legislation.WelshTaxProcedure": {
+      "Classical.choice": 0,
+      "Quot.sound": 6,
+      "declarations": 6,
+      "path": "UKLaw/Legislation/WelshTaxProcedure.lean",
+      "propext": 6,
+      "source_sha256": "45fb6c39b967c90d3e3e275b5e45a8ed4c5752a96934387b8a2c92f7460ef3c4",
+      "theorems": 3
+    },
+    "UKLaw.Legislation.WelshTiming2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 26,
+      "declarations": 192,
+      "path": "UKLaw/Legislation/WelshTiming2010.lean",
+      "propext": 39,
+      "source_sha256": "d9a7552a749f63c14c7688960a0035103d41d7b6f85c5f81ee51f99ebb9dcfa6",
+      "theorems": 81
+    },
+    "UKLaw.Legislation.WelshTribunalMembership": {
+      "Classical.choice": 0,
+      "Quot.sound": 79,
+      "declarations": 125,
+      "path": "UKLaw/Legislation/WelshTribunalMembership.lean",
+      "propext": 80,
+      "source_sha256": "45b808104fadfcd4ee5ed610d167d538c6f7ef4327d2d2098549af0bf9ccbb3c",
+      "theorems": 39
+    },
+    "UKLaw.Legislation.WestminsterOrders2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 83,
+      "declarations": 140,
+      "path": "UKLaw/Legislation/WestminsterOrders2010.lean",
+      "propext": 102,
+      "source_sha256": "0e5c13f55142b40d4567ec3219ff3ebb7fa93a436a1b29ebe34745ae2f040fdb",
+      "theorems": 72
+    },
+    "UKLaw.Legislation.WestminsterTiming2009": {
+      "Classical.choice": 1,
+      "Quot.sound": 165,
+      "declarations": 217,
+      "path": "UKLaw/Legislation/WestminsterTiming2009.lean",
+      "propext": 173,
+      "source_sha256": "8fe47b2c38bbdaee5f9ff1174d72897b692b3511c8c090d1fa2b90ba6573519f",
+      "theorems": 124
+    },
+    "UKLaw.Legislation.WestminsterTiming2010": {
+      "Classical.choice": 0,
+      "Quot.sound": 13,
+      "declarations": 310,
+      "path": "UKLaw/Legislation/WestminsterTiming2010.lean",
+      "propext": 170,
+      "source_sha256": "fb3bb02f049b715f12d4fcc08706bf24420cd8ebfaa41e55ce6498d9e93e5e71",
+      "theorems": 189
+    },
+    "UKLaw.Legislation.WindsorApplication": {
+      "Classical.choice": 1,
+      "Quot.sound": 23,
+      "declarations": 114,
+      "path": "UKLaw/Legislation/WindsorApplication.lean",
+      "propext": 24,
+      "source_sha256": "72f1106b244edb023a544175b4f92ea38572f251add7033bdb8f0d062cb82fdd",
+      "theorems": 27
+    },
+    "UKLaw.Legislation.WindsorFramework": {
+      "Classical.choice": 0,
+      "Quot.sound": 124,
+      "declarations": 476,
+      "path": "UKLaw/Legislation/WindsorFramework.lean",
+      "propext": 137,
+      "source_sha256": "b4ca4ce77d22337141793c79d96b0748e826727dae0ea8d2e320b9a8b729beb6",
+      "theorems": 130
+    },
+    "UKLaw.Legislation.WorkerStatus": {
+      "Classical.choice": 0,
+      "Quot.sound": 12,
+      "declarations": 356,
+      "path": "UKLaw/Legislation/WorkerStatus.lean",
+      "propext": 71,
+      "source_sha256": "be0054f2ccd40f005c9bb5d386dffdb31eb8a3b81f2e4aac6342945272583126",
+      "theorems": 79
+    },
+    "UKLaw.SourceDates": {
+      "Classical.choice": 0,
+      "Quot.sound": 81,
+      "declarations": 81,
+      "path": "UKLaw/SourceDates.lean",
+      "propext": 81,
+      "source_sha256": "3d66d38579037dcf454801f8e811bbb453b46f87395b17fec448f3f6bfee9829",
+      "theorems": 38
+    },
+    "UKLawTests": {
+      "Classical.choice": 14,
+      "Quot.sound": 255,
+      "declarations": 274,
+      "path": "UKLawTests.lean",
+      "propext": 265,
+      "source_sha256": "ae320aa6c68cb6a3cf1e043efbf525eaa1df77b24663204d435c80db6e563366",
+      "theorems": 246
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "totals": {
+    "Classical.choice": 325,
+    "Quot.sound": 18790,
+    "declarations": 60971,
+    "propext": 22443,
+    "theorems": 20873
+  },
+  "unexpected_axioms": [],
+  "unsafe_declarations": 0
+}

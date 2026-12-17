@@ -1,0 +1,497 @@
+{
+  "as_of": "2026-12-11",
+  "act": "ukpga/2023/32",
+  "title": "National Security Act 2023",
+  "in_force_denominator": null,
+  "baseline_open": 10092,
+  "dependencies": {
+    "results/2026-12-11/primary-2023/coverage.json": "54e16206dc217ddf48860f26785321913f7a2ca092148232d62228143f10458e",
+    "results/2026-12-11/primary-2023/lifecycle.jsonl.gz": "144046c57d11dbaa29c23e8cb12907e2790efa2d974f7bb42d080eef2ffb9db0",
+    "results/2026-12-11/territory-decisions/coverage.json": "3598f282560ed8f81b182ca80193139ac0006f6fd73f1a5adabaeb59ea388ff2",
+    "results/2026-12-11/territory-decisions/profiles.json.gz": "7a6ec0e6bec89571c5b1d36c33755438c49a1c4f048293477dc86c324cdf497d",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+    "audit/national_security_2023.py": "a517d663708161ae2b6386af8ba40ace6d73fd96c5c0f989cfbd40de8ceed4bf",
+    "audit/additional_followups.py": "d98b417969d4c4bca1de2786996054d5ad774403c4f62b961a29b3ee1e083fb0",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/finance_originals.py": "0c3fb9fe4c3f5bf766e0458b3925318f0ca20ee7ce350a8ea921bd62dd157608",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed"
+  },
+  "annual_authority": {
+    "section/100/1": "This Act comes into force on such day as the Secretary of State may by regulations appoint, subject to subsection (2).",
+    "section/100/2": "Sections 95 to 102 come into force on the day on which this Act is passed.",
+    "section/100/3": "A power to make regulations under this section includes power to appoint different days for different purposes or areas."
+  },
+  "orders": {
+    "uksi/2023/1272": {
+      "made": "2023-11-27",
+      "incoming_effects": 0,
+      "clauses": {
+        "regulation-1-2": "2 Subject to paragraph (3), these Regulations extend to England and Wales, Scotland and Northern Ireland.",
+        "regulation-2": "2 The following provisions of the Act come into force on 20th December 2023— a Part 1 (espionage, sabotage and persons acting for foreign powers); b Part 2 (prevention and investigation measures); c Part 3 (review of the operation of Parts 1 and 2 etc); d section 92 (amendments of the Terrorism Act 2000) and Schedule 17 (amendments of Terrorism Act 2000); e section 93 (Intelligence and Security Committee: memorandum of understanding); and f section 94 (minor and consequential amendments) and Schedule 18 (minor and consequential amendments).",
+        "regulation-2-a": "a Part 1 (espionage, sabotage and persons acting for foreign powers);",
+        "regulation-2-b": "b Part 2 (prevention and investigation measures);",
+        "regulation-2-c": "c Part 3 (review of the operation of Parts 1 and 2 etc);",
+        "regulation-3": "3 Notwithstanding the commencement of paragraph 1 of Schedule 18 to the Act, section 9(1) of the Official Secrets Act 1911 will continue to have effect in relation to offences suspected to have been committed before 20th December 2023."
+      }
+    },
+    "uksi/2025/674": {
+      "made": "2025-06-10",
+      "incoming_effects": 0,
+      "clauses": {
+        "regulation-1-2": "2 These Regulations extend to England and Wales, Scotland and Northern Ireland.",
+        "regulation-2": "2 Part 4 of the National Security Act 2023 (foreign activities and foreign influence registration scheme) comes into force on 1st July 2025."
+      }
+    }
+  },
+  "control_text": {
+    "section-98": "98 1 This Act extends to England and Wales, Scotland and Northern Ireland, subject to— a subsection (2), and b section 99. 2 An amendment or repeal made by this Act has the same extent in the United Kingdom as the provision to which it relates.",
+    "section-99": "99 1 Section 22 extends to— a the Isle of Man, and b the British Overseas Territories, except Gibraltar. 2 His Majesty may by Order in Council provide for any provision of this Act other than section 22 to extend (with or without modifications) to the Sovereign Base Areas of Akrotiri and Dhekelia. 3 An Order in Council under subsection (2) may make consequential, supplementary, incidental, transitional or saving provision. 4 The power under section 384(1) of the Armed Forces Act 2006 may be exercised so as to extend to any of the Channel Islands (with or without modifications) the amendment of section 238 of the Armed Forces Act 2006 made by section 22. 5 The power under section 384(2) of the Armed Forces Act 2006 may be exercised so as to modify section 238 of the Armed Forces Act 2006, as amended by section 22, as it extends to the Isle of Man or a British overseas territory other than Gibraltar. 6 The power under section 15(3) of the Official Secrets Act 1989 may be exercised so as to extend to any of the Channel Islands, the Isle of Man or a British Overseas Territory any amendment or repeal made by this Act of any provision of that Act. 7 The power under section 415 of the Sentencing Act 2020 may be exercised so as to extend to any of the Channel Islands or the Isle of Man (with or without modifications) any amendment or repeal made by this Act of any provision of that Act.",
+    "section-100": "100 1 This Act comes into force on such day as the Secretary of State may by regulations appoint, subject to subsection (2). 2 Sections 95 to 102 come into force on the day on which this Act is passed. 3 A power to make regulations under this section includes power to appoint different days for different purposes or areas.",
+    "section-102": "102 This Act may be cited as the National Security Act 2023.",
+    "schedule-1-paragraph-1": "1 1 The Electoral Law Act (Northern Ireland) 1962 (c.14 (N.I.)) is amended as follows. 2 In section 105 (restrictions on summary prosecution) after subsection (8) insert— 9 A corrupt practice or electoral offence in relation to which section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies is triable only on indictment. 3 In section 106 (prosecution of offences disclosed on election petition) after subsection (1) insert— 1A The duty in subsection (1) to obey a direction given by an election court does not apply to a direction with respect to the prosecution of a corrupt practice or electoral offence in relation to which the Director has reasonable grounds to believe section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies. 4 In section 108 (penalties for corrupt practices) after subsection (4) insert— 5 This section does not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the corrupt practice. 5 In section 111 (penalties for electoral offences) after subsection (2A) insert— 2B Subsections (1) to (2A) do not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the electoral offence. 6 In section 112(1H) (incapacities resulting from convictions) after “109” insert “or under section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference)”. 7 In section 118 (time limit for prosecutions) after subsection (3) insert— 4 This section does not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the electoral misdemeanour.",
+    "schedule-1-paragraph-2": "2 1 The Representation of the People Act 1983 is amended as follows. 2 In section 65 (offence of tampering with nomination papers etc) after subsection (4) insert— 5 Subsections (3) and (4) do not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the offence. 3 In section 168 (penalties for corrupt practices) after subsection (1) insert— 1A Subsection (1) does not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the corrupt practice. 4 In section 176 (time limit for prosecutions) after subsection (1) insert— 1A Subsection (1) does not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the offence.",
+    "schedule-1-paragraph-3": "3 1 The Political Parties, Elections and Referendums Act 2000 is amended as follows. 2 In section 147 (civil sanctions)— a the existing text becomes subsection (1); b after that subsection insert— 2 Schedule 19C does not apply in relation to the commission of an offence under this Act where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the offence. 3 In section 150 (punishment of offences) at the end insert— 6 Schedule 20 does not apply where section 16 of the National Security Act 2023 (which provides for higher sentences in cases of foreign interference) applies in relation to the offence."
+  },
+  "schedule_links": {
+    "1": {
+      "section": 16,
+      "part": 1,
+      "paragraphs": 3
+    },
+    "2": {
+      "section": 23,
+      "part": 1,
+      "paragraphs": 30
+    },
+    "3": {
+      "section": 24,
+      "part": 1,
+      "paragraphs": 18
+    },
+    "4": {
+      "section": 25,
+      "part": 1,
+      "paragraphs": 8
+    },
+    "5": {
+      "section": 26,
+      "part": 1,
+      "paragraphs": 7
+    },
+    "6": {
+      "section": 27,
+      "part": 1,
+      "paragraphs": 46
+    },
+    "7": {
+      "section": 39,
+      "part": 2,
+      "paragraphs": 19
+    },
+    "8": {
+      "section": 43,
+      "part": 2,
+      "paragraphs": 6
+    },
+    "9": {
+      "section": 51,
+      "part": 2,
+      "paragraphs": 4
+    },
+    "10": {
+      "section": 54,
+      "part": 2,
+      "paragraphs": 10
+    },
+    "11": {
+      "section": 57,
+      "part": 2,
+      "paragraphs": 12
+    },
+    "12": {
+      "section": 58,
+      "part": 2,
+      "paragraphs": 15
+    },
+    "13": {
+      "section": 66,
+      "part": 4,
+      "paragraphs": 15
+    },
+    "14": {
+      "section": 70,
+      "part": 4,
+      "paragraphs": 27
+    },
+    "15": {
+      "section": 73,
+      "part": 4,
+      "paragraphs": 8
+    },
+    "16": {
+      "section": 88,
+      "part": 5,
+      "paragraphs": 5
+    }
+  },
+  "commencement_entries": 677,
+  "schedule_entries": {
+    "1": 3,
+    "2": 30,
+    "3": 18,
+    "4": 8,
+    "5": 7,
+    "6": 46,
+    "7": 19,
+    "8": 6,
+    "9": 4,
+    "10": 10,
+    "11": 12,
+    "12": 15,
+    "13": 15,
+    "14": 27,
+    "15": 8
+  },
+  "text_effects": [
+    {
+      "id": "key-0f379c6502690a39f08afefe056923da",
+      "type": "inserted",
+      "affected": "Sch. 7 para. 7(1)(za)(zb)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 232(2)(a)(i)",
+      "day": "2026-06-29"
+    },
+    {
+      "id": "key-cefeab59c379e6dc6f93892eb3fc1f45",
+      "type": "words omitted",
+      "affected": "Sch. 7 para. 7(1)(a)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 232(2)(a)(ii)",
+      "day": "2026-06-29"
+    },
+    {
+      "id": "key-bbe3a7b1bf30966b59d8ad846e858e7b",
+      "type": "inserted",
+      "affected": "Sch. 7 para. 7(1A)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 232(2)(b)",
+      "day": "2026-06-29"
+    },
+    {
+      "id": "key-af519b930331666f05837a83f61d5286",
+      "type": "words omitted",
+      "affected": "Sch. 7 para. 7(2)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 232(2)(c)",
+      "day": "2026-06-29"
+    },
+    {
+      "id": "key-3610e76db9672426970ce8483bc7d426",
+      "type": "inserted",
+      "affected": "Sch. 7 para. 8(4)(ea)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 239(6)",
+      "day": ""
+    },
+    {
+      "id": "key-79ff4715417e843e8ec62b096a06dc5a",
+      "type": "inserted",
+      "affected": "Sch. 7 para. 8(4A)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 239(7)",
+      "day": ""
+    },
+    {
+      "id": "key-c43e75ece173ae95bd11fe6ef8502d1e",
+      "type": "inserted",
+      "affected": "Sch. 7 para. 8(7)(8)",
+      "affecting_act": "ukpga/2026/20",
+      "affecting": "s. 239(8)",
+      "day": ""
+    },
+    {
+      "id": "key-e826a7a7c945d8a9a3d636c947af286e",
+      "type": "inserted",
+      "affected": "s. 17A-17C and cross-heading",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 2(2)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-b7ccdf03c07ec1e9cb72abfc2ac01928",
+      "type": "inserted",
+      "affected": "s. 33(3)(a)(viii)-(x)",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "Sch. para. 24(a)(i)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-38a41b7a10dde2afe08b59990a75665c",
+      "type": "inserted",
+      "affected": "s. 33(5)",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "Sch. para. 24(b)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-53622ab9fce0dade5fc5e339a1e223aa",
+      "type": "inserted",
+      "affected": "s. 33A 33B and cross-heading",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 1(2)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-f8c57c901b82ed01e2f3393b1d86e588",
+      "type": "inserted",
+      "affected": "s. 33C-33H and cross-heading",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 3(2)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-2688aa92e90894cf4298033c057e9114",
+      "type": "inserted",
+      "affected": "s. 96(4)(ba)",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 5(2)(a)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-0a1c11384504f56100b9e005add32ba6",
+      "type": "inserted",
+      "affected": "s. 96(6)(za)",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 5(2)(b)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-6ea3285a113b9b59aab4b71342c8319e",
+      "type": "inserted",
+      "affected": "s. 96(6A)-(6C)",
+      "affecting_act": "ukpga/2026/24",
+      "affecting": "s. 5(2)(c)",
+      "day": "2026-07-08"
+    },
+    {
+      "id": "key-47ed44262b9c26376bcba27baa00a39d",
+      "type": "inserted",
+      "affected": "Sch. 6A",
+      "affecting_act": "uksi/2026/847",
+      "affecting": "Sch.",
+      "day": "2026-07-17"
+    }
+  ],
+  "insertions": {
+    "section/17A": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-2-2",
+      "number": "17A"
+    },
+    "section/17B": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-2-2",
+      "number": "17B"
+    },
+    "section/17C": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-2-2",
+      "number": "17C"
+    },
+    "section/33A": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-1-2",
+      "number": "33A"
+    },
+    "section/33B": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-1-2",
+      "number": "33B"
+    },
+    "section/33C": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33C"
+    },
+    "section/33D": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33D"
+    },
+    "section/33E": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33E"
+    },
+    "section/33F": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33F"
+    },
+    "section/33G": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33G"
+    },
+    "section/33H": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-3-2",
+      "number": "33H"
+    },
+    "section/33/3/a/viii": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "schedule-paragraph-24-a-i",
+      "number": "viii"
+    },
+    "section/33/3/a/ix": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "schedule-paragraph-24-a-i",
+      "number": "ix"
+    },
+    "section/33/3/a/x": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "schedule-paragraph-24-a-i",
+      "number": "x"
+    },
+    "section/33/5": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "schedule-paragraph-24-b",
+      "number": "5"
+    },
+    "section/96/4/ba": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-5-2-a",
+      "number": "ba"
+    },
+    "section/96/6/za": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-5-2-b",
+      "number": "za"
+    },
+    "section/96/6A": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-5-2-c",
+      "number": "6A"
+    },
+    "section/96/6B": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-5-2-c",
+      "number": "6B"
+    },
+    "section/96/6C": {
+      "day": "2026-07-08",
+      "source": "ukpga/2026/24",
+      "block": "section-5-2-c",
+      "number": "6C"
+    },
+    "schedule/7/paragraph/7/1/za": {
+      "day": "2026-06-29",
+      "source": "ukpga/2026/20",
+      "block": "section-232-2-a-i",
+      "number": "za"
+    },
+    "schedule/7/paragraph/7/1/zb": {
+      "day": "2026-06-29",
+      "source": "ukpga/2026/20",
+      "block": "section-232-2-a-i",
+      "number": "zb"
+    },
+    "schedule/7/paragraph/7/1A": {
+      "day": "2026-06-29",
+      "source": "ukpga/2026/20",
+      "block": "section-232-2-b",
+      "number": "1A"
+    },
+    "schedule/6A": {
+      "day": "2026-07-17",
+      "source": "uksi/2026/847",
+      "block": "schedule",
+      "number": "6A"
+    }
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100": "16920e0b4e402c83bf27be902c594861234d3e59b4e4f5da581ab5416e5ebbc2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=2": "5df866ec13c1938b2e7790e0515b5f0fd89b89c3e104ce10456991e7a73f9574",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=3": "e35b6e3b4568e9fc37a341986ec7909d1ada2c07cc6e06503457dfc039a6b10c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=4": "ac5c68b15fdc457d787e7f1efe3883689b37a5b5ff088639bf5f77580a0fb0b2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=5": "1c84ba676997a02039bd40a7bea863670e14d3fbab770d3f00b81d36d49d66c6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=6": "1fa84f4a283aa296a11827721100cb388b57ab5809ab0b7f4c0e43d6eb983946",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=7": "84df82311e470d9bba9ecad5fbc30b54db9030c3079f77718315e1a4ea2a490e",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/32/data.feed?results-count=100&sort=modified&page=8": "0264866f6d855be1a0fedfc2cbee35994f8665f72f3132102db31fc49d6324e8",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/1272/data.feed?results-count=100": "8b090ed66ef921be5d6278caacc814126ff6d9e23cd573b6c46352e4719af3a8",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/674/data.feed?results-count=100": "313b396990cad6d9366e312da21ae166db846e154862378cd3fd02c473c342e7",
+    "https://www.legislation.gov.uk/ukpga/2023/32/2026-12-11/data.xml": "b4dacbb2b76fc9f89c10dfe47b5d5665e337f01c6932d46d4ec7f92f7437015d",
+    "https://www.legislation.gov.uk/ukpga/2023/32/enacted/data.xml": "6c93972cd23af60603a35f834d182365fdd4ca357128d9bf8f0204f9b757ee28",
+    "https://www.legislation.gov.uk/ukpga/2026/20/enacted/data.xml": "1cd7696180431b02df44736395f5c5aa40c6ca0176b35e693cc6caa7c537469b",
+    "https://www.legislation.gov.uk/ukpga/2026/24/enacted/data.xml": "cb65a2b0d936a3a97f6b85a8f0fe256a36956f42ccb901bb8d237907f573e860",
+    "https://www.legislation.gov.uk/uksi/2023/1272/made/data.xml": "20b4d7fceb423886f554950c063449c16750a302a6772c78c072cdd73babbe70",
+    "https://www.legislation.gov.uk/uksi/2025/674/made/data.xml": "a5503d9b54efee14e97cfd2976ca33dc2ee0d580c600a887dd520d67dcdecb4e",
+    "https://www.legislation.gov.uk/uksi/2026/847/made/data.xml": "c5da9509f372d78548593f1582b8f8c1859f072ad611df9bbdabe41daf4d9f26"
+  },
+  "sources_sha256": "ad15502c5e9d7e7b38b6920123fbd41f7a6059da8cd7c88dc5c02e53ad782fc9",
+  "resolved": 9608,
+  "counts": {
+    "fullyStartedBy": 8,
+    "wholeStarted": 9600
+  },
+  "still_open": {
+    "amendmentExtentUnverified": 72,
+    "partFiveNotAppointed": 400,
+    "pendingInsertion": 12
+  },
+  "text_checks": {
+    "identical": 2185,
+    "insertionParent": 2,
+    "omissionOnly": 2,
+    "verifiedInsertion": 219
+  },
+  "annual_later_effect_flags": {
+    "true": 9608
+  },
+  "dates": {
+    "wholeStarted 2023-12-20": 7836,
+    "wholeStarted 2025-07-01": 888,
+    "fullyStartedBy 2026-06-29": 8,
+    "wholeStarted 2026-06-29": 28,
+    "wholeStarted 2026-07-08": 824,
+    "wholeStarted 2026-07-17": 24
+  },
+  "territories": {
+    "northernIreland": 2408,
+    "england": 2400,
+    "wales": 2400,
+    "scotland": 2400
+  },
+  "proved_classes": 96,
+  "outputs": {
+    "Checked.lean": "7a1dd83f51b15b6485a18c0d7f01ff86ef365dbd756fc2d959afb167369c8084",
+    "REPORT.md": "9c3fe1316e1d61e35e23d793a3d0fc0eadb47c6ecb17a679185ac21c9dc44d7f",
+    "resolutions.jsonl.gz": "391366fb13038bcf2c9bc53f2df5df5cb6f241cefb46b4f3942028702f178a37"
+  }
+}

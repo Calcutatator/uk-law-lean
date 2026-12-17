@@ -1,0 +1,74 @@
+{
+  "audit_day": "2026-12-11",
+  "records": 220,
+  "authority_identifiers": 216,
+  "authorities_with_original_capture": 216,
+  "findings": {
+    "date_from_original": 219,
+    "making_day_corroborated_by_dated_annotation": 1
+  },
+  "dates": {
+    "sameNamedDay": 213,
+    "differentDay": 2,
+    "evidenceNeeded": 1,
+    "recordIsFirstDayAfterExpiry": 4
+  },
+  "input_sha256": {
+    "original-authorities.json": "2fcda9b753d3afa6a25319a3e005d5614b44f42112eaebf645616445c736e62e",
+    "incoming-effects.jsonl.gz": "0e6ee3b12d5f6ab82836d45506730f3fc118974da06cc36417aa6eabd90d6ea2",
+    "registrations.jsonl": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1"
+  },
+  "model_sha256": "f98c1ebf0a76e19e663c70742545de81755ca9c24438bcd15cbbf43237431be5",
+  "ledger_sha256": "cb714c56ba09909762726e58170793d8af5faf21c956c40f2db7554bc66b69f2",
+  "proofs": {
+    "Originals0001.lean": "ef667bc42eed6c4646b7898d3df8d05fa669b508c7a00e84cb453046c1bd8257",
+    "Originals0002.lean": "fd7bbf5855c54bfe7314c8572319217cfbbdeac768053750310b1f9465b5a4f9",
+    "Originals0003.lean": "4a7578a320b75bf10795d78e81f8f40d02d74355d5878087232d0c6a16c2f616",
+    "WrittenClockTimes.lean": "0a1d02a8ee8d6700ceeaa4f92e384ebefee573c78351788f33467f5f78aab157",
+    "WrittenPeriods.lean": "cc838d7c4bd47237d64aaba2bc12db6db1e3fc1c4e5e0b90034b2c44835933f3",
+    "SubjectEvidence.lean": "393396e6b8803654f9958dff21fcf650f7ccf6f9a434e9cc175b364d14008733"
+  },
+  "subject_ledger_sha256": "cebed1db60c7944aaa03b79827653e218cb6a5861fe71e8980de79f5f90b6243",
+  "subject_evidence_model_sha256": "979670b8ed47fa3fbf6a859086f35b26fed700102e5db18f4e8e0b6d8dcac9c6",
+  "subject_evidence_generator_sha256": "a657bdc81813e3f93abe39321d6ebacd52a853f157820877774ec5f8e7e791de",
+  "reviewed_clause_ending_by_audit_day": {
+    "established": 162,
+    "ruledOut": 44,
+    "unverified": 9
+  },
+  "reported_subjects": 215,
+  "distinct_subject_authority_clauses": 218,
+  "evidence_classes": {
+    "originalClause": 211,
+    "differentSubject": 1,
+    "conflictingIdentity": 1,
+    "disputedPrint": 1,
+    "namedDespiteFootnote": 3,
+    "annotationOnly": 1,
+    "qualified": 2
+  },
+  "identities": {
+    "unregistered_feed_target": 1,
+    "operative_title_competes_with_notice_and_footnote": 1,
+    "footnote_series_conflict": 1,
+    "preamble_citation_conflict": 2
+  },
+  "address_reviews": {
+    "feed_cites_commencement_instead_of_revocation": 1,
+    "order_in_regulation_xml": 1
+  },
+  "reader_sha256": "fc73551d456eff055f5e4dc393f0b48bd7603c52505a58be129ac23157c2d5d5",
+  "scopes_sha256": "1b288998406e83a9a9c3a4e7629b40e3a8cd5e0a860d6dec783e813a2591c4d9",
+  "xml_authorities": 20,
+  "printed_authorities": 196,
+  "identity_controls": 0,
+  "clock_times": 60,
+  "unresolved_clocks": 0,
+  "practice_readings": 1,
+  "derived_fixed_periods": 3,
+  "clock_model_sha256": "fb927ae3c1fabbc44fddd00372f62deefb2f988be937df92c5b2cf514b6a6774",
+  "period_model_sha256": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+  "ni_table_reader_sha256": "a3370339fd73524df7c2c11952e7dbe804d02a8bdbb4d867b5e6480314ffbc33",
+  "qualified_reader_sha256": "af491ff533b32383d3cc6e9621189fb00cc0bdf723ef295221990b4c8c5b08c3",
+  "print_reader_sha256": "b5c9729eb10d22065039deb05028dd9daa8210cd147c0f832d5b0f0341950f03"
+}

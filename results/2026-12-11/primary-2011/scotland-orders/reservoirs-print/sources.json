@@ -1,0 +1,53 @@
+{
+  "clause": "asp/2011/9/section/116/1",
+  "classification": "corroboratedSpellingInPrintAndBothXmlEditions",
+  "review_day": "2026-12-11",
+  "text": "The provisions of this Act, except this section and sections 1, 2, 3, 7, 114 and 115, come into force on such day as the Scottish Minsters by order appoint.",
+  "assent": "2011-04-12",
+  "default_day": "2011-04-13",
+  "default_power": "asp/2010/10/section/2/2",
+  "published_extent": "S",
+  "dated_section_start": "2011-04-13",
+  "qualification": "assumingNoContraryProvisionOrContext",
+  "checked_effects": 167,
+  "unapplied_effects": [
+    "key-c4e677cd4f6e8c243521586d446a0ece"
+  ],
+  "unapplied_effect_target": "schedule",
+  "effects_identified_for_s116": 0,
+  "listed_correction_slips": 0,
+  "orders": [
+    "ssi/2014/348",
+    "ssi/2015/314",
+    "ssi/2015/43",
+    "ssi/2015/63",
+    "ssi/2016/42"
+  ],
+  "print": {
+    "url": "https://www.legislation.gov.uk/asp/2011/9/pdfs/asp_20110009_en.pdf",
+    "sha256": "7b3f383550b8e5f132eaf798883f4e93ebabbc168b0cd02598008ced9b5d2844",
+    "pdf_page": 66,
+    "printed_page": 62,
+    "metadata_bytes": 223541,
+    "downloaded_bytes": 223278
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml": "eabab7ec9050c0653748fae684076fb993f50387e157cc22909246dab0cc7f3c",
+    "https://www.legislation.gov.uk/asp/2011/9/2026-12-11/data.xml": "bcc00ac310824c382b8f02116f1925d10485efc85fd7072a79fc8531ab730967",
+    "https://www.legislation.gov.uk/asp/2011/9/enacted/data.xml": "83b48e528c50f667a8256e89e05213cd75fafc5dfac06626a20f4e0fbc0cea1a",
+    "https://www.legislation.gov.uk/asp/2011/9/resources": "1b538c575025c9700d98cb3a89f74cef73b71d958734a0f2479ecd8c88e31d2f",
+    "https://www.legislation.gov.uk/changes/affected/asp/2011/9/data.feed?results-count=100": "5240ec3755d4b025fdf3e09d2a28b9b96a4c394c62e1b0f487ab023b7719dfab",
+    "https://www.legislation.gov.uk/changes/affected/asp/2011/9/data.feed?results-count=100&sort=modified&page=2": "aebf1c9c7432ad31685fe87184556129e20105d09a87f6a8490d573b6cd790e9",
+    "https://www.legislation.gov.uk/ssi/2014/348/made/data.xml": "6bd10fcd30be389200c72c1469367ff2ac4ebb605c6291237e6f01e243f4ab6b",
+    "https://www.legislation.gov.uk/ssi/2015/314/made/data.xml": "ceec64b04bf661564e1cd5478006ac60980af4d4fbf69a19ceb2fd3a30302212",
+    "https://www.legislation.gov.uk/ssi/2015/43/made/data.xml": "64128509562b1898efa73b6dcce135e95134f7468c52dd997690235de24f8637",
+    "https://www.legislation.gov.uk/ssi/2015/63/made/data.xml": "1bda45aefb84e10a28107801ac7383bc1f6a7a510438faa86bb3604d89d4639e",
+    "https://www.legislation.gov.uk/ssi/2016/42/made/data.xml": "ceb334865efbeb76265fabc724503ac503edab25849b3eaae001c10ea5431ba8"
+  },
+  "dependencies": {
+    "audit/scotland_orders_2011.json": "4abd46bd70946fe9b2aefda59ea5c9ff189f56153d7fcd4713a365f5e4977c6e",
+    "audit/reservoirs_print_2011.py": "057a551cd0ee2749e1cd4ac5113ada5607228155cab39bd11639f359fde3d0bb",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c"
+  }
+}

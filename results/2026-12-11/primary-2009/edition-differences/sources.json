@@ -1,0 +1,392 @@
+{
+  "as_of": "2026-12-11",
+  "inputs": {
+    "results/2026-12-11/primary-2009/territory-review/comparisons.jsonl.gz": "e77c0e97d48307fe37ee6ecd0675ec8ceb1673bad5291e17a749a027ff7e6d51",
+    "results/2026-12-11/primary-2009/effects/coverage.json": "92c3b8c38b750e9b94244a17dc8b7df0142eb2ca704f0354fc477191995df282",
+    "audit/edition_differences_2009.py": "6a55daf126d431b6faac0f78e30e4a58cc88ef8741cc001d703cb36add4239ee",
+    "audit/continuity_blocks_2010.py": "51a52a67876da32109396614a3f7ffbcdcad628aeab1ccfaf1e2262602bc5d06"
+  },
+  "editions": {
+    "asp/2009/7": [
+      {
+        "url": "https://www.legislation.gov.uk/asp/2009/7/enacted/data.xml",
+        "sha256": "8e77b47ed38810910e3b3427374dec3e2ec96acb5a18a91263ef78af52d928b3"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asp/2009/7/2026-12-11/data.xml",
+        "sha256": "3e40ff4d6c9cc8f2c4772b22a319d3e6a7d99a2ccfed99db7a25d00c0e5d4a76"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asp/2009/7/2010-11-14/data.xml",
+        "sha256": "2551d832828380790c05b7a1f5997d1d7220098463fb22ef3ada69e79eceb0fe"
+      }
+    ],
+    "asp/2009/2": [
+      {
+        "url": "https://www.legislation.gov.uk/asp/2009/2/enacted/data.xml",
+        "sha256": "260ad9fcf4f81a0dbe182fdb8ac02257fc588cedd1589576378cea243c97ebed"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/asp/2009/2/2026-12-11/data.xml",
+        "sha256": "528833761359ed75565d4194d5fa8c7dd0976b072b810aa7f144fe03f13d6dc4"
+      }
+    ],
+    "nia/2009/9": [
+      {
+        "url": "https://www.legislation.gov.uk/nia/2009/9/enacted/data.xml",
+        "sha256": "e02a11486533d2ce44cf2ad0feaf74955c02278b98144b2041abc780b340fbd9"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/nia/2009/9/2026-12-11/data.xml",
+        "sha256": "d2538725a943867c7c970e900512acf5fec8e37a922aafa45fb4354e8f556e7d"
+      }
+    ]
+  },
+  "target": {
+    "url": "https://www.legislation.gov.uk/asp/2004/4/2010-11-14/data.xml",
+    "sha256": "ce6b97e69c7f5de93385e612f86636b3eb9f1ea2b5550d82d71901a03c55449c"
+  },
+  "print": {
+    "url": "https://www.legislation.gov.uk/asp/2009/7/pdfs/asp_20090007_en.pdf",
+    "sha256": "f74356d6b2dafc5ccbed8de99aa940b91d44ccf198ec2fcbc59f057896eae718",
+    "resources": {
+      "url": "https://www.legislation.gov.uk/asp/2009/7/resources",
+      "sha256": "7e27490722d291b397b4cc820727280cf4d8e050bf8d71ccb99fa0c34b008630"
+    },
+    "listed_correction_slips": 0
+  },
+  "controls": {
+    "power": "3 The remaining provisions of this Act come into force on such day as the Scottish Ministers may by order appoint",
+    "orders": {
+      "ssi/2010/129": {
+        "url": "https://www.legislation.gov.uk/ssi/2010/129/made/data.xml",
+        "sha256": "ab01c885b7c885c53fdb5aba269121f148d2c8527cebeaddfa1bc2672d528b45",
+        "body": "Citation 1 This Order may be cited as the Education (Additional Support for Learning) (Scotland) Act 2009 (Commencement No. 1) Order 2010. Appointed day 2 The following provisions of the Education (Additional Support for Learning) (Scotland) Act 2009 come into force on 2nd April 2010— a section 1(5) (co-ordinated support plans: further provision); b section 12 (dispute resolution); c section 16 (power to specify additional sources of information); d section 20 (power to make rules in respect of Tribunal practice and procedure). ADAM INGRAM A member of the Scottish Executive St Andrew’s House, Edinburgh 24th March 2010",
+        "effects": {
+          "path": "/changes/affected/ssi/2010/129/data.feed",
+          "total_reported": 0,
+          "unique_entries": 0,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ssi/2010/129/data.feed?results-count=100",
+              "sha256": "a98b5ebc6ab8e6a0c4b55c2a9386377c690758fdea9b59202b93554d350c7c42",
+              "start": 1,
+              "entries": 0,
+              "updated": "2026-12-12T20:45:04.3476Z",
+              "effect_entries": 0
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        }
+      },
+      "ssi/2010/277": {
+        "url": "https://www.legislation.gov.uk/ssi/2010/277/made/data.xml",
+        "sha256": "d19d8883bb6dba3045aaf098bc9417078d6c426119b4a97f5451c52435602c80",
+        "body": "Citation 1 This Order may be cited as the Education (Additional Support for Learning) (Scotland) Act 2009 (Commencement No. 2) Order 2010. Appointed day 2 1 Subject to paragraphs (2) and (3), the provisions of the Education (Additional Support for Learning) (Scotland) Act 2009, so far as not already in force, come into force on 14th November 2010. 2 Paragraph (1) does not apply to section 23. 3 Section 18(2) comes into force on that date immediately after section 19(2) comes into force. ADAM INGRAM Authorised to sign by the Scottish Ministers St Andrew’s House, Edinburgh 1st July 2010",
+        "effects": {
+          "path": "/changes/affected/ssi/2010/277/data.feed",
+          "total_reported": 0,
+          "unique_entries": 0,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ssi/2010/277/data.feed?results-count=100",
+              "sha256": "585e3653765091184441048e07ba65c81e334e56d618996d9e4c99bf5213f340",
+              "start": 1,
+              "entries": 0,
+              "updated": "2026-12-12T20:45:20.425272Z",
+              "effect_entries": 0
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        }
+      }
+    },
+    "effects": {
+      "path": "/changes/affected/asp/2009/7/data.feed",
+      "total_reported": 26,
+      "unique_entries": 26,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2009/7/data.feed?results-count=500",
+          "sha256": "1554b1638829eb74287e4f6748e9cc5f19742ba1af2d2e7d1543f907535e0415",
+          "start": 1,
+          "entries": 26,
+          "updated": "2026-12-12T20:36:34.9749Z",
+          "effect_entries": 26
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "sole_noncommencement": "key-9836034c7eb8a780ce5c0128ceb884e4",
+    "annotations": [
+      "Words in s. 9 substituted (1.10.2010) by 2010 c. 15 Sch. 26 Pt. 2 para. 107 (as inserted by The Equality Act 2010 (Consequential Amendments, Saving and Supplementary Provisions) Order 2010 (S.I. 2010/2279) , art. 1(2) , Sch. 1 para. 6 )"
+    ]
+  },
+  "items": {
+    "asp/2009/7/section/1/2": {
+      "kind": "operator",
+      "original": "2In section 1(3)(a) (additional support needs), after “authority” insert “responsible for the school education of the child or young person, or in the case where there is no such authority, the education authority”.",
+      "dated": "2In section 1(3)(a) (additional support needs), after “authority” substitute “ responsible for the school education of the child or young person, or in the case where there is no such authority, the education authority ”.",
+      "printed_page": 1,
+      "pdf_page": 3,
+      "target": {
+        "id": "section-1-3-a",
+        "tag": "Substitution",
+        "quoted": "responsible for the school education of the child or young person, or in the case where there is no such authority, the education authority",
+        "text": "responsible for the school education of the child or young person, or in the case where there is no such authority, the education authority",
+        "annotation": "Words in s. 1(3)(a) inserted (14.11.2010) by Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 1(2) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-b13a566b5a332c9bb01d596ec9b7fa08"
+      }
+    },
+    "asp/2009/7/section/1/7/b/ii": {
+      "kind": "operator",
+      "original": "iiafter “request” insert “, other than a placing request mentioned in paragraph (da),”,",
+      "dated": "iiafter “request” substitute “ , other than a placing request mentioned in paragraph (da), ”,",
+      "printed_page": 2,
+      "pdf_page": 4,
+      "target": {
+        "id": "section-18-3-e",
+        "tag": "Addition",
+        "quoted": ", other than a placing request mentioned in paragraph (da),",
+        "text": "other than a placing request mentioned in paragraph (da)",
+        "annotation": "Words in s. 18(3)(e) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 1(7)(b)(ii) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-c3dd709864f7e394c95c06bcbdae1582"
+      }
+    },
+    "asp/2009/7/section/1/8/b/i": {
+      "kind": "operator",
+      "original": "iin paragraph (b), at the end of sub-paragraph (i) insert “by such time as the Tribunal may require”,",
+      "dated": "iin paragraph (b), at the end of sub-paragraph (i) substitute “ by such time as the Tribunal may require” ,",
+      "printed_page": 3,
+      "pdf_page": 5,
+      "target": {
+        "id": "section-19-5-b-i",
+        "tag": "Addition",
+        "quoted": "by such time as the Tribunal may require",
+        "text": "by such time as the Tribunal may require",
+        "annotation": "Words in s. 19(5)(b)(i) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 1(8)(b)(i) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-295caf00323b7b898030c524e866b3e2"
+      }
+    },
+    "asp/2009/7/section/1/9/c/i": {
+      "kind": "operator",
+      "original": "iin sub-paragraph (1), after “paragraph 5” insert “(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))”,",
+      "dated": "iin sub-paragraph (1), after “paragraph 5” substitute “ (including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e)) ”,",
+      "printed_page": 4,
+      "pdf_page": 6,
+      "target": {
+        "id": "schedule-2-paragraph-6-1",
+        "tag": "Addition",
+        "quoted": "(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))",
+        "text": "(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))",
+        "annotation": "Words in Sch. 2 para. 6(1) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 1(9)(c)(i) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-ec9315c44f75f7464141fbe435a471fc"
+      }
+    },
+    "asp/2009/7/section/1/9/c/ii": {
+      "kind": "quotation",
+      "original": "iiin sub-paragraph (4), for the words from “there” to the end of the sub-paragraph substitute—the things mentioned in any of paragraphs (a), (b), (ba) and (c) of section 18(4) occur.,",
+      "dated": "iiin sub-paragraph (4), for the words from “there” to the end of the sub-paragraph substitute— “ the things mentioned in any of paragraphs (a), (b), (ba) and (c) of section 18(4) occur. ”,",
+      "printed_page": 4,
+      "pdf_page": 6
+    },
+    "asp/2009/7/section/1/9/d/i": {
+      "kind": "operator",
+      "original": "iin sub-paragraph (1), after “paragraph 5” insert “(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))”,",
+      "dated": "iin sub-paragraph (1), after “paragraph 5” substitute “ (including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e)) ”,",
+      "printed_page": 5,
+      "pdf_page": 7,
+      "target": {
+        "id": "schedule-2-paragraph-7-1",
+        "tag": "Addition",
+        "quoted": "(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))",
+        "text": "(including such a reference relating to a decision which has been referred back under section 19(5)(d) or (e))",
+        "annotation": "Words in Sch. 2 para. 7(1) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 1(9)(d)(i) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-3acaa629a34a96992a19b2355a9d923f"
+      }
+    },
+    "asp/2009/7/section/1/9/d/iii": {
+      "kind": "quotation",
+      "original": "iiiin sub-paragraph (8), for the words from “there” to the end of the sub-paragraph substitute—the things mentioned in any of paragraphs (a), (b), (ba) and (c) of section 18(4) occur.,",
+      "dated": "iiiin sub-paragraph (8), for the words from “there” to the end of the sub-paragraph substitute— “ the things mentioned in any of paragraphs (a), (b), (ba) and (c) of section 18(4) occur. ”,",
+      "printed_page": 5,
+      "pdf_page": 7
+    },
+    "asp/2009/7/section/2/d": {
+      "kind": "operator",
+      "original": "dafter the word “of”, where it occurs for the fifth time, insert “any of”,",
+      "dated": "dafter the word “of”, where it occurs for the fifth time, substitute “ any of ”,",
+      "printed_page": 5,
+      "pdf_page": 7,
+      "target": {
+        "id": "section-15-1",
+        "tag": "Substitution",
+        "quoted": "any of",
+        "text": "any of",
+        "annotation": "Words in s. 15(1) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 2(d) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-4252b3498eb3ba90b7ab4565e6acd4f1"
+      }
+    },
+    "asp/2009/7/section/5/a": {
+      "kind": "operator",
+      "original": "ain subsection (3), after the word “Act” insert “and subject to subsection (3A)”,",
+      "dated": "ain subsection (3), after the word “Act” substitute “ and subject to subsection (3A) ”,",
+      "printed_page": 6,
+      "pdf_page": 8,
+      "target": {
+        "id": "section-29-3",
+        "tag": "Addition",
+        "quoted": "and subject to subsection (3A)",
+        "text": "and subject to subsection (3A)",
+        "annotation": "Words in s. 29(3) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 5(a) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-2e778f131b41594893cac486d51f80fb"
+      }
+    },
+    "asp/2009/7/section/6/a": {
+      "kind": "operator",
+      "original": "ain paragraph (a), after “provision”, where it occurs for the first time, insert “(whether or not educational provision)”,",
+      "dated": "ain paragraph (a), after “provision”, where it occurs for the first time, substitute “ (whether or not educational provision) ”,",
+      "printed_page": 6,
+      "pdf_page": 8,
+      "target": {
+        "id": "section-1-3-a",
+        "tag": "Addition",
+        "quoted": "(whether or not educational provision)",
+        "text": "(whether or not educational provision)",
+        "annotation": "Words in s. 1(3)(a) inserted (14.11.2010) by virtue of Education (Additional Support for Learning) (Scotland) Act 2009 (asp 7) , ss. 6(a) , 26(3) ; S.S.I. 2010/277 , art. 2",
+        "ref": "key-9cc373a51bcd3e38eed4658db1d423ba"
+      }
+    },
+    "asp/2009/2/schedule/4": {
+      "kind": "tableOrder",
+      "amounts_gbp": [
+        "6,100,000",
+        "100",
+        "800,000",
+        "22,000,000"
+      ],
+      "colspans": [
+        [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "2",
+          "2",
+          "2",
+          "2"
+        ]
+      ]
+    },
+    "asp/2009/7/section/1": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/2",
+        "asp/2009/7/section/1/7/b/ii",
+        "asp/2009/7/section/1/8/b/i",
+        "asp/2009/7/section/1/9/c/i",
+        "asp/2009/7/section/1/9/c/ii",
+        "asp/2009/7/section/1/9/d/i",
+        "asp/2009/7/section/1/9/d/iii"
+      ]
+    },
+    "asp/2009/7/section/1/7": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/7/b/ii"
+      ]
+    },
+    "asp/2009/7/section/1/7/b": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/7/b/ii"
+      ]
+    },
+    "asp/2009/7/section/1/8": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/8/b/i"
+      ]
+    },
+    "asp/2009/7/section/1/8/b": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/8/b/i"
+      ]
+    },
+    "asp/2009/7/section/1/9": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/9/c/i",
+        "asp/2009/7/section/1/9/c/ii",
+        "asp/2009/7/section/1/9/d/i",
+        "asp/2009/7/section/1/9/d/iii"
+      ]
+    },
+    "asp/2009/7/section/1/9/c": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/9/c/i",
+        "asp/2009/7/section/1/9/c/ii"
+      ]
+    },
+    "asp/2009/7/section/1/9/d": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/1/9/d/i",
+        "asp/2009/7/section/1/9/d/iii"
+      ]
+    },
+    "asp/2009/7/section/2": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/2/d"
+      ]
+    },
+    "asp/2009/7/section/5": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/5/a"
+      ]
+    },
+    "asp/2009/7/section/6": {
+      "kind": "ancestor",
+      "children": [
+        "asp/2009/7/section/6/a"
+      ]
+    },
+    "nia/2009/9/section/3": {
+      "kind": "definitionLabels",
+      "labels": [
+        "a",
+        "b"
+      ]
+    },
+    "nia/2009/9/section/3/3": {
+      "kind": "definitionLabels",
+      "labels": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  "counts": {
+    "operator": 8,
+    "quotation": 2,
+    "tableOrder": 1,
+    "ancestor": 11,
+    "definitionLabels": 2
+  },
+  "ledger_rows_changed": 0
+}

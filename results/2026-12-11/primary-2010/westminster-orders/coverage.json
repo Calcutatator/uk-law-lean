@@ -1,0 +1,3723 @@
+{
+  "as_of": "2026-12-11",
+  "counts": {
+    "orders": 46,
+    "acts": 15,
+    "readings": 166,
+    "remainder": 13,
+    "qualified": 60,
+    "whole": 92,
+    "removed": 1,
+    "target_mentions": 388
+  },
+  "orders": {
+    "uksi/2016/550": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/10",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2016/550/made/data.xml",
+        "sha256": "d4103092ca8b5445ebf46d403994b5a687ee905d0773c818df89e8736a767c6a"
+      },
+      "made": "2016-04-28",
+      "changes": {
+        "path": "/changes/affected/uksi/2016/550/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2016/550/data.feed?results-count=100",
+            "sha256": "1ee04a35b45c8b179af2744afb222a05c9a39f40f63c2d1a4e30ab932e0649bf",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:43:23.123749Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2016-08-01",
+          "quality": "remainder",
+          "targets": [
+            "whole"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2016/550/article/2"
+        }
+      ]
+    },
+    "uksi/2010/3019": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/3019/made/data.xml",
+        "sha256": "225b74f67a88fa84141b772fe52caa89dda2c448b3eae52b2cc458e8cfc0bf9d"
+      },
+      "made": "2010-12-20",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/3019/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/3019/data.feed?results-count=100",
+            "sha256": "6784cde0cade3fb94c99b0a4094b0fbb4089e69a35d3d19f87ac9645f23d7ae6",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:28.820824Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-01-01",
+          "quality": "qualified",
+          "targets": [
+            "schedule/17"
+          ],
+          "note": "Amendments made by Schedule 17 only",
+          "basis": "express",
+          "clause": "uksi/2010/3019/article/2"
+        }
+      ]
+    },
+    "uksi/2011/975": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/975/made/data.xml",
+        "sha256": "26abfc21042dc954748c883b43c2723111c4ea0b8f0ce693008cdc2a0b91abe1"
+      },
+      "made": "2011-03-28",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/975/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/975/data.feed?results-count=100",
+            "sha256": "efcf2a49c63df3c5dffb2da7c2ed0c41511c6faf6072c5a10849d18917d609a0",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:48:37.161985Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/1",
+          "day": "2011-04-06",
+          "quality": "whole",
+          "targets": [
+            "schedule/10/paragraph/1",
+            "schedule/10/paragraph/2",
+            "schedule/10/paragraph/3",
+            "schedule/10/paragraph/4",
+            "schedule/10/paragraph/5",
+            "schedule/10/paragraph/6",
+            "schedule/10/paragraph/7",
+            "schedule/10/paragraph/8",
+            "schedule/10/paragraph/9"
+          ],
+          "note": "Articles 3–5 preserve earlier cases",
+          "basis": "express",
+          "clause": "uksi/2011/975/article/2/1"
+        },
+        {
+          "article": "2/2",
+          "day": "2011-04-06",
+          "quality": "qualified",
+          "targets": [
+            "schedule/10/paragraph/10",
+            "schedule/10/paragraph/11",
+            "schedule/10/paragraph/12",
+            "schedule/10/paragraph/13",
+            "schedule/10/paragraph/14"
+          ],
+          "note": "Specified returns and documents from tax year 2011–12, subject to articles 3–5",
+          "basis": "express",
+          "clause": "uksi/2011/975/article/2/2"
+        }
+      ]
+    },
+    "uksi/2012/736": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/736/made/data.xml",
+        "sha256": "fa7a9af462f45039fc6771190439605791f68b7320328705e432959e02543d3c"
+      },
+      "made": "2012-03-08",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/736/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/736/data.feed?results-count=100",
+            "sha256": "05534783b53d1c3d4985e8d9e46c4e73c27a8ec1f8b921a4bf006c26cb58c7ca",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:33.884996Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "3",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/8"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/3"
+        },
+        {
+          "article": "4",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/9"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/4"
+        },
+        {
+          "article": "5",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/10"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/5"
+        },
+        {
+          "article": "6",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/11"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/6"
+        },
+        {
+          "article": "7",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/12"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/7"
+        },
+        {
+          "article": "8",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/13/2"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/8"
+        },
+        {
+          "article": "9",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/13/3",
+            "schedule/6/paragraph/13/4",
+            "schedule/6/paragraph/13/5"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/9"
+        },
+        {
+          "article": "10",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/15/2"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/10"
+        },
+        {
+          "article": "11",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/15/3"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/11"
+        },
+        {
+          "article": "12",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/16"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/12"
+        },
+        {
+          "article": "13",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/17"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/13"
+        },
+        {
+          "article": "14",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/18",
+            "schedule/6/paragraph/19",
+            "schedule/6/paragraph/20"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/14"
+        },
+        {
+          "article": "15",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/21"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/15"
+        },
+        {
+          "article": "16",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/22"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/16"
+        },
+        {
+          "article": "17",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/23"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/17"
+        },
+        {
+          "article": "18",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/23/6"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/18"
+        },
+        {
+          "article": "19",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/24"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/19"
+        },
+        {
+          "article": "20",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/26"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/20"
+        },
+        {
+          "article": "21",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/27"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/21"
+        },
+        {
+          "article": "22",
+          "day": "",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/28"
+          ],
+          "note": "Amendment or repeal only. Inspect the article for the relevant transaction or tax period",
+          "basis": "amendmentScopeOnly",
+          "clause": "uksi/2012/736/article/22"
+        }
+      ]
+    },
+    "uksi/2010/1726": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/16",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1726/made/data.xml",
+        "sha256": "a52b94c5997f540286f381794daae83473ccfb37e1329da2e5a9e1db489ef4ea"
+      },
+      "made": "2010-07-02",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1726/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1726/data.feed?results-count=100",
+            "sha256": "4e2bb5f0fc5c6feb12bd2cae1e4345205b3911794f98e9e0ee0dd6f382a413bb",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:43:27.91902Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2010-07-05",
+          "quality": "whole",
+          "targets": [
+            "section/1",
+            "section/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1726/article/2"
+        }
+      ]
+    },
+    "nisr/2021/135": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nisr/2021/135/made/data.xml",
+        "sha256": "e0174e3791bdbdc09f1d8c03091d512aa87b8b13796e46e92490cf7d003f43a7"
+      },
+      "made": "2021-05-17",
+      "changes": {
+        "path": "/changes/affected/nisr/2021/135/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2021/135/data.feed?results-count=100",
+            "sha256": "4a9318a1ffa689e6b70c4aa433ee021b24075dfa237d53be508387951321dff5",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:34:56.427348Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2021-06-01",
+          "quality": "qualified",
+          "targets": [
+            "section/13"
+          ],
+          "note": "Specified purposes of the inserted article only",
+          "basis": "express",
+          "clause": "nisr/2021/135/article/2"
+        }
+      ]
+    },
+    "uksi/2010/2989": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/2989/made/data.xml",
+        "sha256": "6a8d3210543e3f870b7677f69878bf6fa1ff3717dd6145a19e25a3f1e00ed36f"
+      },
+      "made": "2010-12-14",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/2989/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/2989/data.feed?results-count=100",
+            "sha256": "bbf32edad0a5cf6affb9c4a75625d2aef083442c72171f96fecadf2b7c7929fe",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:00.783028Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-01-31",
+          "quality": "whole",
+          "targets": [
+            "section/37"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2989/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2011-01-31",
+          "quality": "whole",
+          "targets": [
+            "section/38"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2989/article/2/b"
+        }
+      ]
+    },
+    "uksi/2011/144": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/144/made/data.xml",
+        "sha256": "9c35b734c5225df858b66d28274c4796c175748ee68ef7122353b688441e620a"
+      },
+      "made": "2011-01-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/144/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/144/data.feed?results-count=100",
+            "sha256": "73f297e10cac77039a90ec7ced61dffd1dc46c808cbf09fe0aea77ebc1250c22",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:48:26.74165Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-02-10",
+          "quality": "whole",
+          "targets": [
+            "section/46"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/144/article/2"
+        }
+      ]
+    },
+    "uksi/2011/3016": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/3016/made/data.xml",
+        "sha256": "c12572a77cf2920d4d6d469ff970bfcc819fcce9bbfa9d0e9ca5551ae91ca083"
+      },
+      "made": "2011-12-14",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/3016/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/3016/data.feed?results-count=100",
+            "sha256": "c8205847671d7f98c8159e73e9e7f1d55d29ea73950a40e25cd6ada8c696f1ef",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:50:01.828163Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-01-09",
+          "quality": "whole",
+          "targets": [
+            "section/34"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/3016/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-01-09",
+          "quality": "whole",
+          "targets": [
+            "section/35"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/3016/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2012-01-09",
+          "quality": "whole",
+          "targets": [
+            "section/36"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/3016/article/2/c"
+        },
+        {
+          "article": "2/d",
+          "day": "2012-01-09",
+          "quality": "whole",
+          "targets": [
+            "section/39"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/3016/article/2/d"
+        }
+      ]
+    },
+    "uksi/2011/414": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/414/made/data.xml",
+        "sha256": "f51738be93e7e4fd1a0f75028473c943131e76c58628173241af31b7294cda4c"
+      },
+      "made": "2011-02-14",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/414/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/414/data.feed?results-count=100",
+            "sha256": "2c0d9addcb5d1df3b5b9d5b9c5b4477480d143cf9591d0c1e0d020002c98a987",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:50:11.870052Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-03-07",
+          "quality": "whole",
+          "targets": [
+            "section/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2011-03-07",
+          "quality": "whole",
+          "targets": [
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2011-03-07",
+          "quality": "whole",
+          "targets": [
+            "section/6/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/c"
+        },
+        {
+          "article": "2/d",
+          "day": "2011-03-07",
+          "quality": "qualified",
+          "targets": [
+            "section/6/2"
+          ],
+          "note": "Insertion excluding paragraphs 4 and 12",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/d"
+        },
+        {
+          "article": "2/e",
+          "day": "2011-03-07",
+          "quality": "whole",
+          "targets": [
+            "section/6/3",
+            "section/6/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/e"
+        },
+        {
+          "article": "2/f",
+          "day": "2011-03-07",
+          "quality": "whole",
+          "targets": [
+            "section/7"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/414/article/2/f"
+        }
+      ]
+    },
+    "uksi/2012/1615": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1615/made/data.xml",
+        "sha256": "045ea5c51d6196be221ed22f48a5a271cb584879ec49217a01025d80edd20da8"
+      },
+      "made": "2012-06-20",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/1615/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1615/data.feed?results-count=100",
+            "sha256": "b5c8d709d5ce37bad150e51c24e1479d03609f7030c6f6430d547f3548aee128",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:49.046272Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2012-06-30",
+          "quality": "qualified",
+          "targets": [
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/30"
+          ],
+          "note": "Three police areas in article 3",
+          "basis": "express",
+          "clause": "uksi/2012/1615/article/2"
+        }
+      ]
+    },
+    "uksi/2012/584": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/584/made/data.xml",
+        "sha256": "13efd6597197b40c9054810ec4dd6ecba8754856c24642f43cd3222c36bd8b71"
+      },
+      "made": "2012-02-28",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/584/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/584/data.feed?results-count=100",
+            "sha256": "fef282b5d76eaf751cb6395487e4369a614ef8b24bffeca555fc5ffd683dce55",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:48.91661Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2012-03-26",
+          "quality": "whole",
+          "targets": [
+            "section/45"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/584/article/2"
+        }
+      ]
+    },
+    "uksi/2014/478": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2014/478/made/data.xml",
+        "sha256": "cca29d4b59dbdee665933689e57672c9fdefcf6ba1927d6c579f34fd1e9c9748"
+      },
+      "made": "2014-03-04",
+      "changes": {
+        "path": "/changes/affected/uksi/2014/478/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/478/data.feed?results-count=100",
+            "sha256": "74a9d5b6e53efb26c84d8c2aa575fd15afb15a79b69e0411796319494d67fb6e",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:43:52.95291Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2014-03-08",
+          "quality": "remainder",
+          "targets": [
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/30"
+          ],
+          "note": "Earlier territorial pilot",
+          "basis": "express",
+          "clause": "uksi/2014/478/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2014-03-08",
+          "quality": "whole",
+          "targets": [
+            "section/31"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2014/478/article/2/b"
+        }
+      ]
+    },
+    "uksi/2021/621": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2021/621/made/data.xml",
+        "sha256": "5aa0fbb10099f1b3b9cdb6c745edd20fdac31de12ceb04140b4d487e0b6ddddc"
+      },
+      "made": "2021-05-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2021/621/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2021/621/data.feed?results-count=100",
+            "sha256": "3962ce67a008f0caee7e516704f81b31b39aaf6742a48eeef29108742873fe03",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:42:51.124561Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2021-06-01",
+          "quality": "qualified",
+          "targets": [
+            "section/13"
+          ],
+          "note": "Specified purposes of the inserted article only",
+          "basis": "express",
+          "clause": "uksi/2021/621/article/2"
+        }
+      ]
+    },
+    "uksi/2010/1705": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/19",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1705/made/data.xml",
+        "sha256": "58d84872d79bf3c182ac71c3364ed3291fb41bf9ec6d85f175b8d515a984515e"
+      },
+      "made": "2010-06-29",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1705/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1705/data.feed?results-count=100",
+            "sha256": "df9345de325ff40193b300366c79b67c54c2efc02ee00e95b912d6ed0419d130",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:42:53.166561Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2010-06-30",
+          "quality": "qualified",
+          "targets": [
+            "section/1",
+            "section/2",
+            "section/3"
+          ],
+          "note": "Making regulations under section 2",
+          "basis": "dayAfterMaking",
+          "clause": "uksi/2010/1705/article/2"
+        },
+        {
+          "article": "2",
+          "day": "2010-10-01",
+          "quality": "remainder",
+          "targets": [
+            "section/1",
+            "section/2",
+            "section/3"
+          ],
+          "note": "All other purposes",
+          "basis": "express",
+          "clause": "uksi/2010/1705/article/2"
+        }
+      ]
+    },
+    "uksi/2011/1418": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/23",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/1418/made/data.xml",
+        "sha256": "2c3840a99863e8e15dfd91961460774f9813e8c6dcf0bb9388c17641819b6e66"
+      },
+      "made": "2011-06-07",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/1418/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/1418/data.feed?results-count=100",
+            "sha256": "753a4e6b67e314cb16e233955abf1fed1de71235cbc964f46d7f58958a4c93c6",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:59.075861Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-07-01",
+          "quality": "remainder",
+          "targets": [
+            "whole"
+          ],
+          "note": "Subject to earlier commencement under section 19(2)",
+          "basis": "express",
+          "clause": "uksi/2011/1418/article/2"
+        }
+      ]
+    },
+    "uksi/2011/1170": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/24",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/1170/made/data.xml",
+        "sha256": "fc3aed9901ad4acd9520236d4347e54548e608b1a8eac3443ccc0517e4491f52"
+      },
+      "made": "2011-04-26",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/1170/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/1170/data.feed?results-count=100",
+            "sha256": "d411c241204afa00770d1a5720304cc195f18904b632a31918ecfc5d9d3a560b",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:08.961431Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-06-22",
+          "quality": "qualified",
+          "targets": [
+            "section/29"
+          ],
+          "note": "Amendments made by section 29 only",
+          "basis": "express",
+          "clause": "uksi/2011/1170/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2011-06-22",
+          "quality": "qualified",
+          "targets": [
+            "schedule/2"
+          ],
+          "note": "Specified entries in Schedule 2 and related provisions only",
+          "basis": "express",
+          "clause": "uksi/2011/1170/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2011-06-22",
+          "quality": "qualified",
+          "targets": [
+            "section/45"
+          ],
+          "note": "Specified entries in Schedule 2 and related provisions only",
+          "basis": "express",
+          "clause": "uksi/2011/1170/article/2/c"
+        }
+      ]
+    },
+    "uksi/2012/1164": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/24",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1164/made/data.xml",
+        "sha256": "2b173ee784787f687a8d5256c0fb73c956aa0f73a945c260fd0346a604688f1f"
+      },
+      "made": "2012-04-26",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/1164/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1164/data.feed?results-count=100",
+            "sha256": "a696635b1cbbe2f1f77497b6479d0fb278cc5d8d12caa8ea7ec775b690516cdd",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:48:09.072124Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-05-01",
+          "quality": "whole",
+          "targets": [
+            "section/41/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/1164/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-05-01",
+          "quality": "whole",
+          "targets": [
+            "schedule/1/paragraph/2",
+            "schedule/1/paragraph/3",
+            "schedule/1/paragraph/4",
+            "schedule/1/paragraph/6",
+            "schedule/1/paragraph/7",
+            "schedule/1/paragraph/8",
+            "schedule/1/paragraph/9",
+            "schedule/1/paragraph/10/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/1164/article/2/b"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-05-01",
+          "quality": "qualified",
+          "targets": [
+            "section/41/2"
+          ],
+          "note": "Only as to the specified paragraphs",
+          "basis": "express",
+          "clause": "uksi/2012/1164/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2012-05-01",
+          "quality": "qualified",
+          "targets": [
+            "section/45",
+            "schedule/2"
+          ],
+          "note": "Specified entries in Schedule 2 and related provisions only",
+          "basis": "express",
+          "clause": "uksi/2012/1164/article/2/c"
+        }
+      ]
+    },
+    "uksi/2012/1766": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/24",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1766/made/data.xml",
+        "sha256": "8622dcbe5f35ebb244d7105babcd6d5baf8657787225d5e71f6b54901c2e6755"
+      },
+      "made": "2012-07-04",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/1766/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1766/data.feed?results-count=100",
+            "sha256": "9e28bd9e902e7845c76c9a4d2fb467ac502a3e545f1368d257210a02eb8ef635",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:34.024955Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-07-30",
+          "quality": "whole",
+          "targets": [
+            "section/40/2",
+            "section/40/3",
+            "section/40/5",
+            "section/40/6"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/1766/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-07-30",
+          "quality": "qualified",
+          "targets": [
+            "section/45",
+            "schedule/2"
+          ],
+          "note": "Specified entries in Schedule 2 and related provisions only",
+          "basis": "express",
+          "clause": "uksi/2012/1766/article/2/b"
+        }
+      ]
+    },
+    "uksi/2014/1659": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/24",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2014/1659/made/data.xml",
+        "sha256": "bd62d7ec291cfceaa1ddfab77987f95d26fd34c2cdf2f24d9c8f05734b7eafe4"
+      },
+      "made": "2014-06-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2014/1659/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/1659/data.feed?results-count=100",
+            "sha256": "6c329add6e970e00bc124e9129ae14ae973fec118a396c219790492e46a8985f",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:44:27.993457Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2014-06-30",
+          "quality": "whole",
+          "targets": [
+            "section/43"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2014/1659/article/2"
+        },
+        {
+          "article": "2",
+          "day": "2014-06-30",
+          "quality": "qualified",
+          "targets": [
+            "section/45",
+            "schedule/2"
+          ],
+          "note": "Specified entries in Schedule 2 and related provisions only",
+          "basis": "express",
+          "clause": "uksi/2014/1659/article/2"
+        }
+      ]
+    },
+    "uksi/2023/792": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/24",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2023/792/made/data.xml",
+        "sha256": "3f96716324351402e4af6bdde64cdb18606073b40447ba7a431feb403bbf1650"
+      },
+      "made": "2023-07-11",
+      "changes": {
+        "path": "/changes/affected/uksi/2023/792/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2023/792/data.feed?results-count=100",
+            "sha256": "7999e4637ea7d57c331a04b5fadfb7ec66c24ef48cbc25163e833272541bd704",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:42:11.940773Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2023-07-17",
+          "quality": "qualified",
+          "targets": [
+            "section/19"
+          ],
+          "note": "Consultation and regulations only",
+          "basis": "express",
+          "clause": "uksi/2023/792/article/2"
+        },
+        {
+          "article": "3/a",
+          "day": "2024-04-06",
+          "quality": "remainder",
+          "targets": [
+            "section/19"
+          ],
+          "note": "Other purposes",
+          "basis": "express",
+          "clause": "uksi/2023/792/article/3/a"
+        },
+        {
+          "article": "3/b",
+          "day": "2024-04-06",
+          "quality": "whole",
+          "targets": [
+            "section/20"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2023/792/article/3/b"
+        },
+        {
+          "article": "3/c",
+          "day": "2024-04-06",
+          "quality": "whole",
+          "targets": [
+            "section/21"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2023/792/article/3/c"
+        }
+      ]
+    },
+    "uksi/2010/1277": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1277/made/data.xml",
+        "sha256": "33b4cf65078498dbd473a1f611b728d0a1765e6d7cdd963a846f91fcdf73dcd6"
+      },
+      "made": "2010-04-15",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1277/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1277/data.feed?results-count=100",
+            "sha256": "4357fc4f7dafbbe9fdb6de6152e4a5970a09835d99a4c13c61e6ee56cd0c9299",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:42:17.408241Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "section/26"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2010-04-19",
+          "quality": "qualified",
+          "targets": [
+            "section/38"
+          ],
+          "note": "Only in so far as it relates to the provisions named by this article",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/c"
+        },
+        {
+          "article": "2/d/i",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/i"
+        },
+        {
+          "article": "2/d/ii",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/2/b"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/ii"
+        },
+        {
+          "article": "2/d/iii",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/4/1",
+            "schedule/5/paragraph/4/2/a"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/iii"
+        },
+        {
+          "article": "2/d/iv",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/5/1",
+            "schedule/5/paragraph/5/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/iv"
+        },
+        {
+          "article": "2/d/v",
+          "day": "2010-04-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/7/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/v"
+        },
+        {
+          "article": "2/d/v",
+          "day": "2010-04-19",
+          "quality": "qualified",
+          "targets": [
+            "schedule/5/paragraph/7/4/d"
+          ],
+          "note": "Insertion of paragraph 18(2)(e) only",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/2/d/v"
+        },
+        {
+          "article": "3/a",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/27"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/a"
+        },
+        {
+          "article": "3/b",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/28/1",
+            "section/28/2",
+            "section/28/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/b"
+        },
+        {
+          "article": "3/c",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/30"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/c"
+        },
+        {
+          "article": "3/d",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/31/6"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/d"
+        },
+        {
+          "article": "3/e",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/32"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/e"
+        },
+        {
+          "article": "3/f",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/36"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/f"
+        },
+        {
+          "article": "3/g",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "section/37"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/g"
+        },
+        {
+          "article": "3/h",
+          "day": "2010-05-07",
+          "quality": "qualified",
+          "targets": [
+            "section/38"
+          ],
+          "note": "Only in so far as it relates to the provisions named by this article",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/h"
+        },
+        {
+          "article": "3/i/i",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/2/a"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/i"
+        },
+        {
+          "article": "3/i/ii",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/ii"
+        },
+        {
+          "article": "3/i/iii",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/4/2/b"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/iii"
+        },
+        {
+          "article": "3/i/iv",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/5/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/iv"
+        },
+        {
+          "article": "3/i/v",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/6"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/v"
+        },
+        {
+          "article": "3/i/vi",
+          "day": "2010-05-07",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/7/2",
+            "schedule/5/paragraph/7/3/c",
+            "schedule/5/paragraph/7/4/c"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1277/article/3/i/vi"
+        }
+      ]
+    },
+    "uksi/2010/1931": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1931/made/data.xml",
+        "sha256": "ebc1966a906553a83bd9ecaa7679bfe65d33f29f43793900af417e16ed347c8d"
+      },
+      "made": "2010-07-26",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1931/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1931/data.feed?results-count=100",
+            "sha256": "45635fd376e64f0b194785bc0098a7e1802fd4f7e7b9942da61a786a3a62b818",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:44:33.004662Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "3/a",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "section/28/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/a"
+        },
+        {
+          "article": "3/b",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "section/31/1",
+            "section/31/2",
+            "section/31/3",
+            "section/31/4",
+            "section/31/5"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/b"
+        },
+        {
+          "article": "3/c",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "section/33"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/c"
+        },
+        {
+          "article": "3/d",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "section/34"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/d"
+        },
+        {
+          "article": "3/e",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "section/35"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/e"
+        },
+        {
+          "article": "3/f",
+          "day": "2010-07-27",
+          "quality": "qualified",
+          "targets": [
+            "section/38"
+          ],
+          "note": "Only in so far as it relates to the provisions named by this article",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/f"
+        },
+        {
+          "article": "3/g",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "schedule/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/g"
+        },
+        {
+          "article": "3/h/i",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/4/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/h/i"
+        },
+        {
+          "article": "3/h/ii",
+          "day": "2010-07-27",
+          "quality": "whole",
+          "targets": [
+            "schedule/5/paragraph/7/3/b",
+            "schedule/5/paragraph/7/4/b",
+            "schedule/5/paragraph/7/5"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/h/ii"
+        },
+        {
+          "article": "3/h/ii",
+          "day": "2010-07-27",
+          "quality": "remainder",
+          "targets": [
+            "schedule/5/paragraph/7/4/d"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2010/1931/article/3/h/ii"
+        }
+      ]
+    },
+    "uksi/2010/2703": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/2703/made/data.xml",
+        "sha256": "0ef05410c71c3bafe176887671fab23251ea59d5ad5f546986fa551cbca08762"
+      },
+      "made": "2010-11-08",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/2703/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/2703/data.feed?results-count=100",
+            "sha256": "bf9f2ca0865821934e3a017ae09e2251a9d529ef7ae107423a8ebde4e1ca5102",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:45:28.819981Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2010-11-11",
+          "quality": "whole",
+          "targets": [
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2703/article/2/a"
+        },
+        {
+          "article": "2/a",
+          "day": "2010-11-11",
+          "quality": "whole",
+          "targets": [
+            "schedule/1",
+            "schedule/2"
+          ],
+          "note": "Via sections 2(2) and 19 of Part 1",
+          "basis": "express",
+          "clause": "uksi/2010/2703/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2010-11-11",
+          "quality": "whole",
+          "targets": [
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2703/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2010-11-11",
+          "quality": "whole",
+          "targets": [
+            "section/43",
+            "section/44"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2703/article/2/c"
+        }
+      ]
+    },
+    "uksi/2011/1274": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/1274/made/data.xml",
+        "sha256": "35c4539d2cfb13ced61fbfda1e715e89800170043d92534196a3be0a57c13034"
+      },
+      "made": "2011-05-17",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/1274/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/1274/data.feed?results-count=100",
+            "sha256": "04023ba05e57c4e17750a204d92e6abb160859be4fe7dcaa24383f76b4f7a040",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:24.006933Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-05-24",
+          "quality": "whole",
+          "targets": [
+            "section/29"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/1274/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2011-05-24",
+          "quality": "remainder",
+          "targets": [
+            "section/38",
+            "schedule/5"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2011/1274/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2011-05-24",
+          "quality": "whole",
+          "targets": [
+            "section/39"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/1274/article/2/c"
+        }
+      ]
+    },
+    "uksi/2011/2485": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/2485/made/data.xml",
+        "sha256": "22dc815ad95254ab4a40fdad74f007b6ceaa84d4d1edc733f6695da2568682a8"
+      },
+      "made": "2011-10-17",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/2485/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/2485/data.feed?results-count=100",
+            "sha256": "d54fc4837ad7e906d62dbadd020a22de9278372f88186509282f56ffca0e8103",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:49:12.187647Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/2/a",
+          "day": "2011-10-24",
+          "quality": "qualified",
+          "targets": [
+            "section/40"
+          ],
+          "note": "Only in so far as it relates to the provisions named by this article",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/a"
+        },
+        {
+          "article": "2/2/b/i",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/1",
+            "schedule/6/paragraph/2",
+            "schedule/6/paragraph/3",
+            "schedule/6/paragraph/4",
+            "schedule/6/paragraph/5",
+            "schedule/6/paragraph/6",
+            "schedule/6/paragraph/7",
+            "schedule/6/paragraph/8",
+            "schedule/6/paragraph/9",
+            "schedule/6/paragraph/10",
+            "schedule/6/paragraph/11",
+            "schedule/6/paragraph/12",
+            "schedule/6/paragraph/13",
+            "schedule/6/paragraph/14",
+            "schedule/6/paragraph/15",
+            "schedule/6/paragraph/16",
+            "schedule/6/paragraph/17",
+            "schedule/6/paragraph/18",
+            "schedule/6/paragraph/19",
+            "schedule/6/paragraph/20",
+            "schedule/6/paragraph/21",
+            "schedule/6/paragraph/22"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/b/i"
+        },
+        {
+          "article": "2/2/b/ii",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/23",
+            "schedule/6/paragraph/24",
+            "schedule/6/paragraph/25",
+            "schedule/6/paragraph/26",
+            "schedule/6/paragraph/27",
+            "schedule/6/paragraph/28",
+            "schedule/6/paragraph/29",
+            "schedule/6/paragraph/30",
+            "schedule/6/paragraph/31",
+            "schedule/6/paragraph/32",
+            "schedule/6/paragraph/33",
+            "schedule/6/paragraph/34"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/b/ii"
+        },
+        {
+          "article": "2/2/c/i",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/35/1",
+            "schedule/6/paragraph/35/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/i"
+        },
+        {
+          "article": "2/2/c/ii",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/36",
+            "schedule/6/paragraph/37",
+            "schedule/6/paragraph/42",
+            "schedule/6/paragraph/43",
+            "schedule/6/paragraph/44",
+            "schedule/6/paragraph/45",
+            "schedule/6/paragraph/46"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/ii"
+        },
+        {
+          "article": "2/2/c/iii",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/47/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/iii"
+        },
+        {
+          "article": "2/2/c/iv",
+          "day": "2011-10-24",
+          "quality": "qualified",
+          "targets": [
+            "schedule/6/paragraph/47/2"
+          ],
+          "note": "Two textual insertions excluded",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/iv"
+        },
+        {
+          "article": "2/2/c/v",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/47/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/v"
+        },
+        {
+          "article": "2/2/c/vi",
+          "day": "2011-10-24",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/48",
+            "schedule/6/paragraph/49",
+            "schedule/6/paragraph/50"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2485/article/2/2/c/vi"
+        }
+      ]
+    },
+    "uksi/2011/46": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/46/made/data.xml",
+        "sha256": "d74aaf169522f86bcaa827dc13962b218eba4217b59dce45064cae9d42472fa9"
+      },
+      "made": "2011-01-16",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/46/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/46/data.feed?results-count=100",
+            "sha256": "8b30d3b5be4f2807553ad2f4cce22a7bb34111d9c39344c50e18212c7222090d",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:50:06.837064Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "3/a",
+          "day": "2011-01-19",
+          "quality": "qualified",
+          "targets": [
+            "section/46/1"
+          ],
+          "note": "Only in so far as it relates to the provisions named by this article",
+          "basis": "express",
+          "clause": "uksi/2011/46/article/3/a"
+        },
+        {
+          "article": "3/b/i",
+          "day": "2011-01-19",
+          "quality": "whole",
+          "targets": [
+            "schedule/7/paragraph/1",
+            "schedule/7/paragraph/2",
+            "schedule/7/paragraph/3"
+          ],
+          "note": "Article 4 preserves prior requests",
+          "basis": "express",
+          "clause": "uksi/2011/46/article/3/b/i"
+        },
+        {
+          "article": "3/b/ii",
+          "day": "2011-01-19",
+          "quality": "qualified",
+          "targets": [
+            "schedule/7/paragraph/5/b"
+          ],
+          "note": "Partial omission, insertion or exceptions",
+          "basis": "express",
+          "clause": "uksi/2011/46/article/3/b/ii"
+        },
+        {
+          "article": "3/b/iii",
+          "day": "2011-01-19",
+          "quality": "qualified",
+          "targets": [
+            "schedule/7/paragraph/5/4"
+          ],
+          "note": "Partial omission, insertion or exceptions",
+          "basis": "express",
+          "clause": "uksi/2011/46/article/3/b/iii"
+        },
+        {
+          "article": "3/b/iv",
+          "day": "2011-01-19",
+          "quality": "qualified",
+          "targets": [
+            "schedule/7/paragraph/6"
+          ],
+          "note": "Partial omission, insertion or exceptions",
+          "basis": "express",
+          "clause": "uksi/2011/46/article/3/b/iv"
+        }
+      ]
+    },
+    "uksi/2012/3001": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/3001/made/data.xml",
+        "sha256": "631fadf13b44bbbc3e494c6d105d6815c569419c025b74da2c35c5f56bd602b4"
+      },
+      "made": "2012-11-29",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/3001/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/3001/data.feed?results-count=100",
+            "sha256": "bdfb97b5aa7ac2f59a7cbc3a0714dcceba2475f28d8b93c31d136a8dd51fec8a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:03.946941Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-11-30",
+          "quality": "whole",
+          "targets": [
+            "section/45/2",
+            "section/45/3",
+            "section/45/4",
+            "section/45/5"
+          ],
+          "note": "",
+          "basis": "dayAfterMaking",
+          "clause": "uksi/2012/3001/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-11-30",
+          "quality": "whole",
+          "targets": [
+            "section/46/2",
+            "section/46/3",
+            "section/46/4",
+            "section/46/5"
+          ],
+          "note": "",
+          "basis": "dayAfterMaking",
+          "clause": "uksi/2012/3001/article/2/b"
+        },
+        {
+          "article": "3/1/a",
+          "day": "2013-01-01",
+          "quality": "qualified",
+          "targets": [
+            "section/45/1"
+          ],
+          "note": "Except the scheduled records",
+          "basis": "express",
+          "clause": "uksi/2012/3001/article/3/1/a"
+        },
+        {
+          "article": "3/1/b",
+          "day": "2013-01-01",
+          "quality": "remainder",
+          "targets": [
+            "section/46/1",
+            "schedule/7"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2012/3001/article/3/1/b"
+        }
+      ]
+    },
+    "uksi/2013/2826": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2013/2826/made/data.xml",
+        "sha256": "937516f41a84c9b97f67fddce0f901f54787f6a76ae1c1d9f4d771451dd9126f"
+      },
+      "made": "2013-10-31",
+      "changes": {
+        "path": "/changes/affected/uksi/2013/2826/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/2826/data.feed?results-count=100",
+            "sha256": "89d12b4c556a31cdee82d4dbdffb02da9d22f97767c17f34322f2dda43ba7b70",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:00.660934Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2013-11-01",
+          "quality": "remainder",
+          "targets": [
+            "section/40"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2013/2826/article/2/a"
+        },
+        {
+          "article": "2/b/i",
+          "day": "2013-11-01",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/35/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2013/2826/article/2/b/i"
+        },
+        {
+          "article": "2/b/ii",
+          "day": "2013-11-01",
+          "quality": "whole",
+          "targets": [
+            "schedule/6/paragraph/38",
+            "schedule/6/paragraph/39",
+            "schedule/6/paragraph/40",
+            "schedule/6/paragraph/41"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2013/2826/article/2/b/ii"
+        },
+        {
+          "article": "2/b/iii",
+          "day": "2013-11-01",
+          "quality": "remainder",
+          "targets": [
+            "schedule/6/paragraph/47/2"
+          ],
+          "note": "Only so far as not already in force",
+          "basis": "express",
+          "clause": "uksi/2013/2826/article/2/b/iii"
+        }
+      ]
+    },
+    "uksi/2014/3245": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2014/3245/made/data.xml",
+        "sha256": "966e53eeaf872ed1c16707e170d17d52cb054bf449cdfa51324d982c16ecd5f7"
+      },
+      "made": "2014-12-08",
+      "changes": {
+        "path": "/changes/affected/uksi/2014/3245/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/3245/data.feed?results-count=100",
+            "sha256": "7038ca5aa8b85102d5b3ed8d81c458b05b45efa5716713ae984fcf61f5e93f84",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:44:07.965412Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2015-01-01",
+          "quality": "remainder",
+          "targets": [
+            "section/45/1"
+          ],
+          "note": "Remaining purposes",
+          "basis": "express",
+          "clause": "uksi/2014/3245/article/2"
+        }
+      ]
+    },
+    "uksi/2010/1817": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1817/made/data.xml",
+        "sha256": "84032f15fdcd40b312be5cd205ab38cefd48c92bfa9bf96932b6ceacc59f1f1e"
+      },
+      "made": "2010-07-14",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1817/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1817/data.feed?results-count=100",
+            "sha256": "a0ef94dab754579dba5dbb80da7884c4194a7dded196ff35def3795f95a8f216",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:44:12.968209Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2010-07-19",
+          "quality": "whole",
+          "targets": [
+            "section/5",
+            "section/6",
+            "schedule/3/paragraph/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1817/article/2"
+        },
+        {
+          "article": "2",
+          "day": "2010-07-19",
+          "quality": "qualified",
+          "targets": [
+            "section/25"
+          ],
+          "note": "Only as to paragraph 2 of Schedule 3",
+          "basis": "express",
+          "clause": "uksi/2010/1817/article/2"
+        },
+        {
+          "article": "3",
+          "day": "2010-09-01",
+          "quality": "whole",
+          "targets": [
+            "section/1",
+            "section/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1817/article/3"
+        },
+        {
+          "article": "4",
+          "day": "2011-04-01",
+          "quality": "whole",
+          "targets": [
+            "section/4/2",
+            "section/4/3",
+            "section/4/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1817/article/4"
+        }
+      ]
+    },
+    "uksi/2011/1100": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/1100/made/data.xml",
+        "sha256": "01596784abc2d088835524dff6ef897ad99214eb31d81555f94930938fa3b03d"
+      },
+      "made": "2011-04-01",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/1100/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/1100/data.feed?results-count=100",
+            "sha256": "65e855a21704f5fcfa7dae47c374403031f62f69f0cc5e82166cd4dfa4ba57ea",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:38.900561Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-09-01",
+          "quality": "whole",
+          "targets": [
+            "section/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/1100/article/2"
+        }
+      ]
+    },
+    "uksi/2013/1573": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2013/1573/made/data.xml",
+        "sha256": "eb31a46d9f23f88aa08206de3b88f8e4cfab3c1cb46e46e446b2193c9ace84bf"
+      },
+      "made": "2013-06-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2013/1573/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/1573/data.feed?results-count=100",
+            "sha256": "66f1291e74472758d15d86f8e785f3880b897da369a59817e0b2c45ad19f7b18",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:10.778079Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2013-07-03",
+          "quality": "whole",
+          "targets": [
+            "section/10"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2013/1573/article/2"
+        }
+      ]
+    },
+    "uksi/2013/668": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2013/668/made/data.xml",
+        "sha256": "272a4c6c64d60996a761c901b7792fa4be63ab073eecf4f84d973a786e7b7ba2"
+      },
+      "made": "2013-03-20",
+      "changes": {
+        "path": "/changes/affected/uksi/2013/668/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/668/data.feed?results-count=100",
+            "sha256": "ac9c50a16ef192e0a6ed72cf14b1af8d1f0f5ffdc8ec5a7d9b3b28c6b8cf9bbd",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:45:03.77558Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2013-04-15",
+          "quality": "whole",
+          "targets": [
+            "section/8"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2013/668/article/2"
+        }
+      ]
+    },
+    "uksi/2012/1841": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/27",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1841/made/data.xml",
+        "sha256": "e5aca078ad2225d60f485273e1a6ce21e659901b3cae17ee60299028f70e2019"
+      },
+      "made": "2012-07-12",
+      "changes": {
+        "path": "/changes/affected/uksi/2012/1841/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1841/data.feed?results-count=100",
+            "sha256": "4bc548538eb63419279b3413f689b378f8bd2dc1c1795e8d60b7e36a0cbf57dc",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:19.018807Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-07-16",
+          "quality": "whole",
+          "targets": [
+            "section/18",
+            "section/19",
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/1841/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-07-16",
+          "quality": "whole",
+          "targets": [
+            "schedule/paragraph/7",
+            "schedule/paragraph/8"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2012/1841/article/2/b"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-07-16",
+          "quality": "qualified",
+          "targets": [
+            "section/35",
+            "schedule/paragraph/5"
+          ],
+          "note": "Only as to paragraphs 7 and 8",
+          "basis": "express",
+          "clause": "uksi/2012/1841/article/2/b"
+        }
+      ]
+    },
+    "uksi/2010/2480": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/28",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/2480/made/data.xml",
+        "sha256": "f97a257b6ae3c30232ea1b1b16605be9fb95bfe9d30093bc2d33786a1d147cba"
+      },
+      "made": "2010-10-11",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/2480/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/2480/data.feed?results-count=100",
+            "sha256": "600cc1c1714df8ece5d68af0994c749ed4fb683fa92e1c03ae277a83900684df",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:45:08.78863Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2010-10-12",
+          "quality": "whole",
+          "targets": [
+            "section/2/2",
+            "section/2/3",
+            "section/2/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2010-10-12",
+          "quality": "whole",
+          "targets": [
+            "section/13"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2010-10-12",
+          "quality": "whole",
+          "targets": [
+            "section/14"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/c"
+        },
+        {
+          "article": "2/d",
+          "day": "2010-10-12",
+          "quality": "whole",
+          "targets": [
+            "section/17"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/d"
+        },
+        {
+          "article": "2/e",
+          "day": "2010-10-12",
+          "quality": "qualified",
+          "targets": [
+            "section/24/1",
+            "section/24/2"
+          ],
+          "note": "Only as to article 2(f)",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/e"
+        },
+        {
+          "article": "2/f",
+          "day": "2010-10-12",
+          "quality": "whole",
+          "targets": [
+            "schedule/2/paragraph/21",
+            "schedule/2/paragraph/23",
+            "schedule/2/paragraph/24/3",
+            "schedule/2/paragraph/33/2"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/2/f"
+        },
+        {
+          "article": "3",
+          "day": "2011-04-01",
+          "quality": "qualified",
+          "targets": [
+            "schedule/1"
+          ],
+          "note": "Only as to three paragraphs of inserted Schedule 1A",
+          "basis": "express",
+          "clause": "uksi/2010/2480/article/3"
+        }
+      ]
+    },
+    "uksi/2010/1937": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/32",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2010/1937/made/data.xml",
+        "sha256": "15423b73426cc04648d14b71601027f89414cfa1ead0f4f681682d3f69eea116"
+      },
+      "made": "2010-07-28",
+      "changes": {
+        "path": "/changes/affected/uksi/2010/1937/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1937/data.feed?results-count=100",
+            "sha256": "0b02877ee9f48753dfa71161c65e4551f0a0a740156341bd5f46008462552b31",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-12T19:43:07.880044Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/uksi/2010/3037/made/data.xml",
+          "sha256": "27ce1b169fdb7268bdad9d150aeb5decc739858bc8a359f3f508fe8890672f9b"
+        },
+        "changes": {
+          "path": "/changes/affected/uksi/2010/3037/data.feed",
+          "total_reported": 0,
+          "unique_entries": 0,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/3037/data.feed?results-count=100",
+              "sha256": "e2265e8c9eea2ae29cd743a6e2da8b08790e9c379f7fdf497719f125814750e2",
+              "start": 1,
+              "entries": 0,
+              "updated": "2026-12-12T19:41:56.975532Z",
+              "effect_entries": 0
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        },
+        "omitted": "2010-12-22",
+        "effect": "key-6ea77179ee05e37766db52a3ef79c75d",
+        "target": "section/12/4",
+        "cancelled": "2011-01-01",
+        "later_appointment": "uksi/2011/1149"
+      },
+      "readings": [
+        {
+          "article": "2",
+          "day": "2010-07-29",
+          "quality": "whole",
+          "targets": [
+            "section/1",
+            "section/2/1",
+            "section/2/2",
+            "section/2/3",
+            "section/2/4",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/8",
+            "section/9",
+            "section/10",
+            "section/11",
+            "section/12/1",
+            "section/12/2",
+            "section/12/3",
+            "section/13",
+            "schedule/1",
+            "schedule/2/paragraph/1",
+            "schedule/2/paragraph/2",
+            "schedule/2/paragraph/3",
+            "schedule/2/paragraph/4",
+            "schedule/2/paragraph/5",
+            "schedule/2/paragraph/6",
+            "schedule/2/paragraph/7",
+            "schedule/2/paragraph/8",
+            "schedule/2/paragraph/9",
+            "schedule/2/paragraph/11",
+            "schedule/2/paragraph/12",
+            "schedule/2/paragraph/13",
+            "schedule/2/paragraph/14",
+            "schedule/2/paragraph/15",
+            "schedule/2/paragraph/16",
+            "schedule/2/paragraph/17",
+            "schedule/2/paragraph/18",
+            "schedule/2/paragraph/19",
+            "schedule/2/paragraph/20",
+            "schedule/2/paragraph/21",
+            "schedule/2/paragraph/22",
+            "schedule/2/paragraph/23",
+            "schedule/2/paragraph/24",
+            "schedule/2/paragraph/25",
+            "schedule/2/paragraph/26"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/2"
+        },
+        {
+          "article": "2",
+          "day": "2010-07-29",
+          "quality": "qualified",
+          "targets": [
+            "section/14"
+          ],
+          "note": "Schedule 1 column 2",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/2"
+        },
+        {
+          "article": "3",
+          "day": "2010-09-01",
+          "quality": "whole",
+          "targets": [
+            "section/2/5",
+            "section/2/6",
+            "section/7"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/3"
+        },
+        {
+          "article": "3",
+          "day": "2010-09-01",
+          "quality": "qualified",
+          "targets": [
+            "section/14",
+            "schedule/2/paragraph/10"
+          ],
+          "note": "Schedule 2 column 2",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/3"
+        },
+        {
+          "article": "4",
+          "day": "2011-01-01",
+          "quality": "removed",
+          "targets": [
+            "section/12/4"
+          ],
+          "note": "Omitted before appointment by SI 2010/3037",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/4"
+        },
+        {
+          "article": "4",
+          "day": "2011-01-01",
+          "quality": "remainder",
+          "targets": [
+            "section/14",
+            "schedule/2"
+          ],
+          "note": "Schedule 3 column 2",
+          "basis": "express",
+          "clause": "uksi/2010/1937/article/4"
+        }
+      ]
+    },
+    "uksi/2011/1149": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/32",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/1149/made/data.xml",
+        "sha256": "a15bc79d4093643cfd7f892432ff18aefdfc96ac471e753076a5f1eff021e90c"
+      },
+      "made": "2011-04-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/1149/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/1149/data.feed?results-count=100",
+            "sha256": "e46adad13db3eaca7e39a4d0b1843e6e518e0928411f5768447d1364bb0f37b7",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:46:54.106281Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-08-01",
+          "quality": "whole",
+          "targets": [
+            "section/12/4"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/1149/article/2"
+        }
+      ]
+    },
+    "uksi/2011/132": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/33",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/132/made/data.xml",
+        "sha256": "1b8f95044ebf69ba1888347dfbd28f92d1fc4690a4033a6f10ec48d6b9d18375"
+      },
+      "made": "2011-01-25",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/132/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/132/data.feed?results-count=100",
+            "sha256": "ee93e44737f8ecc45b186c1dccd86f9844e689c1d0b038599f31ab43e91efcd9",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:47:39.037867Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-01-25",
+          "quality": "whole",
+          "targets": [
+            "schedule/11/paragraph/2/3",
+            "schedule/11/paragraph/2/5",
+            "schedule/11/paragraph/2/6",
+            "schedule/11/paragraph/2/12"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/132/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2011-01-25",
+          "quality": "whole",
+          "targets": [
+            "schedule/11/paragraph/4",
+            "schedule/11/paragraph/6"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/132/article/2/b"
+        },
+        {
+          "article": "3",
+          "day": "2011-01-25",
+          "quality": "qualified",
+          "targets": [
+            "schedule/11/paragraph/10"
+          ],
+          "note": "Specified items of the tax table only",
+          "basis": "express",
+          "clause": "uksi/2011/132/article/3"
+        }
+      ]
+    },
+    "uksi/2011/2391": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/33",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/2391/made/data.xml",
+        "sha256": "5dcb1ca9b171368b3cdc3c0c93408410196923477ceb15519145c7cb3bb0bc48"
+      },
+      "made": "2011-09-29",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/2391/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/2391/data.feed?results-count=100",
+            "sha256": "afd30afd6891cea384837df646f57f97e909f9d596407e373b16a6ac43fadd0e",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:49:06.740457Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2011-10-06",
+          "quality": "qualified",
+          "targets": [
+            "schedule/10/paragraph/1",
+            "schedule/10/paragraph/5",
+            "schedule/10/paragraph/6",
+            "schedule/10/paragraph/10"
+          ],
+          "note": "Article 3(1) restricts the whole limb to item 6 and filing dates after 19 October 2011",
+          "basis": "express",
+          "clause": "uksi/2011/2391/article/2/a"
+        }
+      ]
+    },
+    "uksi/2011/703": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/33",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/703/made/data.xml",
+        "sha256": "73c376bd58359bd578da210cfc4300590a17ac9177270645279bcfec0253efb2"
+      },
+      "made": "2011-03-10",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/703/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/703/data.feed?results-count=100",
+            "sha256": "2153a55c5b63a30d7df41b9ad654ce5eacc8bd984fa57bc8362772426b9a2c85",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:49:41.788503Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-04-01",
+          "quality": "qualified",
+          "targets": [
+            "schedule/10/paragraph/1",
+            "schedule/10/paragraph/4",
+            "schedule/10/paragraph/10"
+          ],
+          "note": "Pension returns and specified periods",
+          "basis": "express",
+          "clause": "uksi/2011/703/article/2"
+        },
+        {
+          "article": "2",
+          "day": "2011-04-06",
+          "quality": "qualified",
+          "targets": [
+            "schedule/10/paragraph/1",
+            "schedule/10/paragraph/4",
+            "schedule/10/paragraph/10"
+          ],
+          "note": "Returns of specified kinds and years",
+          "basis": "express",
+          "clause": "uksi/2011/703/article/2"
+        },
+        {
+          "article": "3",
+          "day": "2011-04-06",
+          "quality": "qualified",
+          "targets": [
+            "schedule/11/paragraph/1",
+            "schedule/11/paragraph/9"
+          ],
+          "note": "Specified taxes and years",
+          "basis": "express",
+          "clause": "uksi/2011/703/article/3"
+        }
+      ]
+    },
+    "uksi/2011/777": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/33",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/777/made/data.xml",
+        "sha256": "9d04b939fc306aaf998819edfaaf4b140eee454f05cb86ab039078f279ff649a"
+      },
+      "made": "2011-03-14",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/777/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/777/data.feed?results-count=100",
+            "sha256": "42205db1ca7b26551f88ed9a4b41d6dbb0c0431d265b3c992631b734bda46128",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:49:16.739838Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2011-04-01",
+          "quality": "qualified",
+          "targets": [
+            "schedule/13"
+          ],
+          "note": "Amendments only, subject to articles 3–8",
+          "basis": "express",
+          "clause": "uksi/2011/777/article/2"
+        }
+      ]
+    },
+    "uksi/2022/1277": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/33",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2022/1277/made/data.xml",
+        "sha256": "fd898a0805e5a3a50c7113d7e128affeec42d536333ad8528761a4aec45046db"
+      },
+      "made": "2022-12-05",
+      "changes": {
+        "path": "/changes/affected/uksi/2022/1277/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2022/1277/data.feed?results-count=100",
+            "sha256": "a86816ee859dfce2dc7d464b2dd9a8e8329c91e3ac9c6826aebe7a0739e3700d",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:39:24.031052Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/2/c",
+          "day": "2023-01-01",
+          "quality": "whole",
+          "targets": [
+            "schedule/9/paragraph/1",
+            "schedule/9/paragraph/5"
+          ],
+          "note": "Separate application rules in regulation 3",
+          "basis": "express",
+          "clause": "uksi/2022/1277/regulation/2/2/c"
+        },
+        {
+          "article": "2/2/d",
+          "day": "2023-01-01",
+          "quality": "qualified",
+          "targets": [
+            "schedule/9/paragraph/4",
+            "schedule/9/paragraph/12"
+          ],
+          "note": "VAT scope of regulations 2 and 3",
+          "basis": "express",
+          "clause": "uksi/2022/1277/regulation/2/2/d"
+        }
+      ]
+    },
+    "uksi/2011/2835": {
+      "split_repeals": {
+        "first_limb": "2010-12-17",
+        "remaining_limb": "2012-03-31",
+        "primary": [
+          "2d14c34f49aaa6d90cb0f12cef5c4e653469cdf150ab59061f91ac01c235dace",
+          "ff50e11a62a11656560b56541539c9394191fcb97c2d8a846ff3a6d6bbfd0baf"
+        ]
+      },
+      "parent": "ukpga/2010/38",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2011/2835/made/data.xml",
+        "sha256": "d54ef75c6fef19cb01d4164f5a72e7c2158e1e523652fff482408dc11e3c7b45"
+      },
+      "made": "2011-11-23",
+      "changes": {
+        "path": "/changes/affected/uksi/2011/2835/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/2835/data.feed?results-count=100",
+            "sha256": "771f3cbc611e0dcdc2c01b5721a4358ef44bd10fd8624f87b1bb26ec91c7c36a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:49:36.777668Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2/a",
+          "day": "2012-03-31",
+          "quality": "whole",
+          "targets": [
+            "section/51"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2835/article/2/a"
+        },
+        {
+          "article": "2/b",
+          "day": "2012-03-31",
+          "quality": "qualified",
+          "targets": [
+            "section/52"
+          ],
+          "note": "Only as to section 51",
+          "basis": "express",
+          "clause": "uksi/2011/2835/article/2/b"
+        },
+        {
+          "article": "2/c",
+          "day": "2012-03-31",
+          "quality": "whole",
+          "targets": [
+            "schedule/1/paragraph/11"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2011/2835/article/2/c"
+        },
+        {
+          "article": "2/d",
+          "day": "2012-03-31",
+          "quality": "remainder",
+          "targets": [
+            "schedule/2/part/2"
+          ],
+          "note": "The power under section 55(2) covers only the part relating to section 51",
+          "basis": "express",
+          "clause": "uksi/2011/2835/article/2/d"
+        }
+      ]
+    },
+    "uksi/2013/2936": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/7",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2013/2936/made/data.xml",
+        "sha256": "6def73a898f7ee1829179a6a69bce7ea34f3dc7554af44d7aa78400e0e636783"
+      },
+      "made": "2013-11-18",
+      "changes": {
+        "path": "/changes/affected/uksi/2013/2936/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2013/2936/data.feed?results-count=100",
+            "sha256": "3090f4faae40e39a5746f80f6b466349cf2c6448a0ac3de6d26ca40586077485",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:45:23.813888Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2013-12-01",
+          "quality": "whole",
+          "targets": [
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2013/2936/article/2"
+        }
+      ]
+    },
+    "uksi/2014/183": {
+      "split_repeals": null,
+      "parent": "ukpga/2010/7",
+      "original": {
+        "url": "https://www.legislation.gov.uk/uksi/2014/183/made/data.xml",
+        "sha256": "cf53f53b545c059b1bef5af369d1ec49d360da4ec1f0a51e00ae65d9b4de47a5"
+      },
+      "made": "2014-01-30",
+      "changes": {
+        "path": "/changes/affected/uksi/2014/183/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/183/data.feed?results-count=100",
+            "sha256": "45e34467e0f14e9d4562dfbefea7217a19e8b3b4b8bc2cf0ab2fdca304e7143e",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T14:30:00.385092Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "amendment": null,
+      "readings": [
+        {
+          "article": "2",
+          "day": "2014-04-06",
+          "quality": "whole",
+          "targets": [
+            "section/3"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2014/183/article/2"
+        },
+        {
+          "article": "3",
+          "day": "2014-08-01",
+          "quality": "whole",
+          "targets": [
+            "section/1"
+          ],
+          "note": "",
+          "basis": "express",
+          "clause": "uksi/2014/183/article/3"
+        }
+      ]
+    }
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/nisr/2021/135/data.feed?results-count=100": "4a9318a1ffa689e6b70c4aa433ee021b24075dfa237d53be508387951321dff5",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/1/data.feed?results-count=100": "1885c441268eec3aca927e7b7b1350cbbac5837c62a2d9a34d3995f9721c772b",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/10/data.feed?results-count=100": "d4319b5dfbb334898d145afc766287599369aaf23b68a66650d1660305a48863",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/10/data.feed?results-count=100&sort=modified&page=2": "0a537923fec3f0122532f29b8d15e69b98b76cd1c25a442ba904d2460f61b16f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/11/data.feed?results-count=100": "769a0a93a09f4dcd9178f876d100eac0b2e9008aea7abba9ee26fa9d70725d6f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/12/data.feed?results-count=100": "e65c613c7a4b4c9598917f6b4e3f458d38f6b85c1b070ee67158e1d5cf6defcc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/13/data.feed?results-count=100": "d5db300d1f19fdb8d187ed0877ffc9870fd73b8564c18faa5980a22a114cf0e5",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/14/data.feed?results-count=100": "455f7acde58db8755256b7af2ad8c0da8817efe9d4348f67b84e6b3beea13570",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/16/data.feed?results-count=100": "7ec4975f2a477ffa895cddb27fb6418faa5c24b6a4c12bd5f71125d40b6090b1",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/17/data.feed?results-count=100": "837d1c5f91064e3bb2c41eebd171277b33ffd577ec9f0041d81a186f1a1a78bc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/18/data.feed?results-count=100": "86d92c2b373db84b65df590f8d235721c9e2f696dc02a5be58a384f2a6dac433",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/19/data.feed?results-count=100": "c58c95632b8e708c459fbe260181ba5ea55146e7615e67deea3f75bee89df5bd",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/2/data.feed?results-count=100": "75bcc25ccc24f2e2954f38650050d6c55e0b2a6a182ada4ba3320b8f4cd746c7",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/20/data.feed?results-count=100": "7d6a250bc93a9bee150bce69249d17e5534da258c10c33d2e6f59961b79c478c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/21/data.feed?results-count=100": "6558976a74b919d710120e305cca3c2fdfbafd8baa4b67d80ef9bd6a2eccb5b1",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/22/data.feed?results-count=100": "c80f257fb7f78c2c3efe604493eef95bf0d51a25a6b756606c7fc79ff3ec9cac",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/23/data.feed?results-count=100": "40b4bff92f39ef36751f523cc415b7985d4d92991a2756990282c4bdbc4c7479",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/24/data.feed?results-count=100": "6ae856a19489d6b3c1fa17da31b4e8926ee6e32b7db86e0bb6a693ff5e601cf9",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100": "c287f8daad9b26756abe5fbaadc7e9d410e697048b22e67e329c8d5b35ed88fc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100&sort=modified&page=2": "0ddf8a8e901d07dfd74c4be5cedb52266d514856699c3c5ab2324e3b70d07319",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100&sort=modified&page=3": "d70ff8bebadbf151500f5c187861a0cbb6007410fb7a9b1dd70870d0f646cc30",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/26/data.feed?results-count=100": "b8446749e0943006705434d640622e366da86bc129656b0e322b0971134d807f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/27/data.feed?results-count=100": "378120b9cb583ed4b677274a8bd42211980fbe14a29deff12403ca9c604d9489",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/28/data.feed?results-count=100": "83e4ba17ead1d65841925bd532b6c13c61ef57ca0e0ef4668a962b72b8c7c6e0",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/3/data.feed?results-count=100": "e45139695ea948ff68ba7d15800a96b3140d211e9c1567d2fdc7bd9525cefdd8",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/30/data.feed?results-count=100": "33308b58590c38e3e1f7b3b8dbc44bea9e46ec851a8b252b95099201ec8426c7",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/31/data.feed?results-count=100": "98aa058441cb5ed3143479899d498a1533850f0884f2a76bfd47602ae0e6672b",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/32/data.feed?results-count=100": "92f1706c63d83038e4429297862ef058042c326c0eafa5178b837e52100e87d2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/32/data.feed?results-count=100&sort=modified&page=2": "c75c1e9c879f881cb94232afcff7c1ec2b29c7b7f875b648743bc1d6375c8d72",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/33/data.feed?results-count=100": "85740e3ae5839f42bdbcff97269d57d88d69ddb18df36f25772ed61785178e57",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/34/data.feed?results-count=100": "ce316b5033022102f91ca1aa31da5229a4969898c3e3fda1bc20795ed21d43b3",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/35/data.feed?results-count=100": "1aba49f03e5430c0e58a886e4fb9ffccdc711df3376265e3bde0c95b95fd4108",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/36/data.feed?results-count=100": "22be06c408a8ba7d756e8a9790a222b025ce150fc811c2bd76bdec36d0549a26",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/37/data.feed?results-count=100": "485b1faa3851aa64885446d1f325a07f915c70eca477c8ea9f0c1a40200d8144",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/38/data.feed?results-count=100": "e6baaa0a9c92c19ee20a7c62c77b299e87d0013b756a6cefa22219aeaa3639fd",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/39/data.feed?results-count=100": "83deae3553d187be04612aa3900fca3a79f409ba5362a9e6de1efcd96924925f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100": "f1a155deb5f11fe85903e52ae321b4f3b0c2f25f24d0710df6b366a96d7e3234",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=10": "8d53c9e5e255aa749a391dc1854f36627060469e88531ad6985fe10de987f8ba",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=11": "479c960675886c22c89d42a53c13f1f61fc4959b77cbe17bfd6e56c88cf41e88",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=12": "e9dcc39b6d9a7bb7f107b1c24e33583406e6f593f81b28a1cc5310e01a40645a",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=13": "087864ad9796ef2e646c4ac0bb6a91df0ba84d9e39082d2107ad86b9c106c5fc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=14": "88d190896b5fe7c2c476f7b3416d1a0573f45ec42c7afef4b7221b36c29b93f6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=15": "179189526b4f3d050f6a49feae74a841aec30b6653cc7e574544d9e6555a2d80",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=16": "66085480987c07e57b018b3f8396e9f37a8c5ec53b21cf1cdcd143470daa23ae",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=17": "f43defdfe4aa7566c7bcbeda638407a2565a4334dc64e86869b9f7e73b1c7469",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=18": "2c6d37b9c1a2d82fcfb5b3024885844a672c1c0bef35cac980282b9931ef9bbf",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=19": "2f50e2fc12fab4a05da93639ae07119bc95d468a2f8d266921972b0c6a51bc7d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=2": "0b8c857cf8a715a71ba194c8e1facae338547a8a6e23a7b278fdb2cee7d2c669",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=20": "f71db3c9d5b0345591fba9edaabe3ffb2dd9769fdde35cd0bda2ca0211a816bb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=21": "07e78406d9a1cfad46dee06e0315a8be44b81f896687b3f54e35806d919ca1d9",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=22": "93d39dc6daf5a1677015e1b3145aaf6cf2e658c3095bd13b034f0c607449d97a",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=23": "be5fa99263f20427683f665f2fe1c091ee67cf24691f4792ba922ffeb9900939",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=3": "c4019f5252b68b4622bc347995b644b4d80b47f7d9dae96d904b09452f30861f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=4": "b3b7282d5349625934dc138a6b511f7b8c44d8281035b4ae78525537e4007bfc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=5": "6389a047b6e04e6a007b3f529938f290608dd9dd6ebdc55e1db81bb5db5a69fc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=6": "e7bf79af609fb3f205b7829f8d419d656ce54572a02001258ceee1db4304dd2f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=7": "4b1aeff8cc0926d33e4f22de604d4e044c5dd98096ddba00b1e80e3f38bd23eb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=8": "051feeab166d0e50fdcea13997b30dabba90aa17ed2f9c57da6beb678afceeb3",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=9": "44afabeefb11609872394838ea068eadf5d56cbb6afa92c27e8f12fe3b28c81f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/40/data.feed?results-count=100": "83a4791d55c64debabd8cf88d6800fb5e0a6d1552af615dd847c02d953b128cf",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/41/data.feed?results-count=100": "047385ae8458344e3d38a4b2a167dec10bbd3df1cd780b3c17842e9bd352d4a2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/5/data.feed?results-count=100": "cacd6bdfc5597403ae178430dbb8b751165f2c94afea8baf7b2ec5a365a42531",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/6/data.feed?results-count=100": "260fc513d04258cbe0761760c536b0e783359bef2b765397d2183b9717006cc0",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/7/data.feed?results-count=100": "d6b57cd85cf697851ffd523c41bd8ee04b20fbc08cf7803e9cdb1dc90a35ba4d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100": "f8e3f9f11f5de3fc3bbcb8eade83d02554f7d674121b27c7c648b39c66bf8c10",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=2": "8a694e2642c1d5975fcc8844808d1e80a7dae562e5653b736a3ebf13c2ad8e66",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=3": "11d73b029f9855580febef2ce46b17786528c99251186e512a8271b8699c2667",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=4": "4b1c54ad5c1fb818a4424a4ce6aaf6fa47a940490c17c9bad09d15d7dcd3c106",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=5": "e07e98089eb8d7d7970e5accd7c50d843e2f9f6242a2107e326f50d7ec71bf5a",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=6": "e56e458b3e4e9e4d891860a6e238b3fb2aa5ca3fe898858f80d9e7fbbccd02ff",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=7": "515d805eb2e8c20b57537a9229c981b76580c5dd653b778c2661c70d0cd0236d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=8": "47a55be940914591aa2f196c9a0476768819a7e621f10c8791720d56c9cd2f59",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=9": "13e717d48573ee4bcf83e87ca16624a060bdefc3899a93ba42d0e57a6406c765",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/9/data.feed?results-count=100": "59c95dead4c1e30263093c1a10102aa310d94004fabccfcb3ff2b32b40bf2bac",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1277/data.feed?results-count=100": "4357fc4f7dafbbe9fdb6de6152e4a5970a09835d99a4c13c61e6ee56cd0c9299",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1705/data.feed?results-count=100": "df9345de325ff40193b300366c79b67c54c2efc02ee00e95b912d6ed0419d130",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1726/data.feed?results-count=100": "4e2bb5f0fc5c6feb12bd2cae1e4345205b3911794f98e9e0ee0dd6f382a413bb",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1817/data.feed?results-count=100": "a0ef94dab754579dba5dbb80da7884c4194a7dded196ff35def3795f95a8f216",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1931/data.feed?results-count=100": "45635fd376e64f0b194785bc0098a7e1802fd4f7e7b9942da61a786a3a62b818",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/1937/data.feed?results-count=100": "0b02877ee9f48753dfa71161c65e4551f0a0a740156341bd5f46008462552b31",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2480/data.feed?results-count=100": "600cc1c1714df8ece5d68af0994c749ed4fb683fa92e1c03ae277a83900684df",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2703/data.feed?results-count=100": "bf9f2ca0865821934e3a017ae09e2251a9d529ef7ae107423a8ebde4e1ca5102",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2989/data.feed?results-count=100": "bbf32edad0a5cf6affb9c4a75625d2aef083442c72171f96fecadf2b7c7929fe",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/3019/data.feed?results-count=100": "6784cde0cade3fb94c99b0a4094b0fbb4089e69a35d3d19f87ac9645f23d7ae6",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/3037/data.feed?results-count=100": "e2265e8c9eea2ae29cd743a6e2da8b08790e9c379f7fdf497719f125814750e2",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1100/data.feed?results-count=100": "65e855a21704f5fcfa7dae47c374403031f62f69f0cc5e82166cd4dfa4ba57ea",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1149/data.feed?results-count=100": "e46adad13db3eaca7e39a4d0b1843e6e518e0928411f5768447d1364bb0f37b7",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1170/data.feed?results-count=100": "d411c241204afa00770d1a5720304cc195f18904b632a31918ecfc5d9d3a560b",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1274/data.feed?results-count=100": "04023ba05e57c4e17750a204d92e6abb160859be4fe7dcaa24383f76b4f7a040",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/132/data.feed?results-count=100": "ee93e44737f8ecc45b186c1dccd86f9844e689c1d0b038599f31ab43e91efcd9",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1418/data.feed?results-count=100": "753a4e6b67e314cb16e233955abf1fed1de71235cbc964f46d7f58958a4c93c6",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/144/data.feed?results-count=100": "73f297e10cac77039a90ec7ced61dffd1dc46c808cbf09fe0aea77ebc1250c22",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/2391/data.feed?results-count=100": "afd30afd6891cea384837df646f57f97e909f9d596407e373b16a6ac43fadd0e",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/2485/data.feed?results-count=100": "d54fc4837ad7e906d62dbadd020a22de9278372f88186509282f56ffca0e8103",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/2835/data.feed?results-count=100": "771f3cbc611e0dcdc2c01b5721a4358ef44bd10fd8624f87b1bb26ec91c7c36a",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/3016/data.feed?results-count=100": "c8205847671d7f98c8159e73e9e7f1d55d29ea73950a40e25cd6ada8c696f1ef",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/414/data.feed?results-count=100": "2c0d9addcb5d1df3b5b9d5b9c5b4477480d143cf9591d0c1e0d020002c98a987",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/46/data.feed?results-count=100": "8b30d3b5be4f2807553ad2f4cce22a7bb34111d9c39344c50e18212c7222090d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/703/data.feed?results-count=100": "2153a55c5b63a30d7df41b9ad654ce5eacc8bd984fa57bc8362772426b9a2c85",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/777/data.feed?results-count=100": "42205db1ca7b26551f88ed9a4b41d6dbb0c0431d265b3c992631b734bda46128",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/975/data.feed?results-count=100": "efcf2a49c63df3c5dffb2da7c2ed0c41511c6faf6072c5a10849d18917d609a0",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/1164/data.feed?results-count=100": "a696635b1cbbe2f1f77497b6479d0fb278cc5d8d12caa8ea7ec775b690516cdd",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/1615/data.feed?results-count=100": "b5c8d709d5ce37bad150e51c24e1479d03609f7030c6f6430d547f3548aee128",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/1766/data.feed?results-count=100": "9e28bd9e902e7845c76c9a4d2fb467ac502a3e545f1368d257210a02eb8ef635",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/1841/data.feed?results-count=100": "4bc548538eb63419279b3413f689b378f8bd2dc1c1795e8d60b7e36a0cbf57dc",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/3001/data.feed?results-count=100": "bdfb97b5aa7ac2f59a7cbc3a0714dcceba2475f28d8b93c31d136a8dd51fec8a",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/584/data.feed?results-count=100": "fef282b5d76eaf751cb6395487e4369a614ef8b24bffeca555fc5ffd683dce55",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/736/data.feed?results-count=100": "05534783b53d1c3d4985e8d9e46c4e73c27a8ec1f8b921a4bf006c26cb58c7ca",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/1573/data.feed?results-count=100": "66f1291e74472758d15d86f8e785f3880b897da369a59817e0b2c45ad19f7b18",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/2826/data.feed?results-count=100": "89d12b4c556a31cdee82d4dbdffb02da9d22f97767c17f34322f2dda43ba7b70",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/2936/data.feed?results-count=100": "3090f4faae40e39a5746f80f6b466349cf2c6448a0ac3de6d26ca40586077485",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/668/data.feed?results-count=100": "ac9c50a16ef192e0a6ed72cf14b1af8d1f0f5ffdc8ec5a7d9b3b28c6b8cf9bbd",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/1659/data.feed?results-count=100": "6c329add6e970e00bc124e9129ae14ae973fec118a396c219790492e46a8985f",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/183/data.feed?results-count=100": "45e34467e0f14e9d4562dfbefea7217a19e8b3b4b8bc2cf0ab2fdca304e7143e",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/3245/data.feed?results-count=100": "7038ca5aa8b85102d5b3ed8d81c458b05b45efa5716713ae984fcf61f5e93f84",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/478/data.feed?results-count=100": "74a9d5b6e53efb26c84d8c2aa575fd15afb15a79b69e0411796319494d67fb6e",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2016/550/data.feed?results-count=100": "1ee04a35b45c8b179af2744afb222a05c9a39f40f63c2d1a4e30ab932e0649bf",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2021/621/data.feed?results-count=100": "3962ce67a008f0caee7e516704f81b31b39aaf6742a48eeef29108742873fe03",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2022/1277/data.feed?results-count=100": "a86816ee859dfce2dc7d464b2dd9a8e8329c91e3ac9c6826aebe7a0739e3700d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/792/data.feed?results-count=100": "7999e4637ea7d57c331a04b5fadfb7ec66c24ef48cbc25163e833272541bd704",
+    "https://www.legislation.gov.uk/nisr/2021/135/made/data.xml": "e0174e3791bdbdc09f1d8c03091d512aa87b8b13796e46e92490cf7d003f43a7",
+    "https://www.legislation.gov.uk/ukpga/2010/10/enacted/data.xml": "1eaf44c700ce2a432475353a715c9feb3822822e0854329f1c4908ec7d8ee020",
+    "https://www.legislation.gov.uk/ukpga/2010/13/enacted/data.xml": "1c391c5bd000aec4e582e6c93c6709f8103563256e7619afd5e5ee87261c9938",
+    "https://www.legislation.gov.uk/ukpga/2010/16/enacted/data.xml": "8ddcd230604b0278f627b5818fdbf29553bd652b9c39b67d4e7e812eefd7bb09",
+    "https://www.legislation.gov.uk/ukpga/2010/17/enacted/data.xml": "5c8776f11c7f2e16321e672c4848bdd76e99248f02063efe4695fdb3dd332f68",
+    "https://www.legislation.gov.uk/ukpga/2010/19/enacted/data.xml": "05910e1cb1ea33aebc7fde769916c9f1dabc22d43544452bc1af94a9266844a2",
+    "https://www.legislation.gov.uk/ukpga/2010/23/enacted/data.xml": "630115cc38b4f2af75538276d58af6550eac0d7dfac93cca7e91eb360e4351a0",
+    "https://www.legislation.gov.uk/ukpga/2010/24/enacted/data.xml": "7678eef84b19f866cc7955ad754350537fd02d28bae1d85f28306de170401366",
+    "https://www.legislation.gov.uk/ukpga/2010/25/enacted/data.xml": "11376b17b3ebd74728cf299f03661a7e84f32c652475000b6520cee6a1e5a7d9",
+    "https://www.legislation.gov.uk/ukpga/2010/26/enacted/data.xml": "a4aa38b82a49170ffb8e4d387f87af1593441db0548d446c667a3d066fffc465",
+    "https://www.legislation.gov.uk/ukpga/2010/27/enacted/data.xml": "fdb97cb7ed321c780f9619433bccffea8b9f301b957abb0776276150675156c3",
+    "https://www.legislation.gov.uk/ukpga/2010/28/enacted/data.xml": "604f6cd4d692774d3f2961f05b0fa4e4e7a9f81acb48bf79d41621eaf67bcb6f",
+    "https://www.legislation.gov.uk/ukpga/2010/32/enacted/data.xml": "a1c56e549186e0943e45ef7267d8a7a08295966f08f8a6a71e68e6241e6f3550",
+    "https://www.legislation.gov.uk/ukpga/2010/33/enacted/data.xml": "47f264f498bc62ef64738292bc9b4955a332a2f4977e51b0158e71209a51b301",
+    "https://www.legislation.gov.uk/ukpga/2010/38/2026-12-11/data.xml": "ff50e11a62a11656560b56541539c9394191fcb97c2d8a846ff3a6d6bbfd0baf",
+    "https://www.legislation.gov.uk/ukpga/2010/38/enacted/data.xml": "2d14c34f49aaa6d90cb0f12cef5c4e653469cdf150ab59061f91ac01c235dace",
+    "https://www.legislation.gov.uk/ukpga/2010/7/enacted/data.xml": "89c5b460857c296a431a9fec569bd3140712281a8cfb91b0d14ee832a0d549a7",
+    "https://www.legislation.gov.uk/uksi/2010/1277/made/data.xml": "33b4cf65078498dbd473a1f611b728d0a1765e6d7cdd963a846f91fcdf73dcd6",
+    "https://www.legislation.gov.uk/uksi/2010/1705/made/data.xml": "58d84872d79bf3c182ac71c3364ed3291fb41bf9ec6d85f175b8d515a984515e",
+    "https://www.legislation.gov.uk/uksi/2010/1726/made/data.xml": "a52b94c5997f540286f381794daae83473ccfb37e1329da2e5a9e1db489ef4ea",
+    "https://www.legislation.gov.uk/uksi/2010/1817/made/data.xml": "84032f15fdcd40b312be5cd205ab38cefd48c92bfa9bf96932b6ceacc59f1f1e",
+    "https://www.legislation.gov.uk/uksi/2010/1931/made/data.xml": "ebc1966a906553a83bd9ecaa7679bfe65d33f29f43793900af417e16ed347c8d",
+    "https://www.legislation.gov.uk/uksi/2010/1937/made/data.xml": "15423b73426cc04648d14b71601027f89414cfa1ead0f4f681682d3f69eea116",
+    "https://www.legislation.gov.uk/uksi/2010/2480/made/data.xml": "f97a257b6ae3c30232ea1b1b16605be9fb95bfe9d30093bc2d33786a1d147cba",
+    "https://www.legislation.gov.uk/uksi/2010/2703/made/data.xml": "0ef05410c71c3bafe176887671fab23251ea59d5ad5f546986fa551cbca08762",
+    "https://www.legislation.gov.uk/uksi/2010/2989/made/data.xml": "6a8d3210543e3f870b7677f69878bf6fa1ff3717dd6145a19e25a3f1e00ed36f",
+    "https://www.legislation.gov.uk/uksi/2010/3019/made/data.xml": "225b74f67a88fa84141b772fe52caa89dda2c448b3eae52b2cc458e8cfc0bf9d",
+    "https://www.legislation.gov.uk/uksi/2010/3037/made/data.xml": "27ce1b169fdb7268bdad9d150aeb5decc739858bc8a359f3f508fe8890672f9b",
+    "https://www.legislation.gov.uk/uksi/2011/1100/made/data.xml": "01596784abc2d088835524dff6ef897ad99214eb31d81555f94930938fa3b03d",
+    "https://www.legislation.gov.uk/uksi/2011/1149/made/data.xml": "a15bc79d4093643cfd7f892432ff18aefdfc96ac471e753076a5f1eff021e90c",
+    "https://www.legislation.gov.uk/uksi/2011/1170/made/data.xml": "fc3aed9901ad4acd9520236d4347e54548e608b1a8eac3443ccc0517e4491f52",
+    "https://www.legislation.gov.uk/uksi/2011/1274/made/data.xml": "35c4539d2cfb13ced61fbfda1e715e89800170043d92534196a3be0a57c13034",
+    "https://www.legislation.gov.uk/uksi/2011/132/made/data.xml": "1b8f95044ebf69ba1888347dfbd28f92d1fc4690a4033a6f10ec48d6b9d18375",
+    "https://www.legislation.gov.uk/uksi/2011/1418/made/data.xml": "2c3840a99863e8e15dfd91961460774f9813e8c6dcf0bb9388c17641819b6e66",
+    "https://www.legislation.gov.uk/uksi/2011/144/made/data.xml": "9c35b734c5225df858b66d28274c4796c175748ee68ef7122353b688441e620a",
+    "https://www.legislation.gov.uk/uksi/2011/2391/made/data.xml": "5dcb1ca9b171368b3cdc3c0c93408410196923477ceb15519145c7cb3bb0bc48",
+    "https://www.legislation.gov.uk/uksi/2011/2485/made/data.xml": "22dc815ad95254ab4a40fdad74f007b6ceaa84d4d1edc733f6695da2568682a8",
+    "https://www.legislation.gov.uk/uksi/2011/2835/made/data.xml": "d54ef75c6fef19cb01d4164f5a72e7c2158e1e523652fff482408dc11e3c7b45",
+    "https://www.legislation.gov.uk/uksi/2011/3016/made/data.xml": "c12572a77cf2920d4d6d469ff970bfcc819fcce9bbfa9d0e9ca5551ae91ca083",
+    "https://www.legislation.gov.uk/uksi/2011/414/made/data.xml": "f51738be93e7e4fd1a0f75028473c943131e76c58628173241af31b7294cda4c",
+    "https://www.legislation.gov.uk/uksi/2011/46/made/data.xml": "d74aaf169522f86bcaa827dc13962b218eba4217b59dce45064cae9d42472fa9",
+    "https://www.legislation.gov.uk/uksi/2011/703/made/data.xml": "73c376bd58359bd578da210cfc4300590a17ac9177270645279bcfec0253efb2",
+    "https://www.legislation.gov.uk/uksi/2011/777/made/data.xml": "9d04b939fc306aaf998819edfaaf4b140eee454f05cb86ab039078f279ff649a",
+    "https://www.legislation.gov.uk/uksi/2011/975/made/data.xml": "26abfc21042dc954748c883b43c2723111c4ea0b8f0ce693008cdc2a0b91abe1",
+    "https://www.legislation.gov.uk/uksi/2012/1164/made/data.xml": "2b173ee784787f687a8d5256c0fb73c956aa0f73a945c260fd0346a604688f1f",
+    "https://www.legislation.gov.uk/uksi/2012/1615/made/data.xml": "045ea5c51d6196be221ed22f48a5a271cb584879ec49217a01025d80edd20da8",
+    "https://www.legislation.gov.uk/uksi/2012/1766/made/data.xml": "8622dcbe5f35ebb244d7105babcd6d5baf8657787225d5e71f6b54901c2e6755",
+    "https://www.legislation.gov.uk/uksi/2012/1841/made/data.xml": "e5aca078ad2225d60f485273e1a6ce21e659901b3cae17ee60299028f70e2019",
+    "https://www.legislation.gov.uk/uksi/2012/3001/made/data.xml": "631fadf13b44bbbc3e494c6d105d6815c569419c025b74da2c35c5f56bd602b4",
+    "https://www.legislation.gov.uk/uksi/2012/584/made/data.xml": "13efd6597197b40c9054810ec4dd6ecba8754856c24642f43cd3222c36bd8b71",
+    "https://www.legislation.gov.uk/uksi/2012/736/made/data.xml": "fa7a9af462f45039fc6771190439605791f68b7320328705e432959e02543d3c",
+    "https://www.legislation.gov.uk/uksi/2013/1573/made/data.xml": "eb31a46d9f23f88aa08206de3b88f8e4cfab3c1cb46e46e446b2193c9ace84bf",
+    "https://www.legislation.gov.uk/uksi/2013/2826/made/data.xml": "937516f41a84c9b97f67fddce0f901f54787f6a76ae1c1d9f4d771451dd9126f",
+    "https://www.legislation.gov.uk/uksi/2013/2936/made/data.xml": "6def73a898f7ee1829179a6a69bce7ea34f3dc7554af44d7aa78400e0e636783",
+    "https://www.legislation.gov.uk/uksi/2013/668/made/data.xml": "272a4c6c64d60996a761c901b7792fa4be63ab073eecf4f84d973a786e7b7ba2",
+    "https://www.legislation.gov.uk/uksi/2014/1659/made/data.xml": "bd62d7ec291cfceaa1ddfab77987f95d26fd34c2cdf2f24d9c8f05734b7eafe4",
+    "https://www.legislation.gov.uk/uksi/2014/183/made/data.xml": "cf53f53b545c059b1bef5af369d1ec49d360da4ec1f0a51e00ae65d9b4de47a5",
+    "https://www.legislation.gov.uk/uksi/2014/3245/made/data.xml": "966e53eeaf872ed1c16707e170d17d52cb054bf449cdfa51324d982c16ecd5f7",
+    "https://www.legislation.gov.uk/uksi/2014/478/made/data.xml": "cca29d4b59dbdee665933689e57672c9fdefcf6ba1927d6c579f34fd1e9c9748",
+    "https://www.legislation.gov.uk/uksi/2016/550/made/data.xml": "d4103092ca8b5445ebf46d403994b5a687ee905d0773c818df89e8736a767c6a",
+    "https://www.legislation.gov.uk/uksi/2021/621/made/data.xml": "5aa0fbb10099f1b3b9cdb6c745edd20fdac31de12ceb04140b4d487e0b6ddddc",
+    "https://www.legislation.gov.uk/uksi/2022/1277/made/data.xml": "fd898a0805e5a3a50c7113d7e128affeec42d536333ad8528761a4aec45046db",
+    "https://www.legislation.gov.uk/uksi/2023/792/made/data.xml": "3f96716324351402e4af6bdde64cdb18606073b40447ba7a431feb403bbf1650"
+  },
+  "dependencies": {
+    "audit/westminster_orders_2010.json": "3a26d1e96cf9bbf38415ffd326c98745bcba2367c1615dcd7f1b4ef2d19732f0",
+    "UKLaw/Legislation/WestminsterOrders2010.lean": "0e5c13f55142b40d4567ec3219ff3ebb7fa93a436a1b29ebe34745ae2f040fdb",
+    "audit/westminster_orders_2010.py": "d1075b105250aed9c5d2343a9e1b04a71d553a495dd92bc5c2375ab7deb820e6",
+    "audit/numbering_2010.py": "9d946d8a58099731999ddc906d319f7181b4a542e3c09742d55794fff6cddc43",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "UKLaw/Interpretation/EventCommencement.lean": "d8e5f0692d38eb90bcf3261c9f7d74ad1d4a56dba1af0e4691ad1857b7284b8b",
+    "results/2026-12-11/primary-2010/originals/sources.json": "2283a9b820c253a86af36578414482ac4ab7941fc5853711ee82e32497b2d4a2",
+    "results/2026-12-11/primary-2010/effects/coverage.json": "fde8d7acbc38bf107563d531c8dc1c288fc3f68c496b7addcd0b4f3eacbb5534",
+    "results/2026-12-11/primary-2010/editions/dated-sources.json": "afa8ad2b44a02671ddaec221e4abe0e5542a87f1c28f11bedf01b26d60d0a3b0"
+  },
+  "proof_sha256": "469d02d13494e82df53536cd77b576eab3512f7d567281735e5f07d843e8c07e",
+  "kernel_checks": 188
+}

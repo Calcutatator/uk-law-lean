@@ -1,0 +1,261 @@
+{
+  "as_of": "2026-12-11",
+  "wording": {
+    "address": "ukpga/2025/8/schedule/4/paragraph/52/3",
+    "receiving_address": "ukpga/2023/30/schedule/14/paragraph/13/11",
+    "effect": {
+      "type": "inserted",
+      "attributes": {
+        "AffectedYear": "2023",
+        "AffectedNumber": "30",
+        "Row": "616",
+        "RequiresApplied": "true",
+        "AffectedProvisions": "Sch. 14 para. 13(11)",
+        "Created": "2025-03-26T10:09:35Z",
+        "URI": "http://www.legislation.gov.uk/id/effect/ukpga-2025-8-r4x70c05-616",
+        "AppliedModified": "2025-05-15T11:36:25.555316+01:00",
+        "EffectId": "key-a9483d2f7765218bacb06e0eeec30ba3",
+        "AffectingClass": "UnitedKingdomPublicGeneralAct",
+        "Applied": "true",
+        "AffectingYear": "2025",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2023/30",
+        "AffectingNumber": "8",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "AffectingProvisions": "Sch. 4 para. 52(3)",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2025/8",
+        "Type": "inserted"
+      },
+      "id": "key-a9483d2f7765218bacb06e0eeec30ba3",
+      "affected_act": "ukpga/2023/30",
+      "affecting_act": "ukpga/2025/8",
+      "affected_label": "Sch. 14 para. 13(11)",
+      "affecting_label": "Sch. 4 para. 52(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 14",
+          "path": "ukpga/2023/30/schedule/14",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-14",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/30/schedule/14"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 13(11)",
+          "path": "ukpga/2023/30/schedule/14/paragraph/13/11",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-14-paragraph-13-11",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/30/schedule/14/paragraph/13/11",
+            "FoundRef": "schedule-14-paragraph-13"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 4",
+          "path": "ukpga/2025/8/schedule/4",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/4"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 52(3)",
+          "path": "ukpga/2025/8/schedule/4/paragraph/52/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4-paragraph-52-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/4/paragraph/52/3"
+          }
+        }
+      ],
+      "affected_path": null,
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 4",
+          "path": "ukpga/2025/8/schedule/4",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/4"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 72(1)(e)",
+          "path": "ukpga/2025/8/schedule/4/paragraph/72/1/e",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4-paragraph-72-1-e",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2025/8/schedule/4/paragraph/72/1/e"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2025-03-20",
+            "Qualification": "Other",
+            "OtherQualification": "in relation to accounting periods commencing on or after 31.12.2023"
+          },
+          "day": "2025-03-20",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "qualified",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    "phrase": "is instead 30 June 2026 instead.",
+    "occurrences": 1,
+    "parallel_controls": [
+      "52(2)",
+      "52(4)"
+    ],
+    "slips": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpgacs_20250008_en_001.pdf",
+        "sha256": "bdf14892799bfa4c6bcf0f6425e7eeb13934512245673d8a586e905e54f6588f",
+        "date": "2025-12-30",
+        "bytes": 113706,
+        "metadata_bytes": 114917,
+        "corrections": 10
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpgacs_20250008_en_002.pdf",
+        "sha256": "32c9cccec7b181125b8151f5f86ff21cdc0cfc7d2d8705a9f3a1c59af4531868",
+        "date": "2026-11-06",
+        "bytes": 107321,
+        "metadata_bytes": 108532,
+        "corrections": 2
+      }
+    ],
+    "print": {
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/pdfs/ukpga_20250008_en.pdf",
+      "sha256": "09e3310a18d3699e2b8c8691fce3fbda823f44d554b863dccbe56ffb1ff63b60",
+      "pdf_page": 176,
+      "printed_page": 168,
+      "bytes": 3320095,
+      "metadata_bytes": 3320782,
+      "phrase": "is instead 30 June 2026 instead."
+    }
+  },
+  "formula": {
+    "original": [
+      "MR",
+      "MR",
+      "MR"
+    ],
+    "dated": [
+      "MR",
+      "MR",
+      "AR"
+    ],
+    "required": [
+      "AR",
+      "AR",
+      "AR"
+    ],
+    "effect_ids": [
+      "key-196284c158dd916a1df709727636e86d",
+      "key-ca89d1b8a1a69d54052d9138d60e932c"
+    ],
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/30/pdfs/ukpga_20230030_en.pdf",
+      "sha256": "eb7dcc2b6901fd3e09d27c488171d12c0421cdb91b7c47cc261430e5ad70d6d2",
+      "pdf_page": 26,
+      "printed_page": 6,
+      "bytes": 5301722,
+      "metadata_bytes": 5302418,
+      "phrase": "in the formula, in both places it occurs, for “MR” substitute “AR”"
+    },
+    "section": "https://www.legislation.gov.uk/ukpga/2010/4/section/357A/2026-12-11",
+    "page_sha256": "935b9f2cce244398cb801cbb8359be6fef5d139a7cd4c57a0cc6b64a4401b0bd",
+    "image": "https://www.legislation.gov.uk/ukpga/2010/4/images/ukpga_20100004_en_epp_092",
+    "image_sha256": "94c29587f89bd6be458778100ee07b8815b89a853e7263c4e58c3f671a31006e",
+    "image_reading": "MR in both positions",
+    "classification": "revisedPublication"
+  },
+  "example": {
+    "manuals": [
+      "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual/cird201020",
+      "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual/cird277000"
+    ],
+    "published_values": [
+      55220,
+      33132,
+      66000,
+      33132,
+      32868,
+      25,
+      8217,
+      8283
+    ],
+    "scope": "Deduction step onward, accepting the published rounded IP profits as input"
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100": "f1a155deb5f11fe85903e52ae321b4f3b0c2f25f24d0710df6b366a96d7e3234",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=10": "8d53c9e5e255aa749a391dc1854f36627060469e88531ad6985fe10de987f8ba",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=11": "479c960675886c22c89d42a53c13f1f61fc4959b77cbe17bfd6e56c88cf41e88",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=12": "e9dcc39b6d9a7bb7f107b1c24e33583406e6f593f81b28a1cc5310e01a40645a",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=13": "087864ad9796ef2e646c4ac0bb6a91df0ba84d9e39082d2107ad86b9c106c5fc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=14": "88d190896b5fe7c2c476f7b3416d1a0573f45ec42c7afef4b7221b36c29b93f6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=15": "179189526b4f3d050f6a49feae74a841aec30b6653cc7e574544d9e6555a2d80",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=16": "66085480987c07e57b018b3f8396e9f37a8c5ec53b21cf1cdcd143470daa23ae",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=17": "f43defdfe4aa7566c7bcbeda638407a2565a4334dc64e86869b9f7e73b1c7469",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=18": "2c6d37b9c1a2d82fcfb5b3024885844a672c1c0bef35cac980282b9931ef9bbf",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=19": "2f50e2fc12fab4a05da93639ae07119bc95d468a2f8d266921972b0c6a51bc7d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=2": "0b8c857cf8a715a71ba194c8e1facae338547a8a6e23a7b278fdb2cee7d2c669",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=20": "f71db3c9d5b0345591fba9edaabe3ffb2dd9769fdde35cd0bda2ca0211a816bb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=21": "07e78406d9a1cfad46dee06e0315a8be44b81f896687b3f54e35806d919ca1d9",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=22": "93d39dc6daf5a1677015e1b3145aaf6cf2e658c3095bd13b034f0c607449d97a",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=23": "be5fa99263f20427683f665f2fe1c091ee67cf24691f4792ba922ffeb9900939",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=3": "c4019f5252b68b4622bc347995b644b4d80b47f7d9dae96d904b09452f30861f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=4": "b3b7282d5349625934dc138a6b511f7b8c44d8281035b4ae78525537e4007bfc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=5": "6389a047b6e04e6a007b3f529938f290608dd9dd6ebdc55e1db81bb5db5a69fc",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=6": "e7bf79af609fb3f205b7829f8d419d656ce54572a02001258ceee1db4304dd2f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=7": "4b1aeff8cc0926d33e4f22de604d4e044c5dd98096ddba00b1e80e3f38bd23eb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=8": "051feeab166d0e50fdcea13997b30dabba90aa17ed2f9c57da6beb678afceeb3",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=9": "44afabeefb11609872394838ea068eadf5d56cbb6afa92c27e8f12fe3b28c81f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100": "a07d5209689f9f8647f13570c875742e6c888fd347229e5aa7be40e868f15b18",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=10": "72c46c81ad70064343e203d479ffcc704d6d9a8c6141747acab85170988de588",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=2": "5819e6e8fa119a4744c3955f198abc7b37ba6afa79dc1fb025c3cb56b322babd",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=3": "fb9bf5eecabb096088a938ad02a4bbee09bebc97b2f429218c812e729039b740",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=4": "9f9a2762667743dbee3ac922f96b7c032515f33bf4b0375621164f49313480ac",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=5": "fa99bdcc183b55bb76466994e5477af2660ce45ed75f509544cb6978c75674db",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=6": "38f204181d5bb71cf71359821262726b14f409b15aae2dc37bba4881a38cb769",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=7": "9e036310cdc0b0395a50666f2304bd49f113b6f1df284f1f55996b54dc873837",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=8": "d723d71823bc63e482cf6b3ab3342d06f6653b905c75a5771c0623e37f70b4a0",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/30/data.feed?results-count=100&sort=modified&page=9": "4a7a8db4adb5223f12e1899211276c7b61f100df80497f30809bc215035d9cbf",
+    "https://www.legislation.gov.uk/ukpga/2010/4/2012-07-17/data.xml": "4fd2e5656db292f472146f6e1746823c9c4522845f9de74c0a9b8a00cef4de8a",
+    "https://www.legislation.gov.uk/ukpga/2010/4/2026-12-11/data.xml": "a9e29afb973f29819e2a9ff1731669e848d5df308e7e3f284d061ec922938228",
+    "https://www.legislation.gov.uk/ukpga/2023/30/2026-12-11/data.xml": "6ebf987962594739d198b5d7189fefe5f0ee33bf1d70403500a108b1b147f473",
+    "https://www.legislation.gov.uk/ukpga/2023/30/enacted/data.xml": "0ee83e7cd939f2a32f601428abee5512b002836d9fca88f4faf17b55a958189c",
+    "https://www.legislation.gov.uk/ukpga/2025/8/2026-12-11/data.xml": "09fc1833d2d00d0d2ff4294bb776a760747374d718f79c458c056c0ca99d4bbe",
+    "https://www.legislation.gov.uk/ukpga/2025/8/enacted/data.xml": "dd3d383fb4e8f184970bbf5367285546fd1a8ad2f5ab8346a9a5d3f2a640d3a4"
+  },
+  "dependencies": {
+    "audit/tax_publications.py": "28b21932988f742f28f83ba748e97c9b687a3864bf2f34be498e637aa38d1aba",
+    "UKLaw/Legislation/PatentBox.lean": "7c4fbc63d720999b7bf9e1da482f2d078dd8e51c183463b8a4ecbb1717b38257",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c"
+  },
+  "outputs": {
+    "REPORT.md": "e1cc89241c078e45cec9d12a754634a20d82b7c95727760dfcf86b0f2431a0f3",
+    "Checked.lean": "0a30e977886ceb0c14417f0d73280af1a21c584ba577420271ba753cddc6b7e3"
+  }
+}

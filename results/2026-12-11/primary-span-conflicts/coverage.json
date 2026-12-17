@@ -1,0 +1,1002 @@
+{
+  "as_of": "2026-12-11",
+  "baseline": {
+    "registrations": 882,
+    "addresses": 520058,
+    "territory_rows": 2080232,
+    "whole_started": 300766,
+    "started_by": 60365,
+    "future": 5388,
+    "outside_extent": 676314,
+    "unresolved": 1037399,
+    "proof_files": 3537
+  },
+  "after_conflict_review": {
+    "registrations": 882,
+    "addresses": 520058,
+    "territory_rows": 2080232,
+    "whole_started": 300796,
+    "started_by": 60365,
+    "future": 5388,
+    "outside_extent": 676314,
+    "unresolved": 1037369,
+    "proof_files": 3537
+  },
+  "outcomes": {
+    "unresolved": 4,
+    "2015-07-25": 5,
+    "2017-10-31": 19,
+    "2021-06-28": 6
+  },
+  "resolved": 30,
+  "conflicts": [
+    {
+      "act": "ukpga/2013/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2013/22/schedule/8/paragraph/13",
+      "primary_authority_indexes": [
+        12,
+        20,
+        53,
+        66
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2013-05-08",
+        "2013-10-07"
+      ],
+      "reviewed_start": "unresolved"
+    },
+    {
+      "act": "ukpga/2013/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2013/22/schedule/8/paragraph/13",
+      "primary_authority_indexes": [
+        12,
+        20,
+        53,
+        66
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2013-05-08",
+        "2013-10-07"
+      ],
+      "reviewed_start": "unresolved"
+    },
+    {
+      "act": "ukpga/2013/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2013/22/schedule/8/paragraph/13",
+      "primary_authority_indexes": [
+        12,
+        20,
+        53,
+        66
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2013-05-08",
+        "2013-10-07"
+      ],
+      "reviewed_start": "unresolved"
+    },
+    {
+      "act": "ukpga/2013/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2013/22/schedule/8/paragraph/13",
+      "primary_authority_indexes": [
+        12,
+        20,
+        53,
+        66
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2013-05-08",
+        "2013-10-07"
+      ],
+      "reviewed_start": "unresolved"
+    },
+    {
+      "act": "nia/2015/9",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "nia/2015/9/schedule/8/paragraph/1",
+      "primary_authority_indexes": [
+        0,
+        4,
+        44,
+        55
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2015-07-25",
+        "2016-10-31"
+      ],
+      "reviewed_start": "2015-07-25"
+    },
+    {
+      "act": "nia/2015/9",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "nia/2015/9/schedule/8/paragraph/2",
+      "primary_authority_indexes": [
+        0,
+        4,
+        45,
+        56
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2015-07-25",
+        "2016-10-31"
+      ],
+      "reviewed_start": "2015-07-25"
+    },
+    {
+      "act": "nia/2015/9",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "nia/2015/9/schedule/8/paragraph/2/a",
+      "primary_authority_indexes": [
+        0,
+        4,
+        45,
+        56
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2015-07-25",
+        "2016-10-31"
+      ],
+      "reviewed_start": "2015-07-25"
+    },
+    {
+      "act": "nia/2015/9",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "nia/2015/9/schedule/8/paragraph/2/b",
+      "primary_authority_indexes": [
+        0,
+        4,
+        45,
+        56
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2015-07-25",
+        "2016-10-31"
+      ],
+      "reviewed_start": "2015-07-25"
+    },
+    {
+      "act": "nia/2015/9",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "nia/2015/9/schedule/8/paragraph/3",
+      "primary_authority_indexes": [
+        0,
+        4,
+        46,
+        57
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": true,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2015-07-25",
+        "2016-10-31"
+      ],
+      "reviewed_start": "2015-07-25"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/1",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/1",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/1",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/1",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/2",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/2",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/2",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/2",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/3",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/3",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/3",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/3",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/4",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/4",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/4",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "scotland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/14/4",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/24",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/24",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/24",
+      "primary_authority_indexes": [
+        16,
+        28,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "northernIreland",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2021-06-28"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/6",
+      "primary_authority_indexes": [
+        15,
+        27,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "england",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    },
+    {
+      "act": "ukpga/2017/22",
+      "edition_reading": "displayed",
+      "extent_reading": "insidePublishedExtent",
+      "ordinary": [
+        "startNeedsReview"
+      ],
+      "path": "ukpga/2017/22/schedule/1/paragraph/6",
+      "primary_authority_indexes": [
+        15,
+        27,
+        55,
+        72
+      ],
+      "recorded_start_days": [],
+      "remainder_days": [],
+      "reported_later_effects": false,
+      "start": [
+        "conflictingWholeDates"
+      ],
+      "statutory_start_days_where_feed_differed": [],
+      "territory": "wales",
+      "whole_days": [
+        "2017-10-31",
+        "2018-01-31"
+      ],
+      "reviewed_start": "2017-10-31"
+    }
+  ],
+  "in_force_denominator": null,
+  "inputs": {
+    "results/2026-12-11/primary-span/coverage.json": "88dfb376abc25ccfa8e1bc8452c6a56a7a0f3132c3e03de81a025157f5bd6c96",
+    "results/2026-12-11/primary-2013/provision-assessment/coverage.json": "22f5caa131873bdb30127da1fef6bfb17848d8e794e560babf49dfddceadb5b9",
+    "results/2026-12-11/primary-2015/justice-commencement/sources.json": "d8b31771c46dd5fea6a77408bab59b72727a59f510fd9cd71f22dc99ddd0776e",
+    "results/2026-12-11/primary-2017/criminal-finances-commencement/sources.json": "4059d5ced8a32a5265e792790a02d072dee12fbd5b4f9a8d188438fec6243f55",
+    "UKLaw/Legislation/NorthernIrelandJusticeCommencement.lean": "01738398d0b6ce27a84062cb67e15bac0d05065188cfc3c67425fbc3ec24fc5e",
+    "UKLaw/Legislation/CriminalFinancesCommencement.lean": "540030d1ddd59d2730325209e0d0faeaf8176312cb0164fc2d4f9ed41c227bb9",
+    "audit/crime_appointments_2013.py": "92e142e590e843eab2edd3c4911ae1e0346781b8045103168fed86b92f503ae2",
+    "audit/primary_2015_review.py": "156d9d801951bf60b30fc642fde552006a216e458bd13c2cbd5c2309a5bb09fb",
+    "audit/criminal_finances_commencement.py": "334b531a8b9de0ec7bcd3bc018c83ff695ec55e0982c893269f3abdc796e2c76",
+    "audit/primary_span_conflicts.py": "968d45262e1b1f1ee40b0fd1835fc2a9ee3454b715995038f454e154291e9e53",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "proof_sha256": "0153d1248b3191eb2abe5e4bf0c9b657fe48831bc9246efa1ed7fddc9d5f1c3c",
+  "report_sha256": "eb3b11fc92b41d300707d720cc4845ff239b1460c1d6b0c29d0acb685fc574c6"
+}

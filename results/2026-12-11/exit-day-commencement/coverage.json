@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-11",
+  "readings": 506,
+  "instruments": 505,
+  "screening_input_sha256": "d76afe2994778f497983db8e50374ffaaa787c82fba7c5ab1eaba495035f3e74",
+  "by_cohort": {
+    "instrument_date_screen": 502,
+    "official_override": 3,
+    "official_second_stage": 1
+  },
+  "by_result": {
+    "atEvent": 421,
+    "commencementText": 3,
+    "beforeEvent": 71,
+    "civilDay": 7,
+    "outsideRule": 3,
+    "afterEvent": 1
+  },
+  "by_anchor_day": {
+    "2020-12-31": 485,
+    "commencementText": 3,
+    "2020-12-30": 1,
+    "2020-01-31": 8,
+    "2020-01-30": 1,
+    "outsideRule": 3,
+    "2021-01-20": 2,
+    "2021-01-01": 1,
+    "2021-01-12": 1,
+    "2021-12-31": 1
+  },
+  "qualified_readings": 65,
+  "official_openings_recovered": 19,
+  "original_captures": 49,
+  "editorial_links": 3,
+  "disapplications": 8,
+  "proof_batches": [
+    {
+      "file": "ExitDay01.lean",
+      "checks": 32,
+      "sha256": "706da309efb8df3e742df3033f5aba8f7e0dd8db9f883087774c769bb58691aa"
+    },
+    {
+      "file": "ExitDay02.lean",
+      "checks": 32,
+      "sha256": "97cf33cffa7a10f24a65f4aaddbc51c433d0b177e54e45b1e0575eb837415f45"
+    }
+  ],
+  "artifacts": {
+    "readings.jsonl.gz": "be0fb5fef241b7c028fb335a074a802ae0c1982771480a185a8c306bfb96ecac",
+    "authorities.json": "a6b6559d8a2b4ee818cd8b4fe3404bad1767ce4a3905454509cb6a4e47b42b2d",
+    "sources.json": "f87bc62169de73e126938d6a2dba2aee08b8004c48de1e8c69499d8a8c70c08c"
+  }
+}

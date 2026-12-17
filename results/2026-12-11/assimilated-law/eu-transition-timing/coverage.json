@@ -1,0 +1,1262 @@
+{
+  "audit_day": "2026-12-11",
+  "transition_day": "2020-12-31",
+  "lex_records": 39689,
+  "office_works_located": 39678,
+  "confirmed_number_and_identity": 39595,
+  "number_and_title_with_document_date_disagreement": 30,
+  "identity": {
+    "unconfirmedIdentity": 83,
+    "numberAndDocumentDate": 38777,
+    "numberAndTitle": 818,
+    "missingCellarWork": 11
+  },
+  "readings": {
+    "identityNeedsReview": 94,
+    "recordedTimingSpansTransition": 16173,
+    "recordedLastDayBeforeTransition": 10935,
+    "recordedTakingEffectOnly": 3414,
+    "timingOrScopeNeedsReview": 8789,
+    "recordedApplicationPhasesAcrossTransition": 62,
+    "recordedEarlierPartBeforeLaterApplication": 32,
+    "recordedApplicationAfterTransition": 131,
+    "recordedEntryAfterTransition": 59
+  },
+  "by_series": {
+    "eur": {
+      "identityNeedsReview": 18,
+      "recordedLastDayBeforeTransition": 5891,
+      "recordedTimingSpansTransition": 9915,
+      "timingOrScopeNeedsReview": 8413,
+      "recordedApplicationPhasesAcrossTransition": 52,
+      "recordedEarlierPartBeforeLaterApplication": 31,
+      "recordedApplicationAfterTransition": 118,
+      "recordedTakingEffectOnly": 1,
+      "recordedEntryAfterTransition": 51
+    },
+    "eudn": {
+      "identityNeedsReview": 71,
+      "recordedTimingSpansTransition": 5392,
+      "recordedLastDayBeforeTransition": 4011,
+      "recordedTakingEffectOnly": 3408,
+      "timingOrScopeNeedsReview": 258,
+      "recordedApplicationAfterTransition": 13,
+      "recordedApplicationPhasesAcrossTransition": 4,
+      "recordedEntryAfterTransition": 5,
+      "recordedEarlierPartBeforeLaterApplication": 1
+    },
+    "eudr": {
+      "identityNeedsReview": 5,
+      "recordedLastDayBeforeTransition": 1033,
+      "recordedTimingSpansTransition": 866,
+      "recordedTakingEffectOnly": 5,
+      "timingOrScopeNeedsReview": 118,
+      "recordedApplicationPhasesAcrossTransition": 6,
+      "recordedEntryAfterTransition": 3
+    }
+  },
+  "office_rows": 310796,
+  "ledger_sha256": "e6a5fcca37c456912b2bf8ea50fa10c208e1c0684b96031aea8ca0608daa25a9",
+  "proofs": [
+    {
+      "file": "EUOfficeTiming001.lean",
+      "checks": 128,
+      "readings": 174,
+      "sha256": "09bf63a6190aa718f1042c1bc51cf067f698d6401071f4c3c214728fa39a871a"
+    },
+    {
+      "file": "EUOfficeTiming002.lean",
+      "checks": 128,
+      "readings": 156,
+      "sha256": "a38234a8fb5194290d7fca446f507323470f8d6b3cc5c3f3f6c65165736c09fc"
+    },
+    {
+      "file": "EUOfficeTiming003.lean",
+      "checks": 128,
+      "readings": 228,
+      "sha256": "b7183ad670f17107d9d415c77f6af7e845c4071da400271de33a189ff24532ac"
+    },
+    {
+      "file": "EUOfficeTiming004.lean",
+      "checks": 128,
+      "readings": 146,
+      "sha256": "5936b029527b4fc4ee483aaef3f55965024f898bcad4a80b26a62ef2328bc067"
+    },
+    {
+      "file": "EUOfficeTiming005.lean",
+      "checks": 128,
+      "readings": 137,
+      "sha256": "c07e91cc11368645eca94785d089680489af6fecaeb9093b1d305dfdd5ff8412"
+    },
+    {
+      "file": "EUOfficeTiming006.lean",
+      "checks": 128,
+      "readings": 157,
+      "sha256": "172796f778d79ceb8aca2da6c1b7a6f872ee816956eade0f60b5d7d2796256b9"
+    },
+    {
+      "file": "EUOfficeTiming007.lean",
+      "checks": 128,
+      "readings": 142,
+      "sha256": "0d3afe46adcb3f60659c7ef4a00de64871b02a802a729335136112039371c020"
+    },
+    {
+      "file": "EUOfficeTiming008.lean",
+      "checks": 128,
+      "readings": 154,
+      "sha256": "fcd00625c8d5781bb62e37cf5f778387fa68d7352be6471b93a927645cc6fb74"
+    },
+    {
+      "file": "EUOfficeTiming009.lean",
+      "checks": 128,
+      "readings": 136,
+      "sha256": "514b480d92cd08eb416436e14d72651dc29e297482398ab23e7954333c11330f"
+    },
+    {
+      "file": "EUOfficeTiming010.lean",
+      "checks": 128,
+      "readings": 136,
+      "sha256": "2874873344ebdaa1c54d1add79ac99a117b460fba087b3222c896ce4ecc0c4e6"
+    },
+    {
+      "file": "EUOfficeTiming011.lean",
+      "checks": 128,
+      "readings": 151,
+      "sha256": "7124cd6c24bbf9c02b50b867e9ca52c5ff0a7b3e7b6eb6ef453adce5b0b96c95"
+    },
+    {
+      "file": "EUOfficeTiming012.lean",
+      "checks": 128,
+      "readings": 139,
+      "sha256": "651f164b846f525b7862648ff97463b4202efe9d8311cd2d82e2ae234320b0cd"
+    },
+    {
+      "file": "EUOfficeTiming013.lean",
+      "checks": 128,
+      "readings": 139,
+      "sha256": "93c0f9341989d29552391e193b6860801116fc2d486209ac1d105f5bc57fed27"
+    },
+    {
+      "file": "EUOfficeTiming014.lean",
+      "checks": 128,
+      "readings": 144,
+      "sha256": "524e833f6ae771c43a6321206a05876509ef362926ec203d52f07d0e7f9278fa"
+    },
+    {
+      "file": "EUOfficeTiming015.lean",
+      "checks": 128,
+      "readings": 149,
+      "sha256": "8bd0cca310430589906967b2394eae06e400230eff2e8442049d5d100f37ef73"
+    },
+    {
+      "file": "EUOfficeTiming016.lean",
+      "checks": 128,
+      "readings": 145,
+      "sha256": "f3c3343db2b9242dc333bb30cd3f56b9c42b25d9705f1a4d03ffcd2657c1c14d"
+    },
+    {
+      "file": "EUOfficeTiming017.lean",
+      "checks": 128,
+      "readings": 146,
+      "sha256": "762b5de952cd58395710a9e4c4e8baa16bb00f04f30cac827082d5292d4948f1"
+    },
+    {
+      "file": "EUOfficeTiming018.lean",
+      "checks": 128,
+      "readings": 146,
+      "sha256": "892b6048375c1373376ec362fa4073ebc937b86d9e70265c0015e371038b08df"
+    },
+    {
+      "file": "EUOfficeTiming019.lean",
+      "checks": 128,
+      "readings": 142,
+      "sha256": "cda2ceda74dbb5eaeebf9027d6a578ed1e9e6e0a63b8994237324e3da54438ad"
+    },
+    {
+      "file": "EUOfficeTiming020.lean",
+      "checks": 128,
+      "readings": 134,
+      "sha256": "e09e35848fa9b966c52209066bc5a5e864382c262505216176d955fd2c29d918"
+    },
+    {
+      "file": "EUOfficeTiming021.lean",
+      "checks": 128,
+      "readings": 134,
+      "sha256": "313134897e4b2634e8f1a98083d4c06e443d0a5520befa0d558ee1d0537abfdd"
+    },
+    {
+      "file": "EUOfficeTiming022.lean",
+      "checks": 128,
+      "readings": 149,
+      "sha256": "7434605ef6aa11e5fe7d20809f34cf0782ca98866c8fb2184a96c7464deb188e"
+    },
+    {
+      "file": "EUOfficeTiming023.lean",
+      "checks": 128,
+      "readings": 139,
+      "sha256": "50b27813bcf1ad6ab922767cdde651651dc9a61ba2fdc489d79a4060d8f09c5d"
+    },
+    {
+      "file": "EUOfficeTiming024.lean",
+      "checks": 128,
+      "readings": 169,
+      "sha256": "d769d4666d7acd9d0e0a37bf2b23bba47f229a2b510ded941886996ef7ebebfb"
+    },
+    {
+      "file": "EUOfficeTiming025.lean",
+      "checks": 128,
+      "readings": 139,
+      "sha256": "00aabbc5de6216cd8b11fc9369b51ad31ef079a7fba9d4f7bf47ab7b2aa213aa"
+    },
+    {
+      "file": "EUOfficeTiming026.lean",
+      "checks": 128,
+      "readings": 135,
+      "sha256": "1f5f55512c815100b68e6954ab8f2aa47b0bffce1a9af372c13a22c76970a6d9"
+    },
+    {
+      "file": "EUOfficeTiming027.lean",
+      "checks": 128,
+      "readings": 176,
+      "sha256": "7dde1d71df7d9aef6aa989bf4ff28e31845181fe30fbd6b5b2322be80e803b75"
+    },
+    {
+      "file": "EUOfficeTiming028.lean",
+      "checks": 128,
+      "readings": 158,
+      "sha256": "3ece720bd51dbbf9ea2862c682f1afd1c0412c0470e42e1e65fb94a0188831ac"
+    },
+    {
+      "file": "EUOfficeTiming029.lean",
+      "checks": 128,
+      "readings": 180,
+      "sha256": "05f0b03361ca90330dc8a0d4fbc1197027cb9083711a5236bb0781b5b0d3f25d"
+    },
+    {
+      "file": "EUOfficeTiming030.lean",
+      "checks": 128,
+      "readings": 144,
+      "sha256": "9eccc1271c9bf050fb4be984dfb06c7f9d4c0f64691168569113dc2386e08c7c"
+    },
+    {
+      "file": "EUOfficeTiming031.lean",
+      "checks": 128,
+      "readings": 338,
+      "sha256": "760ea8dec473db9655d32335417528ab9c47b11749caafe89fa8d077da265b68"
+    },
+    {
+      "file": "EUOfficeTiming032.lean",
+      "checks": 128,
+      "readings": 214,
+      "sha256": "61bed11ce4698a31d9aaa457bd5edd98a0bac5a83c706c5b5997033b22c9d416"
+    },
+    {
+      "file": "EUOfficeTiming033.lean",
+      "checks": 128,
+      "readings": 259,
+      "sha256": "0fb56d73cb0294d35bd36332b6585a4c0cdd2e173fed31875cf8e0c586af07f1"
+    },
+    {
+      "file": "EUOfficeTiming034.lean",
+      "checks": 128,
+      "readings": 211,
+      "sha256": "9405a0acaff01a4a4bd5361d3bd94df99976098651cc965458176e88a3016ca7"
+    },
+    {
+      "file": "EUOfficeTiming035.lean",
+      "checks": 128,
+      "readings": 247,
+      "sha256": "e8f1aedd5316f04651fe2b863a08903cf5ada4ff3d5a2b316d3af19335af4773"
+    },
+    {
+      "file": "EUOfficeTiming036.lean",
+      "checks": 128,
+      "readings": 197,
+      "sha256": "bc7c1f20e25021ab0c13db7b5d364aa9f288678bfcbb69865156970de5197d9a"
+    },
+    {
+      "file": "EUOfficeTiming037.lean",
+      "checks": 128,
+      "readings": 162,
+      "sha256": "3fe837481cc67f0c2a33ecebce933d986b84834483d5651895895a9a55b5712f"
+    },
+    {
+      "file": "EUOfficeTiming038.lean",
+      "checks": 128,
+      "readings": 178,
+      "sha256": "a991615a7fc55c5a3125681a07d78c9ae8efa3a55c59cbdb1d1acede8946d78d"
+    },
+    {
+      "file": "EUOfficeTiming039.lean",
+      "checks": 128,
+      "readings": 175,
+      "sha256": "7fbd5b969c95eee2f39da423c29ab6e39ce27f5f920f5a9ffcb11c2d6c4ca806"
+    },
+    {
+      "file": "EUOfficeTiming040.lean",
+      "checks": 128,
+      "readings": 156,
+      "sha256": "7f6d5fce14ba1d17db23dbda5b812e3840cf55b9d5979f4e8b472b6cc2ac4f54"
+    },
+    {
+      "file": "EUOfficeTiming041.lean",
+      "checks": 128,
+      "readings": 314,
+      "sha256": "4af9d22e7c66afa385e02a17f6b304aeed2765ae5e83e277b6d41ab5077db509"
+    },
+    {
+      "file": "EUOfficeTiming042.lean",
+      "checks": 128,
+      "readings": 275,
+      "sha256": "fb54e7cdeca6f13de3f0e52f288bebc853988df372c7619ef204cded50b57da7"
+    },
+    {
+      "file": "EUOfficeTiming043.lean",
+      "checks": 128,
+      "readings": 312,
+      "sha256": "55b7d0141149a3ff2e33396516e22070fa8a2f882a6d4e789cd203497647db5b"
+    },
+    {
+      "file": "EUOfficeTiming044.lean",
+      "checks": 128,
+      "readings": 271,
+      "sha256": "7ec9baa7570e053af17ad026676d7029cce8f19a72c6f1dbdc049e38fd2b34e1"
+    },
+    {
+      "file": "EUOfficeTiming045.lean",
+      "checks": 128,
+      "readings": 242,
+      "sha256": "df723625ff71adf6468adc4ffb0390d9d7ddf6deee94d36ce1d64ad1d5f56710"
+    },
+    {
+      "file": "EUOfficeTiming046.lean",
+      "checks": 128,
+      "readings": 266,
+      "sha256": "2c78a248dd6044bda6bcec4cf53cc176b85801a6e5b6d133cba66757fd68ce72"
+    },
+    {
+      "file": "EUOfficeTiming047.lean",
+      "checks": 128,
+      "readings": 250,
+      "sha256": "e9d4a9b18c5804d920bdce5dd9ffd000b08e7d16b8b98ecdc8713fd6ec8c4fb0"
+    },
+    {
+      "file": "EUOfficeTiming048.lean",
+      "checks": 128,
+      "readings": 233,
+      "sha256": "cfd748ce18cbcbaf25db17ddae0054cc4155454ff63ded117bf35951084c5f0b"
+    },
+    {
+      "file": "EUOfficeTiming049.lean",
+      "checks": 128,
+      "readings": 164,
+      "sha256": "9d6064a1441639793424669b845b0df13ad53a122c29acc9fe7c09c7f691c821"
+    },
+    {
+      "file": "EUOfficeTiming050.lean",
+      "checks": 128,
+      "readings": 174,
+      "sha256": "caa9377ae18ad5bb4cfc3ee9302b4068673230b90ae34ae3a91c16c063c354fe"
+    },
+    {
+      "file": "EUOfficeTiming051.lean",
+      "checks": 128,
+      "readings": 198,
+      "sha256": "1a246359cf5388e5ff77ff9987517771c9e4aff10c40e25c9fbd7238a05a3462"
+    },
+    {
+      "file": "EUOfficeTiming052.lean",
+      "checks": 128,
+      "readings": 193,
+      "sha256": "f6f8a366586f4235a347a831fb3e68e53ff2a017daed8488a21040224a2ec644"
+    },
+    {
+      "file": "EUOfficeTiming053.lean",
+      "checks": 128,
+      "readings": 211,
+      "sha256": "80a7594695e75a650f027fd2fd4b339c4b499f1b6583524744d57dd10759d4b1"
+    },
+    {
+      "file": "EUOfficeTiming054.lean",
+      "checks": 128,
+      "readings": 295,
+      "sha256": "1619e6835684b0db3de8358b983d8984b9abc6bed04c0a4924ffc521c7535c06"
+    },
+    {
+      "file": "EUOfficeTiming055.lean",
+      "checks": 128,
+      "readings": 277,
+      "sha256": "309f3cbe72cc9aa3c0ba8fedddab0f0c4f7b2d9045c659e32267e26cc65aa601"
+    },
+    {
+      "file": "EUOfficeTiming056.lean",
+      "checks": 128,
+      "readings": 260,
+      "sha256": "fd69d3588775040026be4f23cadd7250b2d10f9e4caef5139f3cd0f280b1b40b"
+    },
+    {
+      "file": "EUOfficeTiming057.lean",
+      "checks": 128,
+      "readings": 242,
+      "sha256": "c9c2fe22df1a7e289c18a86aacf81a0922823ba39e06e3302f99e49f174a21ef"
+    },
+    {
+      "file": "EUOfficeTiming058.lean",
+      "checks": 128,
+      "readings": 252,
+      "sha256": "bbda2704714d137e719578dc5bd5224936a69d12f7487fc42a749408f1aed108"
+    },
+    {
+      "file": "EUOfficeTiming059.lean",
+      "checks": 128,
+      "readings": 232,
+      "sha256": "f0d023ba1a2ef6786a9be95e91f154ec0fe4b8142c54672f109413e275e7e83a"
+    },
+    {
+      "file": "EUOfficeTiming060.lean",
+      "checks": 128,
+      "readings": 213,
+      "sha256": "f3817ff36d89fd4200ff816de30a8be7ebfb7419cdec9af9f33291bac7dbf148"
+    },
+    {
+      "file": "EUOfficeTiming061.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "8dfd0ebf8b4518073c92fd2f191abd60ee6846dda955b3c12d5ac5948d69cca4"
+    },
+    {
+      "file": "EUOfficeTiming062.lean",
+      "checks": 128,
+      "readings": 199,
+      "sha256": "15ec216e04d4fca1e759c230d43339944b97eb1d814fc7f80cb8514ae85cbbd5"
+    },
+    {
+      "file": "EUOfficeTiming063.lean",
+      "checks": 128,
+      "readings": 184,
+      "sha256": "287be8cee2a9c44d751ab39ee54eb745673aae7cb781fa3650c1a598f534aedf"
+    },
+    {
+      "file": "EUOfficeTiming064.lean",
+      "checks": 128,
+      "readings": 184,
+      "sha256": "758c1d72fb11132777dea6a9445d94e58ff29db0bf76d35c504159da3b2981a3"
+    },
+    {
+      "file": "EUOfficeTiming065.lean",
+      "checks": 128,
+      "readings": 211,
+      "sha256": "37d1b56f44adfbaad43f70d371024274753684cc451281a7764a9cd45f1b6f95"
+    },
+    {
+      "file": "EUOfficeTiming066.lean",
+      "checks": 128,
+      "readings": 256,
+      "sha256": "195cc0b65f437ece2afd79a4be5c9466a26933b6e39ab5c13cac2f4b366d3325"
+    },
+    {
+      "file": "EUOfficeTiming067.lean",
+      "checks": 128,
+      "readings": 225,
+      "sha256": "07da2013c255665b1b01050abd7cf0c4414ecabfbd074f2b419947ece4ea92f6"
+    },
+    {
+      "file": "EUOfficeTiming068.lean",
+      "checks": 128,
+      "readings": 217,
+      "sha256": "bc420823105f65df1757fb176b5d3fd4ead8bf4c672274a4651d002738d5514c"
+    },
+    {
+      "file": "EUOfficeTiming069.lean",
+      "checks": 128,
+      "readings": 190,
+      "sha256": "58a938cc87f82c4a0866ca66ed35b5b2a6cd0c5121697ef5130221a834b7e54e"
+    },
+    {
+      "file": "EUOfficeTiming070.lean",
+      "checks": 128,
+      "readings": 210,
+      "sha256": "884335530d257f1f3f3de5ea936c2191dfbd9d4510a1af652adc1b73ab95248a"
+    },
+    {
+      "file": "EUOfficeTiming071.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "ce30f24e892b51709058d0db3a1a8c9c026a4aa62e260484e07467f7cd9e1c9d"
+    },
+    {
+      "file": "EUOfficeTiming072.lean",
+      "checks": 128,
+      "readings": 169,
+      "sha256": "cccf5c1daff0731201cfb7a15742716c86e3d5c08ff8aa12c561d7d72773c0e0"
+    },
+    {
+      "file": "EUOfficeTiming073.lean",
+      "checks": 128,
+      "readings": 213,
+      "sha256": "bd5aa3979a80d80df19ddfc234cc2932d4eccef8bd2801e54f2e5b4716b4db22"
+    },
+    {
+      "file": "EUOfficeTiming074.lean",
+      "checks": 128,
+      "readings": 176,
+      "sha256": "c5cb84da3149957ca19edd4c58feceaaed19339de31cc1bf7cc7558b93dae116"
+    },
+    {
+      "file": "EUOfficeTiming075.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "201692bd57e5b571e07e52c5ae7295b1683f9f35adc9d2da0ab40383e12ec0d3"
+    },
+    {
+      "file": "EUOfficeTiming076.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "5202ac8a841ec592a4f16291d344c464299b594c062ae52a06323a0c24826bbe"
+    },
+    {
+      "file": "EUOfficeTiming077.lean",
+      "checks": 128,
+      "readings": 204,
+      "sha256": "857a8c5c07452df252210da5c9137aa6a1032e787584d50d3f1a67889099d55a"
+    },
+    {
+      "file": "EUOfficeTiming078.lean",
+      "checks": 128,
+      "readings": 193,
+      "sha256": "d41e31d6c5c167a4fce3f311b6c27c6bd7d48b6a03e9d6c6a3e765a71f8ffcef"
+    },
+    {
+      "file": "EUOfficeTiming079.lean",
+      "checks": 128,
+      "readings": 181,
+      "sha256": "aede97ee9609bd23426996e10c185cbbb55ce9fcf145b6c57d97f3b953a43a83"
+    },
+    {
+      "file": "EUOfficeTiming080.lean",
+      "checks": 128,
+      "readings": 175,
+      "sha256": "63f06ca82bdd26d7f582d4a2781e85d247e1f1cb7f1325cb3fcd1f5466e03449"
+    },
+    {
+      "file": "EUOfficeTiming081.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "6b50876bff8da451e4ab04ee6cea8b46eec396df3fca99c22b4604dac2560d17"
+    },
+    {
+      "file": "EUOfficeTiming082.lean",
+      "checks": 128,
+      "readings": 189,
+      "sha256": "7c780eb096b1f1739cfca1e4a78ae3bab6df56600caa301c43ff4275bfadd28e"
+    },
+    {
+      "file": "EUOfficeTiming083.lean",
+      "checks": 128,
+      "readings": 156,
+      "sha256": "e377d38dbdb860916b549b271b2fd94eebfb0559409e58522eb5c524dbe68b9e"
+    },
+    {
+      "file": "EUOfficeTiming084.lean",
+      "checks": 128,
+      "readings": 182,
+      "sha256": "1e811b85a7506960b0adaf351667df0b78569b86436b864d6e507511d8f38aac"
+    },
+    {
+      "file": "EUOfficeTiming085.lean",
+      "checks": 128,
+      "readings": 193,
+      "sha256": "a3ace2a49f7e743801c2b8c9ad61e6d4489a7521c81c6cdfeb3a4a90b0b97570"
+    },
+    {
+      "file": "EUOfficeTiming086.lean",
+      "checks": 128,
+      "readings": 170,
+      "sha256": "5250882b04dd8062654216a879c8beb3e98ef5c347beba86889d56b979356c53"
+    },
+    {
+      "file": "EUOfficeTiming087.lean",
+      "checks": 128,
+      "readings": 222,
+      "sha256": "f1c9190c200bdfab61a406ed7a06d4b6a42d05ff64a5ca8a90649e49a9ddf6e4"
+    },
+    {
+      "file": "EUOfficeTiming088.lean",
+      "checks": 128,
+      "readings": 208,
+      "sha256": "1abecd96cfa30d9adb2a5ba025148ed2e76e2989d338e16e26ac1bdd64e05bf4"
+    },
+    {
+      "file": "EUOfficeTiming089.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "20c6aebc532deaa76562dbcaf7594b7c483d37da0deb168885bfd979d0b3d7ed"
+    },
+    {
+      "file": "EUOfficeTiming090.lean",
+      "checks": 128,
+      "readings": 188,
+      "sha256": "abca375d2b6ce320e503227651b1746103bc2a4eb28269dfe77d268a8ee080e3"
+    },
+    {
+      "file": "EUOfficeTiming091.lean",
+      "checks": 128,
+      "readings": 195,
+      "sha256": "b0e38219ca89682b392a2dd06df2b4b8e9bff4c47a8bcc4ac78f8daba42f31e0"
+    },
+    {
+      "file": "EUOfficeTiming092.lean",
+      "checks": 128,
+      "readings": 180,
+      "sha256": "682c05dafe734f7f6f8c4acaeb31c09637021fcaa50af915a7300ff63d079f64"
+    },
+    {
+      "file": "EUOfficeTiming093.lean",
+      "checks": 128,
+      "readings": 195,
+      "sha256": "1b0a62967f6245f7f9308d57063a86d8f4bf5fc22b49596ee6e15e39a564a0ce"
+    },
+    {
+      "file": "EUOfficeTiming094.lean",
+      "checks": 128,
+      "readings": 187,
+      "sha256": "c285f5cb263b7ff71ce3453ba4a1b9199e60139f6e9435a3a7a0d7902a34dd02"
+    },
+    {
+      "file": "EUOfficeTiming095.lean",
+      "checks": 128,
+      "readings": 188,
+      "sha256": "0a0ff86ec8406714b95ee691547ab7fc9b4e2fa67b84535c717636d25ed49615"
+    },
+    {
+      "file": "EUOfficeTiming096.lean",
+      "checks": 128,
+      "readings": 185,
+      "sha256": "99a0c0d602d1347a592d7fab96d69aa75efb641aff2154dc21fa6020949885f5"
+    },
+    {
+      "file": "EUOfficeTiming097.lean",
+      "checks": 128,
+      "readings": 214,
+      "sha256": "2871c0021cf1235d5ae2d9e7de4f4a8a6d57ff1795a77dedc0d123d38d37c32e"
+    },
+    {
+      "file": "EUOfficeTiming098.lean",
+      "checks": 128,
+      "readings": 187,
+      "sha256": "d8dc340d6d7af3758d0d5ea15ec768155446a1c541ad962f5a62add60bf5c8c1"
+    },
+    {
+      "file": "EUOfficeTiming099.lean",
+      "checks": 128,
+      "readings": 197,
+      "sha256": "85741137fd803f2899510f2ea5beadcee438beae4dd414afed89fda3536cc3c0"
+    },
+    {
+      "file": "EUOfficeTiming100.lean",
+      "checks": 128,
+      "readings": 198,
+      "sha256": "42ef706f18828871e5ac1b79d6a12172a255f70396c5b76082c2d2e465eb122b"
+    },
+    {
+      "file": "EUOfficeTiming101.lean",
+      "checks": 128,
+      "readings": 184,
+      "sha256": "63a73869799730a2654dd509c750d817873e74dcc3aab8fbcd0a62ce6f4adfb3"
+    },
+    {
+      "file": "EUOfficeTiming102.lean",
+      "checks": 128,
+      "readings": 197,
+      "sha256": "67e1e8815c0c4020c7188196bbc6087aa9e0b4396129a9f46423d8c84d241fa1"
+    },
+    {
+      "file": "EUOfficeTiming103.lean",
+      "checks": 128,
+      "readings": 202,
+      "sha256": "43b42135b2d916d2d99dee64e84cf877e3e743b5d2f6d3c19897b1029126ed61"
+    },
+    {
+      "file": "EUOfficeTiming104.lean",
+      "checks": 128,
+      "readings": 194,
+      "sha256": "243cfa2ffe8d95aafc92e48b61c473ea5ffd522878440e74b1105f53395635d7"
+    },
+    {
+      "file": "EUOfficeTiming105.lean",
+      "checks": 128,
+      "readings": 196,
+      "sha256": "255e83fbb89105a64f52dc854fa43d9fee9a673667db13a2a415a6ae1e8b87c3"
+    },
+    {
+      "file": "EUOfficeTiming106.lean",
+      "checks": 128,
+      "readings": 197,
+      "sha256": "8ec19939f4824f590b1bd35b30f00bc1dd572796bec9e3e0f82c1b739550318b"
+    },
+    {
+      "file": "EUOfficeTiming107.lean",
+      "checks": 128,
+      "readings": 185,
+      "sha256": "688f169432e6e0c9a325ed99f61da4703752290b288493e6b1e692b0a0839dee"
+    },
+    {
+      "file": "EUOfficeTiming108.lean",
+      "checks": 128,
+      "readings": 203,
+      "sha256": "7391fc3709186b7d5deff8a3a3a6da886c748f8d997b96c38b01b791ded0d6d4"
+    },
+    {
+      "file": "EUOfficeTiming109.lean",
+      "checks": 128,
+      "readings": 240,
+      "sha256": "c0c06ef6b760f5297d22329ab8dde0684eedfcf53ad9fab94a8d828632e82b06"
+    },
+    {
+      "file": "EUOfficeTiming110.lean",
+      "checks": 128,
+      "readings": 230,
+      "sha256": "0081b12106a04dc5e66f16b10a17bb8d5e1b89a3a30269368f98304330773c97"
+    },
+    {
+      "file": "EUOfficeTiming111.lean",
+      "checks": 128,
+      "readings": 183,
+      "sha256": "bd9b299d577eb62b1b145db238dd41555b286a1dfd9f9dfb45fdd728c85e6ea6"
+    },
+    {
+      "file": "EUOfficeTiming112.lean",
+      "checks": 128,
+      "readings": 181,
+      "sha256": "61f8b0f083c84da48fef025d4c9150a991c49699e3d824b198c8a51550a61f4d"
+    },
+    {
+      "file": "EUOfficeTiming113.lean",
+      "checks": 128,
+      "readings": 200,
+      "sha256": "7a7f1319a32721e9308ccb92d5b11a897f907bf77e3ab52dc4dfce534a8323f2"
+    },
+    {
+      "file": "EUOfficeTiming114.lean",
+      "checks": 128,
+      "readings": 191,
+      "sha256": "d1cf01d95cd15a3aac442cfa960e02154b25fad646d5cedff9a0eb75a980f06d"
+    },
+    {
+      "file": "EUOfficeTiming115.lean",
+      "checks": 128,
+      "readings": 178,
+      "sha256": "b1244eb99cc774916e78b3be5b67035ce1ce6935d6bfddff927a80ffb0b7cb3a"
+    },
+    {
+      "file": "EUOfficeTiming116.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "aac6cdbb57a4d723aa2d86f6d008cfd350b31b166024121fac2d991a8eea6ffa"
+    },
+    {
+      "file": "EUOfficeTiming117.lean",
+      "checks": 128,
+      "readings": 193,
+      "sha256": "ddb57da56769e8ad87ca52c18d6b91e82b56f48ed6a68f836e4bf9e49bf3af00"
+    },
+    {
+      "file": "EUOfficeTiming118.lean",
+      "checks": 128,
+      "readings": 247,
+      "sha256": "04dde3bf2b80d9541c8d1f2c81705ad4151323b1f59b63ede69412bdeae5669d"
+    },
+    {
+      "file": "EUOfficeTiming119.lean",
+      "checks": 128,
+      "readings": 205,
+      "sha256": "3634312d2e06c54126996e168ccabba0022789179d6191e595c5596c872da7f5"
+    },
+    {
+      "file": "EUOfficeTiming120.lean",
+      "checks": 128,
+      "readings": 235,
+      "sha256": "edba9d193d2308ac0f2b11dcbd6697166c4ab24f7a8e007fbbfe5474628cae36"
+    },
+    {
+      "file": "EUOfficeTiming121.lean",
+      "checks": 128,
+      "readings": 176,
+      "sha256": "9929b070c1c5839f75cd20654f78319fb8c6b6a4fd3c0ef12696ea787d638a3f"
+    },
+    {
+      "file": "EUOfficeTiming122.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "d3db139f62fb8d21b459404017560f0b53db94ae13c7080f3a62ccf49436cd4e"
+    },
+    {
+      "file": "EUOfficeTiming123.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "48b33860c23c8792cd81ebff248786ed5180b5c1cfd6d355c6961cb9dcfc6438"
+    },
+    {
+      "file": "EUOfficeTiming124.lean",
+      "checks": 128,
+      "readings": 175,
+      "sha256": "2750ec32380ea0eb043895fb08ba6882bebc297481faa55b54739d920a4cbe69"
+    },
+    {
+      "file": "EUOfficeTiming125.lean",
+      "checks": 128,
+      "readings": 160,
+      "sha256": "2e69d9f54be5e0544309c1673c76a9455cfdbd7b25b967cf5f32248d4148405b"
+    },
+    {
+      "file": "EUOfficeTiming126.lean",
+      "checks": 128,
+      "readings": 178,
+      "sha256": "b577d21164026c04c446519194c6731b35acbd8c9649715707af016a9ac73777"
+    },
+    {
+      "file": "EUOfficeTiming127.lean",
+      "checks": 128,
+      "readings": 201,
+      "sha256": "50def57515fd5e9691553d861783eb3736e1318a1f8090cbd24bed7d0c1f661f"
+    },
+    {
+      "file": "EUOfficeTiming128.lean",
+      "checks": 128,
+      "readings": 219,
+      "sha256": "1ff8cd1602f53207852fa97df05fe74fffcf6a39796702faf48702b9fc80224d"
+    },
+    {
+      "file": "EUOfficeTiming129.lean",
+      "checks": 128,
+      "readings": 204,
+      "sha256": "287457756a19f5f2f42bd0834eb81cfb3573cd6120a44489504c6b62174941c6"
+    },
+    {
+      "file": "EUOfficeTiming130.lean",
+      "checks": 128,
+      "readings": 282,
+      "sha256": "edd7225d112f4608c4c237ed8e45cfb456bc6452ba33f41d64faa50eb6525c1f"
+    },
+    {
+      "file": "EUOfficeTiming131.lean",
+      "checks": 128,
+      "readings": 176,
+      "sha256": "626050c47048d118e758b26563205c543b8e39ac003ef47fd71ff6747106a345"
+    },
+    {
+      "file": "EUOfficeTiming132.lean",
+      "checks": 128,
+      "readings": 177,
+      "sha256": "c0c1df319933fed43ec8bcf92b21f6197cdb330d761c6c2580b9a314b638156b"
+    },
+    {
+      "file": "EUOfficeTiming133.lean",
+      "checks": 128,
+      "readings": 162,
+      "sha256": "6d82066b014ca9d232e858ce0285f7e777cf42bc91067970d5b34a04891386d4"
+    },
+    {
+      "file": "EUOfficeTiming134.lean",
+      "checks": 128,
+      "readings": 153,
+      "sha256": "b9f6c53d6679eadc3e9ebd0c199b1b7b1e446d8ff64fcbb1f34c9666376cafb3"
+    },
+    {
+      "file": "EUOfficeTiming135.lean",
+      "checks": 128,
+      "readings": 172,
+      "sha256": "c1d528f4fed21932ec9c15aaf8aeebef54274641059cedaee5840e5237b5101c"
+    },
+    {
+      "file": "EUOfficeTiming136.lean",
+      "checks": 128,
+      "readings": 179,
+      "sha256": "487dee34baf2b73a8e47c4f20388eb4a65faab86707194dc0bca651bf58875c5"
+    },
+    {
+      "file": "EUOfficeTiming137.lean",
+      "checks": 128,
+      "readings": 173,
+      "sha256": "a1dc05891b2f55d80aa244a967040c588a10bb93250817dc1b272b219b2248de"
+    },
+    {
+      "file": "EUOfficeTiming138.lean",
+      "checks": 128,
+      "readings": 237,
+      "sha256": "2a6f010ee5dc32675d1f086cec0ee946b962123cb9e19345c073c00bb5dae367"
+    },
+    {
+      "file": "EUOfficeTiming139.lean",
+      "checks": 128,
+      "readings": 299,
+      "sha256": "69eab4291aa9ef58d9027085cc3a9653101030b3e1a2e401d95a45d9795719ae"
+    },
+    {
+      "file": "EUOfficeTiming140.lean",
+      "checks": 128,
+      "readings": 247,
+      "sha256": "d7b11f0f05b5c1057e4669b574fab4d2b3ce1fd09976c47a5f7fd64210b96542"
+    },
+    {
+      "file": "EUOfficeTiming141.lean",
+      "checks": 128,
+      "readings": 279,
+      "sha256": "b2390f6adfc7948ae9758098558766b00afd837b719ac74669237edd632dd510"
+    },
+    {
+      "file": "EUOfficeTiming142.lean",
+      "checks": 128,
+      "readings": 225,
+      "sha256": "b7e6ca4c23975cc9a3a6f6cf18e24b2e942d661363a606db2541be2d097fab10"
+    },
+    {
+      "file": "EUOfficeTiming143.lean",
+      "checks": 128,
+      "readings": 165,
+      "sha256": "04b209b5f9b3917ec74f40949ec9fc058bdbdad8a33da1d08345afc456e89f25"
+    },
+    {
+      "file": "EUOfficeTiming144.lean",
+      "checks": 128,
+      "readings": 152,
+      "sha256": "f8493ebe9fc39bf94295091ef16a4caa4bf5aaf9a769ae543c3fc428a3a71ccf"
+    },
+    {
+      "file": "EUOfficeTiming145.lean",
+      "checks": 128,
+      "readings": 163,
+      "sha256": "627bc6125e90647cc52aff24d39133a4afd28e7981b5514930021a6d1a5249eb"
+    },
+    {
+      "file": "EUOfficeTiming146.lean",
+      "checks": 128,
+      "readings": 171,
+      "sha256": "22dd8ea8945604bf5bbdac59d8640889389b3ca2ef4fb2343e1225fab7c3224f"
+    },
+    {
+      "file": "EUOfficeTiming147.lean",
+      "checks": 128,
+      "readings": 181,
+      "sha256": "f05a545bc94cf358a54f9b920f7ee3d9318fc15470bbb23c45972efdec2e145d"
+    },
+    {
+      "file": "EUOfficeTiming148.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "b538d1db95ffd03c2d5ffbab9a4cc18cf1dd72e33f41acea2857a383423b18cd"
+    },
+    {
+      "file": "EUOfficeTiming149.lean",
+      "checks": 128,
+      "readings": 234,
+      "sha256": "d891d6550079b7a54fe287aacfac982378c4fe7f8f99810dd573f8e9ae77cb32"
+    },
+    {
+      "file": "EUOfficeTiming150.lean",
+      "checks": 128,
+      "readings": 285,
+      "sha256": "5855d5f9ec7862123abab5d113ddea437db222fa05d215513b75daba60f249b9"
+    },
+    {
+      "file": "EUOfficeTiming151.lean",
+      "checks": 128,
+      "readings": 260,
+      "sha256": "1ad77da0820e579a9c89e733fb68232780ccacc696dbb433a926666bbb6268b3"
+    },
+    {
+      "file": "EUOfficeTiming152.lean",
+      "checks": 128,
+      "readings": 284,
+      "sha256": "b842fbfd61f00fd08cdcf846d2f2c68eb57f82b0acc724e4cea8af09acb93b1a"
+    },
+    {
+      "file": "EUOfficeTiming153.lean",
+      "checks": 128,
+      "readings": 189,
+      "sha256": "cb37c263a424672dba65790330c87e12d04890ab51fdedd1f5917594016907f7"
+    },
+    {
+      "file": "EUOfficeTiming154.lean",
+      "checks": 128,
+      "readings": 176,
+      "sha256": "36e5b613557531f40bfa64cd0c80107a12e9d41a4bc31593c9c354e53829fb08"
+    },
+    {
+      "file": "EUOfficeTiming155.lean",
+      "checks": 128,
+      "readings": 169,
+      "sha256": "962c005ac3653397855963542a17392a8ed8e66b8bb059930bb16accf9c0c098"
+    },
+    {
+      "file": "EUOfficeTiming156.lean",
+      "checks": 128,
+      "readings": 171,
+      "sha256": "d0db16a7b073b9584b01e1d5fd0892f95c6b4a6df95fc24bdb1127cdd2b2d53e"
+    },
+    {
+      "file": "EUOfficeTiming157.lean",
+      "checks": 128,
+      "readings": 184,
+      "sha256": "259ec39bbdb4d7d7e6fcb8db2a95a72b21d6d7103253ee72b07090a28bdcea90"
+    },
+    {
+      "file": "EUOfficeTiming158.lean",
+      "checks": 128,
+      "readings": 166,
+      "sha256": "f9f1a3d8d0c65b9a7490a4812065b3c3bcc498966feeb21110ac18f39fe4c66e"
+    },
+    {
+      "file": "EUOfficeTiming159.lean",
+      "checks": 128,
+      "readings": 257,
+      "sha256": "9baaba34e6bc12df06d6468f3a35fff2fa70d6042bad1e91e918acd0b7919112"
+    },
+    {
+      "file": "EUOfficeTiming160.lean",
+      "checks": 128,
+      "readings": 240,
+      "sha256": "8dcf2cfe218eeb17f808788563b44002b2bd403baa79726b8c3b0ccd624b4ca8"
+    },
+    {
+      "file": "EUOfficeTiming161.lean",
+      "checks": 128,
+      "readings": 240,
+      "sha256": "c4383290840337d5a1bc0e6a7327e6ff2e939422e2882622ddd7feee607c1964"
+    },
+    {
+      "file": "EUOfficeTiming162.lean",
+      "checks": 128,
+      "readings": 254,
+      "sha256": "d3096839b1f69b96b05f7fd67889d6427ce66c497b117c4d1d2da7bb303e42ba"
+    },
+    {
+      "file": "EUOfficeTiming163.lean",
+      "checks": 128,
+      "readings": 175,
+      "sha256": "f2c0718d44819e98d3e0e79b1e0dbceea6b57f82de7edbf0af3a6c43d2a7cb01"
+    },
+    {
+      "file": "EUOfficeTiming164.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "e7d0b71b980f3ca1c2e8f545c916700752b51d9cf575ffe8df04684f01e3fe31"
+    },
+    {
+      "file": "EUOfficeTiming165.lean",
+      "checks": 128,
+      "readings": 191,
+      "sha256": "83435d586439e6e5803378affcfe853cf216bc9f4d9e8fdfe7eecf55e0e2f053"
+    },
+    {
+      "file": "EUOfficeTiming166.lean",
+      "checks": 128,
+      "readings": 189,
+      "sha256": "e37c78b803dc3ad24f097f7bd827e529296e20133c2cd166a5bb7c2234e591f3"
+    },
+    {
+      "file": "EUOfficeTiming167.lean",
+      "checks": 128,
+      "readings": 167,
+      "sha256": "e2497594b705936bef801dd43441c3d6ddd285bce5336ab83d07949dda8efb6e"
+    },
+    {
+      "file": "EUOfficeTiming168.lean",
+      "checks": 128,
+      "readings": 241,
+      "sha256": "9bf3780ecc1d3b729c3d92a15b56a1e86137496cdc9e517e0005a3bdfe57278c"
+    },
+    {
+      "file": "EUOfficeTiming169.lean",
+      "checks": 128,
+      "readings": 288,
+      "sha256": "27a545b7af7da9d2f5075ee8d8ecb7bf30987be3d80fc0964dc2c4c386d36392"
+    },
+    {
+      "file": "EUOfficeTiming170.lean",
+      "checks": 128,
+      "readings": 245,
+      "sha256": "0be1dd9d8b5f4c4d9dd24aa35855bf9ea0405aa44720a1c1cdae4b42fa726f8f"
+    },
+    {
+      "file": "EUOfficeTiming171.lean",
+      "checks": 128,
+      "readings": 260,
+      "sha256": "63043c24fc6e89d13497265444d6f68ac557dd54de35fe2053c7acf43f263521"
+    },
+    {
+      "file": "EUOfficeTiming172.lean",
+      "checks": 128,
+      "readings": 189,
+      "sha256": "fbfe9d90c3811370cb0247dc1a08eef3ba8e3327ed04a6c4d60fd06a6b1ff0cb"
+    },
+    {
+      "file": "EUOfficeTiming173.lean",
+      "checks": 128,
+      "readings": 195,
+      "sha256": "fca299dd969af945c00fa28c930262987afdc96b8c575833ee2407e0b7d83a7a"
+    },
+    {
+      "file": "EUOfficeTiming174.lean",
+      "checks": 128,
+      "readings": 169,
+      "sha256": "035188ef0588819e799921dc2e491df6a3ce46fc3bd324abde7d62d67026136c"
+    },
+    {
+      "file": "EUOfficeTiming175.lean",
+      "checks": 128,
+      "readings": 186,
+      "sha256": "5d6277f39d9aa4b16ca452f201499fe0898b4b3de0958552d6ee88f867cb4559"
+    },
+    {
+      "file": "EUOfficeTiming176.lean",
+      "checks": 128,
+      "readings": 188,
+      "sha256": "5a70291048fadae2187797e3c798d2d83e1687f3d4c2b5dd0f91710dc4331ef1"
+    },
+    {
+      "file": "EUOfficeTiming177.lean",
+      "checks": 128,
+      "readings": 258,
+      "sha256": "62b2805fab0e5a15a73c8208baaefd0f5fce5fdcec7eac27b1f9da93e3d04207"
+    },
+    {
+      "file": "EUOfficeTiming178.lean",
+      "checks": 128,
+      "readings": 226,
+      "sha256": "dd06b5147e07f727598a43b5519fba9625eb34d483415690a6fb811c4da34723"
+    },
+    {
+      "file": "EUOfficeTiming179.lean",
+      "checks": 128,
+      "readings": 240,
+      "sha256": "3325ba11670ec018f947abfe7c1fb12dcb473394e82cca3cdcfe81514bcfecbc"
+    },
+    {
+      "file": "EUOfficeTiming180.lean",
+      "checks": 128,
+      "readings": 255,
+      "sha256": "0353fafc843a918f0839e6a4c32bc7ff347b19bef3bf6afb94401c6f82b8d1e9"
+    },
+    {
+      "file": "EUOfficeTiming181.lean",
+      "checks": 128,
+      "readings": 194,
+      "sha256": "dde0a6507c22b12e6c3e1ad4696dbdb336a7e96f45f23726d18da8b452d3ebe1"
+    },
+    {
+      "file": "EUOfficeTiming182.lean",
+      "checks": 128,
+      "readings": 157,
+      "sha256": "9021dd6edaeade5740377f959a90a14c68c0b072db30338d75dc876912a4ca49"
+    },
+    {
+      "file": "EUOfficeTiming183.lean",
+      "checks": 128,
+      "readings": 186,
+      "sha256": "37fdf50589b7cd7f73fd58181807ea108ae1ea578798c1c1663847720d6d23ba"
+    },
+    {
+      "file": "EUOfficeTiming184.lean",
+      "checks": 128,
+      "readings": 225,
+      "sha256": "94ca1fd5ab68a96b4916c1ad2384d15d792f374cea454fcf66e24358632cb9c1"
+    },
+    {
+      "file": "EUOfficeTiming185.lean",
+      "checks": 128,
+      "readings": 263,
+      "sha256": "f56d448125ed08af0ac8f20a1182031c28e2f4f0a1660ea9e9e7ea384540ac3c"
+    },
+    {
+      "file": "EUOfficeTiming186.lean",
+      "checks": 128,
+      "readings": 280,
+      "sha256": "bc68cd041844e2fb534701b6ce5f296960607acf0471e4f93010ec9e91bacc96"
+    },
+    {
+      "file": "EUOfficeTiming187.lean",
+      "checks": 128,
+      "readings": 220,
+      "sha256": "e4dda581c64604eb8b71b61355ba776e02bfbb21341edd38a4df9a5c706c9666"
+    },
+    {
+      "file": "EUOfficeTiming188.lean",
+      "checks": 128,
+      "readings": 275,
+      "sha256": "71cb19de0b907ab81f1a0cb27121002e6fea788762395f52c27db8040a83a43c"
+    },
+    {
+      "file": "EUOfficeTiming189.lean",
+      "checks": 128,
+      "readings": 171,
+      "sha256": "e110a0afcd67f1b9dfaa7bd53b98c1567fbfa22d644db6881d1ad613867c712a"
+    },
+    {
+      "file": "EUOfficeTiming190.lean",
+      "checks": 128,
+      "readings": 166,
+      "sha256": "4fbbeb9c5e00ef1156527dbecdd033161af1a969da520ca9d4d275a9d3477db5"
+    },
+    {
+      "file": "EUOfficeTiming191.lean",
+      "checks": 128,
+      "readings": 169,
+      "sha256": "f49eafc01f935de8f417ac745956f9a8361f7f97ad2d018ce2051775391f472a"
+    },
+    {
+      "file": "EUOfficeTiming192.lean",
+      "checks": 128,
+      "readings": 205,
+      "sha256": "4ba4ad5f22557009100b43ab68d0b5fc564dbb5b3094a9b9253d924ec2123458"
+    },
+    {
+      "file": "EUOfficeTiming193.lean",
+      "checks": 128,
+      "readings": 211,
+      "sha256": "51b0526440812ee5fe45d9339ff557cebabc1e395a49867bdfc485d9f458a97e"
+    },
+    {
+      "file": "EUOfficeTiming194.lean",
+      "checks": 128,
+      "readings": 249,
+      "sha256": "d2464daa8020b32da03881cd8829f388ae257846b874b2efff615ae5df9984f4"
+    },
+    {
+      "file": "EUOfficeTiming195.lean",
+      "checks": 128,
+      "readings": 284,
+      "sha256": "20f4cf0b2dfbb48a07680893cdb05a96f03d192d6193b0e203fdc454a14261c4"
+    },
+    {
+      "file": "EUOfficeTiming196.lean",
+      "checks": 128,
+      "readings": 266,
+      "sha256": "da4742d8b0d615b468716340f87679681059148a644f8915c414b912517da24d"
+    },
+    {
+      "file": "EUOfficeTiming197.lean",
+      "checks": 128,
+      "readings": 185,
+      "sha256": "5610c438e01c20d7bc53a47520668b9d224aa5fb1628b3fd95968f40dbb1d443"
+    },
+    {
+      "file": "EUOfficeTiming198.lean",
+      "checks": 128,
+      "readings": 178,
+      "sha256": "2830fe48c94c0b0f79e7dfd0c68b255928c6b29042cfbb88410e6c08c51f2b05"
+    },
+    {
+      "file": "EUOfficeTiming199.lean",
+      "checks": 128,
+      "readings": 200,
+      "sha256": "ca8be94f17c71b05c9fb265c7db51cac127b494f0d1ab436eea26ef7b235b8d7"
+    },
+    {
+      "file": "EUOfficeTiming200.lean",
+      "checks": 46,
+      "readings": 64,
+      "sha256": "ded12bfd00d959ae67c7ce52e61850c48a78b3f0b008e69e6176967ee49042f7"
+    }
+  ]
+}

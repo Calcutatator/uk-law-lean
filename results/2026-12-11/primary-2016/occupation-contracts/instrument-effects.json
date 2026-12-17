@@ -1,0 +1,40 @@
+{
+  "wsi/2022/6": {
+    "path": "/changes/affected/wsi/2022/6/data.feed",
+    "total_reported": 80,
+    "unique_entries": 80,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/wsi/2022/6/data.feed?results-count=100",
+        "sha256": "7885cff065057e9ed7cc19c6d94d68e20be0e5780c2a221edf4321978a166b55",
+        "start": 1,
+        "entries": 80,
+        "updated": "2026-12-12T07:54:40.910512Z",
+        "effect_entries": 80
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "wsi/2022/23": {
+    "path": "/changes/affected/wsi/2022/23/data.feed",
+    "total_reported": 67,
+    "unique_entries": 67,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/wsi/2022/23/data.feed?results-count=100",
+        "sha256": "d2ac515ff6b1979e73511ce4796ee5edd603c83e3e35f791e110fa1caf5794fa",
+        "start": 1,
+        "entries": 67,
+        "updated": "2026-12-12T07:55:01.271645Z",
+        "effect_entries": 67
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  }
+}

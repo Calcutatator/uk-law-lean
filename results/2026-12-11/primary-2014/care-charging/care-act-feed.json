@@ -1,0 +1,59 @@
+{
+  "path": "/changes/affected/ukpga/2014/23/data.feed",
+  "total_reported": 517,
+  "unique_entries": 517,
+  "complete": true,
+  "access_blocked": false,
+  "error": "",
+  "pages": [
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100",
+      "sha256": "f191d8f7ba432d88f8a9f04ae834d4b67ffcf92f7cc85adb4c0da76fa3ec350e",
+      "start": 1,
+      "entries": 100,
+      "updated": "2026-12-12T12:38:23.018756Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cfedb372ddcf55c9e9dea6a97ec3b530805ae54517321fe0675b4378954e9e86",
+      "start": 101,
+      "entries": 100,
+      "updated": "2026-12-12T12:38:44.355493Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "8d88cfbd48e3247c78852de162d7746ff28b6b92914591eeca52777aa6cd29f9",
+      "start": 201,
+      "entries": 100,
+      "updated": "2026-12-12T12:39:23.172091Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100&sort=modified&page=4",
+      "sha256": "2426ee5eafc22e926d18a6872da32926add95e16236a61be13afb2596e9440de",
+      "start": 301,
+      "entries": 100,
+      "updated": "2026-12-12T12:40:49.40067Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100&sort=modified&page=5",
+      "sha256": "4369b2a3a784ee593eb7926aa450ff76e8f9f08c129232dabb276e0dcc7f4259",
+      "start": 401,
+      "entries": 100,
+      "updated": "2026-12-12T12:41:26.362154Z",
+      "effect_entries": 100
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/23/data.feed?results-count=100&sort=modified&page=6",
+      "sha256": "d0cac16336ac5c8958f12dc398228c5b8dd0f9aae221e0c647ff3b47ddef00c7",
+      "start": 501,
+      "entries": 17,
+      "updated": "2026-12-12T12:41:50.26651Z",
+      "effect_entries": 17
+    }
+  ],
+  "entry_identity": "atom_id_and_official_effect_uri"
+}

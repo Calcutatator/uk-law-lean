@@ -1,0 +1,941 @@
+{
+  "act": "asp/2009/4",
+  "as_of": "2026-12-11",
+  "controls": {
+    "feeds": {
+      "asp/2009/4": {
+        "complete": true,
+        "count": 3,
+        "path": "/changes/affected/asp/2009/4/data.feed",
+        "sha256": "70568447d0bafb5e9d2251258550966905812129e7061dedfa061f20d3f03124"
+      },
+      "asp/2010/10": {
+        "complete": true,
+        "count": 193,
+        "path": "/changes/affected/asp/2010/10/data.feed",
+        "sha256": "b6ea55277cec64fff300b8d59c3d155e741a76c054672ffe263fa0f727665b9b"
+      },
+      "asp/2011/7": {
+        "complete": true,
+        "count": 28,
+        "path": "/changes/affected/asp/2011/7/data.feed",
+        "sha256": "05120347894a3faf81329c1ad10ead787c9240f4b71d4c60eb965a52c998fe89"
+      },
+      "asp/2017/3": {
+        "complete": true,
+        "count": 1,
+        "path": "/changes/affected/asp/2017/3/data.feed",
+        "sha256": "bb6d41ef1a1bdcfc6dc76fbe10ee9ea640d7d1192caf93f591eff38cc2afb00c"
+      },
+      "ssi/2009/172": {
+        "complete": true,
+        "count": 0,
+        "path": "/changes/affected/ssi/2009/172/data.feed",
+        "sha256": "a77e85e1f2f79a18114b12112a07549258ed09f06194336bacc2a04925b62cd3"
+      },
+      "ssi/2011/268": {
+        "complete": true,
+        "count": 0,
+        "path": "/changes/affected/ssi/2011/268/data.feed",
+        "sha256": "52327b1b804111ae164e7c6804335d78ac59566c6c84c0ed0348f279cd591985"
+      },
+      "ssi/2017/279": {
+        "complete": true,
+        "count": 0,
+        "path": "/changes/affected/ssi/2017/279/data.feed",
+        "sha256": "d87639351459053eb04fd94b392a7573fcfe16a60db7ac5e5dbd94a323bca32c"
+      },
+      "ukpga/1973/52": {
+        "complete": true,
+        "count": 234,
+        "path": "/changes/affected/ukpga/1973/52/data.feed",
+        "sha256": "d3182995f5d7f10a758facf7e3fd5a66e14621b9f54bcd2efe61b93304f0e068"
+      },
+      "ukpga/1991/50": {
+        "complete": true,
+        "count": 37,
+        "path": "/changes/affected/ukpga/1991/50/data.feed",
+        "sha256": "4984bdb8fdb00ee0464873a3cbdfc5ebbba140e2438163a29831930b7ec7d76a"
+      },
+      "ukpga/2018/18": {
+        "complete": true,
+        "count": 68,
+        "path": "/changes/affected/ukpga/2018/18/data.feed",
+        "sha256": "225e12657c254d2426cd022261c366225481964edb3f3f42e927dba91f7f5629"
+      },
+      "ukpga/2021/23": {
+        "complete": true,
+        "count": 56,
+        "path": "/changes/affected/ukpga/2021/23/data.feed",
+        "sha256": "f0a0e994ec75b8c8c01dac079754b91ce9c1a0e6af3056845504223a7e75df20"
+      },
+      "uksi/1999/1379": {
+        "complete": true,
+        "count": 10,
+        "path": "/changes/affected/uksi/1999/1379/data.feed",
+        "sha256": "a2d8f410e664d6132f77ec9fa498225c00e3864556341e28e6374183f8932068"
+      },
+      "uksi/2021/396": {
+        "complete": true,
+        "count": 0,
+        "path": "/changes/affected/uksi/2021/396/data.feed",
+        "sha256": "b12b2c7480818989406daa12f699e4ef0c7e268008632e026e3fef3dd9b2a47e"
+      },
+      "uksi/2021/678": {
+        "complete": true,
+        "count": 0,
+        "path": "/changes/affected/uksi/2021/678/data.feed",
+        "sha256": "079e917b8e5a0ca71378e2e16d375041e0972eb7af6f1108160dac3ca684ac4e"
+      }
+    },
+    "selected": [
+      {
+        "affected": "s. 1",
+        "authority": "ssi/2009/172",
+        "clause": "art. 2",
+        "commencement_refs": [],
+        "day": "2009-06-17",
+        "effect_id": "key-b915c4ff04007b841dcc7481153e551b",
+        "host": "asp/2009/4",
+        "qualifying_refs": [],
+        "type": "coming into force"
+      },
+      {
+        "affected": "s. 2",
+        "authority": "ssi/2009/172",
+        "clause": "art. 2",
+        "commencement_refs": [],
+        "day": "2009-06-17",
+        "effect_id": "key-3340f08f4bf8843a674eae9c1d4d0f8c",
+        "host": "asp/2009/4",
+        "qualifying_refs": [],
+        "type": "coming into force"
+      },
+      {
+        "affected": "s. 3",
+        "authority": "ssi/2009/172",
+        "clause": "art. 2",
+        "commencement_refs": [],
+        "day": "2009-06-17",
+        "effect_id": "key-25ab6cb9c5a6d0abede1089735d266c6",
+        "host": "asp/2009/4",
+        "qualifying_refs": [],
+        "type": "coming into force"
+      },
+      {
+        "affected": "s. 17",
+        "authority": "asp/2009/4",
+        "clause": "s. 3(2)",
+        "commencement_refs": [],
+        "day": "2009-06-17",
+        "effect_id": "key-2763805d4d5b184b566bc1b33c120c7e",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [
+          "asp/2009/4/section/5/2"
+        ],
+        "type": "modified"
+      },
+      {
+        "affected": "s. 18",
+        "authority": "asp/2009/4",
+        "clause": "s. 3(2)",
+        "commencement_refs": [],
+        "day": "2009-06-17",
+        "effect_id": "key-02e7a3eb8cc22261b9375e0ecfb3da9d",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [
+          "asp/2009/4/section/5/2"
+        ],
+        "type": "modified"
+      },
+      {
+        "affected": "s. 18(5)",
+        "authority": "asp/2011/7",
+        "clause": "Sch. 1 para. 2(1)",
+        "commencement_refs": [
+          "ssi/2011/268/article/4"
+        ],
+        "day": "2011-07-07",
+        "effect_id": "key-06cbd2599c05d666501eb64fc5311e11",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [
+          "asp/2011/7/section/17",
+          "asp/2011/7/section/19/2"
+        ],
+        "type": "words substituted"
+      },
+      {
+        "affected": "s. 17A-17D",
+        "authority": "asp/2017/3",
+        "clause": "s. 1",
+        "commencement_refs": [],
+        "day": "2017-10-04",
+        "effect_id": "key-61eb50bd44aee985590b902326824040",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "inserted"
+      },
+      {
+        "affected": "s. 17(1A)",
+        "authority": "ukpga/2018/18",
+        "clause": "Sch. para. 1",
+        "commencement_refs": [],
+        "day": "2021-04-21",
+        "effect_id": "key-84d758733ae9bbfa1879d22b7f6bfb7b",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "inserted"
+      },
+      {
+        "affected": "s. 18(1A)",
+        "authority": "ukpga/2018/18",
+        "clause": "Sch. para. 2",
+        "commencement_refs": [],
+        "day": "2021-04-21",
+        "effect_id": "key-ea03a3ff1f8c5121a3285928ca06616c",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "inserted"
+      },
+      {
+        "affected": "s. 18ZA-18ZC",
+        "authority": "ukpga/2018/18",
+        "clause": "Sch. para. 3",
+        "commencement_refs": [],
+        "day": "2021-04-21",
+        "effect_id": "key-c8e8cb9565066140abf841c27aebca3f",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "inserted"
+      },
+      {
+        "affected": "s. 22(2)",
+        "authority": "ukpga/2018/18",
+        "clause": "Sch. para. 6(a)",
+        "commencement_refs": [],
+        "day": "2021-04-21",
+        "effect_id": "key-e16a71963779db13d1eb70a159463f22",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "words substituted"
+      },
+      {
+        "affected": "s. 22(2)",
+        "authority": "ukpga/2018/18",
+        "clause": "Sch. para. 6(b)",
+        "commencement_refs": [],
+        "day": "2021-04-21",
+        "effect_id": "key-8c14450b65c52e123504b7b42b3139f0",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "words inserted"
+      },
+      {
+        "affected": "s. 19A(1)",
+        "authority": "ukpga/2021/23",
+        "clause": "Sch. 3 para. 1(2)",
+        "commencement_refs": [],
+        "day": "2021-06-30",
+        "effect_id": "key-68aec069a05424e2a66c11cfc819a2a4",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "words inserted"
+      },
+      {
+        "affected": "s. 19AA",
+        "authority": "ukpga/2021/23",
+        "clause": "Sch. 3 para. 1(3)",
+        "commencement_refs": [],
+        "day": "2021-06-30",
+        "effect_id": "key-d10d81701f4bd869c657c155d755475e",
+        "host": "ukpga/1973/52",
+        "qualifying_refs": [],
+        "type": "inserted"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "item": "asp/2010/10",
+      "sha256": "d845d925de7ffdcb3b92eeeb3e239dbfab45cef35d5c2aa3dc8fe8993a88bd48",
+      "url": "https://www.legislation.gov.uk/asp/2010/10/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "asp/2011/7",
+      "sha256": "891be25960e57db47f3d91c54a9d6be04b97fa42cb18296df194f9e3b253ebad",
+      "url": "https://www.legislation.gov.uk/asp/2011/7/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "641d5348f22292db27132ab3f67532a4b5d5dc181967fc6c33768736cb0caab6",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "672b69977dddbef9440542a6e78ef784e360f6cfa6ec20f8127a895e2eafd0af",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/2009-04-17/data.xml",
+      "version": "2009-04-17"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "705045ab85b3b76b6cd5004038e1622b5238bdd07ed10dd7fa9a49f10f5e7375",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/2009-06-16/data.xml",
+      "version": "2009-06-16"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "414a5a187497f2d2a84c45a11fba7197b235031f3e1f407491baa66857741df2",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/2009-06-17/data.xml",
+      "version": "2009-06-17"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "54765d52445ae431c15a158d9cded7d47c82dd555e52bab098dafb93da9a3add",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/2011-10-12/data.xml",
+      "version": "2011-10-12"
+    },
+    {
+      "item": "asp/2009/4",
+      "sha256": "f6c49efb8f4df31dddc3fc788a703d018e453f1b10531189509cf4164708bd2a",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ssi/2009/172",
+      "sha256": "b0c520fc6b8068b3b314dfe7404007d0f2b49fc657eee636e08fa98cccd8dc9c",
+      "url": "https://www.legislation.gov.uk/ssi/2009/172/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "ukpga/1998/46/section/28",
+      "sha256": "43a8bf8560f74ca478ce5d46ac7365e33e7526bfa37fd221ae47811245eb6801",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/46/section/28/2009-04-17/data.xml",
+      "version": "2009-04-17"
+    },
+    {
+      "item": "ukpga/1998/46",
+      "sha256": "57759d3d6ed6fac547d5ae78cf59d0747eada0a6e78d84f4080f016cd8a6ef3c",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/46/2011-10-12/data.xml",
+      "version": "2011-10-12"
+    },
+    {
+      "item": "uksi/1999/1379",
+      "sha256": "88efd387ae69b6b4c92807d10dcc78d9ea427f8e746d9aa3006606215ef801d1",
+      "url": "https://www.legislation.gov.uk/uksi/1999/1379/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "uksi/1998/3178",
+      "sha256": "a9136b43e77a104657f395cb9c893d226beb3d9dbb9b82dab86776aea7a90d7f",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3178/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "asp/2010/10",
+      "sha256": "eabab7ec9050c0653748fae684076fb993f50387e157cc22909246dab0cc7f3c",
+      "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/1973/52",
+      "sha256": "03321d4b84a0d3e39613512f1197bfcb9817f9f4dc5ef2331bf57f33aa56e75f",
+      "url": "https://www.legislation.gov.uk/ukpga/1973/52/2007-10-17/data.xml",
+      "version": "2007-10-17"
+    },
+    {
+      "item": "ukpga/1973/52",
+      "sha256": "6018f533f72b1cb5683f8b3a8533e91631225f8574e513fc26803837c8254970",
+      "url": "https://www.legislation.gov.uk/ukpga/1973/52/2009-06-17/data.xml",
+      "version": "2009-06-17"
+    },
+    {
+      "item": "ukpga/1973/52",
+      "sha256": "714efa135bfe7c7de5d1e9d0e293911847aa6d962950239226c020fd3e29c1d5",
+      "url": "https://www.legislation.gov.uk/ukpga/1973/52/2011-10-12/data.xml",
+      "version": "2011-10-12"
+    },
+    {
+      "item": "ukpga/1973/52",
+      "sha256": "4c560b8e0af6d6f5726fc3df7290b920f484eac69b3f1611bf91e255a7804c5f",
+      "url": "https://www.legislation.gov.uk/ukpga/1973/52/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/1991/50",
+      "sha256": "ea580a80178f67a915f53a33c3d830ba1b35dc0a46d098056f57d0daf0d2cb89",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/50/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "asp/2011/7",
+      "sha256": "ba5c147f251f47fbd5a90e5e4db098a154c94cf827d30dca7f84896e01c3014c",
+      "url": "https://www.legislation.gov.uk/asp/2011/7/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ssi/2011/268",
+      "sha256": "5186fa470d244def016e49b1bba853d688ee69811efaccd3147784ae53f528b9",
+      "url": "https://www.legislation.gov.uk/ssi/2011/268/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "asp/2017/3",
+      "sha256": "b6f40c700c40a816c45ca6232ffaaf9f457b0b67fd4745182b39b56e73b72276",
+      "url": "https://www.legislation.gov.uk/asp/2017/3/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ssi/2017/279",
+      "sha256": "dd5ae75bc70a593e8c647f1d807be46cf2832f9d13485816e4b8df5362ec4e7a",
+      "url": "https://www.legislation.gov.uk/ssi/2017/279/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "ukpga/2018/18",
+      "sha256": "3cfae9a0a0c280c5694d2aef5755c917980b289c8d6891c7bfbd18ea05c891a1",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/18/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "uksi/2021/396",
+      "sha256": "7cbc5cb0bffddbf344374e9d5b1bc76868c36c046376fbe57fb891aa7420a3e2",
+      "url": "https://www.legislation.gov.uk/uksi/2021/396/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "ukpga/2021/23",
+      "sha256": "b04fbcb5ee62fb0ae6716c4927cb1b55f6821c2d7846f2c0c36d10e50d6b0ef1",
+      "url": "https://www.legislation.gov.uk/ukpga/2021/23/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "uksi/2021/678",
+      "sha256": "11de912d8ba63e9df44a3845ec084f6f49e776e6fce6324279fd2d1c171eb948",
+      "url": "https://www.legislation.gov.uk/uksi/2021/678/made/data.xml",
+      "version": "made"
+    }
+  ],
+  "judgments": {
+    "uksc-2011-0108": {
+      "citation": "[2011] UKSC 46",
+      "docket": {
+        "judgment_dates": [
+          "12 October 2011"
+        ],
+        "key": "uksc-2011-0108",
+        "sha256": "5ffdb3f896f0eb483b17a46fceb9435b4c86a61ad160a510f295b2986d4b0415",
+        "title": "AXA General Insurance Limited and others (Appellants) v The Lord Advocate and others (Respondents) (Scotland)",
+        "url": "https://supremecourt.uk/cases/uksc-2011-0108"
+      },
+      "findings": {
+        "allowClaimantParticipation": true,
+        "article6Renewed": false,
+        "directlyAffected": true,
+        "dismissInsurers": true,
+        "fairBalance": true,
+        "interference": true,
+        "lawful": true,
+        "legitimateAim": true,
+        "victim": true
+      },
+      "pdf": "https://supremecourt.uk/uploads/uksc_2011_0108_judgment_46e9d642b2.pdf",
+      "pdf_pages": 74,
+      "quoted_act": {
+        "matched_in_order": [
+          "section/1/1",
+          "section/1/2",
+          "section/1/3",
+          "section/1/4",
+          "section/2/1",
+          "section/2/2",
+          "section/2/2/a",
+          "section/2/2/b",
+          "section/2/3",
+          "section/2/4",
+          "section/2/5",
+          "section/3/1",
+          "section/3/1/a",
+          "section/3/1/a/i",
+          "section/3/1/a/ii",
+          "section/3/1/b",
+          "section/3/2",
+          "section/4/1",
+          "section/4/2",
+          "section/4/3",
+          "section/4/3/a",
+          "section/4/3/b",
+          "section/5/1",
+          "section/5/2"
+        ],
+        "paragraph": 13
+      },
+      "selected": {
+        "112": {
+          "normalized_sha256": "a41760e046a9ba5a86d0d07fc383d41aabd2e27f44c4dae006db590af26d8ef4",
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "printed_pages": [
+            45,
+            46
+          ]
+        },
+        "115": {
+          "normalized_sha256": "69f705b607cd167a6bfaa1b8cc2a4eee1db515090e8a43ddc9fcb53b565be0b8",
+          "pdf_pages": [
+            48
+          ],
+          "printed_pages": [
+            47
+          ]
+        },
+        "116": {
+          "normalized_sha256": "0c9b982af1968c63e482ed4de29cda450c05267b4e0425c94cedf23f1b84ccbe",
+          "pdf_pages": [
+            48
+          ],
+          "printed_pages": [
+            47
+          ]
+        },
+        "117": {
+          "normalized_sha256": "568573947f77765cd31322c3b226b706c1dc6c363cce7f9a6861655cc39e189c",
+          "pdf_pages": [
+            48
+          ],
+          "printed_pages": [
+            47
+          ]
+        },
+        "12": {
+          "normalized_sha256": "c6dcc06d0e1a8ace6f5930b94e343ce7ac40e3761ba441b8b41e672782913ca7",
+          "pdf_pages": [
+            7
+          ],
+          "printed_pages": [
+            6
+          ]
+        },
+        "123": {
+          "normalized_sha256": "769d8cdf2ed478298ea16a7b1ea8b199d207289db6e4f4656bf39a663e90e147",
+          "pdf_pages": [
+            51,
+            52
+          ],
+          "printed_pages": [
+            50,
+            51
+          ]
+        },
+        "13": {
+          "normalized_sha256": "cefdc0e8e9b3da489c3b9e496f2b4755e1a96cf01a0d3cd37c0a624701bcc088",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ],
+          "printed_pages": [
+            6,
+            7,
+            8
+          ]
+        },
+        "134": {
+          "normalized_sha256": "34852b2b84675c1d1537b43172676e9d65818f1153352844a1015293699416f5",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ]
+        },
+        "154": {
+          "normalized_sha256": "434f9d03eed151152582c4824e3a21ea7fc76c4cf3c5fb834dbf3c839300ca89",
+          "pdf_pages": [
+            64
+          ],
+          "printed_pages": [
+            63
+          ]
+        },
+        "17": {
+          "normalized_sha256": "61efa20dcac01888da56649d79bdf610194b67518af66054130165f8908bffdf",
+          "pdf_pages": [
+            10,
+            11
+          ],
+          "printed_pages": [
+            9,
+            10
+          ]
+        },
+        "175": {
+          "normalized_sha256": "cc0768c4866dc797205b85fdb517826fb4092ac1ba21630e9a93cf32655ac3bd",
+          "pdf_pages": [
+            73
+          ],
+          "printed_pages": [
+            72
+          ]
+        },
+        "176": {
+          "normalized_sha256": "1d598b3d7a4d6b3d4c1a7b3e1c6d51b0bca5dda7d760dbceeaef7f3457b106a4",
+          "pdf_pages": [
+            73,
+            74
+          ],
+          "printed_pages": [
+            72,
+            73
+          ]
+        },
+        "177": {
+          "normalized_sha256": "22af018e37ad733858eba7a4c4ed0eaf272e66036aff1d9c39d357e0a33087f3",
+          "pdf_pages": [
+            74
+          ],
+          "printed_pages": [
+            73
+          ]
+        },
+        "28": {
+          "normalized_sha256": "3cef8b727775828077734e6e0c18be8e9021ee68ffd4c915b46087f29e7ff681",
+          "pdf_pages": [
+            15
+          ],
+          "printed_pages": [
+            14
+          ]
+        },
+        "33": {
+          "normalized_sha256": "bdcb7d24fed868a16b97dd56da7ecb254ef2342124a33531384270527abf00d7",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "printed_pages": [
+            16,
+            17
+          ]
+        },
+        "35": {
+          "normalized_sha256": "b274e0f6fb0ad6e5d39a9edd1dc91adabea910f794ddfeee9c390ec5f53f8106",
+          "pdf_pages": [
+            18,
+            19
+          ],
+          "printed_pages": [
+            17,
+            18
+          ]
+        },
+        "40": {
+          "normalized_sha256": "8ec02e4cd1e538638bcd19ae4b80884365737e9bab6b41fc702a09d134cbb790",
+          "pdf_pages": [
+            20
+          ],
+          "printed_pages": [
+            19
+          ]
+        },
+        "41": {
+          "normalized_sha256": "40fc473bc12e6b4a009c34fb9802973a28a39ed2576c4d73771dafcf5543b715",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "printed_pages": [
+            19,
+            20
+          ]
+        },
+        "52": {
+          "normalized_sha256": "4d32bce3d17ca48467f10476f729204ed1b0a5ae991c834ccaf8bd4ba8a9adb5",
+          "pdf_pages": [
+            25
+          ],
+          "printed_pages": [
+            24
+          ]
+        },
+        "64": {
+          "normalized_sha256": "9832885ccebbdd181cef01b9eff4ba28563f8f1d791291b43841142e231c69f1",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ]
+        },
+        "65": {
+          "normalized_sha256": "0edc4432de34aa8913334fb71fbf7f37342126191423c7c6a569b7faa40ddf91",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ]
+        },
+        "76": {
+          "normalized_sha256": "397aeef8a5dc0a896ae3198755c9ff8de863d1474defb214647240fc052742be",
+          "pdf_pages": [
+            33
+          ],
+          "printed_pages": [
+            32
+          ]
+        },
+        "84": {
+          "normalized_sha256": "b94ebffd1db3137af0ae4637a4432598c1f45c12e82a2ffbf6db92338412481e",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "printed_pages": [
+            35,
+            36
+          ]
+        },
+        "85": {
+          "normalized_sha256": "661c9034c899b336736c2619907e204f206faebbb442beb36734766e33aa64b5",
+          "pdf_pages": [
+            37
+          ],
+          "printed_pages": [
+            36
+          ]
+        }
+      },
+      "sha256": "a162a89c469d7d4c7d071ac2d8d94020cf701e41d2baf0f794ed80751b2e1fc4",
+      "total_paragraphs": 177
+    },
+    "uksc-2014-0043": {
+      "citation": "[2015] UKSC 3",
+      "docket": {
+        "judgment_dates": [
+          "9 February 2015"
+        ],
+        "key": "uksc-2014-0043",
+        "sha256": "bbade25cab7468847bf05276809bed61cd4994c0839bdb21e7d6ab47716780f3",
+        "title": "Recovery of Medical Costs for Asbestos Diseases (Wales) Bill - Reference by the Counsel General for Wales",
+        "url": "https://supremecourt.uk/cases/uksc-2014-0043"
+      },
+      "pdf": "https://supremecourt.uk/uploads/uksc_2014_0043_judgment_91bf92cfca.pdf",
+      "pdf_pages": 56,
+      "selected": {
+        "139": {
+          "normalized_sha256": "0df808ca05ea520a149a07f6aaea8b701968b9877a7ceea9e6ec388cfe274ad2",
+          "pdf_pages": [
+            56
+          ],
+          "printed_pages": [
+            55
+          ]
+        },
+        "60": {
+          "normalized_sha256": "3e02e1d06663f8679ea501683aae7094d9b64daed660dff671b6b139d0fd87e4",
+          "pdf_pages": [
+            28
+          ],
+          "printed_pages": [
+            27
+          ]
+        },
+        "61": {
+          "normalized_sha256": "7b9b8328baf88b6e8b2724f77d0170e6f173532dd86569e81e227a742f766d2b",
+          "pdf_pages": [
+            29
+          ],
+          "printed_pages": [
+            28
+          ]
+        },
+        "62": {
+          "normalized_sha256": "81f46c832440e2935fdaaa62e5ec445bf37c3879a3f1d26a3cf760f369bf7b8b",
+          "pdf_pages": [
+            29
+          ],
+          "printed_pages": [
+            28
+          ]
+        },
+        "63": {
+          "normalized_sha256": "7e2046f2fbd9a67f0b0534641bc5e8850b0369e8945ec0e56b454c11756135d5",
+          "pdf_pages": [
+            30
+          ],
+          "printed_pages": [
+            29
+          ]
+        },
+        "69": {
+          "normalized_sha256": "79af27dd88f099ca3c965f2714d9f8e01e86e01ea0a86cad40faa62a164ee735",
+          "pdf_pages": [
+            33
+          ],
+          "printed_pages": [
+            32
+          ]
+        },
+        "70": {
+          "normalized_sha256": "b18b8579af9572425c62318d38df3c4775ed486ff3ef4183a7195980c473effa",
+          "pdf_pages": [
+            33
+          ],
+          "printed_pages": [
+            32
+          ]
+        },
+        "71": {
+          "normalized_sha256": "cf982d6924399cb8f22f321a587149c69c2d7fc732fed02b9ffe9ac2503ce50d",
+          "pdf_pages": [
+            33
+          ],
+          "printed_pages": [
+            32
+          ]
+        }
+      },
+      "sha256": "6457ed901512187802ffbcb7fb2156fbea6311320fc828d5c49ffa226ae7f253",
+      "total_paragraphs": 140,
+      "treatment": "Different Welsh Bill. No automatic transfer of the Scottish fair-balance conclusion."
+    }
+  },
+  "limitation": {
+    "baseline": "2009-06-17",
+    "baseline_addresses": 25,
+    "cross_reference": "ukpga/1973/52",
+    "dated_addresses": 27,
+    "differences_from_baseline": {
+      "2007-10-17": [],
+      "2011-10-12": [
+        "section/18/5"
+      ],
+      "2026-12-11": [
+        "section/17/1A",
+        "section/18/1A",
+        "section/18/5",
+        "section/19A/1",
+        "section/22/2"
+      ]
+    },
+    "paragraph_d_omission": "from “accepted the” to the end of paragraph (d)",
+    "relative_transition": "2006-05-04",
+    "special_regimes_reserved": [
+      "17A–D",
+      "18ZA–ZC",
+      "19AA"
+    ]
+  },
+  "prints": {
+    "Explanatory Note": {
+      "illustration": {
+        "hypothetical_start_of_action": "2008-01-15",
+        "hypothetical_trigger": "2004-12-01",
+        "page": 2,
+        "paragraph": 7
+      },
+      "pages": 4,
+      "sha256": "85d8154097ac2af6bdad1e865537e3b3558891123eaf41891158034d2019077c",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/pdfs/aspen_20090004_en.pdf"
+    },
+    "Print Version": {
+      "matched_in_order": [
+        "section/1/1",
+        "section/1/2",
+        "section/1/3",
+        "section/1/4",
+        "section/2/1",
+        "section/2/2",
+        "section/2/2/a",
+        "section/2/2/b",
+        "section/2/3",
+        "section/2/4",
+        "section/2/5",
+        "section/3/1",
+        "section/3/1/a",
+        "section/3/1/a/i",
+        "section/3/1/a/ii",
+        "section/3/1/b",
+        "section/3/2",
+        "section/4/1",
+        "section/4/2",
+        "section/4/3",
+        "section/4/3/a",
+        "section/4/3/b",
+        "section/5/1",
+        "section/5/2"
+      ],
+      "pages": 2,
+      "sha256": "432316788c6ac51917c4c9e7422af77753977a95307e0bf319338b1d014f67a1",
+      "url": "https://www.legislation.gov.uk/asp/2009/4/pdfs/asp_20090004_en.pdf"
+    }
+  },
+  "timing": {
+    "appointments": {
+      "asp/2009/4": {
+        "authority": "ssi/2009/172",
+        "clause": "article-2",
+        "clause_sha256": "0db79ab3108183de1707ccbd873943772996f4952f3c01a1dbd70abf86fb630a",
+        "day": "2009-06-17",
+        "made": "2009-04-29",
+        "power": "4(1)"
+      },
+      "asp/2011/7": {
+        "authority": "ssi/2011/268",
+        "clause": "article-3",
+        "clause_sha256": "69007249c312e9b7640cf5443817c58017c00048d70a20881f34887825d648ad",
+        "day": "2011-07-07",
+        "made": "2011-06-15",
+        "power": "19(3)"
+      },
+      "asp/2017/3": {
+        "authority": "ssi/2017/279",
+        "clause": "regulation-2",
+        "clause_sha256": "64870f50769e2d1266014efa8f07edacd112ac277158af07f1eae480b0fcaf2a",
+        "day": "2017-10-04",
+        "made": "2017-09-04",
+        "power": "2(2)"
+      },
+      "ukpga/2018/18": {
+        "authority": "uksi/2021/396",
+        "clause": "regulation-3",
+        "clause_sha256": "cc14b6a3d389a9dbd41a02dd714c9c0620a55ad017202b2055b6949198f69e5d",
+        "day": "2021-04-21",
+        "made": "2021-03-24",
+        "power": "21(1)"
+      },
+      "ukpga/2021/23": {
+        "authority": "uksi/2021/678",
+        "clause": "regulation-2",
+        "clause_sha256": "517ba0ea427d49e8511a1013003540a963c1b5f6629727b5d36fa93a4f5722d1",
+        "day": "2021-06-30",
+        "made": "2021-06-07",
+        "power": "14(2)"
+      }
+    },
+    "assent": "2009-04-17",
+    "by_assent": [
+      "4(1)",
+      "5"
+    ],
+    "by_order": [
+      "1",
+      "2",
+      "3",
+      "4(2)",
+      "4(3)"
+    ],
+    "extent": "S",
+    "interpretation_cutover": "2010-06-04",
+    "omission": {
+      "days_inclusive": 610,
+      "first": "2007-10-17",
+      "last": "2009-06-17"
+    }
+  }
+}

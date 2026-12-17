@@ -1,0 +1,1423 @@
+{
+  "as_of": "2026-12-11",
+  "court": {
+    "cases": {
+      "essop": {
+        "article": "s.39(2)(b)",
+        "decision": "allowAndRemit",
+        "groups": {
+          "from35": "age",
+          "pooledEthnicity": "race"
+        },
+        "individual_test_dates": null,
+        "merits": "openQuestions",
+        "minimum_age": 35,
+        "pass_ratio_per_thousand": {
+          "from35": 374,
+          "pooledEthnicity": 403
+        },
+        "reported_chance_per_thousand": 1,
+        "study_year": 2010
+      },
+      "naeem": {
+        "article": "s.39(2)(a)",
+        "average_basic_pay_gbp": {
+          "christian": 33811,
+          "muslim": 31847
+        },
+        "decision": "dismiss",
+        "difference_gbp": 1964,
+        "ground_modelled": "religion",
+        "merits": "justified",
+        "pay_day": "2011-04-01"
+      }
+    },
+    "citation": "[2017] UKSC 27",
+    "day": "2017-04-05",
+    "dockets": [
+      {
+        "judgment_dates": [
+          "5 April 2017"
+        ],
+        "key": "uksc-2015-0161",
+        "sha256": "bc00467c0baeca4abb2a6aeb4c6ca462c5ba95a8c41ec873b9612c28f7508d49",
+        "title": "Essop and others (Appellants) v Home Office (UK Border Agency) (Respondent)",
+        "url": "https://supremecourt.uk/cases/uksc-2015-0161"
+      },
+      {
+        "judgment_dates": [
+          "5 April 2017"
+        ],
+        "key": "uksc-2016-0005",
+        "sha256": "ff680e37f59470566aa4acf250703492dc2e79b490427a5d08fd8b279fa2e932",
+        "title": "Naeem (Appellant) v Secretary of State for Justice (Respondent)",
+        "url": "https://supremecourt.uk/cases/uksc-2016-0005"
+      }
+    ],
+    "paragraphs": {
+      "1": {
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          2
+        ],
+        "text_sha256": "7ab316b1f3c71f6d18ff63597d3b376cee557447bda1639edb3be5a399067ed8"
+      },
+      "10": {
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          5
+        ],
+        "text_sha256": "856b85b5cfe990a1ea0916b6c702e9b544ac8db26e0272b9e85e6d0823b528da"
+      },
+      "11": {
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          5
+        ],
+        "text_sha256": "41c504adaf577c9a36bfe4f0183a1b9598f042b583982896db4945f6a82459c3"
+      },
+      "12": {
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          6
+        ],
+        "text_sha256": "611572f7d0cc164ec4c83651caf07cc85d30fa1c639e097b3b6d8436be968a92"
+      },
+      "13": {
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          6
+        ],
+        "text_sha256": "3f77cba3b0324f0b56e6f0204585f3b33212389e2deb585af2c595738d405034"
+      },
+      "14": {
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          6
+        ],
+        "text_sha256": "eec0d9ef6a9ca0a378e01b55e7c6a7040d97ac1a60a7628a221cfaa4d36b28c4"
+      },
+      "15": {
+        "pdf_pages": [
+          7,
+          8
+        ],
+        "printed_pages": [
+          6,
+          7
+        ],
+        "text_sha256": "06296c4de4320402aab2a0c6085a2cbcae071ef2f8248ce99fdf9ca00e0f8d1e"
+      },
+      "16": {
+        "pdf_pages": [
+          8
+        ],
+        "printed_pages": [
+          7
+        ],
+        "text_sha256": "49e62db5a256ac0138c159f137a3b8db49b365aacf00964130ef4d133c80d1f5"
+      },
+      "17": {
+        "pdf_pages": [
+          8
+        ],
+        "printed_pages": [
+          7
+        ],
+        "text_sha256": "16abcb218c0aade4a24ff3ee78f0eaa0aa2184b69766a58060143c924ebe28ed"
+      },
+      "18": {
+        "pdf_pages": [
+          9
+        ],
+        "printed_pages": [
+          8
+        ],
+        "text_sha256": "2bb529e9fa7df29be2f2434c25638b02c1fad0171626df69b5120a586eda2e62"
+      },
+      "19": {
+        "pdf_pages": [
+          9
+        ],
+        "printed_pages": [
+          8
+        ],
+        "text_sha256": "e4f0c00584ec49bf9e5ce56517810affca17129ef38c2c7aa5077a5eee434496"
+      },
+      "2": {
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          2,
+          3
+        ],
+        "text_sha256": "45b3b46ad9c16492d433f3cd8b50b514848f9b65d3d34730c50da2f838ff4ec6"
+      },
+      "20": {
+        "pdf_pages": [
+          10
+        ],
+        "printed_pages": [
+          9
+        ],
+        "text_sha256": "db8930c4e41851cbead2b722ad0e5541ad5632318781d0a7e904201dff05c16d"
+      },
+      "21": {
+        "pdf_pages": [
+          10
+        ],
+        "printed_pages": [
+          9
+        ],
+        "text_sha256": "c8f9789e370e2e06c41aa1f4d273beee346334d60e1e749fe215eadc55583662"
+      },
+      "22": {
+        "pdf_pages": [
+          10,
+          11
+        ],
+        "printed_pages": [
+          9,
+          10
+        ],
+        "text_sha256": "0561482a9fb0e0f0bc7546d6056ece53d11e1cc544ca05f2b33e6fcaced63551"
+      },
+      "23": {
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          10
+        ],
+        "text_sha256": "efe1ee80c3b3e2825542bfcc1e703e42c8991a11e3ad31c69413f061448c0d75"
+      },
+      "24": {
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          10
+        ],
+        "text_sha256": "45d5b680231f6bb653f8067e7e2c6240b9f718c45daa288ece550fda70b1990f"
+      },
+      "25": {
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          10
+        ],
+        "text_sha256": "ce3970ea822929e56d3fe42773ea73d628a42c08f3a2b5b7caf01d14d4a99413"
+      },
+      "26": {
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          11
+        ],
+        "text_sha256": "ac229dcf4f5edb287645b2db01a23a17c3b8cd64e6321400b583ed82f001643f"
+      },
+      "27": {
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          11
+        ],
+        "text_sha256": "40ae36f03edc1e69a39a662b4546d761b3235c53cdaa319e974e1dd570ac1539"
+      },
+      "28": {
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          11
+        ],
+        "text_sha256": "41763d797c4024f0970d435c3cb2d28a625157ebd5692954144e19bfe9cf25ad"
+      },
+      "29": {
+        "pdf_pages": [
+          13
+        ],
+        "printed_pages": [
+          12
+        ],
+        "text_sha256": "faca657a728ec91373ebd2439a693394c422ff2a10da0f875a169373984be498"
+      },
+      "3": {
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          3
+        ],
+        "text_sha256": "822a2f37c1146976fa3dbc62460f4c5c58e710b68de9b086d2b945991c23e4f9"
+      },
+      "30": {
+        "pdf_pages": [
+          13
+        ],
+        "printed_pages": [
+          12
+        ],
+        "text_sha256": "57579d2d6bb05baab6b1e471874325d987fffbb2391d0f48867be2dbaddc986e"
+      },
+      "31": {
+        "pdf_pages": [
+          13
+        ],
+        "printed_pages": [
+          12
+        ],
+        "text_sha256": "0e9e070e0ffeb45d639f09f1587bbbc9647cd287e0a594b96001c7a70995aaf5"
+      },
+      "32": {
+        "pdf_pages": [
+          13,
+          14
+        ],
+        "printed_pages": [
+          12,
+          13
+        ],
+        "text_sha256": "526c40dd472c294e69a3f75e2ec4a17249f64e10465036a7952c013aecc8e9f2"
+      },
+      "33": {
+        "pdf_pages": [
+          14
+        ],
+        "printed_pages": [
+          13
+        ],
+        "text_sha256": "1f600f0da9554df8e4b1b208c7d057c7742ae253235edb53e291d2ce9af36556"
+      },
+      "34": {
+        "pdf_pages": [
+          14
+        ],
+        "printed_pages": [
+          13
+        ],
+        "text_sha256": "c8f49cd01a236dab29f4b900cc95a6f28937f71b2d8c77a31b08f5ba20b8de83"
+      },
+      "35": {
+        "pdf_pages": [
+          14,
+          15
+        ],
+        "printed_pages": [
+          13,
+          14
+        ],
+        "text_sha256": "dd8e19b6279df4f18891e53f1294b513ac0b773834e1233f47a09e28ced7440c"
+      },
+      "36": {
+        "pdf_pages": [
+          15
+        ],
+        "printed_pages": [
+          14
+        ],
+        "text_sha256": "c5aae3be5e13b07fb29a287caca57ddc4f9dd7685e28fc4e1769d714d5fa9d47"
+      },
+      "37": {
+        "pdf_pages": [
+          15
+        ],
+        "printed_pages": [
+          14
+        ],
+        "text_sha256": "ce1f4043241a71a511d722d43847f6aa86f155aceec40c154417047f576d1e9e"
+      },
+      "38": {
+        "pdf_pages": [
+          15
+        ],
+        "printed_pages": [
+          14
+        ],
+        "text_sha256": "b2e73a10cda4da4c58bca4ec90e5d326d70d2836a89b15b0b7d93cdc20781eb4"
+      },
+      "39": {
+        "pdf_pages": [
+          15,
+          16
+        ],
+        "printed_pages": [
+          14,
+          15
+        ],
+        "text_sha256": "94e18bc0e4a3b340f75e3fbc7c8bfe0553d6687d83020036f58fb90f27ef3c00"
+      },
+      "4": {
+        "pdf_pages": [
+          4,
+          5
+        ],
+        "printed_pages": [
+          3,
+          4
+        ],
+        "text_sha256": "a32ee4c1f90f210c26f884ae68a709bf905f439ccfa8d9d761b62c8ea298815b"
+      },
+      "40": {
+        "pdf_pages": [
+          16
+        ],
+        "printed_pages": [
+          15
+        ],
+        "text_sha256": "84830882b78f9ab5882971aca63c839228128ae429e95b8529c9e1622641d008"
+      },
+      "41": {
+        "pdf_pages": [
+          16
+        ],
+        "printed_pages": [
+          15
+        ],
+        "text_sha256": "0ca4554e067da366fe8e7e2a4f81669c3936bca5262853dfaa79f26cc5359c37"
+      },
+      "42": {
+        "pdf_pages": [
+          17
+        ],
+        "printed_pages": [
+          16
+        ],
+        "text_sha256": "e004461bd93cef8157b8874562c7142584eae7a1b050c3cdb4894229b7fc2f91"
+      },
+      "43": {
+        "pdf_pages": [
+          17
+        ],
+        "printed_pages": [
+          16
+        ],
+        "text_sha256": "5035b2085b3abcdac569c8adce40de9b9154a2c80f156249ea805338fc70d613"
+      },
+      "44": {
+        "pdf_pages": [
+          17
+        ],
+        "printed_pages": [
+          16
+        ],
+        "text_sha256": "03b1e1aeef9aa4703ca99c085f29c2b6c9401a8e794b45d59fc60cbbb0745534"
+      },
+      "45": {
+        "pdf_pages": [
+          17
+        ],
+        "printed_pages": [
+          16
+        ],
+        "text_sha256": "0ed13487c6f4cb82a9b2fea6faf8723ea10302085ffe494307ed170e90c18a24"
+      },
+      "46": {
+        "pdf_pages": [
+          17,
+          18
+        ],
+        "printed_pages": [
+          16,
+          17
+        ],
+        "text_sha256": "3f9890c068ab0cef85d541ee1a29ce7203545766690cf371656a00fdea7c6afb"
+      },
+      "47": {
+        "pdf_pages": [
+          18
+        ],
+        "printed_pages": [
+          17
+        ],
+        "text_sha256": "ba523229ecfe5c4302958bcb78518edff5fe373b5583368943dfe08a5cdbbb0b"
+      },
+      "48": {
+        "pdf_pages": [
+          18
+        ],
+        "printed_pages": [
+          17
+        ],
+        "text_sha256": "fce55e56fe5e6ba97a57356f10f7a58204eccc43a96eac87c52d52dd874e994b"
+      },
+      "5": {
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [
+          4
+        ],
+        "text_sha256": "7b4df0f0e0080059d27161c6ee4e43ced5b726139d5c031c72117a8d3df42e9f"
+      },
+      "6": {
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [
+          4
+        ],
+        "text_sha256": "2debd1f8cb2e78064bfba966e0236b18aa3ff336e0aeacdbd05fabd2db838de6"
+      },
+      "7": {
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [
+          4
+        ],
+        "text_sha256": "090e75258d1a4dcaedcaf8299bb892084a34cf91649fcb21629e5d0992fe5136"
+      },
+      "8": {
+        "pdf_pages": [
+          5,
+          6
+        ],
+        "printed_pages": [
+          4,
+          5
+        ],
+        "text_sha256": "e420ebce89af5d9ba725d5c76a3c01f0baa371bd1528fe94ebc311120c2784f3"
+      },
+      "9": {
+        "pdf_pages": [
+          6
+        ],
+        "printed_pages": [
+          5
+        ],
+        "text_sha256": "8077fe0c30715a7aa222e1a8e266e87680fa89bc41b8bdb34890d4ed5933b760"
+      }
+    },
+    "section19_quotation": {
+      "addresses": [
+        "section/19/1",
+        "section/19/2",
+        "section/19/2/a",
+        "section/19/2/b",
+        "section/19/2/c",
+        "section/19/2/d"
+      ],
+      "normalized_sha256": "b8fe9a3b469893f40a9d6364f1a9eec09ecddc17c0e5320102920a768028b1e1",
+      "paragraph": 2
+    },
+    "sha256": "a575cac7025572fc050987b857dcc1697f8a886fbb9b80ded9ea53db15b98c3f",
+    "url": "https://supremecourt.uk/uploads/uksc_2015_0161_judgment_e9fb892e8c.pdf"
+  },
+  "dependency_sha256": "760be8e79b704025a2aea5262e2caae0a23593e2bc9ced5e77add6788d9ec2fa",
+  "kernel_examples": 78,
+  "legislation": {
+    "clause_hashes": {
+      "amended": {
+        "section/10/1": "a6d5e7eca310f786940b5989750f1e9f0e47f70c7c67d8724b5ff06fbb017b70",
+        "section/10/2": "1dd25702ad4869ba775b6ed0eceec70dbc5e58722813f0cb23fd32c205d8fd5d",
+        "section/10/3": "a993837efc647d09448ff893b485940badbc370869b307f6c7964539364e9748",
+        "section/10/3/a": "a37ef9776d1c951d77dc3095356d31963594b7033925a43d025bdd42d556abdd",
+        "section/10/3/b": "707a5c4edf6652d79b41fb0e21db352c0f1f56d012a4af8b004958d7244fae87",
+        "section/136/1": "005a1ac61df268691b0e36167e46111a1fae4e9d519aa5b9b169eed9f9176ceb",
+        "section/136/2": "f4defdc40999ebf4ec7a8d1e0dde3e5193eb2241677804646952c7fe3a6dcba8",
+        "section/136/3": "19696aae20a761a4ac8e97b24d2e18be80f63f3cc91648b7924bad244da24663",
+        "section/136/5": "4d02009499cd5da052ba8718eb39112c871d3ac1f0146a5d1c18efd5b6de080d",
+        "section/136/6": "59776d6fa497398b2c23a41f9c92fc60047a7761c1d780de822db97abf630c0b",
+        "section/136/6/a": "c00bcb5d5cef49c7e838f3717c8222a2435f55d263f6aa5405d1b95cc87b3e69",
+        "section/19/1": "bbc63c50958d1491da517f42d920b25532cd6b9f85c2e399a9b61071f8f9b596",
+        "section/19/2": "acebb2dcc2acd03c9f72c061e61746eb8109d393612a4bead1f481719652fad3",
+        "section/19/2/a": "792d28a7a138b1047543f6e61ceef0c83a9345f5290e9eeda0b17a86167ef1c1",
+        "section/19/2/b": "6974b6c85f7cb13bd87387df3af90872e11e0a112c7c6e74698e6bae76380f15",
+        "section/19/2/c": "22a500238c1243d0a20da7726e30e89d4f55c4aa5223856c3a3ac44a248013a1",
+        "section/19/2/d": "b2a57cfcddf61945390bb71d8ca50abf71c240ab9924e05939f4fb622f1f88ed",
+        "section/19/3": "c05b079e93d29e147ab174bae5cd608ee58a0b81577e43ba3f138deac6cceefa",
+        "section/19A/1": "1cb57cbdb9758f9efb4e521169adb1eb51363e6416d3ce9128b6d90239840d3d",
+        "section/19A/1/a": "65f7a869d02c8396194de5da9c09be13515c541e07d43ef2f84728d749a8e70e",
+        "section/19A/1/b": "2f800d063beed4b7a2de0c4eb7d436b49476f5dee62c700da974b1a5720bfd1c",
+        "section/19A/1/b/i": "240c014d37bc0bd8d88df38c8bb9bc701f595a335a443cf64b66defcb027a9b9",
+        "section/19A/1/b/ii": "e266df147d86713a1357a82f7674590f37dd7545f872b7ac5fd1a8cc098034aa",
+        "section/19A/1/c": "bc3affd0d16dad96b400df7ae8084f0bafde01d48b3d95ef4ab2f12d5078370a",
+        "section/19A/1/d": "1c56e1e5fc94ed80c34683bac17d68e98fd82b7a78d8b0a6854e3cb6cbf71604",
+        "section/19A/1/e": "0da1adeeadffb8131fc8f40a91637ed5a9ea841de17e1829c42feb3870a2c712",
+        "section/19A/1/f": "f7d81b741e9f214d2952a633f70d81f7fa4322fa1e917919e4c029c213f9e19f",
+        "section/19A/2": "f97a6030e8f609be83f74e5784bdb9cddba0d08c8cd58fc780d84f08e064b922",
+        "section/217/1": "dd0aa2cdd8d9bb88cc735f1be41353e2070c2af7a35c03ad6334d2b0d270a400",
+        "section/217/2": "8f7bcd820a9ed1626574de9e36cb1562a7fcbc4ab6ccff9750374159fca75fc2",
+        "section/217/3": "e1486afe7a079a47cc0e4fea48d0b8dbfc2855fa60938a9f7268031cf2e8a04a",
+        "section/217/3/a": "2a612fdb220be438aec3621e98362bcdec655fb1711f850fc74431983cf38d0d",
+        "section/217/3/b": "7f9894116052ba70103af8cc0ccbcdb8106d75df7231b6fecbda856fd5fc640a",
+        "section/217/3/c": "7fd50c498e02a50e76f4951a60f2def6de71692a222ecb8e664851110504fe84",
+        "section/23/1": "2be45f3ac55cc4b390adf504d5e7fe5a8952c9c93e693115c3091cd319240b0d",
+        "section/39/2": "e539801994078326735b0b49480d70d7ef3b9fefae4b6e11bcc410967d38f6eb",
+        "section/39/2/a": "0650af169c72aac1bbfd2d4b19a2b71249cbc664e7868a938a9c0a038702b44a",
+        "section/39/2/b": "cef307c93f5eee27845f14c02bda8dc27638170d74409af0c6676e073db45256",
+        "section/5/1": "d7187a3449c3769a95d5729d9d8a9b29a39d2e6892d1e97f0cc34c7fb446945f",
+        "section/5/1/a": "054ac9116d9eab8c02076d37f336c3605548cf488e86ccd30f61f33786a56fa5",
+        "section/5/1/b": "955d45bcde52a35cc96e7c25ad48742e6924a0f891e5c17a3a226a4c4803604d",
+        "section/5/2": "733db2b5775127c33f7d2acd3b346cee261fb3395f161e7f35ddc2e3e8cda2b4",
+        "section/9/1": "24e8a0e066e549d69fff21579abd42703c3f0ef59ba6fc1711d283be78cdd40d",
+        "section/9/1/a": "c7ea21b0563b7a843e1d0e10e1a049d7546fec2fe207e7387a0b54a03af704fe",
+        "section/9/1/b": "de59a0cf090e5a01ff0ca32f73ab4a349b00343f585b8d30583d1cfbf3172b01",
+        "section/9/1/c": "4a1038984ecb01dd3a7e9adcd3c2ebecd5c0336f75d1cc94d4990d5c96d2060e",
+        "section/9/2": "53b0558b58b82a7f584d3d156d68ae3bbb9ec5a1b1a49e4207f75bb4d758f85f",
+        "section/9/2/a": "22b28a769e0ea2c9e9b746580d0f0179af0ad034ca9a8670fb7cf644b8d24bf6",
+        "section/9/2/b": "f9ac873524522779c74c8f77646581016bde961d11ee4a1498a65af0948ca918",
+        "section/9/3": "260987aa3b7016026723fc360e292cd86ccf2f61433b7da62dac5d7219c53b3a",
+        "section/9/4": "f5a9d79d6ceaf6554d99e19b422ea24a1d2576eb69746bc5ae281f881d58647a"
+      },
+      "original": {
+        "section/10/1": "a6d5e7eca310f786940b5989750f1e9f0e47f70c7c67d8724b5ff06fbb017b70",
+        "section/10/2": "1dd25702ad4869ba775b6ed0eceec70dbc5e58722813f0cb23fd32c205d8fd5d",
+        "section/10/3": "a993837efc647d09448ff893b485940badbc370869b307f6c7964539364e9748",
+        "section/10/3/a": "a37ef9776d1c951d77dc3095356d31963594b7033925a43d025bdd42d556abdd",
+        "section/10/3/b": "707a5c4edf6652d79b41fb0e21db352c0f1f56d012a4af8b004958d7244fae87",
+        "section/136/1": "005a1ac61df268691b0e36167e46111a1fae4e9d519aa5b9b169eed9f9176ceb",
+        "section/136/2": "f4defdc40999ebf4ec7a8d1e0dde3e5193eb2241677804646952c7fe3a6dcba8",
+        "section/136/3": "19696aae20a761a4ac8e97b24d2e18be80f63f3cc91648b7924bad244da24663",
+        "section/136/5": "4d02009499cd5da052ba8718eb39112c871d3ac1f0146a5d1c18efd5b6de080d",
+        "section/136/6": "59776d6fa497398b2c23a41f9c92fc60047a7761c1d780de822db97abf630c0b",
+        "section/136/6/a": "c00bcb5d5cef49c7e838f3717c8222a2435f55d263f6aa5405d1b95cc87b3e69",
+        "section/19/1": "bbc63c50958d1491da517f42d920b25532cd6b9f85c2e399a9b61071f8f9b596",
+        "section/19/2": "acebb2dcc2acd03c9f72c061e61746eb8109d393612a4bead1f481719652fad3",
+        "section/19/2/a": "792d28a7a138b1047543f6e61ceef0c83a9345f5290e9eeda0b17a86167ef1c1",
+        "section/19/2/b": "6974b6c85f7cb13bd87387df3af90872e11e0a112c7c6e74698e6bae76380f15",
+        "section/19/2/c": "22a500238c1243d0a20da7726e30e89d4f55c4aa5223856c3a3ac44a248013a1",
+        "section/19/2/d": "b2a57cfcddf61945390bb71d8ca50abf71c240ab9924e05939f4fb622f1f88ed",
+        "section/19/3": "c05b079e93d29e147ab174bae5cd608ee58a0b81577e43ba3f138deac6cceefa",
+        "section/217/1": "dd0aa2cdd8d9bb88cc735f1be41353e2070c2af7a35c03ad6334d2b0d270a400",
+        "section/217/2": "8f7bcd820a9ed1626574de9e36cb1562a7fcbc4ab6ccff9750374159fca75fc2",
+        "section/217/3": "e1486afe7a079a47cc0e4fea48d0b8dbfc2855fa60938a9f7268031cf2e8a04a",
+        "section/217/3/a": "2a612fdb220be438aec3621e98362bcdec655fb1711f850fc74431983cf38d0d",
+        "section/217/3/b": "7f9894116052ba70103af8cc0ccbcdb8106d75df7231b6fecbda856fd5fc640a",
+        "section/217/3/c": "7fd50c498e02a50e76f4951a60f2def6de71692a222ecb8e664851110504fe84",
+        "section/23/1": "990a068003d9982820d247147c6b69d3a8839efbc97708ac45c7c9d14550c0e6",
+        "section/39/2": "e539801994078326735b0b49480d70d7ef3b9fefae4b6e11bcc410967d38f6eb",
+        "section/39/2/a": "0650af169c72aac1bbfd2d4b19a2b71249cbc664e7868a938a9c0a038702b44a",
+        "section/39/2/b": "cef307c93f5eee27845f14c02bda8dc27638170d74409af0c6676e073db45256",
+        "section/5/1": "d7187a3449c3769a95d5729d9d8a9b29a39d2e6892d1e97f0cc34c7fb446945f",
+        "section/5/1/a": "054ac9116d9eab8c02076d37f336c3605548cf488e86ccd30f61f33786a56fa5",
+        "section/5/1/b": "955d45bcde52a35cc96e7c25ad48742e6924a0f891e5c17a3a226a4c4803604d",
+        "section/5/2": "733db2b5775127c33f7d2acd3b346cee261fb3395f161e7f35ddc2e3e8cda2b4",
+        "section/9/1": "24e8a0e066e549d69fff21579abd42703c3f0ef59ba6fc1711d283be78cdd40d",
+        "section/9/1/a": "c7ea21b0563b7a843e1d0e10e1a049d7546fec2fe207e7387a0b54a03af704fe",
+        "section/9/1/b": "de59a0cf090e5a01ff0ca32f73ab4a349b00343f585b8d30583d1cfbf3172b01",
+        "section/9/1/c": "4a1038984ecb01dd3a7e9adcd3c2ebecd5c0336f75d1cc94d4990d5c96d2060e",
+        "section/9/2": "53b0558b58b82a7f584d3d156d68ae3bbb9ec5a1b1a49e4207f75bb4d758f85f",
+        "section/9/2/a": "22b28a769e0ea2c9e9b746580d0f0179af0ad034ca9a8670fb7cf644b8d24bf6",
+        "section/9/2/b": "f9ac873524522779c74c8f77646581016bde961d11ee4a1498a65af0948ca918",
+        "section/9/3": "260987aa3b7016026723fc360e292cd86ccf2f61433b7da62dac5d7219c53b3a",
+        "section/9/4": "f5a9d79d6ceaf6554d99e19b422ea24a1d2576eb69746bc5ae281f881d58647a"
+      }
+    },
+    "editions": {
+      "2010-10-01": {
+        "reading": "original",
+        "s19A": false,
+        "selected_addresses": 41,
+        "sha256": "1766bfc4c4a0e419aa53d7147285547de68d2a5abeebab39b0a6bd8435f65d82",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2010-10-01/data.xml"
+      },
+      "2011-04-01": {
+        "reading": "original",
+        "s19A": false,
+        "selected_addresses": 41,
+        "sha256": "a0e2090273bf1047862a2ee006cc8406763608cfc81b900457c14339ab1a7a03",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2011-04-01/data.xml"
+      },
+      "2017-04-05": {
+        "reading": "original",
+        "s19A": false,
+        "selected_addresses": 41,
+        "sha256": "544500a3aa11443a9e847c9287363cba7e063fedb0dcece6f7e9ec0a291cc69a",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2017-04-05/data.xml"
+      },
+      "2023-12-31": {
+        "reading": "original",
+        "s19A": false,
+        "selected_addresses": 41,
+        "sha256": "7fd196c3c9f8a2d12fa0943bdc63e092e5907c8feeb8e7a9773f039269e9de94",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2023-12-31/data.xml"
+      },
+      "2024-01-01": {
+        "reading": "amended",
+        "s19A": true,
+        "selected_addresses": 51,
+        "sha256": "31de9afde874b823102c61aaae57ef7421e7978ad8714d32d15ab074fe5cabe3",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2024-01-01/data.xml"
+      },
+      "2026-12-11": {
+        "reading": "amended",
+        "s19A": true,
+        "selected_addresses": 51,
+        "sha256": "4289183b92f2ac98561a5dba093c12c90489a815e2eb400c94355fc51abad627",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2026-12-11/data.xml"
+      },
+      "enacted": {
+        "reading": "original",
+        "s19A": false,
+        "selected_addresses": 41,
+        "sha256": "618b80a2166949cdb59ed85bfbf8f88f62b8b810253ff954c01a9f2865b170bc",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/enacted/data.xml"
+      }
+    },
+    "feeds": {
+      "ukpga/2010/15": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "1ceec27363b8f6c056f088c2aa0edd1535abfb40476dfc93713be54965ce7bb0",
+            "start": 1,
+            "updated": "2026-12-12T19:13:54.317712Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "5a7ae487333bf919c345f659c2f82895dcc0bae307733f3f6ecd55189cf77646",
+            "start": 101,
+            "updated": "2026-12-12T19:13:59.473643Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=2"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "243b3d65cb2d84a3cf89c8da8b5365cfaf740263031d7edda8c0148c53ad5bce",
+            "start": 201,
+            "updated": "2026-12-12T19:14:09.48309Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=3"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "83d14654e023a40f7babe254670cc91b2b22463542332a57fe83a73ba86e80bd",
+            "start": 301,
+            "updated": "2026-12-12T19:14:19.383608Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=4"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "b8d2dd25512531c43c5a18ba6f03ccc48a4a61c2de530d8367df23cd3ea2f153",
+            "start": 401,
+            "updated": "2026-12-12T19:14:29.866356Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=5"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "2adc43d80e580fcb54230af97780883295560a805fa51e541d558dfc346fbf64",
+            "start": 501,
+            "updated": "2026-12-12T19:14:39.720484Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=6"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "6499b9e028888d9ad72e151b752a7ea9ea1aa433beabfeabfc8c7e85aa04c7d5",
+            "start": 601,
+            "updated": "2026-12-12T19:14:49.406284Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=7"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "ab1772292807d38496b8e6aba89f3556acd10a52ef41cfa9b85263bc9214a104",
+            "start": 701,
+            "updated": "2026-12-12T19:14:59.418233Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=8"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "c80843f43153c3d084409a8b858f2e224caa80bd13b2606ebfbd7297a0d9a43a",
+            "start": 801,
+            "updated": "2026-12-12T19:15:09.414638Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=9"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "b340084f6d4b016c462f7889f25a56d262ceed8811863a41375e9468e140c008",
+            "start": 901,
+            "updated": "2026-12-12T19:15:19.43128Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=10"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "80ef6f91f2f49c6377e59d8e2e4ce26bc6844d5f4f9447dcfc32c49fa809174b",
+            "start": 1001,
+            "updated": "2026-12-12T19:15:29.448176Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=11"
+          },
+          {
+            "effect_entries": 100,
+            "entries": 100,
+            "sha256": "fbca38dd62f4e2e8dbc42237b087d2104d183303cb76c65b05329c48ef09301c",
+            "start": 1101,
+            "updated": "2026-12-12T19:15:39.461921Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=12"
+          },
+          {
+            "effect_entries": 48,
+            "entries": 48,
+            "sha256": "4e7ac59be49c0a94304a8c5d4f6fdb762413196f563ab4daa8da4bce3c0d103d",
+            "start": 1201,
+            "updated": "2026-12-12T19:15:49.484677Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=13"
+          }
+        ],
+        "path": "/changes/affected/ukpga/2010/15/data.feed",
+        "total_reported": 1248,
+        "unique_entries": 1248
+      },
+      "uksi/2010/2279": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 0,
+            "entries": 0,
+            "sha256": "376952e99743e98f9c4eef9c9b3a82c20027c78cd31767267b70b6b879157c7f",
+            "start": 1,
+            "updated": "2026-12-12T18:45:33.704863Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/2279/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/uksi/2010/2279/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0
+      },
+      "uksi/2010/2317": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 42,
+            "entries": 42,
+            "sha256": "029bbf228fa1dd0aaddb5b49d694a0d6722b07cabc4020fa78cc0f956f916554",
+            "start": 1,
+            "updated": "2026-12-12T18:40:42.644058Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/2317/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/uksi/2010/2317/data.feed",
+        "total_reported": 42,
+        "unique_entries": 42
+      },
+      "uksi/2023/1425": {
+        "access_blocked": false,
+        "complete": true,
+        "entry_identity": "atom_id_and_official_effect_uri",
+        "error": "",
+        "pages": [
+          {
+            "effect_entries": 0,
+            "entries": 0,
+            "sha256": "4915ad1d22db6c78f3003792be87b12ffe3b3dbf137e3c0d7d2ff0334d8ac694",
+            "start": 1,
+            "updated": "2026-12-12T18:41:11.324428Z",
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2023/1425/data.feed?results-count=100"
+          }
+        ],
+        "path": "/changes/affected/uksi/2023/1425/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0
+      }
+    },
+    "instruments": {
+      "uksi/2010/2279": {
+        "sha256": "d9d05423536f8d5e9d1fc2923720b8252772c3e3b0255416e5e96108aae7383d",
+        "url": "https://www.legislation.gov.uk/uksi/2010/2279/made/data.xml"
+      },
+      "uksi/2010/2317": {
+        "sha256": "5fb1debc403f9f9bdf634bd7bf8846931bb998e5ee77d6a76b248e8e16d7f227",
+        "url": "https://www.legislation.gov.uk/uksi/2010/2317/made/data.xml"
+      },
+      "uksi/2023/1425": {
+        "sha256": "52e83bf949416f4155bfbbb1cec539aab7740196ee7c6fcc336f693e76949242",
+        "url": "https://www.legislation.gov.uk/uksi/2023/1425/made/data.xml"
+      }
+    },
+    "other_order_effects": [
+      {
+        "affected_label": "art. 11(5)",
+        "affecting_act": "uksi/2010/2337",
+        "id": "key-b7d04783cce99740a935c5e1cbd2dbc9",
+        "type": "inserted"
+      },
+      {
+        "affected_label": "art. 10",
+        "affecting_act": "uksi/2013/425",
+        "id": "key-85c2a6f1107cc1777f4abaaeccf97753",
+        "type": "excluded"
+      }
+    ],
+    "selected_effects": {
+      "s. 10": {
+        "clause": "art. 2(2)(c)",
+        "day": "2010-10-01",
+        "id": "key-d905191e19d4982e2390b18b46dd1e1d",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 136(1)-(5)(6)(a)-(e)": {
+        "clause": "art. 2(9)(g)",
+        "day": "2010-10-01",
+        "id": "key-9de36263f05015f7ce434b442e2b5298",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 19": {
+        "clause": "art. 2(2)(d)",
+        "day": "2010-10-01",
+        "id": "key-13813fe9450d957efbce735305814a27",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 19A": {
+        "clause": "reg. 3(2)",
+        "day": "2024-01-01",
+        "id": "key-72ae5761f5a350a873860c6653a3466f",
+        "item": "uksi/2023/1425",
+        "savings": [],
+        "type": "inserted"
+      },
+      "s. 23": {
+        "clause": "art. 2(2)(f)",
+        "day": "2010-10-01",
+        "id": "key-48afd89663cf6147396ba0fa64de73c8",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 23(1)": {
+        "clause": "reg. 3(3)",
+        "day": "2024-01-01",
+        "id": "key-c4b54e9e9f03b97b2b4bdbfd4ffade36",
+        "item": "uksi/2023/1425",
+        "savings": [],
+        "type": "words substituted"
+      },
+      "s. 39": {
+        "clause": "art. 2(5)(a)",
+        "day": "2010-10-01",
+        "id": "key-0e60b51c8e0547e649e63023b318fd5f",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 5": {
+        "clause": "art. 2(2)(a)",
+        "day": "2010-10-01",
+        "id": "key-b2ec89594802fe44ae6f4a9073d7b520",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      },
+      "s. 9": {
+        "clause": "art. 2(2)(c)",
+        "day": "2010-10-01",
+        "id": "key-8ce7cbe111b6bf0022bef3d61085c042",
+        "item": "uksi/2010/2317",
+        "savings": [
+          {
+            "attributes": {
+              "End": "article-25",
+              "Start": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "SectionRange",
+            "text": "art. 4-25",
+            "up_to": "uksi/2010/2317/article/25"
+          },
+          {
+            "attributes": {
+              "Ref": "article-4",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/4"
+            },
+            "path": "uksi/2010/2317/article/4",
+            "tag": "Section",
+            "text": "art. 4",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "article-25",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/article/25"
+            },
+            "path": "uksi/2010/2317/article/25",
+            "tag": "Section",
+            "text": "25",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "End": "schedule-8",
+              "Start": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1",
+              "UpTo": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "SectionRange",
+            "text": "Sch. 1-8",
+            "up_to": "uksi/2010/2317/schedule/8"
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/1"
+            },
+            "path": "uksi/2010/2317/schedule/1",
+            "tag": "Section",
+            "text": "Sch. 1",
+            "up_to": ""
+          },
+          {
+            "attributes": {
+              "Ref": "schedule-8",
+              "URI": "http://www.legislation.gov.uk/id/uksi/2010/2317/schedule/8"
+            },
+            "path": "uksi/2010/2317/schedule/8",
+            "tag": "Section",
+            "text": "8",
+            "up_to": ""
+          }
+        ],
+        "type": "coming into force"
+      }
+    }
+  },
+  "memo": {
+    "paragraphs": [
+      "7.10",
+      "7.11",
+      "7.12"
+    ],
+    "pdf_page": 5,
+    "scope": "Explanatory context only. Reserve pre-2024 non-sharer claims.",
+    "sha256": "1a2ad405b184c409b423c2fd2001aa0ef16b5a0dd92860655fe209251ff670e3",
+    "url": "https://www.legislation.gov.uk/uksi/2023/1425/pdfs/uksiem_20231425_en_001.pdf"
+  },
+  "model_sha256": "674be0b57208ed9ade2b9093cfb3ab69c2f97fdfd4dedc051aa16329ffe501b3",
+  "proof_sha256": "afc1c7cec26ac11a3db0f27fe7b4122115c2caaea854218711f06a8cb4363bef",
+  "reader_sha256": "7c8c150c5a1e78101ee6215a0f54e71d2917c13487a3c8cfbacbf1e06eec395d",
+  "report_sha256": "bfe2535643354d670c385bff04c72361d63eb0330044a82059c8f023a212eee2"
+}

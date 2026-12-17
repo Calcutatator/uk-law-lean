@@ -1,0 +1,110 @@
+[
+  {
+    "act": "ssi/2024/89",
+    "original_issue": {
+      "official": "HTTP 504"
+    },
+    "source": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/89/made/data.xml",
+      "sha256": "3234029b70b1ab439f6d5a0afa4b7dbba4f88e8e6f954423edb3e5971baf82bf",
+      "scope": "whole",
+      "version": "made"
+    },
+    "assets": [
+      {
+        "kind": "official_original_xml",
+        "url": "https://www.legislation.gov.uk/ssi/2024/89/made/data.xml",
+        "sha256": "3234029b70b1ab439f6d5a0afa4b7dbba4f88e8e6f954423edb3e5971baf82bf",
+        "language": "en",
+        "passages": 19,
+        "text_characters": 1589
+      }
+    ]
+  },
+  {
+    "act": "uksi/2025/1252",
+    "original_issue": {
+      "official": "TimeoutError: The read operation timed out"
+    },
+    "source": {
+      "url": "https://www.legislation.gov.uk/uksi/2025/1252/made/data.xml",
+      "sha256": "2edc82c9e99877ab4e844fb078c0f885d2c2ff62ab263f9e7f91cc352db4230a",
+      "scope": "pdf_link_only",
+      "version": "made"
+    },
+    "assets": [
+      {
+        "kind": "official_pdf_text",
+        "url": "https://www.legislation.gov.uk/uksi/2025/1252/pdfs/uksi_20251252_en.pdf",
+        "sha256": "b7c058cb42188a350afe1e4b4f9f91cbf15b5f7f6e25fd5ec372970550b30f42",
+        "source_url": "https://www.legislation.gov.uk/uksi/2025/1252/pdfs/uksi_20251252_en.pdf",
+        "language": null,
+        "bytes": 26315,
+        "mirror_reported_bytes": null,
+        "pages": 2,
+        "text_characters": 2389,
+        "first_page_identity": "title_and_number_match"
+      }
+    ]
+  },
+  {
+    "act": "wsi/2024/17",
+    "original_issue": {
+      "official": "TimeoutError: The read operation timed out"
+    },
+    "source": {
+      "url": "https://www.legislation.gov.uk/wsi/2024/17/made/data.xml",
+      "sha256": "1824c57be1801d3324bc8301c4352342719f916c81de0cbb62752f817e3ee315",
+      "scope": "whole",
+      "version": "made"
+    },
+    "assets": [
+      {
+        "kind": "official_original_xml",
+        "url": "https://www.legislation.gov.uk/wsi/2024/17/made/data.xml",
+        "sha256": "1824c57be1801d3324bc8301c4352342719f916c81de0cbb62752f817e3ee315",
+        "language": "en",
+        "passages": 3,
+        "text_characters": 329
+      }
+    ]
+  },
+  {
+    "act": "wsi/2025/764",
+    "original_issue": {
+      "official": "TimeoutError: The read operation timed out"
+    },
+    "source": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/764/made/data.xml",
+      "sha256": "d6f0b3afd107f78326f2e960ff8e794b7e262f5dcfed28037f337b15c2f1380d",
+      "scope": "pdf_link_only",
+      "version": "made"
+    },
+    "assets": [
+      {
+        "kind": "official_pdf_text",
+        "url": "https://www.legislation.gov.uk/wsi/2025/764/pdfs/wsi_20250764_we.pdf",
+        "sha256": "3c2651cff28c038b25a6005c59c49c6433f2496a29d479df89d5431da51619f2",
+        "source_url": "https://www.legislation.gov.uk/wsi/2025/764/pdfs/wsi_20250764_we.pdf",
+        "language": null,
+        "bytes": 35175,
+        "mirror_reported_bytes": null,
+        "pages": 2,
+        "text_characters": 2192,
+        "first_page_identity": "unverified"
+      },
+      {
+        "kind": "official_pdf_text",
+        "url": "https://www.legislation.gov.uk/wsi/2025/764/pdfs/wsi_20250764_en.pdf",
+        "sha256": "e28783c8a57694c1302ace9aa9dc98ee38d359b9bb2a3aa86d09af1ac45167ea",
+        "source_url": "https://www.legislation.gov.uk/wsi/2025/764/pdfs/wsi_20250764_en.pdf",
+        "language": null,
+        "bytes": 25877,
+        "mirror_reported_bytes": null,
+        "pages": 2,
+        "text_characters": 2085,
+        "first_page_identity": "title_and_number_match"
+      }
+    ]
+  }
+]

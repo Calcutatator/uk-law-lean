@@ -1,0 +1,60 @@
+{
+  "clause": "uksi/2012/1087/article/1/2",
+  "classification": "transposedWordsInShortTitle",
+  "review_day": "2026-12-11",
+  "defined_title": "Apprenticeships, Skills, Learning and Children Act 2009",
+  "statutory_short_title": "Apprenticeships, Skills, Children and Learning Act 2009",
+  "target": "ukpga/2009/22/section/270/1",
+  "parent_definition": "ukpga/2011/21/section/79",
+  "uses": [
+    "article/2",
+    "article/6"
+  ],
+  "listed_correction_slips": 0,
+  "start": "2012-04-12",
+  "start_basis": "editorialArticleCommencementAndDatedGroup",
+  "extent": "E+W+S+N.I.",
+  "application": "E+W",
+  "appointed_days_for_parent": {
+    "article/2": "2012-08-01",
+    "article/3": "2012-09-01"
+  },
+  "later_revocation": {
+    "article": 5,
+    "day": "2018-07-09",
+    "effect": "key-41fac5a5d0415078cfd20c2ec1898dfd",
+    "authority": "uksi/2018/809/article/2"
+  },
+  "effect_ids": [
+    "key-41fac5a5d0415078cfd20c2ec1898dfd",
+    "key-a3c630753d370e8e4b7468444ff5a1a9",
+    "key-2de4fc6af72bcad7999f8f613f0f8079",
+    "key-0842bdb797c349992304ea3eabbdf57e",
+    "key-e93c70678f812fd91d7f74367101f679",
+    "key-f975b8e67168f5ecd10792605a1d7e52",
+    "key-508ad4c17e1a10bb7201d56e287017c4"
+  ],
+  "print": {
+    "url": "https://www.legislation.gov.uk/uksi/2012/1087/pdfs/uksi_20121087_en.pdf",
+    "sha256": "14542fcfa99dfa3e8501a64845302f617fe16579af6ef71472d0f36533620df0",
+    "pdf_page": 1,
+    "explanatory_note_page": 2,
+    "metadata_bytes": 52044,
+    "downloaded_bytes": 51643
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/uksi/2012/1087/data.feed?results-count=100": "9f8103bdc1a3d8e42a1c79353bc92041f91d97ddab156cf0e9d111c44e306eab",
+    "https://www.legislation.gov.uk/ukpga/2009/22/enacted/data.xml": "650a28b2f467f4c197348c5d8bc1eaecf1a0e64b3d3f6203e381cb6368e10a36",
+    "https://www.legislation.gov.uk/ukpga/2011/21/enacted/data.xml": "08bf75039101a7bfb23116a770fa09b9f09d5cbe8be91a474a2ef9748f85c06d",
+    "https://www.legislation.gov.uk/uksi/2012/1087/2026-12-11/data.xml": "0ebcc811e8f722a1bd985e05b91f15ac749c9be7d203b88f42a7d07cedfbd580",
+    "https://www.legislation.gov.uk/uksi/2012/1087/made/data.xml": "3e378f71f245866ab606aa18a20f839ecdd38ecaca55cc0411d61e92e91e4d35",
+    "https://www.legislation.gov.uk/uksi/2012/1087/resources": "076caf46308aec19543e7cb88471e780a0816c6236078e1250cfaf03b3f6601a",
+    "https://www.legislation.gov.uk/uksi/2018/809/made/data.xml": "63df8c65a932874a0a6944042e9a627265223a259e4fde4faa87b7235e4fd6f2"
+  },
+  "dependencies": {
+    "audit/education_print_2011.py": "93f8aec87377583a9f728da7d694ccc8e9d9a17e834f488d15b2b4df1f6e492b",
+    "audit/primary_lifecycle.py": "bd30bf9662a4dba7e0f7381f05643ea38b4730553279e2c7968971c2a0c17eba",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "proof_sha256": "5cdde65dcd280d1c083d0a829df3b6fd6ad01785f07da0a219841704df9ef992"
+}

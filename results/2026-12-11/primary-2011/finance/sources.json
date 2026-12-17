@@ -1,0 +1,1813 @@
+{
+  "act": "ukpga/2011/11",
+  "assent": "2011-07-19",
+  "published_starts": {
+    "uksi/2011/2459": [
+      "ukpga/2011/11/section/42",
+      "2011-10-13",
+      "whole"
+    ],
+    "uksi/2011/2280": [
+      "ukpga/2011/11/section/43",
+      "2011-09-15",
+      "whole"
+    ],
+    "uksi/2011/2934": [
+      "ukpga/2011/11/section/88",
+      "2011-12-30",
+      "qualified"
+    ]
+  },
+  "historical": {
+    "early_root_starts_other_than_assent": {
+      "section/24": "2011-03-31",
+      "section/42": "2011-10-13",
+      "section/43": "2011-09-15",
+      "section/68": "2011-04-06",
+      "section/79": "2011-04-01",
+      "section/84": "2011-07-24",
+      "schedule/19": "2011-12-14",
+      "schedule/23": "2012-04-01"
+    },
+    "early_schedules_wrapper_start": "2011-12-14",
+    "early_edition_end": "2011-07-24",
+    "absent_original_addresses": [
+      "schedule/19/paragraph/16/3/a",
+      "schedule/19/paragraph/16/3/b",
+      "schedule/19/paragraph/16/3/c",
+      "schedule/19/paragraph/16/3/d",
+      "schedule/19/paragraph/18/11/a",
+      "schedule/19/paragraph/18/11/b",
+      "schedule/19/paragraph/18/11/c",
+      "schedule/19/paragraph/18/11/d",
+      "schedule/19/paragraph/20/11/a",
+      "schedule/19/paragraph/20/11/b",
+      "schedule/19/paragraph/20/11/c",
+      "schedule/19/paragraph/20/11/d",
+      "schedule/19/paragraph/22/3/a",
+      "schedule/19/paragraph/22/3/b",
+      "schedule/19/paragraph/22/3/c",
+      "schedule/19/paragraph/22/3/d",
+      "schedule/19/paragraph/25/4/a",
+      "schedule/19/paragraph/25/4/b",
+      "schedule/19/paragraph/25/4/c",
+      "schedule/19/paragraph/25/4/d"
+    ]
+  },
+  "root_decisions": {
+    "section/4": "deemedAmendment",
+    "section/13": "deemedAmendment",
+    "section/16": "deemedAmendment",
+    "section/19": "deemedAmendment",
+    "section/54": "deemedAmendment",
+    "section/63": "deemedAmendment",
+    "section/14": "amendmentsOnly",
+    "section/20": "amendmentsOnly",
+    "section/88": "amendmentsOnly",
+    "section/24": "deemedSectionOrSubsections",
+    "section/68": "deemedSectionOrSubsections",
+    "section/79": "deemedSectionOrSubsections",
+    "section/29": "conditionalOmission",
+    "section/49": "appointedTaxPeriods",
+    "section/89": "otherOrdersAndElection",
+    "section/1": "default",
+    "section/2": "default",
+    "section/3": "default",
+    "section/5": "default",
+    "section/6": "default",
+    "section/7": "default",
+    "section/8": "default",
+    "section/9": "default",
+    "section/10": "default",
+    "section/11": "default",
+    "section/12": "default",
+    "section/15": "default",
+    "section/17": "default",
+    "section/18": "default",
+    "section/21": "default",
+    "section/22": "default",
+    "section/23": "default",
+    "section/25": "default",
+    "section/26": "default",
+    "section/27": "default",
+    "section/28": "default",
+    "section/30": "default",
+    "section/31": "default",
+    "section/32": "default",
+    "section/33": "default",
+    "section/34": "default",
+    "section/35": "default",
+    "section/36": "default",
+    "section/37": "default",
+    "section/38": "default",
+    "section/39": "default",
+    "section/40": "default",
+    "section/41": "default",
+    "section/44": "default",
+    "section/45": "default",
+    "section/46": "default",
+    "section/47": "default",
+    "section/48": "default",
+    "section/50": "default",
+    "section/51": "default",
+    "section/52": "default",
+    "section/53": "default",
+    "section/55": "default",
+    "section/56": "default",
+    "section/57": "default",
+    "section/58": "default",
+    "section/59": "default",
+    "section/60": "default",
+    "section/61": "default",
+    "section/62": "default",
+    "section/64": "default",
+    "section/65": "default",
+    "section/66": "default",
+    "section/67": "default",
+    "section/69": "default",
+    "section/70": "default",
+    "section/71": "default",
+    "section/72": "default",
+    "section/73": "default",
+    "section/74": "default",
+    "section/75": "default",
+    "section/76": "default",
+    "section/77": "default",
+    "section/78": "default",
+    "section/80": "default",
+    "section/81": "default",
+    "section/82": "default",
+    "section/83": "default",
+    "section/85": "default",
+    "section/86": "default",
+    "section/87": "default",
+    "section/90": "default",
+    "section/91": "default",
+    "section/92": "default",
+    "section/93": "default",
+    "section/84": "firstSunday",
+    "section/42": "order",
+    "section/43": "order",
+    "schedule/1": "default",
+    "schedule/2": "default",
+    "schedule/3": "default",
+    "schedule/4": "default",
+    "schedule/5": "default",
+    "schedule/6": "default",
+    "schedule/7": "default",
+    "schedule/8": "default",
+    "schedule/9": "default",
+    "schedule/10": "default",
+    "schedule/11": "default",
+    "schedule/12": "default",
+    "schedule/13": "default",
+    "schedule/14": "default",
+    "schedule/15": "default",
+    "schedule/16": "default",
+    "schedule/17": "default",
+    "schedule/18": "default",
+    "schedule/19": "default",
+    "schedule/20": "default",
+    "schedule/21": "default",
+    "schedule/22": "default",
+    "schedule/23": "dataPowers",
+    "schedule/24": "default",
+    "schedule/25": "default",
+    "schedule/26": "default"
+  },
+  "exceptions": [
+    "schedule/3/paragraph/31",
+    "schedule/14/paragraph/17",
+    "schedule/16/paragraph/58",
+    "schedule/16/paragraph/59",
+    "schedule/19/paragraph/16",
+    "schedule/19/paragraph/18",
+    "schedule/19/paragraph/20",
+    "schedule/19/paragraph/22",
+    "schedule/19/paragraph/25",
+    "schedule/21/paragraph/3",
+    "schedule/21/paragraph/6",
+    "schedule/24/paragraph/2",
+    "schedule/25/paragraph/17",
+    "schedule/25/paragraph/18"
+  ],
+  "timing_phrases": {
+    "section/4/2": "The amendment made by this section is treated as having come into force on 1 April 2011.",
+    "section/13/6": "The amendments made by this section are treated as having come into force on 28 March 2011.",
+    "section/14/7": "The amendments made by this section come into force on 1 October 2011.",
+    "section/16/2": "The amendment made by this section is treated as having come into force at 6 pm on 23 March 2011.",
+    "section/19/7": "The amendments made by this section are treated as having come into force at 6 pm on 23 March 2011.",
+    "section/20/7": "The amendments made by this section come into force on 1 January 2012.",
+    "section/24/3": "This section is treated as having come into force on 31 March 2011.",
+    "section/42/6": "This section comes into force on such day as the Treasury may by order appoint.",
+    "section/43/12": "This section comes into force on such day as the Treasury may by order appoint.",
+    "section/54/2": "The amendment made by this section is to be treated as having come into force on 23 March 2011.",
+    "section/68/6": "This section is treated as having come into force on 6 April 2011.",
+    "section/79/6": "Subsections (2) and (3) are treated as having come into force on 1 April 2011.",
+    "section/84/4": "This section comes into force on the first Sunday after the day on which this Act is passed.",
+    "section/88/9": "The amendments made by this section come into force on such day as the Treasury may by order made by statutory instrument appoint.",
+    "section/89/1": "The amendments made by the second order are to be treated, for all tax purposes, as having come into force on 24 February 2010 immediately after the coming into force of the first order.",
+    "section/89/5": "Nothing in this section affects the commencement of the second order otherwise than as provided for by this section.",
+    "schedule/3/paragraph/31": "Until such time as section 20 of the Housing (Scotland) Act 2010 is brought into force, the references to that section in the following provisions are to be read as references to section 57 of the Housing (Scotland) Act 2001 (asp 10)—",
+    "schedule/5/paragraph/6/1": "The amendments made by paragraphs 1, 2 and 5 have effect in relation to schemes entered into at any time (including any time before the commencement date).",
+    "schedule/5/paragraph/6/2/a": "scheme losses or profits that relate to a time before the commencement date, or",
+    "schedule/5/paragraph/6/3": "In this Schedule “the commencement date” means the day on which this Act is passed.",
+    "schedule/5/paragraph/7/3": "The repeals made by this paragraph have effect in relation to loan relationships to which a company is a party (or to which it is treated as a party under section 418(6A) of CTA 2009) on or after the commencement date.",
+    "schedule/5/paragraph/7/4": "But amounts are to continue to be brought into account for the purposes of Part 5 of CTA 2009 disregarding the repeals made by sub-paragraph (1) if the amounts relate to a time before the commencement date; and the repeals made by sub-paragraph (2) have effect accordingly.",
+    "schedule/5/paragraph/8/2": "That repeal has effect in relation to loan relationships to which a company is a party on or after the commencement date.",
+    "schedule/5/paragraph/8/3": "But amounts are to continue to be brought into account for the purposes of Part 5 of CTA 2009 disregarding that repeal if the amounts relate to a time before the commencement date.",
+    "schedule/9/paragraph/6/1": "The amendments made by paragraphs 1 to 3 and 5 have effect in relation to disposals of shares or securities by companies made on or after the day on which this Act is passed (“the commencement day”).",
+    "schedule/9/paragraph/6/2": "But nothing in paragraph 1, 2 or 5 prevents section 31A of TCGA 1992 (asset-holding company leaving group), as it had effect immediately before the commencement day, continuing to have effect on or after that day in relation to cases where the section 30 disposal to which that section refers occurred before that day.",
+    "schedule/9/paragraph/6/3": "The amendment made by paragraph 4 has effect in relation to disposals of shares or securities treated under section 179 of TCGA 1992 as taking place on or after the commencement day.",
+    "schedule/10/paragraph/9/4": "But where an early commencement election is made in relation to a group—",
+    "schedule/10/paragraph/9/5": "An early commencement election in relation to a group means an election made for the purposes of this paragraph by the principal company of the group.",
+    "schedule/10/paragraph/9/6": "If a company ceases to be a member of a group in the period which begins with 1 April 2011 and ends with the passing of this Act, an early commencement election may be made or revoked in relation to the group only with the consent of that company contained in a notice which accompanies the election or revocation.",
+    "schedule/10/paragraph/9/7": "Where an early commencement election is revoked, the election is treated as never having had effect.",
+    "schedule/10/paragraph/9/8": "An early commencement election may not be made or revoked after 31 March 2012 (and paragraph 3(1)(b) of Schedule 1A to the Management Act (amendment of elections etc) does not apply in relation to an early commencement election).",
+    "schedule/11/paragraph/11/1": "The amendments made by this Part of this Schedule have effect on and after commencement in relation to the deduction of any pre-entry loss within paragraph 1(2) of Schedule 7A to TCGA 1992 (as substituted by paragraph 3 of this Schedule) regardless of—",
+    "schedule/11/paragraph/11/1/a": "whether the loss accrued before or on or after commencement, and",
+    "schedule/11/paragraph/11/1/b": "whether the company which accrued the loss became a member of the relevant group (within the meaning of that Schedule) before or on or after commencement.",
+    "schedule/11/paragraph/11/2": "In this paragraph “commencement” means the day on which this Act is passed.",
+    "schedule/11/paragraph/12/1": "Sub-paragraph (2) applies where, immediately before commencement, Schedule 7A to TCGA 1992 had effect, in the case of a company which is or has been a member of a group of companies (“the relevant group”) in relation to a loss of that company within paragraph 1(2)(b) of that Schedule (pre-entry proportion of an allowable loss that has accrued to a company on the disposal of a pre-entry asset).",
+    "schedule/11/paragraph/12/2": "On and after commencement that loss is to be treated, for the purposes of Schedule 7A to TCGA 1992, as if it were a pre-entry loss within the meaning of paragraph 1(2) of that Schedule (as substituted by paragraph 3 of this Schedule) which accrued to that company immediately before it became a member of the relevant group.",
+    "schedule/11/paragraph/12/3": "In this paragraph “commencement” means the day on which this Act is passed.",
+    "schedule/12/paragraph/9/2": "In paragraph 12 (commencement), in sub-paragraph (2)(b) for “2011” substitute “2012”.",
+    "schedule/13/paragraph/31": "The amendments made by this Schedule come into force on the day on which this Act is passed.",
+    "schedule/13/paragraph/32/1": "This paragraph applies in relation to a company carrying on business through a permanent establishment in an accounting period which is the first relevant accounting period or an accounting period beginning less than 12 months after the beginning of the first relevant accounting period (an “affected relevant accounting period”) if the company carried on the business through the permanent establishment throughout the period of 12 months ending with the day before that on which this Act is passed (“the pre-commencement year”).",
+    "schedule/13/paragraph/32/2/b": "there has been no major change in the nature or conduct of the business carried on through the permanent establishment in the period (“the relevant period”) beginning with the pre-commencement year and ending with the end of the affected relevant accounting period, and",
+    "schedule/13/paragraph/33/1": "This paragraph applies in relation to a company (“company A”) carrying on business through a permanent establishment in an accounting period which is the first relevant accounting period or an accounting period beginning less than 12 months after the beginning of the first relevant accounting period (an “affected relevant accounting period”) if a company which— (“company B”) carried on the business throughout the period of 12 months ending with the day before that on which this Act is passed (“the pre-commencement year”).",
+    "schedule/13/paragraph/33/2/b": "there has been no major change in the nature or conduct of the business carried on through the permanent establishment in the period (“the relevant period”) beginning with the pre-commencement year and ending with the end of the affected relevant accounting period,",
+    "schedule/14/paragraph/17/3": "As respects any time before the coming into force of that provision, that expression is to have the meaning that it had under the enactments in force at that time.",
+    "schedule/16/paragraph/24/1": "Paragraph 1 (pension commencement lump sum) is amended as follows.",
+    "schedule/16/paragraph/25": "In paragraph 2 (pension commencement lump sum: calculation of permitted maximum), after sub-paragraph (7) insert—",
+    "schedule/16/paragraph/26": "In paragraph 3 (pension commencement lump sum: calculation of applicable amount), in sub-paragraph (7), for the definition of “AC” substitute—",
+    "schedule/16/paragraph/27/1": "Paragraph 3A (recycling of pension commencement lump sums) is amended as follows.",
+    "schedule/16/paragraph/79/2": "In paragraph 1 (pension commencement lump sum), in sub-paragraph (3)(b), omit “, otherwise than by virtue of the operation of paragraph 8(2) of Schedule 28,”.",
+    "schedule/16/paragraph/79/3": "In paragraph 3 (pension commencement lump sum: calculation of applicable amount)—",
+    "schedule/21/paragraph/6/1": "The amendments made by paragraph 3 are treated as having come into force on 24 March 2011.",
+    "schedule/22/paragraph/9/1/a": "have an effective date on or after the day on which this Act is passed (“the commencement day”), and",
+    "schedule/22/paragraph/9/2/a": "it is not linked to a land transaction with an effective date before the commencement day (a “pre-commencement transaction”), or",
+    "schedule/22/paragraph/9/2/b": "the only pre-commencement transaction to which it is linked is—",
+    "schedule/23/paragraph/41/3/a": "a failure which began before the date on which they come into force, or",
+    "schedule/23/paragraph/65/1/a": "comes into force on 1 April 2012, and",
+    "schedule/24/paragraph/2/5/a": "come into force on 1 April 2012, and",
+    "schedule/25/paragraph/5/5/a": "in England and Wales, in relation to an offence committed before the commencement of section 154(1) of the Criminal Justice Act 2003, or"
+  },
+  "application_and_savings": {
+    "section/29/3": "The amendments made by this section have effect in relation to loan relationships to which a company is a party (or to which it is treated as a party under section 418(6A) of CTA 2009) on or after 6 December 2010.",
+    "section/29/4": "But amounts are to continue to be brought into account for the purposes of Part 5 of CTA 2009 disregarding those amendments if the amounts relate to a time before that day.",
+    "section/42/7": "The amendments made by this section have effect in relation to the tax year 2011-12 and subsequent tax years.",
+    "section/42/8": "But where the EIS relief attributable to shares was obtained for the tax year 2007-08 or an earlier tax year, the references to the EIS original rate in the provisions mentioned in paragraph (a) to (f) of subsection (3) are to be read as references to 20%.",
+    "section/43/13": "The amendments made by this section have effect in relation to expenditure incurred on or after 1 April 2011.",
+    "section/49/6": "The amendments made by this section have effect in relation to accounting periods beginning on or after such day as the Treasury may by order appoint.",
+    "schedule/5/paragraph/7/2/e": "section 29 of this Act.",
+    "schedule/5/paragraph/7/3": "The repeals made by this paragraph have effect in relation to loan relationships to which a company is a party (or to which it is treated as a party under section 418(6A) of CTA 2009) on or after the commencement date.",
+    "schedule/5/paragraph/7/4": "But amounts are to continue to be brought into account for the purposes of Part 5 of CTA 2009 disregarding the repeals made by sub-paragraph (1) if the amounts relate to a time before the commencement date; and the repeals made by sub-paragraph (2) have effect accordingly.",
+    "schedule/19/paragraph/4/8": "This paragraph applies in relation to periods of account ending on or after 1 January 2011.",
+    "schedule/19/paragraph/5/4": "This paragraph applies in relation to periods of account ending on or after 1 January 2011.",
+    "schedule/23/paragraph/65/1/b": "applies from then on to relevant data with a bearing on any period (whether before, on or after that date), subject to paragraph 3(2).",
+    "schedule/23/paragraph/65/2": "The provisions repealed or otherwise amended by Part 6 of this Schedule continue to have effect in relation to notices given, or requests made, pursuant to any of the repealed provisions before 1 April 2012 as if the repeals and other amendments had not been made."
+  },
+  "address_counts": {
+    "default": 3133,
+    "deemedAmendment": 41,
+    "amendmentsOnly": 48,
+    "deemedSectionOrSubsections": 25,
+    "conditionalOmission": 5,
+    "order": 31,
+    "appointedTaxPeriods": 7,
+    "firstSunday": 7,
+    "otherOrdersAndElection": 9,
+    "scheduleException": 250,
+    "dataPowers": 404
+  },
+  "direct_rules": [
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/1"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/2"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/3"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/5"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/6"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/7"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/8"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/9"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/10"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/11"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/12"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/15"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/17"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/18"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/21"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/22"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/23"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/25"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/26"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/27"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/28"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/30"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/31"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/32"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/33"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/34"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/35"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/36"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/37"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/38"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/39"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/40"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/41"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/44"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/45"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/46"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/47"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/48"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/50"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/51"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/52"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/53"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/55"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/56"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/57"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/58"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/59"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/60"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/61"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/62"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/64"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/65"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/66"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/67"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/69"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/70"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/71"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/72"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/73"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/74"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/75"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/76"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/77"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/78"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/80"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/81"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/82"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/83"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/85"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/86"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/87"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/90"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/91"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/92"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/section/93"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/1"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/2"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/3"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/3/paragraph/31"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/4"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/5"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/6"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/7"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/8"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/9"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/10"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/11"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/12"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/13"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/14"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/14/paragraph/17"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/15"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/16"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/16/paragraph/58",
+          "ukpga/2011/11/schedule/16/paragraph/59"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/17"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/18"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/19"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/19/paragraph/16",
+          "ukpga/2011/11/schedule/19/paragraph/18",
+          "ukpga/2011/11/schedule/19/paragraph/20",
+          "ukpga/2011/11/schedule/19/paragraph/22",
+          "ukpga/2011/11/schedule/19/paragraph/25"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/20"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/21"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/21/paragraph/3",
+          "ukpga/2011/11/schedule/21/paragraph/6"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/22"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/24"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/24/paragraph/2"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/25"
+        ],
+        "excluded": [
+          "ukpga/2011/11/schedule/25/paragraph/17",
+          "ukpga/2011/11/schedule/25/paragraph/18"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/1978/30/section/4/b",
+        "day": "2011-07-19",
+        "included": [
+          "ukpga/2011/11/schedule/26"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "statutoryDefaultFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/2011/11/section/84/4",
+        "day": "2011-07-24",
+        "included": [
+          "ukpga/2011/11/section/84"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "expressFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/2011/11/enacted/data.xml"
+    },
+    {
+      "authority": {
+        "clause": "ukpga/2011/11/schedule/23/paragraph/65/1/a",
+        "day": "2012-04-01",
+        "included": [
+          "ukpga/2011/11/schedule/23"
+        ],
+        "excluded": [],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "expressFinance2011",
+      "source": "https://www.legislation.gov.uk/ukpga/2011/11/enacted/data.xml"
+    }
+  ],
+  "orders": [
+    {
+      "clause": "uksi/2011/2280/article/2",
+      "day": "2011-09-15",
+      "included": [
+        "ukpga/2011/11/section/43"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    },
+    {
+      "clause": "uksi/2011/2459/article/2",
+      "day": "2011-10-13",
+      "included": [
+        "ukpga/2011/11/section/42"
+      ],
+      "excluded": [],
+      "territories": null,
+      "quality": "whole"
+    }
+  ],
+  "order_controls": {
+    "uksi/2011/2459": {
+      "path": "/changes/affected/uksi/2011/2459/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/2459/data.feed?results-count=100",
+          "sha256": "c9e812bbfa602700487a27a25b323ddf9582741f2d8557e81c398168a36450ca",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T17:47:16.310584Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2011/2280": {
+      "path": "/changes/affected/uksi/2011/2280/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2011/2280/data.feed?results-count=100",
+          "sha256": "5a52c8b109b48725cbc4dbdf88a74c45f5013669c12a720f3a2bfffa2767b0d0",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T17:48:06.513131Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2011/11/data.feed?results-count=100": "9a2a6d84131aa676dc867fc5f6db652706ff5ed4d5cbde7f2bc96969cea02a67",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2011/11/data.feed?results-count=100&sort=modified&page=2": "997ce3cf9f4f43312aeb235cbc7c4d58c1db278e7a582a994b5937d41105b674",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2011/11/data.feed?results-count=100&sort=modified&page=3": "bd0011f951ac5ee6260bb6bbd7b490efc9b8ec95caf5f68d2b22a9d7d8098b14",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2011/11/data.feed?results-count=100&sort=modified&page=4": "5108dd1d5424b742aa5b3b01d090260fde2a77cda980c7474dfbb9089e3fb7c4",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2011/11/data.feed?results-count=100&sort=modified&page=5": "9b14448869edf4816a3f8cbcc0bf140dae444e1b759d0d32f18f40be45091a45",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/2280/data.feed?results-count=100": "5a52c8b109b48725cbc4dbdf88a74c45f5013669c12a720f3a2bfffa2767b0d0",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/2459/data.feed?results-count=100": "c9e812bbfa602700487a27a25b323ddf9582741f2d8557e81c398168a36450ca",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2011-07-19/data.xml": "a85013c75123b9614e52672e34866cba83d753982c0708c955f7e425b1fd2b33",
+    "https://www.legislation.gov.uk/ukpga/2011/11/2011-07-20/data.xml": "631af2ed7761d67a026a3ec8527b59434eb3897de7ca4e528a9a7de62781acc9",
+    "https://www.legislation.gov.uk/ukpga/2011/11/2012-04-01/data.xml": "e7770736ae5649078d9351ccae770a5deafb9ad86583204029d6446d84864be4",
+    "https://www.legislation.gov.uk/ukpga/2011/11/enacted/data.xml": "78aefabaf25dda399c04f3b706b627fc9bc5ae8bd7d58da5e8daac49113042c3",
+    "https://www.legislation.gov.uk/uksi/2011/2280/made/data.xml": "dfa4f5b1f36d0c00d2ccd384a9b8d7d9bcaf6e3c38c58a7ca7c04e3a55e0efe7",
+    "https://www.legislation.gov.uk/uksi/2011/2459/made/data.xml": "5fe68dd3d053ec7f83312945da12b0864833a6f20f2bf6f1dc0cc608f3906c51"
+  },
+  "reader_sha256": "346733858c123ebf8497c32abed0298245a837d23b81f71f768b333f9b08cf4c"
+}

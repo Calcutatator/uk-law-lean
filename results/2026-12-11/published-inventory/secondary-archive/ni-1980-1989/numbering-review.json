@@ -1,0 +1,55 @@
+{
+  "catalogue_entry": {
+    "act": "nisr/1988/471",
+    "catalogue_title": "The Colouring Matter in Food (Amendment) Regulations (NI) 1987",
+    "catalogue_source_url": "https://www.legislation.gov.uk/secondary/1980-1989/data.feed?results-count=1000&sort=created&page=4",
+    "table": null,
+    "table_year_captured": true
+  },
+  "original_print": {
+    "url": "https://www.legislation.gov.uk/nisr/1988/471/pdfs/nisr_19880471_en.pdf",
+    "sha256": "20d416762dfc1d6f08128349afa34aa35f83315d8b467b8bc32bc9928d0197ad",
+    "page": 1,
+    "heading": "1988 No. 471",
+    "made": "1987-12-31",
+    "operation": "1988-02-15"
+  },
+  "chronological_table": {
+    "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/65",
+    "sha256": "a8589d473ff7e7fa1b154d55846bcb175b5c6be3bf55ff6664e131bb81b694de",
+    "entry": {
+      "year": 1987,
+      "number": "471",
+      "title": "Colouring Matter in Food (Amdt.) Regs.",
+      "italic": true,
+      "notes": [
+        "- rev. 1996 No. 49"
+      ],
+      "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/65",
+      "annotation": "revocation_recorded",
+      "cited_revoking_rules": [
+        {
+          "year": 1996,
+          "number": "49"
+        }
+      ]
+    }
+  },
+  "revoking_instrument": {
+    "url": "https://www.legislation.gov.uk/nisr/1996/49/made/data.xml",
+    "sha256": "085a6f4a34bf5c8fcfc271780fd30c32e061c0293ee6c366a8b3fc4bf113487e",
+    "schedule_6_row": [
+      "The Colouring Matter in Food (Amendment) Regulations (Northern Ireland) 1987",
+      "S.R. 1987 No. 471",
+      "The whole Regulations"
+    ],
+    "commencement": "These Regulations may be cited as the Colours in Food Regulations (Northern Ireland) 1996, and shall come into operation on 22nd April 1996.",
+    "revocation_and_transitional_text": {
+      "regulation/12/1": "The Regulations and order specified in columns 1 and 2 of Schedule 6 shall be revoked to the extent specified in column 3 of that Schedule.",
+      "regulation/13/1": "In any proceedings for an offence against these Regulations it shall be a defence to prove that—",
+      "regulation/13/1/a/i": "the act was committed before 30th June 1996, or",
+      "regulation/13/1/a/ii": "the act was that of selling a colour or a food which, in either case, was put on the market or labelled before 30th June 1996; and",
+      "regulation/13/1/b": "the matters constituting the offence would not have constituted an offence under any Regulations now revoked or amended by these Regulations if those Regulations had been in operation (in the case of Regulations now being amended, as if such amendments had not been made) when the act was committed or the colour or, as the case may be, the food was put on the market or labelled."
+    }
+  }
+}

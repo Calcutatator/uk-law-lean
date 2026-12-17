@@ -1,0 +1,551 @@
+{
+  "as_of": "2026-12-11",
+  "dates": {
+    "first": "2010-06-01",
+    "remainder": "2010-06-11",
+    "july": "2010-07-01",
+    "september": "2010-09-01",
+    "january": "2011-01-01",
+    "repeal": "2014-05-19",
+    "chancellorCutoff": "1995-03-31"
+  },
+  "instruments": {
+    "ukci/2010/1": {
+      "parent": "ukcm/2010/2",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 4(2) of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010 , make the following Instrument: Measure 2009 received the Royal Assent on the second day of April 2009",
+      "assent": "2010-03-18",
+      "made": "2010-05-17",
+      "appointments": {
+        "2": "2010-06-01"
+      },
+      "provisions": {
+        "2": "The day appointed for the coming into force of sections 1 and 3 of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010 is 1st June 2010."
+      },
+      "later_changes_verified": false
+    },
+    "ukci/2010/2": {
+      "parent": "ukcm/2010/1",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 13(2) of the Church of England (Miscellaneous Provisions) Measure 2010 , make the following Instrument:",
+      "assent": "2010-03-18",
+      "made": "2010-06-10",
+      "appointments": {
+        "2": "2010-07-01",
+        "3": "2010-09-01"
+      },
+      "provisions": {
+        "2": "The day appointed for the coming into force of the provisions of the Measure specified in Schedule 1 is 1st July 2010.",
+        "3": "The day appointed for the coming into force of the provisions of the Measure specified in Schedule 2 is 1st September 2010."
+      },
+      "later_changes_verified": false,
+      "tables": {
+        "1": [
+          "Section 3",
+          "Section 4",
+          "Section 9",
+          "Section 10(1)",
+          "Section 10(3)",
+          "Section 13"
+        ],
+        "2": [
+          "Section 1",
+          "Section 2",
+          "Section 5",
+          "Section 6",
+          "Section 7",
+          "Section 10(2)",
+          "Section 11",
+          "Section 12",
+          "Schedule 1",
+          "Schedule 2"
+        ]
+      }
+    },
+    "ukci/2010/3": {
+      "parent": "ukcm/2010/2",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 4(2) of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010 , make the following Instrument:",
+      "assent": "2010-03-18",
+      "made": "2010-06-10",
+      "appointments": {
+        "2": "2010-06-11"
+      },
+      "provisions": {
+        "2": "The day appointed for the coming into force of section 4 of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010, so far as not already in force, is 11th June 2010."
+      },
+      "later_changes_verified": false,
+      "note_day": "2010-06-10"
+    },
+    "ukci/2010/6": {
+      "parent": "ukcm/2010/2",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 4(2) of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010 , make the following Instrument:",
+      "assent": "2010-03-18",
+      "made": "2010-11-23",
+      "appointments": {
+        "2": "2011-01-01"
+      },
+      "provisions": {
+        "2": "The day appointed for the coming into force of sections 2 of the Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010 is 1st January 2011."
+      },
+      "later_changes_verified": false
+    },
+    "ukci/2010/7": {
+      "parent": "ukcm/2010/3",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York may jointly appoint.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 2(2) of the Crown Benefices (Parish Representatives) Measure 2010 , make the following Instrument:",
+      "assent": "2010-03-18",
+      "made": "2010-11-23",
+      "appointments": {
+        "2": "2011-01-01"
+      },
+      "provisions": {
+        "2": "The day appointed for the coming into force of the Crown Benefices (Parish Representatives) Measure 2010 is 1st January 2011."
+      },
+      "later_changes_verified": false
+    }
+  },
+  "starts": [
+    {
+      "id": "key-7b40641590c9d41ec6aaf6a3c7092b77",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 1",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 1"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-47401a52952eb1f0a432cf56bd26f88f",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 10",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 10"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-e3a371ec3a063549c4bc56fa2832dc4f",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 2",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 2"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-f98627059f23c50e456b6973020afacb",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 3",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 3"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-40a436b813e7630b382f161d8cda1a4e",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 4",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 4"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-7160cfa999b0b8535e57ba758ba811ef",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 5",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 5"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-acbc7ff9bda9f1e46f5558fb8cb6cb45",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 6",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 6"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-0321f1b86cbbc83a79bca5d00e55b309",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 7",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 7"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-97d1436b19f6daae554728f20c11d435",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 8",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 8"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-5b3be35d2994d82d149683fa1811c9f2",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 1 para. 9",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".firstSchedule 9"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-3875d33a335303fbceafe03da8c98605",
+      "parent": "ukcm/2010/1",
+      "provision": "Sch. 2",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".secondSchedule"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-bfed3d557ae86e835adad5996e6f6223",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 1",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 1"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-e0e21455f81651f6d4c7c9f4f9cb7c42",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 10(1)(3)",
+      "instrument": "ukci/2010/2",
+      "day": "2010-07-01",
+      "by": "art. 2 Sch. 1",
+      "terms": [
+        ".cathedrals 1",
+        ".cathedrals 3"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-a5cfff6dade57b4d4ff91bdcf35c3fe7",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 10(2)",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".cathedrals 2"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-2f93abdb63683331f7b4288ae72262e5",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 11",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 11"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-5c865f6b0cdd9b9043948a681a9148bf",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 12",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 12"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-319eb2839d99adb64e2389c7412e767a",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 13",
+      "instrument": "ukci/2010/2",
+      "day": "2010-07-01",
+      "by": "art. 2 Sch. 1",
+      "terms": [
+        ".misc 13"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-8c5190ccc16dcb22f62a3450e6832cc6",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 2",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 2"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-04e3fd318f118d7320495711da130ff5",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 3",
+      "instrument": "ukci/2010/2",
+      "day": "2010-07-01",
+      "by": "art. 2 Sch. 1",
+      "terms": [
+        ".misc 3"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-ec6ef4650ea5e96b7c6d62a251c4b312",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 4",
+      "instrument": "ukci/2010/2",
+      "day": "2010-07-01",
+      "by": "art. 2 Sch. 1",
+      "terms": [
+        ".misc 4"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-902d6d3df0370ede4fea21d1787a17a8",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 5",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 5"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-88d539fe73cb9635a660b77f1254409c",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 6",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 6"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-744acbbc9da0e1d69793f63b44d74061",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 7",
+      "instrument": "ukci/2010/2",
+      "day": "2010-09-01",
+      "by": "art. 3 Sch. 2",
+      "terms": [
+        ".misc 7"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-70758bc2c792c78017fee809c1554c2e",
+      "parent": "ukcm/2010/1",
+      "provision": "s. 9",
+      "instrument": "ukci/2010/2",
+      "day": "2010-07-01",
+      "by": "art. 2 Sch. 1",
+      "terms": [
+        ".misc 9"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-0f58db919870688c58abf7ba62e6162e",
+      "parent": "ukcm/2010/2",
+      "provision": "s. 1",
+      "instrument": "ukci/2010/1",
+      "day": "2010-06-01",
+      "by": "art. 2",
+      "terms": [
+        ".vacancy 1"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-a25e2632ac97a1fade86849527542971",
+      "parent": "ukcm/2010/2",
+      "provision": "s. 2",
+      "instrument": "ukci/2010/6",
+      "day": "2011-01-01",
+      "by": "art. 2",
+      "terms": [
+        ".vacancy 2"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-3b9d39b62849c79c8fa9f76580da0886",
+      "parent": "ukcm/2010/2",
+      "provision": "s. 3",
+      "instrument": "ukci/2010/1",
+      "day": "2010-06-01",
+      "by": "art. 2",
+      "terms": [
+        ".vacancy 3"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-82755dd91151057bd14c0f6ecc52c6ac",
+      "parent": "ukcm/2010/2",
+      "provision": "s. 4",
+      "instrument": "ukci/2010/3",
+      "day": "2010-06-11",
+      "by": "art. 2",
+      "terms": [
+        ".vacancy 4"
+      ],
+      "feed_scope": "whole",
+      "scope": "remainingOnly"
+    },
+    {
+      "id": "key-4552335635a40ff5def0ac835ada9239",
+      "parent": "ukcm/2010/3",
+      "provision": "s. 1",
+      "instrument": "ukci/2010/7",
+      "day": "2011-01-01",
+      "by": "art. 2",
+      "terms": [
+        ".benefices 1"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    },
+    {
+      "id": "key-50972d69c7ffe055b1dffa1f21ad9b76",
+      "parent": "ukcm/2010/3",
+      "provision": "s. 2",
+      "instrument": "ukci/2010/7",
+      "day": "2011-01-01",
+      "by": "art. 2",
+      "terms": [
+        ".benefices 2"
+      ],
+      "feed_scope": "whole",
+      "scope": "named"
+    }
+  ],
+  "repeal_of_8": {
+    "day": "2014-05-19",
+    "effect": "key-f7a4cb7d24de66e73ec3981a3bcf1c72",
+    "commencement": "key-fb0b4f7a600ab77250b522c366d41b59",
+    "stages": [
+      "undatedProspective",
+      "recordedWholeByDay"
+    ]
+  },
+  "effect_counts": {
+    "ukcm/2010/1": 41,
+    "ukcm/2010/2": 4,
+    "ukcm/2010/3": 2
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/1/data.feed?results-count=100": "69b711fe90afd86dfdce3b8cb7963bad343f0921afe0f4d032d2aeb983f3264c",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/2/data.feed?results-count=100": "e51068fd08af7a68ced517c6548d79dab9fd6a9bfa9a99fda0029511f1571829",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/3/data.feed?results-count=100": "b82ce47717035ad1b92a6d395d8e7f0ee721e4955996791485de481ae215b1ba",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2014/1/data.feed?results-count=100": "f40f5d37934ba8b2df5ad72721c51a130fdd872b2563b4f42341ebb0078ec0dd",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/1369/data.feed?results-count=100": "32d1cca4029c206c6375741af037b58894db263cbd4de35c5acec46a780eaf70",
+    "https://www.legislation.gov.uk/ukci/2010/1/made/data.xml": "a11cbce34a3062267ebfdb179377b3bb9558676f5f6ba701be01061ebf504745",
+    "https://www.legislation.gov.uk/ukci/2010/2/made/data.xml": "3b5bce13adb3b8e60607ba4d7701364c454a5573151fbe0a5d1899281252f8a1",
+    "https://www.legislation.gov.uk/ukci/2010/3/made/data.xml": "08824ae9b25571dac4a745231fc0997c09998da6bd1d44671be905c1fe2e391b",
+    "https://www.legislation.gov.uk/ukci/2010/6/made/data.xml": "72b8d42c7f0101cf666c782748dac1f068d6b371d3889362b201503066d0e2ba",
+    "https://www.legislation.gov.uk/ukci/2010/7/made/data.xml": "95c82edd9a56028761d68ca344cf9b7369a7c34e814c2dc016ad4ed23fc13f97",
+    "https://www.legislation.gov.uk/ukcm/2010/1/enacted/data.xml": "093b5851dca131987a1e3fe5e409f44a58bfa43a2c98f8dc2070be15b63c98a1",
+    "https://www.legislation.gov.uk/ukcm/2010/2/enacted/data.xml": "f7f70a3c3bc7687e1e6054047b98468e555b2b12d2b6ac8dc582b3fe8594b518",
+    "https://www.legislation.gov.uk/ukcm/2010/3/enacted/data.xml": "1c24962e1e6aa120d0c15eb614dd2c2214b91e1a99593f2a753de7fb7d34191b",
+    "https://www.legislation.gov.uk/ukcm/2014/1/enacted/data.xml": "8013b95e1d02fe6aaff8f385a1668caf7e43a6a65d8ca1b3b50ae8a7a5d7acba",
+    "https://www.legislation.gov.uk/uksi/2014/1369/made/data.xml": "c642ac8cb8ac5fe7e44d9cdeca684c6537f4b0f203d80a344752b1a0adcd7a4b"
+  },
+  "capture_sha256": "b6a0f3f5866feb78aeca0269f7116209f949899b08a4a51a207b5419f852bb4a",
+  "model_and_parser_hashes": {
+    "UKLaw/Legislation/ChurchAppointments2010.lean": "d8a0a75c6a1f97434f39b9435862e02d0d1b249938db3f4ba655d5e71dffcfee",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "audit/church_appointments_2010.py": "2a73dfce25d856fdbf08290682b96aa344461dceb1f61c01d2e5003fca030f4e",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1"
+  },
+  "proof_sha256": "75d2e06a80acad264192e4c87e26a5ac64957677aa7d808c80cb3e142e418772",
+  "checks": 69
+}

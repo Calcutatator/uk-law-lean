@@ -1,0 +1,43 @@
+{
+  "subject": "nisr/2009/302",
+  "revoker": "nisr/2022/239",
+  "date": "2022-10-31",
+  "table_row": {
+    "annotation": "revocation_recorded",
+    "cited_revoking_rules": [
+      {
+        "number": "329",
+        "year": 2022
+      }
+    ],
+    "italic": true,
+    "notes": [
+      "-rev. 2022 No. 329"
+    ],
+    "number": "302",
+    "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/87",
+    "title": "Motor Vehicles (Exchangeable Licences) O.",
+    "year": 2009
+  },
+  "legislation": {
+    "made": {
+      "url": "https://www.legislation.gov.uk/nisr/2022/239/made/data.xml",
+      "sha256": "49563508517043a5e7ada319c57b35b8a5ee409707dc08dcf94bca11f235cc96",
+      "clauses": {
+        "article/1": "This Order may be cited as the Motor Vehicles (Exchangeable Licences) Order (Northern Ireland) 2022 and shall come into operation on 31st October 2022.",
+        "article/7": "The Motor Vehicles (Exchangeable Licences) Order (Northern Ireland) 2009 is revoked."
+      },
+      "revocation_footnote": "S.R. 2009 No.302"
+    },
+    "2026-12-11": {
+      "url": "https://www.legislation.gov.uk/nisr/2022/239/2026-12-11/data.xml",
+      "sha256": "dc69a017d2bc8b4d441af1e70688d048ab80d1da1b65f5b95647877631b4f32b",
+      "clauses": {
+        "article/1": "This Order may be cited as the Motor Vehicles (Exchangeable Licences) Order (Northern Ireland) 2022 and shall come into operation on 31st October 2022.",
+        "article/7": "The Motor Vehicles (Exchangeable Licences) Order (Northern Ireland) 2009 is revoked."
+      },
+      "revocation_footnote": "S.R. 2009 No.302"
+    }
+  },
+  "lean_proof_sha256": "9120bf28dc3e0217d7b5a971f552a5997c2315f9d3d72ea1e8bc18f3794145be"
+}

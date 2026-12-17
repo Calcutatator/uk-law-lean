@@ -1,0 +1,5119 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "counts": {
+    "by": 347,
+    "exact": 831,
+    "open": 176
+  },
+  "addresses": 1354,
+  "acts": {
+    "mwa/2009/1": {
+      "title": "Learning and Skills (Wales) Measure 2009",
+      "day": "2009-05-13",
+      "original": {
+        "sha256": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+        "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml"
+      },
+      "original_cy": {
+        "sha256": "bf4a23f84c9616f8afc7de1a52fd0460f09b2acd2b8b1ddfd97b99f1e91ab954",
+        "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/welsh/data.xml"
+      },
+      "counts": {
+        "by": 8,
+        "exact": 207
+      },
+      "addresses": 215,
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-02-14"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            28,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            29,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            30,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-02-14"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            31,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            33,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            35,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            36,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            37,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            38,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            39,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            40,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 29
+        },
+        {
+          "subject": [
+            "body",
+            41,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            42,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            43,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 17
+        },
+        {
+          "subject": [
+            "body",
+            44,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            45,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            46,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2009-07-13"
+          ],
+          "count": 27
+        },
+        {
+          "subject": [
+            "body",
+            47,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            48,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2009-07-13"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            49,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2009-07-13"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            50,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2009-07-13"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            1
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            2
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            3
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            4
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            5
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            6
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            7
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            8
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            9
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            10
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-01-19"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            11
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            12
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            13
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            14
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            15
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            16
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            17
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            18
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            19
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            20
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            21
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            22
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-12-07"
+          ],
+          "count": 4
+        }
+      ]
+    },
+    "mwa/2009/2": {
+      "title": "Local Government (Wales) Measure 2009",
+      "day": "2009-06-10",
+      "original": {
+        "sha256": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+        "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml"
+      },
+      "original_cy": {
+        "sha256": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770",
+        "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml"
+      },
+      "counts": {
+        "by": 339,
+        "exact": 344
+      },
+      "addresses": 683,
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            2,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            3,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 12
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 33
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 9
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            1,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            2,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            3,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            4,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            5,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            6,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            7,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 9
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 11
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 12
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            2,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 11
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            3,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            4,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            5,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            6,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            7,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            8,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            9,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 21
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            1
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            2
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            3
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            4
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            5
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            6
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            7
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            1,
+            8
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            2,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            3,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            4,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 18
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 18
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 15
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 12
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            2,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            2,
+            1
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2011-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            2,
+            2
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            3,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 20
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 22
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 14
+        },
+        {
+          "subject": [
+            "body",
+            28,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 11
+        },
+        {
+          "subject": [
+            "body",
+            29,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 32
+        },
+        {
+          "subject": [
+            "body",
+            30,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            31,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 14
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 12
+        },
+        {
+          "subject": [
+            "body",
+            33,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 9
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            35,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            36,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            37,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 15
+        },
+        {
+          "subject": [
+            "body",
+            38,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 20
+        },
+        {
+          "subject": [
+            "body",
+            39,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 11
+        },
+        {
+          "subject": [
+            "body",
+            40,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            41,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 19
+        },
+        {
+          "subject": [
+            "body",
+            42,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            43,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            44,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 15
+        },
+        {
+          "subject": [
+            "body",
+            45,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "body",
+            46,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            47,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2009-07-17"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            48,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            49,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            50,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 17
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            2,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            3,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            4,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            5,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            6,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            7,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            52,
+            0,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            53,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            54,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-06-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            1
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            2
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            3
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            4
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            5
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            6
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            7
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            8
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            9
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            10
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            11
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            12
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            13
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            14
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            15
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            16
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            17
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            18
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            19
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            20
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            21
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            22
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            23
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            24
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            25
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            26
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            27
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            28
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            29
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            30
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            31
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            32
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            33
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            34
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            35
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            36
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            1
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            2
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            3
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            4
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            5
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            1
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            2
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            3
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            4
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            5
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            6
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            7
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            8
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            9
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2010-01-01"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            4,
+            0
+          ],
+          "clock": "byDay",
+          "start": [
+            "fullyStartedBy",
+            "2010-04-01"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    "mwa/2009/3": {
+      "title": "Healthy Eating in Schools (Wales) Measure 2009",
+      "day": "2009-10-15",
+      "original": {
+        "sha256": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+        "url": "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml"
+      },
+      "original_cy": {
+        "sha256": "8a122e90cc74e963d44dae9bb1e3e04e577b0cf2bea8d71d9381cdfec5fd8aae",
+        "url": "https://www.legislation.gov.uk/mwa/2009/3/enacted/welsh/data.xml"
+      },
+      "counts": {
+        "exact": 74
+      },
+      "addresses": 74,
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-08-08"
+          ],
+          "count": 31
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 9
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2013-09-02"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0,
+            0
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-10-15"
+          ],
+          "count": 5
+        }
+      ]
+    },
+    "mwa/2009/4": {
+      "title": "National Assembly for Wales Commissioner for Standards Measure 2009",
+      "day": "2009-12-09",
+      "original": {
+        "sha256": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+        "url": "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml"
+      },
+      "original_cy": {
+        "sha256": "ad9303c92f448f9b5b0a8e7824232c81b1873f08cc1e3cabb210b2a8bd8e2462",
+        "url": "https://www.legislation.gov.uk/mwa/2009/4/enacted/welsh/data.xml"
+      },
+      "counts": {
+        "exact": 71,
+        "open": 128
+      },
+      "addresses": 199,
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0,
+            0
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 22
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0,
+            0
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 18
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 13
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 9
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 17
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0,
+            0
+          ],
+          "clock": "noticeMissing",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0,
+            0
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0,
+            0
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            0
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            1
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            2
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            3
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            4
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 5
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            5
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 12
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            6
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 11
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            7
+          ],
+          "clock": "next",
+          "start": [
+            "wholeStarted",
+            "2009-12-10"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    "mwa/2009/5": {
+      "title": "Education (Wales) Measure 2009",
+      "day": "2009-12-09",
+      "original": {
+        "sha256": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+        "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml"
+      },
+      "original_cy": {
+        "sha256": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c",
+        "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml"
+      },
+      "counts": {
+        "open": 48,
+        "exact": 135
+      },
+      "addresses": 183,
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-03-06"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-03-06"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-03-06"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-03-06"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-03-06"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 6
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 10
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 7
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0,
+            0
+          ],
+          "clock": "replaced",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 13
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 20
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2012-02-10"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-06-11"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-09-01"
+          ],
+          "count": 14
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0,
+            0
+          ],
+          "clock": "exactDay",
+          "start": [
+            "wholeStarted",
+            "2011-09-01"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0,
+            0
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2010-02-09"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2010-02-09"
+          ],
+          "count": 14
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2010-02-09"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0,
+            0
+          ],
+          "clock": "twoMonths",
+          "start": [
+            "wholeStarted",
+            "2010-02-09"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            0
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            1
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            2
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            3
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            4
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            5
+          ],
+          "clock": "unresolvedDescription",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 4
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            6
+          ],
+          "clock": "omitted",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            7
+          ],
+          "clock": "omitted",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            8
+          ],
+          "clock": "omitted",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            9
+          ],
+          "clock": "omitted",
+          "start": [
+            "noWholeAuthorityLocated"
+          ],
+          "count": 8
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            10
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-12-09"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            11
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-12-09"
+          ],
+          "count": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            0,
+            12
+          ],
+          "clock": "approval",
+          "start": [
+            "wholeStarted",
+            "2009-12-09"
+          ],
+          "count": 1
+        }
+      ]
+    }
+  },
+  "orders": {
+    "wsi/2009/3174": {
+      "owner": "mwa/2009/1",
+      "made": "2009-12-02",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/3174/made/data.xml",
+        "sha256": "e413bdb69c50f9f4c6c186c18f13b7dc229909620c8ef2bb4559257f23281924"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/3174/made/welsh/data.xml",
+        "sha256": "e124ab790f6650fb6668b0fdf4f0994bbde6dbec9f32a351ed56eb2bfe4b8987"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by sections 48(2) and 49(2) of the Learning and Skills (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru drwy arfer y pwerau a roddwyd iddynt gan adrannau 48(2) a 49(2) o Fesur Dysgu a Sgiliau (Cymru) 2009 , yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2009/3174/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2009/3174/data.feed?results-count=100",
+            "sha256": "23aea086695b883169b56cdf756a63825f077e4a8d5e549a08c5d9df3d09d344",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T20:14:38.342574Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": [
+        [
+          "words substituted",
+          "art. 3",
+          "wsi/2010/1142",
+          "Sch. 2 para. 27",
+          "2010-05-05"
+        ],
+        [
+          "coming into force",
+          "art. 1",
+          "wsi/2009/3174",
+          "",
+          "2009-12-02"
+        ],
+        [
+          "coming into force",
+          "art. 2",
+          "wsi/2009/3174",
+          "",
+          "2009-12-02"
+        ],
+        [
+          "coming into force",
+          "art. 3",
+          "wsi/2009/3174",
+          "",
+          "2009-12-02"
+        ]
+      ]
+    },
+    "wsi/2011/97": {
+      "owner": "mwa/2009/1",
+      "made": "2011-01-17",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/97/made/data.xml",
+        "sha256": "c51bf2bec23031ed4d36f5002c5115c7c7eb0e3ade0ee57e2fc89cfdb726ad0d"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/97/made/welsh/data.xml",
+        "sha256": "927f59bea3670da918b4bfb967d7921ef3b32f94af47f4c0862910282e81ca8d"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by sections 48(2) and 49(2) of the Learning and Skills (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adrannau 48(2) a 49(2) o Fesur Dysgu a Sgiliau (Cymru) 2009 , yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2011/97/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2011/97/data.feed?results-count=100",
+            "sha256": "af857ea4ab5e5894ac0b8102cb3e4e516e00f1a9db2cea75e7408bbbb18538a2",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T20:14:57.125488Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": []
+    },
+    "wsi/2009/1796": {
+      "owner": "mwa/2009/2",
+      "made": "2009-07-04",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/1796/made/data.xml",
+        "sha256": "63ac0903209d5adc9ce1058f1209f3a391812c3840196e3ffcf7ff076220c310"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/1796/made/welsh/data.xml",
+        "sha256": "8b720714f1bfc5af364efdf9c435488586e0aa14a29b5ddd1cd68c6bd9b64168"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by section 53(2) of the Local Government (Wales) Measure 2009 , make the following Order.",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adran 53(2) o Fesur Llywodraeth Leol (Cymru) 2009 , yn gwneud y Gorchymyn canlynol."
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2009/1796/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2009/1796/data.feed?results-count=100",
+            "sha256": "7af67bed172cf964e06fa0a367a38d8e942299e593c431e917ea607005068721",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:26:48.025946Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": []
+    },
+    "wsi/2009/3272": {
+      "owner": "mwa/2009/2",
+      "made": "2009-12-09",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/3272/made/data.xml",
+        "sha256": "dd7a6b8ba6d13623c28239b79202227093c8f6d09f28f396083fb713cebed090"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2009/3272/made/welsh/data.xml",
+        "sha256": "39e89c53e99ce8f014973b5c2308daad19876486ddb19576861d0cb6d6e09778"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by section 53(2) of the Local Government (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adran 53(2) o Fesur Llywodraeth Leol (Cymru) 2009 , yn gwneud y Gorchymyn canlynol:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2009/3272/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2009/3272/data.feed?results-count=100",
+            "sha256": "bc87f2063eb7208913cb345467523a0b7aeeab9776d694f847fc17b047f06b5b",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T21:25:08.964692Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": [
+        [
+          "word inserted",
+          "art. 3(3)(a)",
+          "wsi/2010/2237",
+          "art. 2(2)",
+          "2010-09-08"
+        ],
+        [
+          "substituted",
+          "art. 3(4)",
+          "wsi/2010/2237",
+          "art. 2(3)",
+          "2010-09-08"
+        ]
+      ]
+    },
+    "wsi/2013/1985": {
+      "owner": "mwa/2009/3",
+      "made": "2013-08-07",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2013/1985/made/data.xml",
+        "sha256": "f68b787c6c9545f9b80a2152531b939347c4d14ce0b9fdde3ff20efe2bc71357"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2013/1985/made/welsh/data.xml",
+        "sha256": "21cbfbf31d6d64d41b678028e3123d7b45c6569c874eee1a5513ad0308968d9e"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by section 12(3) of the Healthy Eating in Schools (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adran 12(3) o Fesur Bwyta’n Iach mewn Ysgolion (Cymru) 2009 , yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2013/1985/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2013/1985/data.feed?results-count=100",
+            "sha256": "65d6a5f3c8a7d8554a38b07250b488e81158a7f9c482d0ae107e1f10096a1989",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:26:32.903648Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": []
+    },
+    "wsi/2011/1468": {
+      "owner": "mwa/2009/5",
+      "made": "2011-06-10",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/1468/made/data.xml",
+        "sha256": "82011c4fe50ba7cf85730df74d3f80475df8452e68a87f556b65fb2ba4e8484e"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/1468/made/welsh/data.xml",
+        "sha256": "fd739c2d829c1ec1c69c7cddb43b3637290d17a9fa1b033f4babfe3ff83cf323"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by section 26 of the Education (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adran 26 o Fesur Addysg (Cymru) 2009 , yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2011/1468/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2011/1468/data.feed?results-count=100",
+            "sha256": "d9d8391e60543673ba183f31ee50e5c36d27990acccde16a5d6e77eb71d0f1b4",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:26:12.880787Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": []
+    },
+    "wsi/2011/1951": {
+      "owner": "mwa/2009/5",
+      "made": "2011-07-29",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/1951/made/data.xml",
+        "sha256": "de4b45cb77c01d55469e07c63f985871dc518972f7efab9379c78c6601c642be"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2011/1951/made/welsh/data.xml",
+        "sha256": "4f95cbff67f6bfdc526ebc98cab0356d4a02af89496cf454b7d3f26890496079"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by section 26 of the Education (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adran 26 o Fesur Addysg (Cymru) 2009 , yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2011/1951/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2011/1951/data.feed?results-count=100",
+            "sha256": "21b6c505f83948e09f5f8829702723aa7b57ab2b80f26b525b4290badaa0efee",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:25:52.866042Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": []
+    },
+    "wsi/2012/320": {
+      "owner": "mwa/2009/5",
+      "made": "2012-02-08",
+      "en": {
+        "url": "https://www.legislation.gov.uk/wsi/2012/320/made/data.xml",
+        "sha256": "caafbf001339e4ece614964ea2057a417386a562b09c10d5b7f370542e982c3d"
+      },
+      "cy": {
+        "url": "https://www.legislation.gov.uk/wsi/2012/320/made/welsh/data.xml",
+        "sha256": "a31273759eda457d2c643d1988abb6f4f4072a7855b4f8c2c3c0f922e5b62441"
+      },
+      "preambles": [
+        "The Welsh Ministers, in exercise of the powers conferred upon them by sections 24(2) and 26(3) of the Education (Wales) Measure 2009 , make the following Order:",
+        "Mae Gweinidogion Cymru, drwy arfer y pwerau a roddwyd iddynt gan adrannau 24(2) a 26(3) o Fesur Addysg (Cymru) 2009 yn gwneud y Gorchymyn a ganlyn:"
+      ],
+      "feed": {
+        "path": "/changes/affected/wsi/2012/320/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2012/320/data.feed?results-count=100",
+            "sha256": "60846914f78bf66a191b5ac22f309bce4901ea11c51aa270d19376b63f4181ca",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-12T21:24:58.838221Z",
+            "effect_entries": 5
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "controls": [
+        [
+          "revoked",
+          "art. 4",
+          "wsi/2014/3267",
+          "reg. 2(2)",
+          "2015-01-05"
+        ],
+        [
+          "coming into force",
+          "art. 1",
+          "wsi/2012/320",
+          "",
+          "2012-02-08"
+        ],
+        [
+          "coming into force",
+          "art. 2",
+          "wsi/2012/320",
+          "",
+          "2012-02-08"
+        ],
+        [
+          "coming into force",
+          "art. 3",
+          "wsi/2012/320",
+          "",
+          "2012-02-08"
+        ],
+        [
+          "coming into force",
+          "art. 4",
+          "wsi/2012/320",
+          "",
+          "2012-02-08"
+        ]
+      ]
+    }
+  },
+  "other_records": {
+    "whole": 202,
+    "qualified": 16,
+    "remainder": 11
+  },
+  "cross_checks": {
+    "localGovernment17": {
+      "order": "wsi/2009/3272",
+      "target": "mwa/2009/2/section/17",
+      "part": 1,
+      "editions": {
+        "en": {
+          "order_original": {
+            "url": "https://www.legislation.gov.uk/wsi/2009/3272/made/data.xml",
+            "sha256": "dd7a6b8ba6d13623c28239b79202227093c8f6d09f28f396083fb713cebed090"
+          },
+          "order_expression": "Section 17(1)(a)",
+          "order_dated_request": {
+            "url": "https://www.legislation.gov.uk/wsi/2009/3272/2026-12-11/data.xml",
+            "sha256": "dd7a6b8ba6d13623c28239b79202227093c8f6d09f28f396083fb713cebed090",
+            "returned_uri": "http://www.legislation.gov.uk/wsi/2009/3272/made",
+            "returned_language": "en"
+          },
+          "target_xml": {
+            "enacted": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml",
+              "sha256": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a"
+            },
+            "2026-12-11": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/data.xml",
+              "sha256": "1893728fc8a0f4a739ac0e39b9fb67a72cfdd48c9a0a2fea21b4ba1cdfc1cd0f"
+            }
+          },
+          "target_print": [
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/pdfs/mwa_20090002_en.pdf",
+              "sha256": "ae0de6686b6ac1c099cf72b7a1675cdab4d5ee9b7772ad1c2a3654beffd1535e",
+              "printed_page": 11,
+              "pdf_page": 14,
+              "checked_fragments": [
+                "17 Improvement information and planning",
+                "(a) whether",
+                "(b) the extent"
+              ]
+            }
+          ]
+        },
+        "cy": {
+          "order_original": {
+            "url": "https://www.legislation.gov.uk/wsi/2009/3272/made/welsh/data.xml",
+            "sha256": "39e89c53e99ce8f014973b5c2308daad19876486ddb19576861d0cb6d6e09778"
+          },
+          "order_expression": "Adran 17(1)(a)",
+          "order_dated_request": {
+            "url": "https://www.legislation.gov.uk/wsi/2009/3272/2026-12-11/welsh/data.xml",
+            "sha256": "39e89c53e99ce8f014973b5c2308daad19876486ddb19576861d0cb6d6e09778",
+            "returned_uri": "http://www.legislation.gov.uk/wsi/2009/3272/made/welsh",
+            "returned_language": "cy"
+          },
+          "target_xml": {
+            "enacted": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml",
+              "sha256": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770"
+            },
+            "2026-12-11": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/welsh/data.xml",
+              "sha256": "2d56119b67156570c63948d8c205377f64ffdeb61a47e74407de4f1e7c4398a4"
+            }
+          },
+          "target_print": [
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/pdfs/mwa_20090002_we.pdf",
+              "sha256": "de0c54ee0cce69491459e59df79bd3eab64ce4c3cf21b888c71b7be8771a9c46",
+              "printed_page": 11,
+              "pdf_page": 14,
+              "checked_fragments": [
+                "17 Gwybodaeth am welliannau",
+                "(a) a yw",
+                "(b) i ba raddau"
+              ]
+            }
+          ]
+        }
+      },
+      "order_print": [
+        {
+          "url": "https://www.legislation.gov.uk/wsi/2009/3272/pdfs/wsi_20093272_mi.pdf",
+          "sha256": "f97ab4f844873d36824c312af9f0e912e280f79499cc140ce9ecaf6f75295cce",
+          "printed_page": 5,
+          "pdf_page": 5,
+          "checked_fragments": [
+            "Section 17(1)(a)",
+            "Adran 17(1)(a)"
+          ]
+        }
+      ],
+      "reading": "No numbered subsection (1). Article 4 and Schedule 3 give a later whole bound."
+    },
+    "education23": {
+      "order": "wsi/2012/320",
+      "target": "mwa/2009/5/section/23",
+      "part": 2,
+      "editions": {
+        "en": {
+          "order_original": {
+            "url": "https://www.legislation.gov.uk/wsi/2012/320/made/data.xml",
+            "sha256": "caafbf001339e4ece614964ea2057a417386a562b09c10d5b7f370542e982c3d"
+          },
+          "order_expression": "Part 1",
+          "order_dated_request": {
+            "url": "https://www.legislation.gov.uk/wsi/2012/320/2026-12-11/data.xml",
+            "sha256": "d8c444775dc4ddd01b61846b73736c609175fcf3dd58e79600f6378db1567763",
+            "returned_uri": "http://www.legislation.gov.uk/wsi/2012/320/2026-12-11",
+            "returned_language": "en"
+          },
+          "target_xml": {
+            "enacted": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml",
+              "sha256": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0"
+            },
+            "2026-12-11": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/data.xml",
+              "sha256": "b5aa8acbc205750b8af6700b4136f2789cd7bf3102060c04dd6349a1023bc988"
+            }
+          },
+          "target_print": [
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf",
+              "sha256": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+              "printed_page": 15,
+              "pdf_page": 17,
+              "checked_fragments": [
+                "PART 2"
+              ]
+            },
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf",
+              "sha256": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+              "printed_page": 16,
+              "pdf_page": 18,
+              "checked_fragments": [
+                "23 Minor and consequential"
+              ]
+            }
+          ]
+        },
+        "cy": {
+          "order_original": {
+            "url": "https://www.legislation.gov.uk/wsi/2012/320/made/welsh/data.xml",
+            "sha256": "a31273759eda457d2c643d1988abb6f4f4072a7855b4f8c2c3c0f922e5b62441"
+          },
+          "order_expression": "Rhan 1",
+          "order_dated_request": {
+            "url": "https://www.legislation.gov.uk/wsi/2012/320/2026-12-11/welsh/data.xml",
+            "sha256": "d8c444775dc4ddd01b61846b73736c609175fcf3dd58e79600f6378db1567763",
+            "returned_uri": "http://www.legislation.gov.uk/wsi/2012/320/2026-12-11",
+            "returned_language": "en"
+          },
+          "target_xml": {
+            "enacted": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml",
+              "sha256": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c"
+            },
+            "2026-12-11": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/welsh/data.xml",
+              "sha256": "640e995fd464dc4c5dd17f185c3ad3763ad7d5c6a9386c80bebea6d14bdba9cc"
+            }
+          },
+          "target_print": [
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_we.pdf",
+              "sha256": "6bb717661a29367ebb4aae78e0ec04907b6092968737d5b35753ca5241c5461d",
+              "printed_page": 15,
+              "pdf_page": 17,
+              "checked_fragments": [
+                "RHAN 2"
+              ]
+            },
+            {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_we.pdf",
+              "sha256": "6bb717661a29367ebb4aae78e0ec04907b6092968737d5b35753ca5241c5461d",
+              "printed_page": 16,
+              "pdf_page": 18,
+              "checked_fragments": [
+                "23 Mân ddiwygiadau"
+              ]
+            }
+          ]
+        }
+      },
+      "order_print": [
+        {
+          "url": "https://www.legislation.gov.uk/wsi/2012/320/pdfs/wsi_20120320_mi.pdf",
+          "sha256": "be1d870eaeba8953dbcba46642cca551b432eb65e3aa877c5e61768c7e70b7a4",
+          "printed_page": 4,
+          "pdf_page": 4,
+          "checked_fragments": [
+            "Part 1",
+            "Rhan 1",
+            "\"Mesur 2009\"",
+            "In this Order, \"the 2009 Measure\" (\"Mesur",
+            "2009\") means the Education"
+          ]
+        },
+        {
+          "url": "https://www.legislation.gov.uk/wsi/2012/320/pdfs/wsi_20120320_mi.pdf",
+          "sha256": "be1d870eaeba8953dbcba46642cca551b432eb65e3aa877c5e61768c7e70b7a4",
+          "printed_page": 5,
+          "pdf_page": 5,
+          "checked_fragments": [
+            "Part 1",
+            "Rhan 1",
+            "section 23",
+            "adran 23"
+          ]
+        }
+      ],
+      "reading": "Part 1 description conflicts with Part 2 section 23. No whole date exported.",
+      "xml_only": {
+        "article": "1(2)",
+        "english_xml": "Mesu 2009",
+        "bilingual_print": "Mesur 2009"
+      }
+    }
+  },
+  "savings": {
+    "wsi/2010/1142": {
+      "target": "wsi/2009/3174",
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2010/1142/made/data.xml",
+        "sha256": "60cb2c22eeffeb1f3acda7bfc0c009670f0497b094a2951da77d8d7635f486d1"
+      },
+      "checked_phrases": [
+        "In article 3 of the Learning and Skills",
+        "substitute “local authority”"
+      ]
+    },
+    "wsi/2010/2237": {
+      "target": "wsi/2009/3272",
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2010/2237/made/data.xml",
+        "sha256": "9ebf886bb1c42a9c5bd8c803f29128a2d65c014f592990bd10881165a63d999d"
+      },
+      "checked_phrases": [
+        "In paragraph (3)(a) of article 3",
+        "For paragraph (4) of article 3 substitute"
+      ]
+    },
+    "wsi/2014/3267": {
+      "target": "wsi/2012/320",
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2014/3267/made/data.xml",
+        "sha256": "fac272233eb92a2732cbd49b35bc9f58ed10b33622ee717d38cc273f79f8a025"
+      },
+      "checked_phrases": [
+        "5 January 2015",
+        "(Pilot) Regulations 2012 are revoked",
+        "Article 4 of the Education (Wales) Measure 2009",
+        "Order 2012 is revoked"
+      ]
+    },
+    "wsi/2012/321": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2012/321/made/data.xml",
+        "sha256": "29730be66c3ead1c2cb42fc82e078eb91eb55e21874f03ec1384775f26daaca8"
+      },
+      "feed": {
+        "path": "/changes/affected/wsi/2012/321/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2012/321/data.feed?results-count=100",
+            "sha256": "997b75b93a6913f0f39eb29a361a07e1b030f1c0348d8ed50856a560db40c97e",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T21:27:12.942171Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "appointed": "2012-03-06",
+      "sunset_end": "2015-06-30",
+      "revoked": "2015-01-05"
+    }
+  },
+  "local_government": {
+    "schedules_en": [
+      "SCHEDULE 1 PROVISIONS COMING INTO FORCE ON 1 JANUARY 2010 Article 2 Section 15(7) for the purposes of giving effect to the Order making power in Section 15(7)(b); Section 37; Sections 39 to 44; Section 46; Section 51(2) and (3) and Schedule 2 and 3; and Section 52 and Schedule 4 for the purposes of section 4, subsection (5) Local Government Act 2000.",
+      "SCHEDULE 2 PROVISIONS COMING INTO FORCE ON 1 APRIL 2010 Article 3 Section 2(1); Section 3; Section 8(7); Sections 9 to 13; Sections 15(1), (6) and (7); Section 17(1)(a) for the purposes of carrying out an audit to determine whether a Welsh improvement authority has discharged its duties under section 15(6) and (7); Section 18; Section 19(1)(b) for the purposes of issuing a report stating whether a Welsh improvement authority has discharged its duties under section 15(6) and (7); Section 19(1)(c) to (h), (2), (3) and (4); Sections 20 to 24; Sections 26 to 30; Sections 33 and 34; Section 51(1) and Schedule 1; and Section 52 and Schedule 4 insofar as it relates to the Audit Commission Act 1998 and the Local Government Act 1999.",
+      "SCHEDULE 3 PROVISIONS COMING INTO FORCE ON 1 APRIL 2011 Article 4 Section 14; Section 15(2), (3), (4) and (5); Section 17; Section 19(1)(a); Section 19(1)(b); and Section 24(2)(a)."
+    ],
+    "schedules_cy": [
+      "ATODLEN 1 DARPARIAETHAU SY'N DOD I RYM AR 1 IONAWR 2010 Erthygl 2 Adran 15(7) er mwyn rhoi ei effaith i'r pŵer i wneud Gorchmynion yn adran 15(7)(b); Adran 37; Adrannau 39 i 44; Adran 46; Adran 51(2) a (3) ac Atodlen 2 a 3; ac Adran 52 ac Atodlen 4 at ddibenion adran 4, is-adran (5) o Ddeddf Llywodraeth Leol 2000.",
+      "ATODLEN 2 DARPARIAETHAU SY'N DOD I RYM AR 1 EBRILL 2010 Erthygl 3 Adran 2(1); Adran 3; Adran 8(7); Adrannau 9 i 13; Adrannau 15(1), (6) a (7); Adran 17(1)(a) at ddibenion cynnal archwiliad i benderfynu a yw awdurdod gwella yng Nghymru wedi cyflawni ei ddyletswyddau o dan adran 15(6) a (7); Adran 18; Adran 19(1)(b) at ddibenion cyhoeddi adroddiad yn datgan a yw awdurdod gwella yng Nghymru wedi cyflawni ei ddyletswyddau o dan adran 15(6) a (7); Adran 19(1)(c) i (h), (2), (3) a (4); Adrannau 20 i 24; Adrannau 26 i 30; Adrannau 33 a 34; Adran 51(1) ac Atodlen 1; ac Adran 52 ac Atodlen 4 i'r graddau y mae'n ymwneud â Deddf y Comisiwn Archwilio 1998 a Deddf Llywodraeth Leol 1999.",
+      "ATODLEN 3 DARPARIAETHAU SY'N DOD I RYM AR 1 EBRILL 2011 Erthygl 4 Adran 14; Adran 15(2), (3), (4) a (5); Adran 17; Adran 19(1)(a); Adran 19(1)(b); ac Adran 24(2)(a)."
+    ],
+    "repeal_subjects": [
+      "Audit Commission Act 1998",
+      "Local Government Act 1999",
+      "Local Government Act 2000"
+    ]
+  },
+  "education": {
+    "change": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/1651/made/data.xml",
+      "sha256": "994fe33f0fc5730b2c94df40e1a106fcfcf06ef3331f6a518917ca11529c7c1e"
+    },
+    "effects": [
+      [
+        "substituted",
+        "s. 9",
+        "art. 3",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 10",
+        "art. 4",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 11",
+        "art. 5",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 12",
+        "art. 6",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 13",
+        "art. 7",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 14",
+        "art. 8",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 15",
+        "art. 9",
+        "2011-07-06"
+      ],
+      [
+        "substituted",
+        "s. 16",
+        "art. 10",
+        "2011-07-06"
+      ],
+      [
+        "omitted",
+        "Sch. para. 6-9",
+        "art. 13(3)",
+        "2011-07-06"
+      ]
+    ],
+    "authority": {
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/enacted/data.xml",
+      "sha256": "618b80a2166949cdb59ed85bfbf8f88f62b8b810253ff954c01a9f2865b170bc"
+    },
+    "controls": {
+      "path": "/changes/affected/wsi/2011/1651/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2011/1651/data.feed?results-count=100",
+          "sha256": "9c287c7854efb4a25f3c374f743b9695fc65a894ae6e35234ee3fc6311c0d285",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T21:27:07.950354Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "s20_appointment": "2011-06-11",
+    "made": "2011-07-05",
+    "operative": "2011-07-06"
+  },
+  "inputs": {
+    "results/2026-12-11/primary-2009/originals/coverage.json": "0c55a18e98c4dd16f2362a46131d62dbae120c8ce65db9d3b5371f7a0c82b556",
+    "UKLaw/Interpretation/WelshAddresses2009.lean": "df49882cf275632645c1c4ef2f604017151e15eacf9aa028afc0b6c5a88fa330",
+    "results/2026-12-11/primary-2009/welsh-timing/coverage.json": "ebeb14412397799187a6068d13da041416cd30c00f179778f96bebe5a2f275c2",
+    "results/2026-12-11/primary-2009/welsh-timing/Checked.lean": "3447cbe26d208f1ba14585d8a8a09f73055469571bcd11fd797c18a0bee33321",
+    "results/2026-12-11/primary-2009/welsh-timing/REPORT.md": "db33e6353b9f730391810fcc48315654b6f0d529ef3ef313c38475055edcfa6e",
+    "results/2026-12-11/primary-2009/welsh-curriculum/sources.json": "50ec0f3c7759297eac7164ccc7c6030cfb801d496fc51b671963f5fab2407fb9",
+    "audit/welsh_addresses_2009.py": "89717ae3df456578584fd16cb16550ad73faf7fdb58f3270a68f2701c5caa452",
+    "audit/welsh_timing_2009.py": "83d2bcfb9da2d990ce2a638ddedba5afa33a7ccf151b691e0e3472db0598a613",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100": "484bc00851b84d30b3285e94700743ae2b2df15d99b87bf76c68af8e44f6b7db",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/1/data.feed?results-count=100&sort=modified&page=2": "0313d134f4ac523c80b3f9269285f0d395ec5428647b7db3664b86bebd61d0ec",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100": "71975126733d13dd32a37ca68a64f96ef5b44744947365e98ade4fe67224f00f",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=2": "2db79fc6a611d1aac165195ba4438a3837353ad59459862a02d534f91611b721",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/2/data.feed?results-count=100&sort=modified&page=3": "c368c5c5b428a2126439922ee914804360d3f48c9ecccb44647fd57e672f888d",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/3/data.feed?results-count=500": "75ff06993fb105260061e19232a508613733a259668dcf69560fb83892bf91fd",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/4/data.feed?results-count=500": "48f8f7a6c61a562692862a156adea4cc8db747f87806c3f84326bc83a3c5813a",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2009/5/data.feed?results-count=500": "dcf2a1d7bc715db48d852311338e79f8fe9899cd31acae8eae9d0495dad831fe",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2009/1796/data.feed?results-count=100": "7af67bed172cf964e06fa0a367a38d8e942299e593c431e917ea607005068721",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2009/3174/data.feed?results-count=100": "23aea086695b883169b56cdf756a63825f077e4a8d5e549a08c5d9df3d09d344",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2009/3272/data.feed?results-count=100": "bc87f2063eb7208913cb345467523a0b7aeeab9776d694f847fc17b047f06b5b",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1468/data.feed?results-count=100": "d9d8391e60543673ba183f31ee50e5c36d27990acccde16a5d6e77eb71d0f1b4",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1651/data.feed?results-count=100": "9c287c7854efb4a25f3c374f743b9695fc65a894ae6e35234ee3fc6311c0d285",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1951/data.feed?results-count=100": "21b6c505f83948e09f5f8829702723aa7b57ab2b80f26b525b4290badaa0efee",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/97/data.feed?results-count=100": "af857ea4ab5e5894ac0b8102cb3e4e516e00f1a9db2cea75e7408bbbb18538a2",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/320/data.feed?results-count=100": "60846914f78bf66a191b5ac22f309bce4901ea11c51aa270d19376b63f4181ca",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/321/data.feed?results-count=100": "997b75b93a6913f0f39eb29a361a07e1b030f1c0348d8ed50856a560db40c97e",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/1985/data.feed?results-count=100": "65d6a5f3c8a7d8554a38b07250b488e81158a7f9c482d0ae107e1f10096a1989",
+    "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/data.xml": "0c29a762890ff194ae103646b69b5e93a498bb54eea4a09a6119a99eda4796cf",
+    "https://www.legislation.gov.uk/mwa/2009/1/2026-12-11/welsh/data.xml": "1b7365f518b5c9e37a5b1e3b88673714cf75d251ac759ef4c6bef3c128e83fd3",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/welsh/data.xml": "bf4a23f84c9616f8afc7de1a52fd0460f09b2acd2b8b1ddfd97b99f1e91ab954",
+    "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/data.xml": "1893728fc8a0f4a739ac0e39b9fb67a72cfdd48c9a0a2fea21b4ba1cdfc1cd0f",
+    "https://www.legislation.gov.uk/mwa/2009/2/2026-12-11/welsh/data.xml": "2d56119b67156570c63948d8c205377f64ffdeb61a47e74407de4f1e7c4398a4",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770",
+    "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/data.xml": "18ccd8dcf765f8048745a73dfdbafcc1b9d8cad2436feb5d7023501bcb614aea",
+    "https://www.legislation.gov.uk/mwa/2009/3/2026-12-11/welsh/data.xml": "02e2ed04ab7452e0809dd33feb8bf0a4479368257317d361504ccca21a5475c3",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/welsh/data.xml": "8a122e90cc74e963d44dae9bb1e3e04e577b0cf2bea8d71d9381cdfec5fd8aae",
+    "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/data.xml": "3e35777ee30f95b4a4f29ee6f586e63656255d0b7c5e5734763a1828c21ae47a",
+    "https://www.legislation.gov.uk/mwa/2009/4/2026-12-11/welsh/data.xml": "2f5156e41f886ea75afff412fd5081570bfe7f891eee4d90a5128a1ff9e5fe47",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/welsh/data.xml": "ad9303c92f448f9b5b0a8e7824232c81b1873f08cc1e3cabb210b2a8bd8e2462",
+    "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/data.xml": "b5aa8acbc205750b8af6700b4136f2789cd7bf3102060c04dd6349a1023bc988",
+    "https://www.legislation.gov.uk/mwa/2009/5/2026-12-11/welsh/data.xml": "640e995fd464dc4c5dd17f185c3ad3763ad7d5c6a9386c80bebea6d14bdba9cc",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c",
+    "https://www.legislation.gov.uk/primary/2009/data.feed?results-count=200": "c86a9010c829298a5f27b477a81c876c7d886443afb6eaabb6cbace711571eb0",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-05-13/data.xml": "5129fa0dc9357b8e16dd8c2e15d4d0ed21a13ab8245ead17001395e5879ae1de",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-06-10/data.xml": "5fcda8a51dfc7dc02d678e4fb48ac5c84b4fb50f77fc2f147099a54a75b9d4c9",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-10-15/data.xml": "852b73fc727eb989d39c2cfd26fc9aa1ecb4c13d3738a8f58d9f30e662549e9a",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2009-12-09/data.xml": "a4dd27d4c9bb78103e822c9ff2d6efc55be351b46e115c9cf078c38ac33020a5",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-05-13/data.xml": "c87cf936ca10ec7d94039746fc52a698667f448d11f8b26dd0977feef6331bf2",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/156/2009-12-09/data.xml": "7acc58f5cb6fb4f2a4c132a872be17628ada30f478c6ed98e3ac1a8c96e03eda",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-05-13/data.xml": "d8a7ae30e8d11c85107b6c4078866a5affcc1b741ba4b9c72100fa95894a730c",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-06-10/data.xml": "82f72c73370036d588f5321bd5b6b71adc231df6ea2de2bc4fa7f2e420d1d963",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-10-15/data.xml": "690f9827a35a1b87ae5688c6ad572db440bceb664061ea7d7ee87673a5c2eb78",
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/93/2009-12-09/data.xml": "e87e73a50743d646188d0cab5b0c304552ee29638478217f3ac3854406bfcc2c",
+    "https://www.legislation.gov.uk/ukpga/2006/40/section/162/2009-12-09/data.xml": "46fb938e48bede4703f18a3cb87394c4e7101ece255f3e03c5b4ed7c56383ece",
+    "https://www.legislation.gov.uk/ukpga/2010/15/enacted/data.xml": "618b80a2166949cdb59ed85bfbf8f88f62b8b810253ff954c01a9f2865b170bc",
+    "https://www.legislation.gov.uk/wsi/2009/1796/made/data.xml": "63ac0903209d5adc9ce1058f1209f3a391812c3840196e3ffcf7ff076220c310",
+    "https://www.legislation.gov.uk/wsi/2009/1796/made/welsh/data.xml": "8b720714f1bfc5af364efdf9c435488586e0aa14a29b5ddd1cd68c6bd9b64168",
+    "https://www.legislation.gov.uk/wsi/2009/3174/made/data.xml": "e413bdb69c50f9f4c6c186c18f13b7dc229909620c8ef2bb4559257f23281924",
+    "https://www.legislation.gov.uk/wsi/2009/3174/made/welsh/data.xml": "e124ab790f6650fb6668b0fdf4f0994bbde6dbec9f32a351ed56eb2bfe4b8987",
+    "https://www.legislation.gov.uk/wsi/2009/3272/2026-12-11/data.xml": "dd7a6b8ba6d13623c28239b79202227093c8f6d09f28f396083fb713cebed090",
+    "https://www.legislation.gov.uk/wsi/2009/3272/2026-12-11/welsh/data.xml": "39e89c53e99ce8f014973b5c2308daad19876486ddb19576861d0cb6d6e09778",
+    "https://www.legislation.gov.uk/wsi/2009/3272/made/data.xml": "dd7a6b8ba6d13623c28239b79202227093c8f6d09f28f396083fb713cebed090",
+    "https://www.legislation.gov.uk/wsi/2009/3272/made/welsh/data.xml": "39e89c53e99ce8f014973b5c2308daad19876486ddb19576861d0cb6d6e09778",
+    "https://www.legislation.gov.uk/wsi/2010/1142/made/data.xml": "60cb2c22eeffeb1f3acda7bfc0c009670f0497b094a2951da77d8d7635f486d1",
+    "https://www.legislation.gov.uk/wsi/2010/2237/made/data.xml": "9ebf886bb1c42a9c5bd8c803f29128a2d65c014f592990bd10881165a63d999d",
+    "https://www.legislation.gov.uk/wsi/2011/1468/made/data.xml": "82011c4fe50ba7cf85730df74d3f80475df8452e68a87f556b65fb2ba4e8484e",
+    "https://www.legislation.gov.uk/wsi/2011/1468/made/welsh/data.xml": "fd739c2d829c1ec1c69c7cddb43b3637290d17a9fa1b033f4babfe3ff83cf323",
+    "https://www.legislation.gov.uk/wsi/2011/1651/made/data.xml": "994fe33f0fc5730b2c94df40e1a106fcfcf06ef3331f6a518917ca11529c7c1e",
+    "https://www.legislation.gov.uk/wsi/2011/1651/made/welsh/data.xml": "ab01aff56317d278ae7fcd5941dae79148693cbb67801d901c78ebd80fb81ffa",
+    "https://www.legislation.gov.uk/wsi/2011/1951/made/data.xml": "de4b45cb77c01d55469e07c63f985871dc518972f7efab9379c78c6601c642be",
+    "https://www.legislation.gov.uk/wsi/2011/1951/made/welsh/data.xml": "4f95cbff67f6bfdc526ebc98cab0356d4a02af89496cf454b7d3f26890496079",
+    "https://www.legislation.gov.uk/wsi/2011/97/made/data.xml": "c51bf2bec23031ed4d36f5002c5115c7c7eb0e3ade0ee57e2fc89cfdb726ad0d",
+    "https://www.legislation.gov.uk/wsi/2011/97/made/welsh/data.xml": "927f59bea3670da918b4bfb967d7921ef3b32f94af47f4c0862910282e81ca8d",
+    "https://www.legislation.gov.uk/wsi/2012/320/2026-12-11/data.xml": "d8c444775dc4ddd01b61846b73736c609175fcf3dd58e79600f6378db1567763",
+    "https://www.legislation.gov.uk/wsi/2012/320/2026-12-11/welsh/data.xml": "d8c444775dc4ddd01b61846b73736c609175fcf3dd58e79600f6378db1567763",
+    "https://www.legislation.gov.uk/wsi/2012/320/made/data.xml": "caafbf001339e4ece614964ea2057a417386a562b09c10d5b7f370542e982c3d",
+    "https://www.legislation.gov.uk/wsi/2012/320/made/welsh/data.xml": "a31273759eda457d2c643d1988abb6f4f4072a7855b4f8c2c3c0f922e5b62441",
+    "https://www.legislation.gov.uk/wsi/2012/321/made/data.xml": "29730be66c3ead1c2cb42fc82e078eb91eb55e21874f03ec1384775f26daaca8",
+    "https://www.legislation.gov.uk/wsi/2013/1985/made/data.xml": "f68b787c6c9545f9b80a2152531b939347c4d14ce0b9fdde3ff20efe2bc71357",
+    "https://www.legislation.gov.uk/wsi/2013/1985/made/welsh/data.xml": "21cbfbf31d6d64d41b678028e3123d7b45c6569c874eee1a5513ad0308968d9e",
+    "https://www.legislation.gov.uk/wsi/2014/3267/made/data.xml": "fac272233eb92a2732cbd49b35bc9f58ed10b33622ee717d38cc273f79f8a025"
+  },
+  "kernel_checks": 71,
+  "outputs": {
+    "Checked.lean": "4c44bf3b9383c254a85f9526c6d2f4509c38ed33f21d40848c285b0fbd71fb0b",
+    "REPORT.md": "ea5f06185b9ab04b514370b4ac3b5cafc5d4257733b8b213954b4406c7913895",
+    "timing.jsonl.gz": "0acba17da59e0459b753168192233786addfe247b6488d5964d0eb1a6cba1aaa"
+  }
+}

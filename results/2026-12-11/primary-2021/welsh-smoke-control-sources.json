@@ -1,0 +1,202 @@
+{
+  "as_of": "2026-12-11",
+  "legislative_sources": {
+    "asc/2024/2": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/asc/2024/2/enacted/data.xml",
+        "sha256": "7a9e4b9c6a8cf5f4b7b2521959ac3e4080301c91701dcdfb2382043f546bae4b"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asc/2024/2/2026-12-11/data.xml",
+        "sha256": "0ef44d59dde83a9a0b45905bb1f49c51c615b021ff0c75625ae0f8a71edf0595"
+      },
+      "welsh_original": {
+        "url": "https://www.legislation.gov.uk/asc/2024/2/enacted/welsh/data.xml",
+        "sha256": "9badc293a5861154f9daaa2da9d7f41c0ed0f1f5956105b1e5ba675350240e16"
+      }
+    },
+    "wsi/2025/491": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/wsi/2025/491/made/data.xml",
+        "sha256": "091edcc9b0713c5a0208050db4c491c41759465459fc81caa48fe340b4f5461f"
+      },
+      "changes": {
+        "path": "/changes/affected/wsi/2025/491/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2025/491/data.feed?results-count=100",
+            "sha256": "a31b8b247ea40df286586c8078bcf1ee0161e37b8546d48071686ea8a4211bb1",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:44:35.465708Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "wsi/2025/937": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/wsi/2025/937/made/data.xml",
+        "sha256": "2057d6bc4270aa8b5be6c1ab5417177b697b32d5d3c988cf521278df24285e69"
+      },
+      "changes": {
+        "path": "/changes/affected/wsi/2025/937/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2025/937/data.feed?results-count=100",
+            "sha256": "1582797f8d1d38a61d6615559b7f1b961d7ead498d936e7fce3a9738272d80f4",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T01:02:51.060817Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/1993/11": {
+      "current": {
+        "url": "https://www.legislation.gov.uk/ukpga/1993/11/2026-12-11/data.xml",
+        "sha256": "d930542046271fca202e9c1fac3dbeae68538659e3815e7700304449cb4b0b80"
+      },
+      "beforeEnvironmentalAppointment": {
+        "url": "https://www.legislation.gov.uk/ukpga/1993/11/2025-04-15/data.xml",
+        "sha256": "2b0d816d8304feb0a3a39ec135ada3f188c0bcb38fa46bce75c91f087527b647"
+      },
+      "priorRegime": {
+        "url": "https://www.legislation.gov.uk/ukpga/1993/11/2025-07-30/data.xml",
+        "sha256": "6e52a587aeed8906414b70e5cf78b52d11647d8001938c61a2ace1f5a2e7f1b4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/1993/11/data.feed",
+        "total_reported": 248,
+        "unique_entries": 248,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/1993/11/data.feed?results-count=100",
+            "sha256": "fd93eff94c9b134b076748a040dd3db2ed0e2a5610d2dd892db7f59b34bea8a0",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T04:59:26.815405Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/1993/11/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "09aea90804053bd5bdc9e1b1caea5d0a9b7df2fa8467070a4f2f5d7a6161d050",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T04:59:36.821055Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/1993/11/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "296905d41aefd451e4ad309d95db81797fcfc1b578c84d767051633974a7404a",
+            "start": 201,
+            "entries": 48,
+            "updated": "2026-12-12T04:59:46.815828Z",
+            "effect_entries": 48
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  },
+  "appointments": {
+    "wsi/2025/491": {
+      "regulation/2": "The following provisions of the Act come into force on 16 April 2025—",
+      "regulation/2/a": "section 73(d) (smoke control areas: amendments of the Clean Air Act 1993), so far as it relates to Wales; and",
+      "regulation/2/b": "Part 2 of Schedule 12 (principal amendments to the Clean Air Act 1993: Wales)."
+    },
+    "wsi/2025/937": {
+      "article/2": "The following provisions of the Act come into force on 31 July 2025—",
+      "article/2/d": "section 19 (regulation of smoke and fuel in smoke control areas);",
+      "article/2/e": "section 20 (guidance for local authorities in relation to smoke control areas);",
+      "article/2/f": "section 21 (further provision relating to smoke control);",
+      "article/2/g": "Schedule 1 (smoke control)."
+    },
+    "asc/2024/2": {
+      "section/30/3": "The other provisions of this Act come into force on a day appointed by the Welsh Ministers in an order made by statutory instrument.",
+      "schedule/1/paragraph/23/a": "in section 147(4) (commencement powers of Welsh Ministers), omit paragraph (f);",
+      "schedule/1/paragraph/23/b": "Part 2 of Schedule 12 (principal amendments to the Clean Air Act 1993: Wales) is repealed."
+    }
+  },
+  "amendment": {
+    "english_amendment": {
+      "schedule/1/paragraph/5/a": "in sub-paragraph (4), for “Secretary of State” substitute “the relevant national authority”;",
+      "schedule/1/paragraph/5/b": "in sub-paragraph (5), at both places it occurs, for “Secretary of State” substitute “the relevant national authority”;"
+    },
+    "welsh_amendment": {
+      "schedule/1/paragraph/5/a": "yn is-baragraff (4), yn lle “Secretary of State” rhodder “the relevant national authority”;",
+      "schedule/1/paragraph/5/b": "yn is-baragraff (5), yn y ddau le y mae’n digwydd, yn lle “Secretary of State” rhodder “the relevant national authority”;"
+    },
+    "original_print": {
+      "file": "WelshAirQualityAct2024.pdf",
+      "sha256": "73e1314348f203574ebc6fad916e795ccaa9d276df1e1e2e0612a14dd8581d19",
+      "page": 23,
+      "url": "https://www.legislation.gov.uk/asc/2024/2/pdfs/asc_20240002_en.pdf"
+    }
+  },
+  "current_clauses": {
+    "section/18/2A": "For the purposes of this Part a smoke control order in England or in Wales (as the case may be) “applies” to a building, fireplace, fixed boiler or industrial plant if the operation of Schedule 1A is not excluded in relation to it by virtue of subsection (2)(b) or (c).",
+    "section/19E": "Schedule 1A makes provision for financial penalties in relation to the emission of smoke in smoke control areas in Wales.",
+    "section/19F/1/a": "acquires any solid fuel for use in a building to which a smoke control order in Wales applies;",
+    "section/19F/1/d": "sells by retail any solid fuel in Wales for delivery by that person, or on that person’s behalf, to—",
+    "section/19F/3": "Subsection (1)(b) does not apply in relation to a fireplace that is‍‍ an exempt fireplace at the time of the acquisition.",
+    "section/19F/5/b/i": "a fireplace that was, at the time of the delivery,‍‍ an exempt fireplace, or",
+    "section/19G/3": "In section 19F and this section, “authorised fuel” means a solid fuel included in a list of authorised fuels published by the Welsh Ministers.",
+    "section/19H/2": "Before making regulations under subsection (1), the Welsh Ministers must consult the local authority that declared the smoke control area in question unless satisfied that on account of urgency such consultation is impracticable.",
+    "schedule/1A/paragraph/1": "In this Schedule— “relevant chimney” means— a chimney of a building to which a smoke control order in England or in Wales applies, or a chimney which serves the furnace of any fixed boiler or industrial plant to which a smoke control order in England or in Wales applies; “person liable”, in relation to a relevant chimney, means— if the chimney is the chimney of a building, the occupier of the building, or if the chimney serves the furnace of any fixed boiler or industrial plant, the person having possession of the boiler or plant. “relevant national authority” means— in relation to a smoke control order in England, the Secretary of State; in relation to a smoke control order in Wales, the Welsh Ministers;",
+    "schedule/1A/paragraph/2/1": "This paragraph applies where a local authority is satisfied, on the balance of probabilities, that on a particular occasion smoke has been emitted from a relevant chimney within a smoke control area declared by that authority.",
+    "schedule/1A/paragraph/3/1": "The minimum amount of a financial penalty that may be imposed under this Schedule is £175.",
+    "schedule/1A/paragraph/3/2": "The maximum amount of a financial penalty that may be imposed under this Schedule is £300.",
+    "schedule/1A/paragraph/4/1": "A person to whom a notice of intent is given may, within the period of 28 days beginning with the day after that on which the notice was given—",
+    "schedule/1A/paragraph/4/3": "Where a person objects on the ground specified in sub-paragraph (2)(c), the objection must include the name and address of the person who was the person liable on the occasion specified in the notice of intent (if known).",
+    "schedule/1A/paragraph/4/6": "Regulations under sub-paragraph (4) may not be made by the Secretary of State unless a draft of the regulations has been laid before, and approved by resolution of, each House of Parliament.",
+    "schedule/1A/paragraph/4/7": "Regulations under sub-paragraph (4) may not be made by the Welsh Ministers unless a draft of the regulations has been laid before, and approved by resolution of, Senedd Cymru.",
+    "schedule/1A/paragraph/5/1/a": "the period of 56 days beginning with the day on which an objection is made under paragraph 4, or",
+    "schedule/1A/paragraph/5/1/b": "if no such objection is made, the period of 56 days beginning with the day after the day on which the period mentioned in paragraph 4(1) ended.",
+    "schedule/1A/paragraph/6/4": "The final notice must require the financial penalty to be paid within the period of 28 days beginning with the day after that on which the notice was given.",
+    "schedule/1A/paragraph/8/1": "A person on whom a financial penalty is imposed by a final notice may, within the period of 28 days beginning with the day after that on which the notice was given, appeal against the notice to the First-tier Tribunal.",
+    "schedule/1A/paragraph/8/3": "If a person appeals under this paragraph, the final notice is suspended until the appeal is finally determined or withdrawn.",
+    "schedule/1A/paragraph/11/2/d": "with the person’s consent, sending it to them electronically.",
+    "schedule/1A/paragraph/12/1": "This paragraph applies in relation to a vessel which is moored in a smoke control area in England and is subject to the operation of this Schedule (see section 44)."
+  },
+  "reviewed_later_effect_rows": 14,
+  "literal_substitutions": [
+    {
+      "address": "schedule/1A/paragraph/4/4",
+      "before": "The Secretary of State may by regulations amend this paragraph so as to amend the grounds of objection listed in sub-paragraph (2).",
+      "after": "The the relevant national authority may by regulations amend this paragraph so as to amend the grounds of objection listed in sub-paragraph (2).",
+      "repeated_words": 1,
+      "commencement": "2025-07-31",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-b1938f6cd62be94e10c7ae1285a237e9"
+    },
+    {
+      "address": "schedule/1A/paragraph/4/5",
+      "before": "Before making regulations under sub-paragraph (4) the Secretary of State must consult anyone that the Secretary of State considers may have an interest in the proposed regulations.",
+      "after": "Before making regulations under sub-paragraph (4) the the relevant national authority must consult anyone that the the relevant national authority considers may have an interest in the proposed regulations.",
+      "repeated_words": 2,
+      "commencement": "2025-07-31",
+      "effect_uri": "http://www.legislation.gov.uk/id/effect/key-0245ff9d3abc84cafd583e502c12046b"
+    }
+  ],
+  "proofs": {
+    "WelshSmokeRepeats.lean": "15ae948ca6b68730ba4a04fbfcb275fcec7528fdbda6df36cd819329feeafb8d",
+    "WelshSmokeControlCases.lean": "2438c308b6539110c31792ad185baaa82ad4d4db0b3aeeaa9f74bea21fb5a28a"
+  },
+  "model_sha256": "2c8558abfe3b8edc9933ef5bc8cc69007a838b9a4a0414fafa62a985faf2cae9"
+}

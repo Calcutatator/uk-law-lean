@@ -1,0 +1,629 @@
+{
+  "year": 2015,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "anaw/2015/1": {
+      "title": "Higher Education (Wales) Act 2015 / Deddf Addysg Uwch (Cymru) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/1/enacted/data.xml",
+        "sha256": "d59e856b9dcb9391830f55d2b0181b37b12898cc327043a7b87c66b222dd48a9"
+      }
+    },
+    "anaw/2015/2": {
+      "title": "Well-being of Future Generations (Wales) Act 2015 / Deddf Llesiant Cenedlaethau’r Dyfodol (Cymru) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/2/enacted/data.xml",
+        "sha256": "a76470ecf17bdf8a68f7983ede625cac371a6697100442f5d8fb9fb4423ba3ef"
+      }
+    },
+    "anaw/2015/3": {
+      "title": "Violence against Women, Domestic Abuse and Sexual Violence (Wales) Act 2015 / Deddf Trais yn erbyn Menywod, Cam-drin Domestig a Thrais Rhywiol (Cymru) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/3/enacted/data.xml",
+        "sha256": "293051f81ac5b7dd98738e0d3230dc344bd85e3aa59b44eaeebee9f465e3f659"
+      }
+    },
+    "anaw/2015/4": {
+      "title": "Planning (Wales) Act 2015 / Deddf Cynllunio (Cymru) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/4/enacted/data.xml",
+        "sha256": "c9b19c4854c174e12cf8b388cd7249752a260b2cefd1460f579f7706fab6ae10"
+      }
+    },
+    "anaw/2015/5": {
+      "title": "Qualifications Wales Act 2015 / Deddf Cymwysterau Cymru 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/5/enacted/data.xml",
+        "sha256": "f3b0177c8645279c58f6a5d70aeb735512fa331a943438e03b3c2946cc0308c9"
+      }
+    },
+    "anaw/2015/6": {
+      "title": "Local Government (Wales) Act 2015 / Deddf Llywodraeth Leol (Cymru) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/6/enacted/data.xml",
+        "sha256": "bc763a5b4c75251901ce85f32b7508de3a1c420cc190ec23f25de1b42ccd74b5"
+      }
+    },
+    "asp/2015/1": {
+      "title": "Food (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/1/enacted/data.xml",
+        "sha256": "39fe5a6d33740eb34d25baa8f47cabc6fec548590b0394cba58395598b9448b7"
+      }
+    },
+    "asp/2015/2": {
+      "title": "Budget (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/2/enacted/data.xml",
+        "sha256": "31f9d4b3ffd58c994eba9c9e0c888317ce9a45a9f1565a92a84b2dedb83641e0"
+      }
+    },
+    "asp/2015/3": {
+      "title": "Community Charge Debt (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/3/enacted/data.xml",
+        "sha256": "bc324e97d0753da6c6ff5dd84bffad4703d998955ec25a9e57a571b6d09476e0"
+      }
+    },
+    "asp/2015/4": {
+      "title": "Legal Writings (Counterparts and Delivery) (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/4/enacted/data.xml",
+        "sha256": "f87fd2b3be0dea60ee2202aacd875aeb7e1ff72d8592731d792336289d172605"
+      }
+    },
+    "asp/2015/5": {
+      "title": "Welfare Funds (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/5/enacted/data.xml",
+        "sha256": "4214da1c36a84cc7a988fdc5f29d0a148e7fe1f7749beb1b862f45d17f94930f"
+      }
+    },
+    "asp/2015/6": {
+      "title": "Community Empowerment (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/6/enacted/data.xml",
+        "sha256": "553bfcd7b2ca0f0c1dbb191a565f9748cc89f36a6c7e99170bb5f5b8c6e3b1c6"
+      }
+    },
+    "asp/2015/7": {
+      "title": "Scottish Elections (Reduction of Voting Age) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/7/enacted/data.xml",
+        "sha256": "25a22bf0b3c9cdbb4332e4eb1aec7d30be95f5c6c0223eab1e729fe0ee34b22e"
+      }
+    },
+    "asp/2015/8": {
+      "title": "Prisoners (Control of Release) (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/8/enacted/data.xml",
+        "sha256": "8bf7501972c47fba111d66c3905678c92f7030145c3239fb4b33552714ddc7ee"
+      }
+    },
+    "asp/2015/9": {
+      "title": "Mental Health (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/9/enacted/data.xml",
+        "sha256": "693b627d2e1e637cb4e3891a9b1864e5dc19cc5e160d51fd5de7439fcd305377"
+      }
+    },
+    "asp/2015/10": {
+      "title": "Air Weapons and Licensing (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/10/enacted/data.xml",
+        "sha256": "198d5b0e6686b88426ebc6ab19754433cd54ee6404aa642f3fe52ca2d214720f"
+      }
+    },
+    "asp/2015/11": {
+      "title": "British Sign Language (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/11/enacted/data.xml",
+        "sha256": "a9eb36e4cf797f0609d10bc332985dc0ede7bf6022cc309d96af8820fefdfb4c"
+      }
+    },
+    "asp/2015/12": {
+      "title": "Human Trafficking and Exploitation (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/12/enacted/data.xml",
+        "sha256": "27e88fc90a3eb60015b85efe77f28cd38f152928c8db19beb48f717341eb7c08"
+      }
+    },
+    "asp/2015/13": {
+      "title": "Harbours (Scotland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2015/13/enacted/data.xml",
+        "sha256": "dbfd880d06d024407e11c3977e1f5b259f82da6c70983a511a576876e0e76de0"
+      }
+    },
+    "nia/2015/1": {
+      "title": "Work and Families Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/1/enacted/data.xml",
+        "sha256": "18d628c8fc9e1eff808371477651e174df097ac5e65218eb085e279a5de24043"
+      }
+    },
+    "nia/2015/2": {
+      "title": "Human Trafficking and Exploitation (Criminal Justice and Support for Victims) Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/2/enacted/data.xml",
+        "sha256": "f8f163aee4e89494edfab6300f98c6f9428c261330720c84f91410571bcfd0db"
+      }
+    },
+    "nia/2015/3": {
+      "title": "Off-street Parking (Functions of District Councils) Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/3/enacted/data.xml",
+        "sha256": "05800bd2fbbacc818946a5a3b2d74423cc1ba553d23eced7823dd4c7a0998b30"
+      }
+    },
+    "nia/2015/4": {
+      "title": "Budget Act (Northern Ireland) 2015 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/4/enacted/data.xml",
+        "sha256": "23b6922af567aa90e3950b03a951f1f5f24fc62bbb246578ae4338d6c2fcfdf5"
+      }
+    },
+    "nia/2015/5": {
+      "title": "Pensions Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/5/enacted/data.xml",
+        "sha256": "7b5280e01aa0f10272f8232467b568309c4fb08d8d19ce74deb5270938d0f6dc"
+      }
+    },
+    "nia/2015/6": {
+      "title": "Ombudsman and Commissioner for Complaints (Amendment) Act (Northern Ireland) 2015 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/6/enacted/data.xml",
+        "sha256": "8ad89a1ef762de8e6178accf98723fb6e03e53450dd3b70e5d4cacb5201938e0"
+      }
+    },
+    "nia/2015/7": {
+      "title": "Budget (No. 2) Act (Northern Ireland) 2015 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/7/enacted/data.xml",
+        "sha256": "26fc92294e4d00034142834d400a5d6c82adff9f6dfd8b3b15a77941f066a609"
+      }
+    },
+    "nia/2015/8": {
+      "title": "Reservoirs Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/8/enacted/data.xml",
+        "sha256": "5df3ed2a8fc26272d4386e289528d4b0f21b90372af7d4898d23099ffc8ca80e"
+      }
+    },
+    "nia/2015/9": {
+      "title": "Justice Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/9/enacted/data.xml",
+        "sha256": "b2710c527f1feff9075f8f2332cc9cb96721b3670c1e24f7ad5926f56a5d5adf"
+      }
+    },
+    "nia/2015/10": {
+      "title": "Children's Services Co-operation Act (Northern Ireland) 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2015/10/enacted/data.xml",
+        "sha256": "6824ebdf9f57c30f25d31768acd022224b61977813644e50ecf935cc7e33ec79"
+      }
+    },
+    "ukcm/2015/1": {
+      "title": "Care of Churches and Ecclesiastical Jurisdiction (Amendment) Measure 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2015/1/enacted/data.xml",
+        "sha256": "92e5f968135c9941296ecb9b5cd3a4e3d5d42e192267a83ca31898129154c824"
+      }
+    },
+    "ukcm/2015/2": {
+      "title": "Ecclesiastical Property Measure 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2015/2/enacted/data.xml",
+        "sha256": "6b6424af1ceaee0273849240f9d041222a562eb1915adee810e75da1b0635252"
+      }
+    },
+    "ukcm/2015/3": {
+      "title": "Church of England (Pensions) (Amendment) Measure 2015 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2015/3/enacted/data.xml",
+        "sha256": "b1f844e875dd9aea3fcc37657b2d809b0e60df46b6fb54bc363bee40458aeb06"
+      }
+    },
+    "ukpga/2015/1": {
+      "title": "Stamp Duty Land Tax Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/1/enacted/data.xml",
+        "sha256": "263bf32e9552987afa7ee1311081b06109c4dde62154fc41275188e38c933e13"
+      }
+    },
+    "ukpga/2015/2": {
+      "title": "Criminal Justice and Courts Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/2/enacted/data.xml",
+        "sha256": "27dd4668624692ae8c8bdc96ab72e32bb1ccb23e9531b51ce1f3a7f6bc6a1288"
+      }
+    },
+    "ukpga/2015/3": {
+      "title": "Social Action, Responsibility and Heroism Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/3/enacted/data.xml",
+        "sha256": "18b9734ce8f1a6f2a772e69f56b8037fb718897d034f87f0d5dbb1be15bd2373"
+      }
+    },
+    "ukpga/2015/4": {
+      "title": "Insurance Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/4/enacted/data.xml",
+        "sha256": "943986d4e6d1d70af7fdc0127478dc8b3e107017d86a2c8a657dbbe965d0a263"
+      }
+    },
+    "ukpga/2015/5": {
+      "title": "National Insurance Contributions Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/5/enacted/data.xml",
+        "sha256": "06fbdb39c4c8a0a49f2f98817e8c99d015dc20384d74c6225fb6bd20aa5e356c"
+      }
+    },
+    "ukpga/2015/6": {
+      "title": "Counter-Terrorism and Security Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/6/enacted/data.xml",
+        "sha256": "3081413f8c1ac0bef7c2bdbde28a41b204814e4396bd9b26bd0e7fbee8422a06"
+      }
+    },
+    "ukpga/2015/7": {
+      "title": "Infrastructure Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/7/enacted/data.xml",
+        "sha256": "cdfaf68fdf1a68482a84101cffc658c645b710163725a2bf3388a05ebf6458ba"
+      }
+    },
+    "ukpga/2015/8": {
+      "title": "Pension Schemes Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/8/enacted/data.xml",
+        "sha256": "db6d9d1093fe8010ae5c2dba1ed05fa5d2f04e98013d0ce877688dc3a6459aa9"
+      }
+    },
+    "ukpga/2015/9": {
+      "title": "Serious Crime Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/9/enacted/data.xml",
+        "sha256": "940d2c94e05dfaeab60a2bb722351da91a9ea38a2ac6989e1c25e743dd7a671c"
+      }
+    },
+    "ukpga/2015/10": {
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/10/enacted/data.xml",
+        "sha256": "da59ab46bef3155e6b00c4b8dc3867cc46f7bde01b64743f7008fffe4094b7d2"
+      }
+    },
+    "ukpga/2015/11": {
+      "title": "Finance Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/11/enacted/data.xml",
+        "sha256": "3f33e79522f831ad190b21b8971f9b714e6624dc62a6eebb76f578be7c46dd74"
+      }
+    },
+    "ukpga/2015/12": {
+      "title": "International Development (Official Development Assistance Target) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/12/enacted/data.xml",
+        "sha256": "bbaaf24b2bbabfe23ea8f8e7b1a9b59350516c7e905e6f6cec53a6daea52c308"
+      }
+    },
+    "ukpga/2015/13": {
+      "title": "Mutuals' Deferred Shares Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/13/enacted/data.xml",
+        "sha256": "cc52dc58c37292b8852d54e53cdbf2a2128112f7429986cc3897f5ead23024b3"
+      }
+    },
+    "ukpga/2015/14": {
+      "title": "House of Lords (Expulsion and Suspension) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/14/enacted/data.xml",
+        "sha256": "e27981fc937b8a68ce725abcff6df9bee1fd27bd4436c69f608249eb15191b9f"
+      }
+    },
+    "ukpga/2015/15": {
+      "title": "Consumer Rights Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/enacted/data.xml",
+        "sha256": "55dc94ec724427fc68008f140df052c5986277417d51ebbe49d70c5f649db991"
+      }
+    },
+    "ukpga/2015/16": {
+      "title": "Specialist Printing Equipment and Materials (Offences) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/16/enacted/data.xml",
+        "sha256": "f6a54d4e2c532da42b27fcb371bb31660f7368faf58a61039024c484144a9841"
+      }
+    },
+    "ukpga/2015/17": {
+      "title": "Self-build and Custom Housebuilding Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/17/enacted/data.xml",
+        "sha256": "9f7b5e2b25013a4ffe72374815317074ae55e3971b4d8fcfb86097b9776792c5"
+      }
+    },
+    "ukpga/2015/18": {
+      "title": "Lords Spiritual (Women) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/18/enacted/data.xml",
+        "sha256": "2e79d7ce43145545c88b417bdb417c0545a4d42795c8cab74595744ce8ccc64f"
+      }
+    },
+    "ukpga/2015/19": {
+      "title": "Armed Forces (Service Complaints and Financial Assistance) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/19/enacted/data.xml",
+        "sha256": "de856ebae2f4b1d61744d8a63e25e5000d0d35332167fabeff07adddb29edb2c"
+      }
+    },
+    "ukpga/2015/20": {
+      "title": "Deregulation Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/20/enacted/data.xml",
+        "sha256": "489d0442721b5cfeff2d25ca79db5819d6b6d2a1a265fb5dbd81591088f910dd"
+      }
+    },
+    "ukpga/2015/21": {
+      "title": "Corporation Tax (Northern Ireland) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/21/enacted/data.xml",
+        "sha256": "d0721e4338828a790f48040733b70efe15811c9ac1e2cdd550fd5f7c1b7eee24"
+      }
+    },
+    "ukpga/2015/22": {
+      "title": "Local Government (Review of Decisions) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/22/enacted/data.xml",
+        "sha256": "5c2c81b175860b3231f793025948982422a4d708c62bdfe5fea4087dcf735778"
+      }
+    },
+    "ukpga/2015/23": {
+      "title": "Control of Horses Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/23/enacted/data.xml",
+        "sha256": "47156d8919a870f5861e30fc816fde4acf0a65eb100d8e27a0da074a9c70436a"
+      }
+    },
+    "ukpga/2015/24": {
+      "title": "House of Commons Commission Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/24/enacted/data.xml",
+        "sha256": "84ab8e64324510cd0815fac703d701a6124c5a7927984ecad4a9f1c796f67e20"
+      }
+    },
+    "ukpga/2015/25": {
+      "title": "Recall of MPs Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/25/enacted/data.xml",
+        "sha256": "31cb07c95ac27b767537b0e9e91becafeae57d891efa1a821697e951caf6afa0"
+      }
+    },
+    "ukpga/2015/26": {
+      "title": "Small Business, Enterprise and Employment Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/26/enacted/data.xml",
+        "sha256": "da5239a6c2a81667e681f4ab01a6ada344bc1fcc891652823a61d3af87b60600"
+      }
+    },
+    "ukpga/2015/27": {
+      "title": "Local Government (Religious etc. Observances) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/27/enacted/data.xml",
+        "sha256": "b81402d36cbba331f673634f597d687126393ab15fd35977ce7f616527abe575"
+      }
+    },
+    "ukpga/2015/28": {
+      "title": "Health and Social Care (Safety and Quality) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/28/enacted/data.xml",
+        "sha256": "61e620f37338d7490191b47dd723e90be62e5feda8f615ce3122216aaadcee3a"
+      }
+    },
+    "ukpga/2015/29": {
+      "title": "Health Service Commissioner for England (Complaint Handling) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/29/enacted/data.xml",
+        "sha256": "9b3931bc3319dce104675c66eee3663508e23cacb257ed881c77c42678a39be5"
+      }
+    },
+    "ukpga/2015/30": {
+      "title": "Modern Slavery Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/30/enacted/data.xml",
+        "sha256": "88031dd753c40f999de49e74df3ab8d11966d06837a2e1bc404fc88b47742e7c"
+      }
+    },
+    "ukpga/2015/31": {
+      "title": "Supply and Appropriation (Main Estimates) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/31/enacted/data.xml",
+        "sha256": "bb7691655513256dba033203c9e7e1b6cc5d71662511442976ca65063519f1bd"
+      }
+    },
+    "ukpga/2015/32": {
+      "title": "European Union (Finance) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/32/enacted/data.xml",
+        "sha256": "1e4ca1bdc28481cde69f37e6e8a76145eb2d1dccbaf9fa91b19f49f4f7d9f4fd"
+      }
+    },
+    "ukpga/2015/33": {
+      "title": "Finance (No. 2) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/33/enacted/data.xml",
+        "sha256": "a4d80f80a550813b2bea314747870afbed0c66a40eada0ef1e871158592a156e"
+      }
+    },
+    "ukpga/2015/34": {
+      "title": "Northern Ireland (Welfare Reform) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/34/enacted/data.xml",
+        "sha256": "bbd5dde868539259a57e82dd7adba10f862a8c7810b2b48c5c4795bd8dae79fd"
+      }
+    },
+    "ukpga/2015/35": {
+      "title": "National Insurance Contributions (Rate Ceilings) Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/35/enacted/data.xml",
+        "sha256": "e6ee41dd0fd3add1067006de49f47198f6840401dda878f183c18566d9ab650d"
+      }
+    },
+    "ukpga/2015/36": {
+      "title": "European Union Referendum Act 2015",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/36/enacted/data.xml",
+        "sha256": "88258960427be0a53455da92a935ff00dd395fd8313d7aa1338427215eb9d4ec"
+      }
+    },
+    "ukpga/2015/37": {
+      "title": "European Union (Approvals) Act 2015 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2015/data.feed?results-count=100",
+      "catalogue_page_sha256": "652fc55e2a23ec58e1a13979ddb7d7bdbd6216a415f3f2e8923b753864aadb2b",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/37/enacted/data.xml",
+        "sha256": "b04aba1d78d6e2d96fce6d77c46ca92e24c0749a4d0d16f4ffb9af3cfaec16b9"
+      }
+    }
+  },
+  "orders": {}
+}

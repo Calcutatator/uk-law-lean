@@ -1,0 +1,124 @@
+{
+  "as_of": "2026-12-11",
+  "cohort_receipt_sha256": "9a19849693b6f3085eeb6bae8c4e9f32c411a73c75c32dc6a8b3d5b075dda0b9",
+  "act": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/nia/2016/22/enacted/data.xml",
+      "sha256": "a421368febbfd84c69f090e26e1dcb26d1dedfaf0431dee4de55b7e67c3dae8d"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/nia/2016/22/2026-12-11/data.xml",
+      "sha256": "d084a23f05ef7ceb0374f5604594ebf96c17c86754e40c0820e5e938993d2f42"
+    },
+    "addresses": [
+      "section/1/1/a",
+      "section/1/1/b",
+      "section/1/1/c",
+      "section/1/1/d",
+      "section/1/2",
+      "section/1/3",
+      "section/2/1/a",
+      "section/2/1/b/i",
+      "section/2/1/b/ii",
+      "section/3/2",
+      "section/3/3",
+      "section/3/4/a",
+      "section/3/4/b",
+      "section/3/4/b/i",
+      "section/3/4/b/ii",
+      "section/3/5",
+      "section/4/2/a",
+      "section/4/2/b",
+      "section/4/3/b",
+      "section/5/2/c",
+      "section/5/5/b",
+      "section/5/7",
+      "section/6/4",
+      "section/6/5",
+      "section/6/5/a",
+      "section/6/5/b",
+      "section/6/5/c",
+      "section/6/5/d",
+      "section/6/10",
+      "section/7/1",
+      "schedule/1/paragraph/2/1",
+      "schedule/1/paragraph/2/2",
+      "schedule/1/paragraph/3/a",
+      "schedule/1/paragraph/3/b",
+      "schedule/1/paragraph/4",
+      "schedule/1/paragraph/5/1/a",
+      "schedule/1/paragraph/5/1/b",
+      "schedule/1/paragraph/6",
+      "schedule/1/paragraph/7",
+      "schedule/1/paragraph/8",
+      "schedule/1/paragraph/9/a",
+      "schedule/1/paragraph/9/b",
+      "schedule/1/paragraph/9/c",
+      "schedule/7/paragraph/7"
+    ],
+    "changes": {
+      "path": "/changes/affected/nia/2016/22/data.feed",
+      "total_reported": 149,
+      "unique_entries": 149,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/22/data.feed?results-count=100",
+          "sha256": "a6dc8562889482ef4d8c2229a55ebe426fc543b12508e3406ac9161b49041f40",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T07:33:40.683082Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/22/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "4d2ad444b161c7bf2b7f9930f05a9d8a2b70aa9b8b4cb765c1a36d773b607d70",
+          "start": 101,
+          "entries": 49,
+          "updated": "2026-12-12T07:33:45.62054Z",
+          "effect_entries": 49
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "appointment": {
+    "url": "https://www.legislation.gov.uk/nisr/2019/39/made/data.xml",
+    "sha256": "65fe1987bb523ff023471aa972df56e461a9da5b9c13686b65bc4281c905ae9e",
+    "day": "2019-04-01",
+    "addresses": [
+      "article/2",
+      "article/3/1",
+      "article/3/2/a",
+      "article/3/2/b",
+      "article/3/2/c"
+    ],
+    "effect_labels": [
+      "Sch. 1 para. 1",
+      "Sch. 1 para. 2",
+      "Sch. 1 para. 3",
+      "Sch. 1 para. 4",
+      "Sch. 1 para. 5",
+      "Sch. 1 para. 6",
+      "Sch. 1 para. 7",
+      "Sch. 1 para. 8",
+      "Sch. 1 para. 9",
+      "Sch. 7 para. 7",
+      "s. 1",
+      "s. 2",
+      "s. 3",
+      "s. 4",
+      "s. 5",
+      "s. 6",
+      "s. 7"
+    ]
+  },
+  "fire_order": {
+    "url": "https://www.legislation.gov.uk/nisi/2006/1254/2026-12-11/data.xml",
+    "sha256": "9870b04235d29186137e1dac1fa4a4e1ba88c3f5e24cade5c2803d8d262e205b"
+  },
+  "model_sha256": "8a28b4771d4557191190122296c198c3f590140178d60494173fce09769f53e4",
+  "lean_proof_sha256": "c569496b91a69d588062166e759772e1bd45bc62c83f78284023eaaa3e6191f4"
+}

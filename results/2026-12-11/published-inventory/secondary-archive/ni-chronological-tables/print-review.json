@@ -1,0 +1,159 @@
+{
+  "catalogue_ledger_sha256": "0543ac4833c303f8786a5aeeeb5031868bd3a38fc12e997a4070b7ff04ceb00f",
+  "as_of": "2026-12-11",
+  "1941_table": {
+    "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/19",
+    "sha256": "29a61d4414f94e8ecb3729238f1c2d6bfeae29c5a4e474533c16522ef722b602",
+    "years": [
+      1941
+    ],
+    "keys": 214,
+    "unaddressed_blocks": []
+  },
+  "series_conflicts": [
+    {
+      "url": "https://www.legislation.gov.uk/nisro/1925/757/pdfs/nisro_19250757_en.pdf",
+      "sha256": "9f7ddaff9aa81eb8158a261731d8c34b10ee61d27a90360bf64dedf318d23154",
+      "file": "nisro-1925-757--nisro_19250757_en.pdf",
+      "page": 1,
+      "act": "nisro/1925/757",
+      "catalogue_title": "Public Health (Prevention of Tuberculosis) Regulations 1925",
+      "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=6",
+      "catalogue_sha256": "c1d6df4dfaeeb8783187504f91de7060b6da82b1a4d9022d3839c76acfbc1bf7",
+      "visually_checked_heading": "Public Health, England",
+      "made_by": "Minister of Health",
+      "made_day": "1925-07-31",
+      "written_start": "forthwith"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/nisro/1934/725/pdfs/nisro_19340725_en.pdf",
+      "sha256": "36e399767d9d532c00a156fd1d9124f761b8c39b3847e94a0d31f375d68fcccb",
+      "file": "nisro-1934-725--nisro_19340725_en.pdf",
+      "page": 1,
+      "act": "nisro/1934/725",
+      "catalogue_title": "The River Medway Catchment Board (Upper and Lower Medway Internal Drainage Districts) Order, 1934",
+      "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=4",
+      "catalogue_sha256": "aec2df6fc19bbbc4b796144ba1c9cdee5cea1dfacde0d128cef5a1d645be5d17",
+      "visually_checked_heading": "Land Drainage, England and Wales",
+      "confirmed_by": "Minister of Agriculture and Fisheries",
+      "confirmation_day": "1934-06-25"
+    }
+  ],
+  "numbering_conflict": {
+    "catalogue_no_192": [
+      {
+        "url": "https://www.legislation.gov.uk/nisro/1941/192/pdfs/nisro_19410192_en.pdf",
+        "sha256": "588e62be84f8104a7d418dd9905aace022fbf1a1fdb7404eb42ca135dd7e11a9",
+        "file": "nisro-1941-192--nisro_19410192_en.pdf",
+        "page": 1,
+        "act": "nisro/1941/192",
+        "catalogue_title": "The Roads Vehicles (Leave Permit) (Amendment) Regulations (Northern Ireland) 1941",
+        "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=3",
+        "catalogue_sha256": "08492bf275f8b8a3fd25259cb73e769ac16881fe9fa1cbd9b7f8c7e994cd83cd"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/nisro/1941/192/pdfs/nisro_19410192_en.pdf",
+        "sha256": "588e62be84f8104a7d418dd9905aace022fbf1a1fdb7404eb42ca135dd7e11a9",
+        "file": "nisro-1941-192--nisro_19410192_en.pdf",
+        "page": 2,
+        "act": "nisro/1941/192",
+        "catalogue_title": "The Roads Vehicles (Leave Permit) (Amendment) Regulations (Northern Ireland) 1941",
+        "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=3",
+        "catalogue_sha256": "08492bf275f8b8a3fd25259cb73e769ac16881fe9fa1cbd9b7f8c7e994cd83cd"
+      }
+    ],
+    "catalogue_no_193": {
+      "url": "https://www.legislation.gov.uk/nisro/1941/193/pdfs/nisro_19410193_en.pdf",
+      "sha256": "fdec29f8588e6f0cfe8acb9cbac039c4a04503a679d0bb5a7410d034b0b16a10",
+      "file": "nisro-1941-193--nisro_19410193_en.pdf",
+      "page": 1,
+      "act": "nisro/1941/193",
+      "catalogue_title": "The Roads Vehicles (Leave Permit) (Amendment) Regulations (Northern Ireland) 1941",
+      "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=2",
+      "catalogue_sha256": "dc8ddd82a38b910de8999e45521b0084c69682db869f1ac5ddbbcb5471f18621"
+    },
+    "publisher_table_row": {
+      "year": 1941,
+      "number": "192",
+      "title": "Roads Vehicles (Leave Permit) (Amdt.) Regs.",
+      "italic": true,
+      "notes": [
+        "- rev. 1945 No. 76"
+      ],
+      "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/19",
+      "annotation": "revocation_recorded",
+      "cited_revoking_rules": [
+        {
+          "year": 1945,
+          "number": "76"
+        }
+      ]
+    },
+    "no_192_printed_subject": "Markethill Petty Sessions sitting times",
+    "no_192_made": "1941-11-21",
+    "no_192_written_start": "1942-01-01",
+    "no_193_made": "1941-11-24",
+    "no_193_written_application": "1941-07-01",
+    "1945_table": {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/23",
+      "sha256": "d9126f39f167ff40dc3922e9de8095d8ba21a85bbc6ade65e67ff9614b0714e8",
+      "years": [
+        1945
+      ],
+      "keys": 139,
+      "unaddressed_blocks": []
+    },
+    "1945_rule": {
+      "year": 1945,
+      "number": "76",
+      "title": "Road Vehicles Licensing (Leave Permit) Regs.",
+      "italic": true,
+      "notes": [
+        "- rev. 1947 No. 196"
+      ],
+      "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/23",
+      "annotation": "revocation_recorded",
+      "cited_revoking_rules": [
+        {
+          "year": 1947,
+          "number": "196"
+        }
+      ]
+    },
+    "original_1945_rule_reviewed": false,
+    "permit_power_expiry": {
+      "prints": [
+        {
+          "url": "https://www.legislation.gov.uk/nisro/1947/196/pdfs/nisro_19470196_en.pdf",
+          "sha256": "a78bda95b404dccf0c5b0ba88b1ea92c612c2b94a174f78e0565f8a6813741a9",
+          "file": "nisro-1947-196--nisro_19470196_en.pdf",
+          "page": 1
+        },
+        {
+          "url": "https://www.legislation.gov.uk/nisro/1947/196/pdfs/nisro_19470196_en.pdf",
+          "sha256": "a78bda95b404dccf0c5b0ba88b1ea92c612c2b94a174f78e0565f8a6813741a9",
+          "file": "nisro-1947-196--nisro_19470196_en.pdf",
+          "page": 2
+        }
+      ],
+      "article": 1,
+      "day": "1947-12-31",
+      "affected": "Finance Act (Northern Ireland) 1940 s. 2 as amended in 1941",
+      "preamble_identifies_saving_for_previous_acts_and_omissions": true
+    }
+  },
+  "omission": {
+    "url": "https://www.legislation.gov.uk/nisro/1941/216/pdfs/nisro_19410216_en.pdf",
+    "sha256": "faae766a89601f77f184a326423fe6c2c2bf4edb2dde84ed40cff7e140adb3ec",
+    "file": "nisro-1941-216--nisro_19410216_en.pdf",
+    "page": 1,
+    "act": "nisro/1941/216",
+    "catalogue_title": "Trade Scholarships Regulations 1927 Amending Regulations No. 3 (Northern Ireland) 1941",
+    "catalogue_url": "https://www.legislation.gov.uk/secondary/1200-1947/data.feed?results-count=500&sort=created&page=3",
+    "catalogue_sha256": "08492bf275f8b8a3fd25259cb73e769ac16881fe9fa1cbd9b7f8c7e994cd83cd",
+    "made": "1941-12-19",
+    "written_effect": "1941-09-08",
+    "visually_checked_note": "Omitted in error from 1941 Volume."
+  },
+  "lean_proof_sha256": "1080508ade09df68ddb2d5dc99907c10fad48900673694f90ce96ede61bf4747"
+}

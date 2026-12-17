@@ -1,0 +1,221 @@
+{
+  "as_of": "2026-12-11",
+  "lex_links": {
+    "rows_by_type": {
+      "Commencement Order": 19994,
+      "coming into force": 825248
+    },
+    "affected_identifiers": 16291,
+    "authority_identifiers": 18695,
+    "by_owner_pair": {
+      "Commencement Order": {
+        "separate_items": 19994
+      },
+      "coming into force": {
+        "same_item": 559035,
+        "separate_items": 266213
+      }
+    },
+    "affected_link_grades": {
+      "Commencement Order": {
+        "ancestor_of_label_path": 30,
+        "exact_label_path": 62,
+        "non_atomic_or_unrecognised_label": 19902
+      },
+      "coming into force": {
+        "ancestor_of_label_path": 352617,
+        "different_label_path": 4110,
+        "exact_label_path": 415799,
+        "non_atomic_or_unrecognised_label": 49391,
+        "unlinked_or_other_owner": 3331
+      }
+    },
+    "affecting_link_grades": {
+      "Commencement Order": {
+        "ancestor_of_label_path": 36,
+        "exact_label_path": 8561,
+        "non_atomic_or_unrecognised_label": 11316,
+        "unlinked_or_other_owner": 81
+      },
+      "coming into force": {
+        "ancestor_of_label_path": 10013,
+        "different_label_path": 4628,
+        "exact_label_path": 708551,
+        "non_atomic_or_unrecognised_label": 90144,
+        "unlinked_or_other_owner": 11912
+      }
+    },
+    "matching_official_edges": 2139,
+    "rows_matching_official_edges": 4142
+  },
+  "official_feed_coverage": {
+    "feeds": 8,
+    "complete_feeds": 8,
+    "pages": 43,
+    "raw_effects": 3893,
+    "link_effect_occurrences": 3158
+  },
+  "distinct_official_records": 2148,
+  "official_effect_rows_without_in_force_elements": 11,
+  "official_effects_with_single_exact_affected_provision": 1084,
+  "official_effects_with_single_exact_authority_provision": 1947,
+  "official_effects_with_lex_match": 2139,
+  "official_stages_checked_in_lean": 2137,
+  "stages_by_outcome": {
+    "datedQualifiedStage": 528,
+    "futureDatedStage": 77,
+    "recordedRemainderByDay": 13,
+    "recordedWholeByDay": 577,
+    "undatedProspective": 942
+  },
+  "authority_date_evidence": {
+    "source_captures_examined": 20,
+    "source_captures_with_date_match": 7,
+    "stages_with_operative_date_match": 975
+  },
+  "kernel_proofs": [
+    {
+      "file": "Stages0000.lean",
+      "sha256": "f1b993708daa4177c52d7e3b06cc8a4b897e6b62dc6ee870c8be2ad7c768d002",
+      "stages": 128,
+      "first_effect": "key-f3edbe8bd83dec89859a9f3bc849381e",
+      "last_effect": "key-09bb32435f6ff2f1fc6d6c7e881047c4"
+    },
+    {
+      "file": "Stages0001.lean",
+      "sha256": "9cf5ed528d9d2d2e4403466eabf35433feeba72d635dcbf11dd29624993cefd5",
+      "stages": 128,
+      "first_effect": "key-99e7356144219594b34e024f4cb801d4",
+      "last_effect": "key-f03a5a27891266dbf84d6c87340496dd"
+    },
+    {
+      "file": "Stages0002.lean",
+      "sha256": "13b78b18c88fd7820440b10c460e652150862bd1907d33616cb636f0902496b9",
+      "stages": 128,
+      "first_effect": "key-d72d0fe79ddd8705b04c1f2a5ecd33df",
+      "last_effect": "key-12b842925aa73f4f958512b4664c3b8b"
+    },
+    {
+      "file": "Stages0003.lean",
+      "sha256": "9bc269d783930383a50a8000c9b575600dd409e3ccebb110f330893e71156b8a",
+      "stages": 128,
+      "first_effect": "key-999fb8e92c60f93d4a5774fe0f19a570",
+      "last_effect": "key-b72822c770f5fb1b8308e187081465e5"
+    },
+    {
+      "file": "Stages0004.lean",
+      "sha256": "19e487644e1756e84e264a193dd552cdd67ef47003567c8a1aeb6831d71fbebe",
+      "stages": 128,
+      "first_effect": "key-7e06bd65ea1213a35d3c194091ceeb69",
+      "last_effect": "key-c117a76015f222f3a61f4ebf31cf68d7"
+    },
+    {
+      "file": "Stages0005.lean",
+      "sha256": "ea8b663814009b0cb00a2cb92656e25c151ded40d9c9d64aaf92db8ca8db6109",
+      "stages": 128,
+      "first_effect": "key-1e9fd8175516fd83380e2a823fcb774e",
+      "last_effect": "key-b0df926d60549d70829f5f4f86b72593"
+    },
+    {
+      "file": "Stages0006.lean",
+      "sha256": "1195ee75bea8878b68da58da1e58edad1382cc9d7fb25ddb3a14419380409a9e",
+      "stages": 128,
+      "first_effect": "key-8bf55455ad68e21bba8d6e2ab0df8148",
+      "last_effect": "key-067f57988f7c3bab6f44c261349dc26e"
+    },
+    {
+      "file": "Stages0007.lean",
+      "sha256": "17365b1fa3e71208ce265c283bf8fcaea389da23ff7151cb2362796e5129cac5",
+      "stages": 128,
+      "first_effect": "key-71923c5a7423be8f565a05e600e93ce2",
+      "last_effect": "key-922c82a0e9b658505b465a316ffb6474"
+    },
+    {
+      "file": "Stages0008.lean",
+      "sha256": "549b0e9bc827fbd17b706b76c48f440c0ec382df44f584caf87f07cc07ee27b8",
+      "stages": 128,
+      "first_effect": "key-0e045c667c839758667d08c5413f429d",
+      "last_effect": "key-90638508fc89396057f15290241d571b"
+    },
+    {
+      "file": "Stages0009.lean",
+      "sha256": "6ff590e1c0fc7d4fbbb61e290cfeae75f69921676cbacb92f201afa9d446e64f",
+      "stages": 128,
+      "first_effect": "key-204df11668609ae80e986db99c194209",
+      "last_effect": "key-f3078d1c2295c0e0d222259d0e7ed9ca"
+    },
+    {
+      "file": "Stages0010.lean",
+      "sha256": "1e089309ed3b2b96ff4fb52a2b011ea35fceba7f634ea65e80c8fb3c9005b0b4",
+      "stages": 128,
+      "first_effect": "key-b64528b76b400c623183363043bac133",
+      "last_effect": "key-bb529cee9bd52e219a52383ad01973ae"
+    },
+    {
+      "file": "Stages0011.lean",
+      "sha256": "4c444dd52b171986cdc2d274c5eafec2a2fa7f7b485831806345ec92e119cfe1",
+      "stages": 128,
+      "first_effect": "key-6a91ebde9374d9dd54b12f0809243ed8",
+      "last_effect": "key-d57cace8b16bfaca1c35c57678289620"
+    },
+    {
+      "file": "Stages0012.lean",
+      "sha256": "c811ad86e20a78cf12f465ca5bee5a8d7b4f5fa3555901a44cf98c2e0031aaef",
+      "stages": 128,
+      "first_effect": "key-488c04e6ffbbf85b413e0d9d3b30c58c",
+      "last_effect": "key-72c0ed00c88ba04df8f9147ca586ec63"
+    },
+    {
+      "file": "Stages0013.lean",
+      "sha256": "f51b55cae482ba2416c7f11149cf8d75fb36885b0b600c90ea38b701b010748b",
+      "stages": 128,
+      "first_effect": "key-d94bfd623668dd34e4c4f3efa4593a53",
+      "last_effect": "key-8fcdad4b968e4386eafc8ff2a52c5ef8"
+    },
+    {
+      "file": "Stages0014.lean",
+      "sha256": "990f659ca9c5e87327d15b9cc5e32cd250c6dc5d10720d268c631cbe36adf553",
+      "stages": 128,
+      "first_effect": "key-6bac53924c1d68822d2142f99d81f302",
+      "last_effect": "key-1370a94bbc7dc08617cc118f2d26365e"
+    },
+    {
+      "file": "Stages0015.lean",
+      "sha256": "379b418fd7229a70396bffabe32d4fde7efdcfac73cd766ec79dad37e0048abf",
+      "stages": 128,
+      "first_effect": "key-62cfa25a7f73a3d1fe80d03053d2e3da",
+      "last_effect": "key-b6e5cade7e47aa5fa8964eef9ba94c52"
+    },
+    {
+      "file": "Stages0016.lean",
+      "sha256": "a7e04c4219897420180917ede7a88f31389509c10c0a58174a1c71a1b6ab9054",
+      "stages": 89,
+      "first_effect": "key-7f5bfa1d84cbcddcc2e92c28ceccdcab",
+      "last_effect": "key-e22c8ac5e6728bb384a8c53c228281aa"
+    }
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "rule_sources_sha256": {
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "UKLaw/Interpretation/ProvisionCommencement.lean": "23a3b9f67bc9b1bdfc99dd41035c6b01aaf069548570025cceb0ddcc4ab50bf0",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f"
+  },
+  "input_sha256": {
+    "results/2026-12-11/provision-commencement/effects-sources.json": "727d23c263e8566307655d19248bd4bcc3d6045e1e86b56d5757dc7759341485",
+    ".audit-cache/uk-verification-2026-12-11/corpus.duckdb": "d6c31062dd84e0e85b899f4c43851b20e3de46dbc09a2c6310aecb799bf90252",
+    ".audit-cache/uk-verification-2026-12-11/stage-sources.json": "6d75ec0669bea4275f18f0e83c484a4ee265870036f6b911d3948545b6c68e82",
+    "results/2026-12-06/sources.json": "0bd98769d00ea5b33a7bf5f9c6a1515984506fefe5f3e460f87c1452fdc043be",
+    "results/2026-12-10/official-sources.json": "9d75b3e9828e0fb392353535a5ef8351bcc9d69fddb656626757396e37a05f1c",
+    "results/2026-12-11/dated-sources.json": "9b957027b6b02b2be2199a03969c496c7e8073a289adbca75183003672ca4aa3",
+    "results/2026-12-11/official-sources.json": "dce176fcf80e9f6e846240a82afde0e78795a634857ab47fb957d7d870956f9c",
+    "results/2026-12-11/model-review/official-sources.json": "fda82232c39d6fe260166c179d278acb312030f8c9f81b3ad575c2c16ff9f1e7",
+    "research/semantic-source-receipts.json": "553c0c66347aae750c68731b078209266ca353dbe816c8379dc0edb859a3c775"
+  },
+  "results_sha256": {
+    "stages.jsonl.gz": "50a9bf7d9d1a8d148b0c35b363460cfd727c75c1d802aeb393c3ff80910447fd",
+    "lex-authorities.csv.gz": "260007538f82a0c6b1742fb619d06f65e9b13e4fefc24a683df91ed07ca5af63"
+  },
+  "current_legal_effect_established": false,
+  "universal_corpus_coverage_established": false
+}

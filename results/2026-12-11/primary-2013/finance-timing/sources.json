@@ -1,0 +1,50 @@
+{
+  "source": {
+    "url": "https://www.legislation.gov.uk/ukpga/2013/29/enacted/data.xml",
+    "sha256": "037d6067cd4609ffc24f5754ed48e02d9dae2b7afd4238b8ec15736c18c64b29"
+  },
+  "passages": {
+    "section/38/1": "In Chapter 8 of Part 22 of CTA 2010 (exemptions), after section 987 insert—",
+    "section/38/2": "The amendment made by this section is treated as having come into force on 16 January 2012, but, in relation to any time before 22 November 2012, section 987A of CTA 2010 has effect as if paragraph (a) were omitted.",
+    "section/181/1": "For the table in Schedule 1 to TPDA 1979 substitute—",
+    "section/181/2": "The amendment made by this section is treated as having come into force at 6 pm on 20 March 2013.",
+    "section/206/3": "The general anti-abuse rule applies to the following taxes—",
+    "section/206/3/a": "income tax,",
+    "section/206/3/b": "corporation tax, including any amount chargeable as if it were corporation tax or treated as if it were corporation tax,",
+    "section/206/3/c": "capital gains tax,",
+    "section/206/3/d": "petroleum revenue tax,",
+    "section/206/3/e": "inheritance tax,",
+    "section/206/3/f": "stamp duty land tax, and",
+    "section/206/3/g": "annual tax on enveloped dwellings.",
+    "section/207/1": "Arrangements are “tax arrangements” if, having regard to all the circumstances, it would be reasonable to conclude that the obtaining of a tax advantage was the main purpose, or one of the main purposes, of the arrangements.",
+    "section/207/2": "Tax arrangements are “abusive” if they are arrangements the entering into or carrying out of which cannot reasonably be regarded as a reasonable course of action in relation to the relevant tax provisions, having regard to all the circumstances including—",
+    "section/207/3": "Where the tax arrangements form part of any other arrangements regard must also be had to those other arrangements.",
+    "section/215/1": "The general anti-abuse rule has effect in relation to any tax arrangements entered into on or after the day on which this Act is passed.",
+    "section/215/2": "Where the tax arrangements form part of any other arrangements entered into before that day those other arrangements are to be ignored for the purposes of section 207(3), subject to subsection (3).",
+    "section/215/3": "Account is to be taken of those other arrangements for the purposes of section 207(3) if, as a result, the tax arrangements would not be abusive.",
+    "section/229": "Schedule 49 contains provision for, and in connection with, deferring the payment by a company of certain corporation tax in circumstances where income, profits or gains arise by virtue of section 25, 185 or 187(4) of TCGA 1992 or section 162, 333, 334, 609, 610, 859 or 862 of CTA 2009.",
+    "schedule/49/paragraph/6": "After Schedule 3ZA insert—",
+    "schedule/49/paragraph/8/1": "The amendments made by this Schedule are treated as having come into force on 11 December 2012 in relation to an accounting period if the relevant day, in relation to that period, falls on or after 11 December 2012.",
+    "schedule/49/paragraph/8/2": "In sub-paragraph (1) “the relevant day”, in relation to an accounting period, means the first day after the period of 9 months beginning immediately after the accounting period.",
+    "schedule/49/paragraph/8/3": "But if the relevant day falls between 11 December 2012 and 31 March 2013 (inclusive), paragraphs 1(4) and 4(3) of Schedule 3ZB to TMA 1970 (inserted by this Schedule) have effect as if, in each case, for “before the end of the period of 9 months beginning immediately after the migration accounting period” there were substituted “on or before 31 March 2013”."
+  },
+  "inserted": {
+    "CTA 2010 s. 987A": "Police Chief constables etc (England and Wales) 987A The following are not liable to corporation tax— a a chief constable of a police force maintained under section 2 of the Police Act 1996; b the Commissioner of Police of the Metropolis.",
+    "TMA 1970 Sch. 3ZB para. 1(4)": "4 Condition A is that before the end of the period of 9 months beginning immediately after the migration accounting period— a an application to enter into the exit charge payment plan is made to Her Majesty’s Revenue and Customs, and b the application contains details of all the matters which are required by Part 3 of this Schedule to be specified in the plan.",
+    "TMA 1970 Sch. 3ZB para. 4(3)": "3 The company may enter into an exit charge payment plan only if before the end of the period of 9 months beginning immediately after the migration accounting period— a an application to enter into the exit charge payment plan is made to Her Majesty’s Revenue and Customs, and b the application contains details of all the matters which are required by Part 3 of this Schedule to be specified in the plan."
+  },
+  "terms": {
+    "policeStart": "2012-01-16",
+    "paragraphAStart": "2012-11-22",
+    "tobaccoDay": "2013-03-20",
+    "tobaccoSecond": 64800,
+    "deemedDay": "2012-12-11",
+    "substitutedLastDay": "2013-03-31",
+    "months": 9,
+    "royalAssent": "2013-07-17"
+  },
+  "scope": "Originally enacted amendment dates, GAAR temporal context and two exit-plan application clauses. No later changes, liability, individual assessment or other plan conditions.",
+  "model_sha256": "2949709859d2d244ff060f25aaada4e50433ace4fd265cd99167adb3a5c9be0b",
+  "periods_sha256": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+  "proof_sha256": "7068033cd8fde4d1bb6430492651efe31b84d0dd39057cda6e72a93a4d3ea8e6"
+}

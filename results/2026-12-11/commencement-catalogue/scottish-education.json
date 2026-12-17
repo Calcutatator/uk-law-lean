@@ -1,0 +1,693 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/ssi/2026/2/made/data.xml",
+    "sha256": "fd826766d8635d5f4ac57411b098b287e2fb81c901a527b467015827fe7612d7"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asp/2025/11/enacted/data.xml",
+    "sha256": "3fc1432e0b9d3e9d071cb82d52199b560a65a071b14cf652664beb506a9c8882"
+  },
+  "earlier_order": {
+    "url": "https://www.legislation.gov.uk/ssi/2025/351/made/data.xml",
+    "sha256": "ea18cebf88e479640c77e14f474bc83d1e01aefa36902c37ad8a0576f2d3ddd8"
+  },
+  "final_order": {
+    "url": "https://www.legislation.gov.uk/ssi/2026/83/made/data.xml",
+    "sha256": "6be11d975464b7c5c83899a3af05181e7f5b27877c6165b727a27af258762175"
+  },
+  "council_order": {
+    "url": "https://www.legislation.gov.uk/ssi/2026/36/made/data.xml",
+    "sha256": "73150eeb29fadf336a372b7e97ba2c1a3440d3807b2061b16138106af5e17a5c"
+  },
+  "cross_border_order": {
+    "url": "https://www.legislation.gov.uk/uksi/2025/1350/made/data.xml",
+    "sha256": "13b79201d0a19179bd49a513ab786c404770d62b46f109bf6d39c595748362eb"
+  },
+  "changes": {
+    "ssi/2026/2": {
+      "path": "/changes/affected/ssi/2026/2/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/2/data.feed?results-count=100",
+          "sha256": "a4591486d13436962cce550637cb527dc11096e9fd3d4e59423bf9e873e4e9f9",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:32:41.690075Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "ssi/2026/83": {
+      "path": "/changes/affected/ssi/2026/83/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/83/data.feed?results-count=100",
+          "sha256": "82ae75e15d566ad9882398de1d8b46540270654d1ae55398d42d07f296434310",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:32:46.696169Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "ssi/2026/36": {
+      "path": "/changes/affected/ssi/2026/36/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/36/data.feed?results-count=100",
+          "sha256": "7aacee5114e9d84523918d06a7db2f637758c2522363fdc32b84a40e0758f06f",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:32:56.733092Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "uksi/2025/1350": {
+      "path": "/changes/affected/uksi/2025/1350/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2025/1350/data.feed?results-count=100",
+          "sha256": "074bc2e8a23a6397f614b204f8de270bab9d9bc378fdf8440bc6c5894214cfaf",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:33:01.902822Z",
+          "effect_entries": 0
+        }
+      ]
+    }
+  },
+  "printed": {
+    "2": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/2/pdfs/ssi_20260002_en.pdf",
+      "sha256": "c3867c750e6ce7f2180e15798a850c845958201e9676e0d7d8b206c60768c5c9",
+      "phrase": "Section 16(3)(iv)(B)"
+    },
+    "83": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/83/pdfs/ssi_20260083_en.pdf",
+      "sha256": "451f758eeefb50066f5bc6019ed030dba01d2e12ae0ef144055959419d0dc0f1",
+      "phrase": "Regulation 2(3) provides"
+    }
+  },
+  "checked_appointments": [
+    {
+      "clause": "regulation/2/8",
+      "date_clause": "regulation/2/8",
+      "expression": "namedDay",
+      "day": "2026-03-12",
+      "provision_citations": [
+        "section 8(1) and (2)"
+      ],
+      "included": [
+        "section/8/1",
+        "section/8/2"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": true,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/8": "The day on which regulations made under section 9 of the Act come into force is the day appointed for the coming into force of section 8(1) and (2) (consultation with Strategic Advisory Council) of the Act for all remaining purposes."
+      },
+      "trigger_source": {
+        "url": "https://www.legislation.gov.uk/ssi/2026/36/made/data.xml",
+        "sha256": "73150eeb29fadf336a372b7e97ba2c1a3440d3807b2061b16138106af5e17a5c"
+      }
+    }
+  ],
+  "reviewed_transitional_clauses": [
+    {
+      "clause": "regulation/1/2",
+      "wording": "Regulations 3 and 10 come into force on 1 February 2026."
+    },
+    {
+      "clause": "regulation/1/3",
+      "wording": "Regulations 7, 8 and 9 come into force on 1 March 2026."
+    },
+    {
+      "clause": "regulation/1/4",
+      "wording": "Regulations 4, 5 and 6 come into force on 1 April 2026."
+    },
+    {
+      "clause": "regulation/2/8",
+      "wording": "The day on which regulations made under section 9 of the Act come into force is the day appointed for the coming into force of section 8(1) and (2) (consultation with Strategic Advisory Council) of the Act for all remaining purposes."
+    },
+    {
+      "clause": "regulation/10/1",
+      "wording": "In section 61(5) of the Act (transitional provisions) the definition of “dissolution date” is to be read as if for “the day on which section 60 comes into force” there were substituted “1 February 2026”."
+    },
+    {
+      "clause": "regulation/10/2",
+      "wording": "Paragraph (1) has effect during the period beginning on 1 February 2026 and ending immediately before section 60 of the Act comes into force."
+    }
+  ],
+  "transitions": {
+    "regulation/3": "3 Section 16(3)(iv)(B) (corporate plan of Qualifications Scotland) of the Act does not apply to the first corporate plan submitted to the Scottish Ministers under section 16(1).",
+    "regulation/4": "4 Section 17(3)(b) and (4) (annual report of Qualifications Scotland) of the Act do not apply to the annual report mentioned in section 17(1) for the financial year ending on 31 March 2026.",
+    "regulation/5": "5 Despite the coming into force of section 18 (annual quality assurance compliance report of Qualifications Scotland) of the Act, Qualifications Scotland is not required to prepare a report mentioned in section 18(1) relating to any period before 1 April 2026.",
+    "regulation/6": "6 Despite the coming into force of section 47 (annual report) of the Act, the Chief Inspector is not required to prepare a report mentioned in section 47(1) relating to any period before 1 April 2026.",
+    "regulation/7": "7 1 Paragraphs (2) and (3) apply where before 1 March 2026— a a reference has been made to the Scottish Ministers under section 66B(2) of the Education (Scotland) Act 1980, and b the Scottish Ministers have not yet served a preliminary notice under section 66C(1) of that Act. 2 The reference mentioned in paragraph (1) is to be treated as a referral made by the Chief Inspector to the Scottish Ministers under section 55(2) of the Act. 3 The inspection to which the reference mentioned in paragraph (1) relates is to be treated as an inspection carried out in pursuance of section 38(1) of the Act. 4 Paragraph (5) applies where, before 1 March 2026, a preliminary notice has been served under section 66C(1) of the Education (Scotland) Act 1980. 5 The preliminary notice mentioned in paragraph (4) is to be treated as a preliminary notice given by the Scottish Ministers under section 56(1) of the Act. 6 Paragraph (7) applies where, before 1 March 2026, an enforcement direction has been given under section 66D(1) of the Education (Scotland) Act 1980. 7 The enforcement direction mentioned in paragraph (6) is to be treated as an enforcement direction given by the Scottish Ministers under section 57(1) of the Act. 8 Where before 1 March 2026 the Scottish Ministers have, instead of or as well as giving an enforcement direction, made such recommendations as they think appropriate under section 66D(10) of the Education (Scotland) Act 1980, those recommendations are to be treated as recommendations made by the Scottish Ministers under section 57(8) of the Act.",
+    "regulation/8": "8 1 Paragraphs (2) and (3) apply where before 1 March 2026— a a reference has been made to the Scottish Ministers under section 10A of the Standards in Scotland’s Schools etc. Act 2000, and b the Scottish Ministers have not yet served a preliminary notice under section 10B(1) of that Act. 2 The reference mentioned in paragraph (1) is to be treated as a referral made by the Chief Inspector to the Scottish Ministers under section 55(2) of the Act. 3 The inspection to which the reference mentioned in paragraph (1) relates is to be treated as an inspection carried out in pursuance of section 38(1) of the Act. 4 Paragraph (5) applies where, before 1 March 2026, a preliminary notice has been served under section 10B(1) of the Standards in Scotland’s Schools, etc. Act 2000. 5 The preliminary notice mentioned in paragraph (4) is to be treated as a preliminary notice given by the Scottish Ministers under section 56(1) of the Act. 6 Paragraph (7) applies where, before 1 March 2026, an enforcement direction has been given under section 10C(1) of the Standards in Scotland’s Schools, etc. Act 2000. 7 The enforcement direction mentioned in paragraph (6) is to be treated as an enforcement direction given by the Scottish Ministers under section 57(1) of the Act. 8 Where before 1 March 2026 the Scottish Ministers have, instead of or as well as giving an enforcement direction, made such recommendations as they think appropriate under section 10C(10), those recommendations are to be treated as recommendations made by the Scottish Ministers under section 57(8) of the Act.",
+    "regulation/9": "9 1 Subject to paragraph (5), paragraphs (2) to (4) apply in respect of the enactments in schedule 4, Part 2 (consequential modifications: the Office of His Majesty’s Chief Inspector of Education in Scotland) of the Act. 2 Any relevant thing done by or in relation to His Majesty’s inspectors of schools (however described) before 1 March 2026, so far as is required for continuing its effect on and after that date, has effect as if done by or in relation to the Chief Inspector. 3 Any relevant thing which, immediately before 1 March 2026, is in the process of being done by or in relation to His Majesty’s inspectors of schools may continue to be done by or in relation to the Chief Inspector on and after that date. 4 In paragraphs (2) and (3) “relevant thing” means anything which, if it were to be done on or after 1 March 2026, would be done by or in relation to the Chief Inspector. 5 This Regulation does not apply in respect of the enactments in schedule 4, Part 2, paragraphs 21, 22 and 27 of the Act.",
+    "regulation/10": "10 1 In section 61(5) of the Act (transitional provisions) the definition of “dissolution date” is to be read as if for “the day on which section 60 comes into force” there were substituted “1 February 2026”. 2 Paragraph (1) has effect during the period beginning on 1 February 2026 and ending immediately before section 60 of the Act comes into force."
+  },
+  "effects_feed": {
+    "path": "/changes/affected/asp/2025/11/data.feed",
+    "total_reported": 260,
+    "unique_entries": 260,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100",
+        "sha256": "e93150f61454ee92f9e282fff89e3e06558991f72c1bd2cf75f0f2840ce65d66",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-11T18:32:21.655066Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-11T18:32:26.654724Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e",
+        "start": 201,
+        "entries": 60,
+        "updated": "2026-12-11T18:32:31.833198Z",
+        "effect_entries": 60
+      }
+    ]
+  },
+  "verified_scope_records": [
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 8",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-34",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 9",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-35",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 10",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-36",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 11(1)-(7)(9)-(11)",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-37",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 12(1)-(7)(9)(10)",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-38",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 13",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-39",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 14",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-40",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 15",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-41",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 1 para. 16",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-42",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 3 para. 1",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-43",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 3 para. 2",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-44",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 3 para. 3",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-45",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 3 para. 4",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-46",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "524f047dd812d5d6e8f24800bc2984071b2d79b8bc0d4a60af8678a0fc6b14f3"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 1(2)(b)",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-47",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 2",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-48",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 3",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-49",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 4(2)(b)",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-50",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 5",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-51",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 6",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-52",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 7",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-53",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 8(2)(b)",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-54",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 9",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-55",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 10",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-56",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 12",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-57",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 13",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-58",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 14",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-59",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 15",
+      "clause": "reg. 2(2)(3) sch. Pt. 1",
+      "effect": "coming into force",
+      "day": "2026-02-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-60",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 16",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-95",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 17",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-96",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 18",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-97",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 19",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-98",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 20",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-99",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 21",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-100",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 22",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-101",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 23",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-102",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 24",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-103",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 25",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-104",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 26",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-105",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    },
+    {
+      "actor": "ssi/2026/2",
+      "target": "sch. 4 para. 27",
+      "clause": "reg. 2(4)(5) sch. Pt. 2",
+      "effect": "coming into force",
+      "day": "2026-03-01",
+      "scope": "wholly in force",
+      "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-106",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "d2a1debe6e6f37f5e67ec9e87ec11108cc297c2d4bd7c8a6825ecb25cc905c1e"
+    }
+  ],
+  "council_effect_date": {
+    "actor": "ssi/2026/2",
+    "target": "s. 8(1)(2)",
+    "clause": "reg. 2(8)",
+    "effect": "coming into force",
+    "day": "2026-02-01",
+    "scope": "coming into force in accordance with",
+    "uri": "http://www.legislation.gov.uk/id/effect/ssi-2026-2-207cni26-115",
+    "page": "https://www.legislation.gov.uk/changes/affected/asp/2025/11/data.feed?results-count=100",
+    "sha256": "e93150f61454ee92f9e282fff89e3e06558991f72c1bd2cf75f0f2840ce65d66"
+  },
+  "section8": {
+    "url": "https://www.legislation.gov.uk/asp/2025/11/section/8/2026-12-11/data.xml",
+    "sha256": "bb453a5aded32b898d76322830b82d0bf1285f8911ba15eba023272a721fa9d5"
+  },
+  "section8_annotation": "S. 8(1)(2) in force at 1.2.2026 coming into force in accordance with reg. 2(8) by S.S.I. 2026/2, reg. 2(8)",
+  "council_earlier_order_note": [
+    [
+      "Section 8(1)",
+      "12 March 2026",
+      "S.S.I. 2026/2"
+    ],
+    [
+      "Section 8(2) (for all remaining purposes)",
+      "12 March 2026",
+      "S.S.I. 2026/2"
+    ]
+  ],
+  "explanatory_citation": {
+    "printed": "regulation/2/3",
+    "operative": "regulation/2/2"
+  },
+  "corporate_plan_citation": {
+    "printed": "section/16/3/iv/B",
+    "matching_provision": "section/16/3/a/iv/B",
+    "dated": {
+      "url": "https://www.legislation.gov.uk/asp/2025/11/section/16/2026-12-11/data.xml",
+      "sha256": "416504b2bd29a63616a7dddd0fccb7141eadb9bc0c5f05c9ed42bf246dc60ea8"
+    }
+  },
+  "dates": {
+    "memberAppointmentDay": "2025-12-01",
+    "councilPowerDay": "2026-01-27",
+    "qualificationsTransferDay": "2026-02-01",
+    "authorityDissolutionDay": "2026-02-26",
+    "inspectionHandoverDay": "2026-03-01",
+    "councilEstablishedDay": "2026-03-12",
+    "reportingDay": "2026-04-01",
+    "firstAnnualReportYearEnd": "2026-03-31",
+    "recordedCouncilRemainderDay": "2026-02-01"
+  },
+  "lean_facts_sha256": "7b1ed08d7cf0f498a4fb2784823542c3da7d06560864f2622c96618bbd92c8ff"
+}

@@ -1,0 +1,106 @@
+import UKLaw.Interpretation.ProvisionLifecycle
+open Std.Time UKLaw.Interpretation.AppointedCommencement
+open UKLaw.Interpretation.ProvisionAssessment UKLaw.Interpretation.ProvisionLifecycle
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def authority0 : IndexedScope := ⟨[[188, 63, 80, 184, 133]], [], none, .whole⟩
+private def authority1 : IndexedScope := ⟨[[188, 63, 80, 184, 134]], [], none, .whole⟩
+private def authority2 : IndexedScope := ⟨[[188, 63, 80, 184, 135]], [], none, .whole⟩
+private def authority3 : IndexedScope := ⟨[[188, 63, 80, 184, 136]], [], none, .whole⟩
+private def authority4 : IndexedScope := ⟨[[188, 63, 80, 184, 137]], [], none, .whole⟩
+private def authority5 : IndexedScope := ⟨[[188, 63, 80, 184, 137]], [], none, .whole⟩
+private def authority6 : IndexedScope := ⟨[[188, 63, 80, 184, 138]], [], none, .whole⟩
+
+private def cases : List (IndexedScope × List Nat × Territory × Bool × Nat) := [
+  (authority0, [188, 63, 80, 184, 133], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 0], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 0], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 0], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 61], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 61], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 61], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 73], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 73], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 73], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 155], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 155], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 155], .scotland, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 158], .england, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 158], .wales, true, 1),
+  (authority0, [188, 63, 80, 184, 133, 84, 158], .scotland, true, 1),
+  (authority1, [188, 63, 80, 184, 134], .england, true, 1),
+  (authority1, [188, 63, 80, 184, 134], .wales, true, 1),
+  (authority1, [188, 63, 80, 184, 134], .scotland, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 0], .england, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 0], .wales, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 0], .scotland, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 61], .england, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 61], .wales, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 61], .scotland, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 73], .england, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 73], .wales, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 73], .scotland, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 84], .england, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 84], .wales, true, 1),
+  (authority1, [188, 63, 80, 184, 134, 84], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 0], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 0], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 0], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 61], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 61], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 61], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 73], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 73], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 73], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 84], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 84], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 84], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 95], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 95], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 95], .scotland, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 106], .england, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 106], .wales, true, 1),
+  (authority2, [188, 63, 80, 184, 135, 106], .scotland, true, 1),
+  (authority3, [188, 63, 80, 184, 136], .england, true, 1),
+  (authority3, [188, 63, 80, 184, 136], .wales, true, 1),
+  (authority3, [188, 63, 80, 184, 136], .scotland, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 155], .england, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 155], .wales, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 155], .scotland, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 158], .england, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 158], .wales, true, 1),
+  (authority3, [188, 63, 80, 184, 136, 158], .scotland, true, 1),
+  (authority4, [188, 63, 80, 184, 137], .england, true, 1),
+  (authority4, [188, 63, 80, 184, 137], .wales, true, 1),
+  (authority4, [188, 63, 80, 184, 137], .scotland, true, 1),
+  (authority5, [188, 63, 80, 184, 137], .england, true, 1),
+  (authority5, [188, 63, 80, 184, 137], .wales, true, 1),
+  (authority5, [188, 63, 80, 184, 137], .scotland, true, 1),
+  (authority6, [188, 63, 80, 184, 138], .england, true, 1),
+  (authority6, [188, 63, 80, 184, 138], .wales, true, 1),
+  (authority6, [188, 63, 80, 184, 138], .scotland, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155], .england, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155], .wales, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155], .scotland, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 165], .england, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 165], .wales, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 165], .scotland, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 166], .england, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 166], .wales, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 155, 166], .scotland, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 158], .england, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 158], .wales, true, 1),
+  (authority6, [188, 63, 80, 184, 138, 158], .scotland, true, 1)
+]
+
+example : cases.all (fun (a, p, t, expected, _) => a.covers p t == expected) = true ∧
+    (cases.map (fun (_, _, _, _, count) => count)).sum = 87 := by decide +kernel

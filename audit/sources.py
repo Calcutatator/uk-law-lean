@@ -43,9 +43,10 @@ class Capture:
 
 
 class OfficialSources:
-    def __init__(self, directory: Path, offline: bool = False):
+    def __init__(self, directory: Path, offline: bool = False, timeout: int = 16):
         self.directory = directory
         self.offline = offline
+        self.timeout = timeout
         self.used: dict[str, str] = {}
 
     def _download(self, url: str, path: Path) -> tuple[bytes, ET.Element]:
@@ -66,7 +67,7 @@ class OfficialSources:
             clock.write(str(time.time()))
             clock.flush()
             request = Request(url, headers={"User-Agent": "UK-Legislation-Lean-Audit/0.1"})
-            with urlopen(request, timeout=16) as response:
+            with urlopen(request, timeout=self.timeout) as response:
                 data = response.read()
             root = ET.fromstring(data)
             with NamedTemporaryFile(dir=self.directory, delete=False) as temp:

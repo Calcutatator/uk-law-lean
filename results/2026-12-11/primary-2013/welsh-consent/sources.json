@@ -1,0 +1,514 @@
+{
+  "as_of": "2026-12-11",
+  "welsh_editions": {
+    "anaw/2013/1": {
+      "original": {
+        "matching_p1": 231,
+        "shared_p1_to_p7": 1715,
+        "english_only": [
+          "section-40-5"
+        ],
+        "welsh_only": [],
+        "embedded_welsh_subsection": {
+          "section-40-5": "section-40-4"
+        }
+      },
+      "dated": {
+        "matching_p1": 240,
+        "shared_p1_to_p7": 1724,
+        "english_only": [
+          "schedule-5-paragraph-19-14-f-vin1",
+          "section-40-5"
+        ],
+        "welsh_only": [
+          "schedule-5-paragraph-19-14-f-vii"
+        ],
+        "embedded_welsh_subsection": {
+          "section-40-5": "section-40-4"
+        }
+      }
+    },
+    "anaw/2013/2": {
+      "original": {
+        "matching_p1": 39,
+        "shared_p1_to_p7": 246,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 39,
+        "shared_p1_to_p7": 246,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "anaw/2013/3": {
+      "original": {
+        "matching_p1": 191,
+        "shared_p1_to_p7": 991,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 192,
+        "shared_p1_to_p7": 990,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "anaw/2013/4": {
+      "original": {
+        "matching_p1": 82,
+        "shared_p1_to_p7": 767,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 127,
+        "shared_p1_to_p7": 1336,
+        "english_only": [
+          "section-11-2-ba",
+          "section-35-aa",
+          "section-35-ab",
+          "section-4-3-ba",
+          "section-8-4-ba",
+          "section-8-5"
+        ],
+        "welsh_only": [
+          "section-11-2-b",
+          "section-35-3-aa",
+          "section-35-3-ab",
+          "section-4-3-b",
+          "section-8-4-b"
+        ]
+      }
+    },
+    "anaw/2013/5": {
+      "original": {
+        "matching_p1": 22,
+        "shared_p1_to_p7": 237,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 22,
+        "shared_p1_to_p7": 237,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "anaw/2013/6": {
+      "original": {
+        "matching_p1": 163,
+        "shared_p1_to_p7": 1332,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 163,
+        "shared_p1_to_p7": 1332,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "anaw/2013/7": {
+      "original": {
+        "matching_p1": 15,
+        "shared_p1_to_p7": 138,
+        "english_only": [],
+        "welsh_only": []
+      },
+      "dated": {
+        "matching_p1": 18,
+        "shared_p1_to_p7": 170,
+        "english_only": [],
+        "welsh_only": []
+      }
+    }
+  },
+  "days": {
+    "assent": "2013-09-10",
+    "made": "2015-09-09",
+    "earliest": "2015-09-10",
+    "first": "2015-09-12",
+    "second": "2015-12-01"
+  },
+  "bilingual_differences": {
+    "same_display_different_id": [
+      {
+        "act": "anaw/2013/4",
+        "en": "section-4-3-ba",
+        "cy": "section-4-3-b",
+        "display": "ba",
+        "effect": "key-83d4f2f2a66aae49a088e3065d71a70e",
+        "amendment": "asc/2024/4/section-14-1-c"
+      },
+      {
+        "act": "anaw/2013/4",
+        "en": "section-8-4-ba",
+        "cy": "section-8-4-b",
+        "display": "ba",
+        "effect": "key-51ae4f23ad208dad8936d8688e8a75c4",
+        "amendment": "asc/2024/4/section-14-2-b"
+      },
+      {
+        "act": "anaw/2013/4",
+        "en": "section-11-2-ba",
+        "cy": "section-11-2-b",
+        "display": "ba",
+        "effect": "key-c9fa1295ba13cc7311ea74980156988a",
+        "amendment": "asc/2024/4/section-16-1-b-iii"
+      },
+      {
+        "act": "anaw/2013/4",
+        "en": "section-35-aa",
+        "cy": "section-35-3-aa",
+        "display": "aa",
+        "effect": "key-200121019ea6def1e69b69cfdc496b80",
+        "amendment": "asc/2024/5/section-45-3-b-i"
+      },
+      {
+        "act": "anaw/2013/4",
+        "en": "section-35-ab",
+        "cy": "section-35-3-ab",
+        "display": "ab",
+        "effect": "key-200121019ea6def1e69b69cfdc496b80",
+        "amendment": "asc/2024/5/section-45-3-b-i"
+      },
+      {
+        "act": "anaw/2013/1",
+        "en": "schedule-5-paragraph-19-14-f-vin1",
+        "cy": "schedule-5-paragraph-19-14-f-vii",
+        "display": "vii"
+      }
+    ],
+    "guidance": {
+      "classification": "welshConsolidationOmission",
+      "clause": "section-8-5",
+      "text": {
+        "en": "5 The Commission must, in exercising its functions under this section, have regard to any guidance issued by the Welsh Ministers.",
+        "cy": "5 Rhaid i’r Comisiwn, wrth arfer ei swyddogaethau o dan yr adran hon, roi sylw i unrhyw ganllawiau a ddyroddir gan Weinidogion Cymru."
+      },
+      "effect": "key-166cb77d2fc442d19dae54a9dc5e0d08",
+      "present_on": "2021-04-30",
+      "absent_on": "2021-05-01",
+      "other_changes_that_day": [
+        "s. 56",
+        "s. 59"
+      ]
+    }
+  },
+  "appointment_stages": [
+    [
+      "s. 10",
+      "art. 3(c)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 11",
+      "art. 3(c)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 12",
+      "art. 3(c)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 13",
+      "art. 3(c)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 14(1)(2)(3)(a)",
+      "art. 3(d)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 15(1)-(3)(4)(a)-(d)(5)",
+      "art. 2(b)",
+      "2015-09-12",
+      "whole"
+    ],
+    [
+      "s. 16",
+      "art. 3(e)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 17",
+      "art. 3(e)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 18",
+      "art. 3(e)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 19",
+      "art. 3(e)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 20",
+      "art. 2(c)",
+      "2015-09-12",
+      "whole"
+    ],
+    [
+      "s. 3",
+      "art. 3(a)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 4",
+      "art. 3(a)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 5",
+      "art. 3(a)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 6",
+      "art. 3(a)",
+      "2015-12-01",
+      "whole"
+    ],
+    [
+      "s. 7",
+      "art. 2(a)",
+      "2015-09-12",
+      "qualified"
+    ],
+    [
+      "s. 7",
+      "art. 3(b)",
+      "2015-12-01",
+      "remainder"
+    ],
+    [
+      "s. 8",
+      "art. 2(a)",
+      "2015-09-12",
+      "qualified"
+    ],
+    [
+      "s. 8",
+      "art. 3(b)",
+      "2015-12-01",
+      "remainder"
+    ],
+    [
+      "s. 9",
+      "art. 2(a)",
+      "2015-09-12",
+      "qualified"
+    ],
+    [
+      "s. 9",
+      "art. 3(b)",
+      "2015-12-01",
+      "remainder"
+    ]
+  ],
+  "effects_checked": {
+    "wsi/2015/1679": 0,
+    "ukpga/2004/30": 531,
+    "ukpga/2009/25": 744,
+    "uksi/2013/1869": 0,
+    "uksi/2024/516": 0,
+    "anaw/2013/5": 43,
+    "anaw/2013/4": 240,
+    "wsi/2021/231": 8
+  },
+  "prospective_insertions": {
+    "s. 43(5A)": {
+      "effect": "key-b2d2a35643d38996e1833737be76078e",
+      "status": "prospective",
+      "source": "ukpga/2009/25",
+      "provision": "Sch. 21 para. 50"
+    },
+    "s. 29(7)": {
+      "effect": "key-d95edbe73d129d3b7a84038d3e4991c0",
+      "status": "prospective",
+      "source": "anaw/2013/5",
+      "provision": "s. 15(4)(e)"
+    }
+  },
+  "neighbouring_effects": [
+    "key-f993753a764d0c0ebcdbc3628f85fee8",
+    "key-2c2108b66a409aa1813d60a3e6433e20"
+  ],
+  "excluded_from_order": [
+    "section/14/3/b",
+    "section/15/4/e"
+  ],
+  "correction_slip_scope": {
+    "language": "cy",
+    "clause": "section/10/2/a/i",
+    "issued": "2016-11"
+  },
+  "wording": {
+    "section/15/3/a": {
+      "en_original": "in subsection (1) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “a provision listed in subsection (1A)”;",
+      "cy_original": "yn is-adran (1) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "en_dated": "in subsection (1) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “ a provision listed in subsection (1A) ”;",
+      "cy_dated": "yn is-adran (1) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "phrase": "“section 2(7)(b)(ii) or 3(6)(c)“",
+      "start": "2015-09-12",
+      "printed_page": 11,
+      "mixed_pdf_pages": [
+        26,
+        27
+      ],
+      "single_language_pdf_page": 13,
+      "quoted_target": "section 2(7)(b)(ii) or 3(6)(c)",
+      "target_before": "section 2(7)(b)(ii) or 3(6)(c)",
+      "target_matches": true,
+      "target_after": "a provision listed in subsection (1A)",
+      "target": "ukpga/2004/30/section/27/1",
+      "target_effect": "key-acf2a085bb4209c4edb038f044bdc988",
+      "target_extent": "E+W"
+    },
+    "section/15/3/c": {
+      "en_original": "in subsection (4) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “a provision listed in subsection (1A)”;",
+      "cy_original": "yn is-adran (4) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "en_dated": "in subsection (4) for “section 2(7)(b)(ii) or 3(6)(c)“ substitute “ a provision listed in subsection (1A) ”;",
+      "cy_dated": "yn is-adran (4) yn lle “section 2(7)(b)(ii) or 3(6)(c)“ rhodder “a provision listed in subsection (1A)”;",
+      "phrase": "“section 2(7)(b)(ii) or 3(6)(c)“",
+      "start": "2015-09-12",
+      "printed_page": 11,
+      "mixed_pdf_pages": [
+        26,
+        27
+      ],
+      "single_language_pdf_page": 13,
+      "quoted_target": "section 2(7)(b)(ii) or 3(6)(c)",
+      "target_before": "sections 2(7)(b)(ii) and 3(6)(c)",
+      "target_matches": false,
+      "target_after": "a provision listed in subsection (1A)",
+      "target": "ukpga/2004/30/section/27/4",
+      "target_effect": "key-ba0c2e9b04fa6352a57ac8e9acadcaa4",
+      "target_extent": "E+W"
+    }
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/anaw/2013/1/enacted/data.xml": "508ab70cc646579772c8f81c3d077cd479d0133323d18676d16a54b1fc6b5394",
+    "https://www.legislation.gov.uk/anaw/2013/1/enacted/welsh/data.xml": "a729cdc6f8e6b894e1b0e801b37b52a16c6e0edddac56d6f01ab4d0f827b14f0",
+    "https://www.legislation.gov.uk/anaw/2013/1/2026-12-11/data.xml": "0b2be5abc42fb480e2795dcbf843871e6e11db9d7f7907c81c2f1c142bb1f66c",
+    "https://www.legislation.gov.uk/anaw/2013/1/2026-12-11/welsh/data.xml": "631b1d9beda874f01cb5f67e4da96a4a91b88ccb14621d12a8ba31590915fb60",
+    "https://www.legislation.gov.uk/anaw/2013/2/enacted/data.xml": "30862c22952c17749f5dabf50f9eeb92f0ac5789992d77a4af97f71544747c36",
+    "https://www.legislation.gov.uk/anaw/2013/2/enacted/welsh/data.xml": "1697ddd46f1f60b652b98f634b443faed1af2f1ea3eed2550e0fa805aec83f77",
+    "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/data.xml": "8bfa13ce80776e8e4f5bd0b1ef0f09fbfdf65c91d17be634d4a0655c149eb121",
+    "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/welsh/data.xml": "78b96dd166af77cfbc35e495858cac0b88cff554db7f175c5a46097dda364d49",
+    "https://www.legislation.gov.uk/anaw/2013/3/enacted/data.xml": "df46c285fc78be3674c5414b780472686d084488148a8d1f10affc60f663e35f",
+    "https://www.legislation.gov.uk/anaw/2013/3/enacted/welsh/data.xml": "ac4196a8105857ab3a10aeb72d2af8ddb4bcb5f265279222b442fb0e758ddd6f",
+    "https://www.legislation.gov.uk/anaw/2013/3/2026-12-11/data.xml": "2071e8ad3556e833551f729e723ded6c311e666df47c57fedac6d62735e11b56",
+    "https://www.legislation.gov.uk/anaw/2013/3/2026-12-11/welsh/data.xml": "4e5b268c2c138ef0c05bb35fb877daf4553e78da7409f35d8bd74c57ff1c64a0",
+    "https://www.legislation.gov.uk/anaw/2013/4/enacted/data.xml": "9013f37be92a48def6faecc669b0de755082ce4e41d8840cecb03f17db69d898",
+    "https://www.legislation.gov.uk/anaw/2013/4/enacted/welsh/data.xml": "daa05eb93371cb55b239bd35bd856a0811a7eab47ee02496e0b1288119d113f3",
+    "https://www.legislation.gov.uk/anaw/2013/4/2026-12-11/data.xml": "0c42b4f97048764f832247ab63cc9937e88ca86031b19ac4bb41bf881a282e4e",
+    "https://www.legislation.gov.uk/anaw/2013/4/2026-12-11/welsh/data.xml": "166129a7fdffe52a973ca5d1a133c7591ffd8cb228865bcb087fc182499b2906",
+    "https://www.legislation.gov.uk/anaw/2013/5/enacted/data.xml": "4a547d2c74ac87fb4c56e56fdbf13c90954b7af7fecc4a97f8660ba76ad81a07",
+    "https://www.legislation.gov.uk/anaw/2013/5/enacted/welsh/data.xml": "6f2d1b4f5ad1b0b503b1dbf0f32087747975bc5fb96c98eb9a51bf75cb4c9421",
+    "https://www.legislation.gov.uk/anaw/2013/5/2026-12-11/data.xml": "2dcc795af0e0ed51c496dbc164a855ee44d3204e998b2eb2a7623263ed5c0e32",
+    "https://www.legislation.gov.uk/anaw/2013/5/2026-12-11/welsh/data.xml": "ebac0bc0b5aa1a75bcddb12ce4f49eaca19c7e055022ebe66b74cdcf905a8a1c",
+    "https://www.legislation.gov.uk/anaw/2013/6/enacted/data.xml": "e438128a83ac49731b8bf2cd5d8b48f563a6f27cda57bf6708bf43231747baf2",
+    "https://www.legislation.gov.uk/anaw/2013/6/enacted/welsh/data.xml": "dd96deb2cd7ff2dbe5880ed1dded0ed4af3ef4e0b32eb7393a0eef589f72c31c",
+    "https://www.legislation.gov.uk/anaw/2013/6/2026-12-11/data.xml": "fb7625f2bb9b54e66c059d8edbaa7cee60f83cdb56eaf25aa6b50350296e637d",
+    "https://www.legislation.gov.uk/anaw/2013/6/2026-12-11/welsh/data.xml": "c0d18400a907da22147a7fa6dc372006cf00cbb39c6c52198b3537661db6782f",
+    "https://www.legislation.gov.uk/anaw/2013/7/enacted/data.xml": "3ae82dbf78e4d02592bb42c6a198b29118822257c00639edf2ddee088bc51e49",
+    "https://www.legislation.gov.uk/anaw/2013/7/enacted/welsh/data.xml": "32138fcf18dab36b1438b133d66c86471ba245b109b1660362a76537d27de8b5",
+    "https://www.legislation.gov.uk/anaw/2013/7/2026-12-11/data.xml": "81d0d53355d92291193373515bd12ce8f089922d6ae189c753f15d9888fb5d3a",
+    "https://www.legislation.gov.uk/anaw/2013/7/2026-12-11/welsh/data.xml": "eadbdb85fc433e88f60bdc885993f9e558e159900971403a5d43b66c79562ba8",
+    "https://www.legislation.gov.uk/wsi/2015/1679/made/data.xml": "f61f97150a64f5ecacde3206b1bf0ec43c40f8b76f94953c084f1a07f047edd5",
+    "https://www.legislation.gov.uk/wsi/2015/1679/made/welsh/data.xml": "db78e082271d567792d26f54aee62b48a4482f65222e2b7df267ac3ffe0184c0",
+    "https://www.legislation.gov.uk/ukpga/2004/30/section/43/2026-12-11/data.xml": "6fd311dd70e37e708cd574afe684e1fc29ea7529cb8f723e02ab0f633917501d",
+    "https://www.legislation.gov.uk/ukpga/2009/25/schedule/21/paragraph/50/2026-12-11/data.xml": "253269477bd2594c49965e2f2448faa192855c6356f969a9114dab38b1d32114",
+    "https://www.legislation.gov.uk/ukpga/2009/25/schedule/21/paragraph/50/enacted/data.xml": "ad888ea01428a2b240a0579aba13f4dd1d8a211e5ff6cb340930c221d53e769e",
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/182/enacted/data.xml": "7955c6b8d1b186d3886b6027c5d833fedf6512c74d60d4c09304adb6da140a97",
+    "https://www.legislation.gov.uk/ukpga/2004/30/section/43/enacted/data.xml": "2d9edf6a648a9bceec063455cff9540c3eda2d680e5f07706eda620f1f2d2b2e",
+    "https://www.legislation.gov.uk/ukpga/2004/30/2026-12-11/data.xml": "fcc6aa08cc04e5cd6d87acb170d281368ee574603f04b9db4ee01d64b9a07a8e",
+    "https://www.legislation.gov.uk/ukpga/2009/25/2026-12-11/data.xml": "b81276a304b7fd574cf89d4a49885f81449d8e9eb08cd59175ffd5eba160b9dd",
+    "https://www.legislation.gov.uk/uksi/2013/1869/made/data.xml": "91011186a69de6f13552b14d3a924aabf29b57735a99a37a957c541f386de63e",
+    "https://www.legislation.gov.uk/uksi/2024/516/made/data.xml": "b0b7e1894fe816e9d4652378545606822c621b1c357ceb66d8c60b5ef49c7750",
+    "https://www.legislation.gov.uk/ukpga/2004/30/enacted/data.xml": "d3b00377b500097b79bb0e0c55ece6edbb43fd2a8d4b64d050b72543195ae4f4",
+    "https://www.legislation.gov.uk/ukpga/2004/30/section/27/2015-09-11/data.xml": "35dcb8aafb14e8d97289fd96d59b171e1ecde4c82a72b4019e58b5c67a3c89b7",
+    "https://www.legislation.gov.uk/ukpga/2004/30/section/27/2015-09-12/data.xml": "91843cd4f96278223e92cbca37aaa94cb337608d3598388424ddf398a6796256",
+    "https://www.legislation.gov.uk/ukpga/2004/30/section/27/enacted/data.xml": "e0f3df4152a449f69f957d0c0923312446858c680c8b786687915919f9fe19fb",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-05-01/welsh/data.xml": "15f2fc14e126d66987c69cfef40e1b0ca88fb3a18e488b176c9e9571642112ae",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-05-01/data.xml": "50f72b08e469322c14ed8356637b0302880d50068f5f4b150dcf225e4f83af65",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-30/welsh/data.xml": "55bd5a242b4a05858b5e0ce8a5f122e3f800345d82e86ccff3f9491e351f4816",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-01/welsh/data.xml": "e5e6d4fb24d7c6be2b9b6121967c8e7cc9ff8d02e7c0c7a97099a879d0eafb40",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2026-12-11/welsh/data.xml": "b9ddf5a60a2fac8d1bb2b5e80c8df57d2493d0a7ce428a6101d78029e02f57de",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2024-01-01/welsh/data.xml": "95c1695c664fcede1f3c2220635f7f95a7219f4c2e41f55982e5c201d4c9c356",
+    "https://www.legislation.gov.uk/anaw/2013/4/section/8/2021-04-01/data.xml": "470a649203517cef79673b025d5c03249707399c5bec87d42de927dbb50507a7",
+    "https://www.legislation.gov.uk/wsi/2021/231/made/data.xml": "54d0c402906e3f1d609c569564a70c349a35ab64e3d2c6a39ef270e6a52ce4d7",
+    "https://www.legislation.gov.uk/wsi/2021/231/made/welsh/data.xml": "b17509acd974e3b3da33facd0ec0cd130a89d2ff2b5a33d65f5bd625fef71727",
+    "https://www.legislation.gov.uk/asc/2021/1/enacted/data.xml": "d230dd3ef2421cb7dfb6343e24854e3cc7d96fb8031651cff20710a5dc273212",
+    "https://www.legislation.gov.uk/asc/2021/1/enacted/welsh/data.xml": "01924035d188d209a8063a5f5e9b8fb7e82614b422310b5ceda1b81e199378f5",
+    "https://www.legislation.gov.uk/asc/2024/4/enacted/data.xml": "3aab3ccba91f4fb14b785e709cb415705d61ba595fe6918c86d2a7c87b3b4b4f",
+    "https://www.legislation.gov.uk/asc/2024/4/enacted/welsh/data.xml": "cedd5fc97f0b947dc74666e5b38099f14e4a701c565f961bfe9af9b931c8deff",
+    "https://www.legislation.gov.uk/asc/2024/5/enacted/data.xml": "da5342ab816a0496bbbb98c32fed3bb33140dd263bb8fec7542ba4faf201a5ee",
+    "https://www.legislation.gov.uk/asc/2024/5/enacted/welsh/data.xml": "88a42532a31a0f9153c406bdb42f39c5bfdf5d2c292ff000960d0c7a34be78dc",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2015/1679/data.feed?results-count=100": "efe1d6ca3540c0a6134f101a2d1c399469a30416dea6e23f3e1628eca1a5fbdb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100": "6dbb41e810f74f50dcb256406112504c411686447259e7b84a1e9f2590e29115",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=2": "ad5ca6c42651bcc77d3ae9fc1bf549b24e3f76da1177b884533c522fde88cdf3",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=3": "d2e937cc008b217420283ef1b660ebec53f670716ffdd73bb1f328c5e886d30f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=4": "9299673b037f9f6883259003a218a64609a2d8fb0146677d1101b823b972a81f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=5": "4ca9cd62faecc23795c295d54a5409161b69aedc7336fab4909449c8c424eceb",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2004/30/data.feed?results-count=100&sort=modified&page=6": "e30662f4cc7f2ce703a72f561f9097274ec44fa59fa770551d8a6c5eb56ea849",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100": "a57c24e06531d5f7210e049757741a8400e303778fd6c7ec5dda1d4050d223bd",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=2": "f95bd1bde72819567e4ffee66afb762ac8fdd4fc8e89c41bc8a8daa88463e66c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=3": "96d685e2489ec831802b8b5fd1b428f0a08c84804fb89876407c101a6cfbf0d6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=4": "2f93eb38733ea1925495f5766c21ba1e4ff57ccee846389a7c884b2b04c023d9",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=5": "17e1be9f6bbb52b13ad740c149b4dfdd31c2dfdf383c9b02ea561670a10234ca",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=6": "62174e7aa2376cf33933a81df31e4353256df5d1d3f96a74de6513158e0cc4aa",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=7": "4617c3e27c93837ff55933b4240fcc4dcb9cf963f926f6450bc5536df63105b4",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2009/25/data.feed?results-count=100&sort=modified&page=8": "3ad999820c79c76524372cdcc612f0666b17c2a6e60d3729fd5494d98257797d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/1869/data.feed?results-count=100": "b1c5d6dc74730e6fc0ca0bbab3a9148549e2c36905f99c04c03b6e3588abd21b",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/516/data.feed?results-count=100": "289a8c964d585d842913e010d3da2f2d7d9154d4059420c0eab1902abceecf09",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/5/data.feed?results-count=100": "718d8d2771143229e7208ed841d0b97b0243d0bd42d060385c8ce2501b622cef",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100": "86e14e8f6a1426b33b3185054cdd361a1790cb82be314e2c0b59108b65032ce4",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100&sort=modified&page=2": "e4217ea19ef770d2514eeef4e558b202e36bd55714c9e66399c65fad8a3f41e0",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/4/data.feed?results-count=100&sort=modified&page=3": "7fd5ef3f6cfb6ada0bbfa1be78e189702691dd583dad74c41f6947b92d33ac1e",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2021/231/data.feed?results-count=100": "f11490272ec7a01c0b571102ee39c4659848b7b9bb3d461b0f84de5e5467d483",
+    "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_en.pdf": "fd3a820155e27254045f79b7ac8aaf1299aee26bea28c7b0fab3535fbadbc1c8",
+    "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_mi.pdf": "e2cd8eebf7bbb0999e97b4bb8bddaa679b7e4ba118dc51befb6b404d7223843c",
+    "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anaw_20130005_we.pdf": "c5d542bd7d100ca479a3cba3381069c26a0aec997d00332bf9e94a9aa6d0c57e",
+    "https://www.legislation.gov.uk/anaw/2013/5/pdfs/anawcs_20130005_mi.pdf": "020895f1e5c916eb0fa848296da90e6d6a1ec4a8c6efceaac76f1d2fcfc8e5ba",
+    "https://www.legislation.gov.uk/ukpga/2004/30/pdfs/ukpga_20040030_en.pdf": "c9ba3b530e60bd1dee70ab868c5e701f28a6870f0cddb69fc68e649bb6682e84"
+  },
+  "capture_sha256": "64c90a521950ffd610eace9e79afefefe9d92eac0f9e1fdb93ad4d35ca868a5e",
+  "model_and_parser_hashes": {
+    "UKLaw/Legislation/WelshConsent2013.lean": "5949e3b714325eb4bd8ec31e5c1f35063884bb221264e55f69290f4f60929bd1",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "audit/welsh_consent_2013.py": "810fd12b59ee48e5072417fa3a22226eeb5a4f884e86843d7436753e35553847",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/instrument_date_audit.py": "ff1ccb418ac1a9d95c11ef538163c80de38a801313f242581ae07e1ec95263e5",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1"
+  },
+  "proof_sha256": "7ac0c98876ce820b3dc839e3700d541414fc94e852a7ec59b1a4814540069d3d",
+  "checks": 67
+}

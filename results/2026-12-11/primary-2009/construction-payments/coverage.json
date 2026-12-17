@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-11",
+  "insertions": {
+    "110-1A": {
+      "section": 142,
+      "source_id": "p12102",
+      "receivers": {
+        "2011-11-01": "section-110-1A",
+        "2026-12-11": "section-110-1A"
+      },
+      "normalized_sha256": "e229f0d1ed8bc30e6f9a0862a18e39654ccfbf1685c617b3a3bd59959c4ef884"
+    },
+    "110-1B": {
+      "section": 142,
+      "source_id": "p12105",
+      "receivers": {
+        "2011-11-01": "section-110-1B",
+        "2026-12-11": "section-110-1B"
+      },
+      "normalized_sha256": "c12f6f77de867da1daa538285a3f85ac354788307a9110f6feefad193e566e21"
+    },
+    "110-1C": {
+      "section": 142,
+      "source_id": "p12106",
+      "receivers": {
+        "2011-11-01": "section-110-1C",
+        "2026-12-11": "section-110-1C"
+      },
+      "normalized_sha256": "d3d3f962d1c46f9b35559567d91b2776e8fd1ce484320b6c6b232b381e94f9a4"
+    },
+    "110-1D": {
+      "section": 142,
+      "source_id": "p12110",
+      "receivers": {
+        "2011-11-01": "section-110-1D",
+        "2026-12-11": "section-110-1D"
+      },
+      "normalized_sha256": "807f9414107c9a6ccfcf03145913396282e0ba27fe9c96f57f56249083fc37e3"
+    },
+    "110A": {
+      "section": 143,
+      "source_id": "p12119",
+      "receivers": {
+        "2011-11-01": "section-110A",
+        "2026-12-11": "section-110A"
+      },
+      "normalized_sha256": "812e6ca3309edeccd252e0994b16ff3763a68c9a92f26e87094cabddbeffc6ad"
+    },
+    "110B": {
+      "section": 143,
+      "source_id": "p12137",
+      "receivers": {
+        "2011-11-01": "section-110B",
+        "2026-12-11": "section-110B"
+      },
+      "normalized_sha256": "e86a673e3b66c3cca345a0e73b0b17c7689a4409aaf4d39de55a396b0135e26c"
+    },
+    "111": {
+      "section": 144,
+      "source_id": "p12152",
+      "receivers": {
+        "2011-11-01": "section-111",
+        "2026-12-11": "section-111n1"
+      },
+      "normalized_sha256": "9af07f718a499dc6f82971f9659f0c701dd4e742f8bad685e016ec4e9268bbf0"
+    }
+  },
+  "clock": "1161For the purposes of this Part periods of time shall be reckoned as follows.2Where an act is required to be done within a specified period after or from a specified date, the period begins immediately after that date.3Where the period would include Christmas Day, Good Friday or a day which under the Banking and Financial Dealings Act 1971 is a bank holiday in England and Wales or, as the case may be, in Scotland, that day shall be excluded.",
+  "cases": 32,
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ssi/2011/269/data.feed?results-count=100": "b9e6a902575f7bbe94d820c0ef2896c1a062078f1a2e94e53cdf365933aeee2e",
+    "https://www.legislation.gov.uk/changes/affected/ssi/2011/291/data.feed?results-count=100": "d8aa7a4ec213deaf4a1a18fce5bd1efa53c6439e4e6849b728843f5f41b23a57",
+    "https://www.legislation.gov.uk/changes/affected/ssi/2011/337/data.feed?results-count=100": "67b10ad4d0112f9104d4c5da3852cf0112a57307ba8280a34c15cb4ff46c7f11",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1569/data.feed?results-count=100": "19747fa3315755f7821ac23e57393dceabedb2fea70293f2ce94af3378800196",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2011/1582/data.feed?results-count=100": "63c974c9e38d1ae107582b3713fa4a67834fb36a201e1974b68fe630f73630a5",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1514/data.feed?results-count=100": "8f2b008fe933e1bca6c33ddf211f9fcd83c0786cfc5e601aceb6c856a09be1da",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1597/data.feed?results-count=100": "6e15d77e1b22b96b69e67cad2132f5033054a43341845c013e0857a158689d9f",
+    "https://www.legislation.gov.uk/ssi/2011/269/made/data.xml": "349036cea0b4914f045a5d18f18fff45a2273d5adf7ab736c2a06011a744022a",
+    "https://www.legislation.gov.uk/ssi/2011/291/made/data.xml": "3820a5eeb67362c5cd9d11efe57f18680021c6484c3f8de0af726bd168be31ea",
+    "https://www.legislation.gov.uk/ssi/2011/337/made/data.xml": "9815d24a64bd10aae2853b2607851187f4d34cae84ddbc69725193285442fde7",
+    "https://www.legislation.gov.uk/ukpga/1996/53/2011-11-01/data.xml": "d9daa5d75e81d2c17c954a5cf83b72df33206dc709a3a901f26751f43a061aa0",
+    "https://www.legislation.gov.uk/ukpga/1996/53/2026-12-11/data.xml": "9b4e95cee5381ff2593394cc8134d32a1bf2e37b7aa0312d624ce6337cfe4d26",
+    "https://www.legislation.gov.uk/ukpga/2009/20/enacted/data.xml": "eb131d49a588be028f40153c288142e505f7cf7e59f2dda92f90cf374eebbb5f",
+    "https://www.legislation.gov.uk/uksi/2011/1569/made/data.xml": "7299596f020092902ea4ad5310a8ad7d2e147cb2a85b109c964aba896f27dc64",
+    "https://www.legislation.gov.uk/uksi/2011/1582/made/data.xml": "d9e877547eed33b6980153991d0dca513194705d2501eb81927e9cb8f405dfed",
+    "https://www.legislation.gov.uk/wsi/2011/1514/made/data.xml": "5c78585b3b56462e384b954caebf5f6aebddce1edaf93a535d3e1c94b964fd33",
+    "https://www.legislation.gov.uk/wsi/2011/1597/made/data.xml": "e1152bd54ce79402b83fbba6e7e6ca1262955de4f0de43c80e22969c48024bab"
+  },
+  "inputs": {
+    "audit/ConstructionPaymentCases.lean": "5924511c0a07275d2e49b138b0b4a79e3d8696f90a889314d45ca8efc0e33bc5",
+    "UKLaw/Legislation/ConstructionPayments2009.lean": "8a51dfdd78217b8fb7b484bc1e459bbb5aca1c0dc6cf8de88bd76caa6e84e01c",
+    "results/2026-12-11/primary-2009/late-timing/coverage.json": "c045e571df73573b31134ade3653dae39c976442e6057cc28e06ef4c80312f49",
+    "UKLaw/Legislation/LateTiming2009.lean": "850478452d88401d7c8ae8cd3cd250971b16b87167a009bee23e8cbfc6f73ae9",
+    "audit/construction_payments_2009.py": "38b393d0eeb31da8ac121d3071d26fb97e354f9e74f59b17c735276dafeba4af",
+    "audit/late_timing_2009.py": "ab4539b4cd528c69e7d4fe1c680ed9b8ff5fc47731696830ff4d7608b198e8d2",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  },
+  "report_sha256": "de7e25562cea0ecb6b4755a1985bd6cbafd1ae69e3e9a6c4117e4f6c35b73da6"
+}

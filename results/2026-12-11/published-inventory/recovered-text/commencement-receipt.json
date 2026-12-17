@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-11",
+  "target_instruments": 227,
+  "instruments_screened": 227,
+  "with_calendar_day": 160,
+  "days_by_evidence": {
+    "mirror_markdown": 41,
+    "mirror_pdf_text": 95,
+    "official_made": 23,
+    "official_pdf_text": 1
+  },
+  "states": {
+    "no_supported_self_commencement_statement": 28,
+    "one_calendar_day": 160,
+    "wording_without_resolved_calendar_day": 39
+  },
+  "clause_readings": 200,
+  "distinct_checks": 118,
+  "source_receipt_sha256": "044186d7fa71e97499a1613c68eaa85b974d73d15653db0ef45d6994d7c5409f",
+  "readings_sha256": "78de9fc20bd80fb14348be90378cb4de6163d6bfc1e1264226120cb085363ff0",
+  "proof": [
+    {
+      "file": "Dates0000.lean",
+      "sha256": "ac8ace0636125ad3c522c870b6fbb7b4482872b46c5b860df18b14085a31d920",
+      "checks": 118,
+      "first_index": 0,
+      "last_index": 117,
+      "clause_readings": 200
+    }
+  ]
+}

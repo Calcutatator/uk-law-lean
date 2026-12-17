@@ -1,0 +1,26 @@
+{
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/1/data.feed?results-count=100": "69b711fe90afd86dfdce3b8cb7963bad343f0921afe0f4d032d2aeb983f3264c",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/2/data.feed?results-count=100": "e51068fd08af7a68ced517c6548d79dab9fd6a9bfa9a99fda0029511f1571829",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2010/3/data.feed?results-count=100": "b82ce47717035ad1b92a6d395d8e7f0ee721e4955996791485de481ae215b1ba",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2014/1/data.feed?results-count=100": "f40f5d37934ba8b2df5ad72721c51a130fdd872b2563b4f42341ebb0078ec0dd",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/1369/data.feed?results-count=100": "32d1cca4029c206c6375741af037b58894db263cbd4de35c5acec46a780eaf70",
+    "https://www.legislation.gov.uk/ukci/2010/1/made/data.xml": "a11cbce34a3062267ebfdb179377b3bb9558676f5f6ba701be01061ebf504745",
+    "https://www.legislation.gov.uk/ukci/2010/2/made/data.xml": "3b5bce13adb3b8e60607ba4d7701364c454a5573151fbe0a5d1899281252f8a1",
+    "https://www.legislation.gov.uk/ukci/2010/3/made/data.xml": "08824ae9b25571dac4a745231fc0997c09998da6bd1d44671be905c1fe2e391b",
+    "https://www.legislation.gov.uk/ukci/2010/6/made/data.xml": "72b8d42c7f0101cf666c782748dac1f068d6b371d3889362b201503066d0e2ba",
+    "https://www.legislation.gov.uk/ukci/2010/7/made/data.xml": "95c82edd9a56028761d68ca344cf9b7369a7c34e814c2dc016ad4ed23fc13f97",
+    "https://www.legislation.gov.uk/ukcm/2010/1/enacted/data.xml": "093b5851dca131987a1e3fe5e409f44a58bfa43a2c98f8dc2070be15b63c98a1",
+    "https://www.legislation.gov.uk/ukcm/2010/2/enacted/data.xml": "f7f70a3c3bc7687e1e6054047b98468e555b2b12d2b6ac8dc582b3fe8594b518",
+    "https://www.legislation.gov.uk/ukcm/2010/3/enacted/data.xml": "1c24962e1e6aa120d0c15eb614dd2c2214b91e1a99593f2a753de7fb7d34191b",
+    "https://www.legislation.gov.uk/ukcm/2014/1/enacted/data.xml": "8013b95e1d02fe6aaff8f385a1668caf7e43a6a65d8ca1b3b50ae8a7a5d7acba",
+    "https://www.legislation.gov.uk/uksi/2014/1369/made/data.xml": "c642ac8cb8ac5fe7e44d9cdeca684c6537f4b0f203d80a344752b1a0adcd7a4b"
+  },
+  "observed_instrument_changes_searches": {
+    "/changes/affected/ukci/2010/2/data.feed": "HTTPError: HTTP Error 404: Not Found",
+    "/changes/affected/ukci/2010/1/data.feed": "HTTPError: HTTP Error 404: Not Found",
+    "/changes/affected/ukci/2010/3/data.feed": "HTTPError: HTTP Error 404: Not Found",
+    "/changes/affected/ukci/2010/6/data.feed": "HTTPError: HTTP Error 404: Not Found",
+    "/changes/affected/ukci/2010/7/data.feed": "HTTPError: HTTP Error 404: Not Found"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-11",
+  "definitions": [
+    "1 1 “Flood” includes any case where land not normally covered by water becomes covered by water. 2 It does not matter for the purpose of subsection (1) whether a flood is caused by— a heavy rainfall, b a river overflowing or its banks being breached, c a dam overflowing or being breached, d tidal waters, e groundwater, or e anything else (including any combination of factors). 3 But “flood” does not include— a a flood from any part of a sewerage system, unless wholly or partly caused by an increase in the volume of rainwater (including snow and other precipitation) entering or otherwise affecting the system, or b a flood caused by a burst water main (within the meaning given by section 219 of the Water Industry Act 1991). 4 “Coastal erosion” means the erosion of the coast of any part of England or Wales.",
+    "2 1 “Risk” means a risk in respect of an occurrence assessed and expressed (as for insurance and scientific purposes) as a combination of the probability of the occurrence with its potential consequences. 2 “Flood risk” means a risk in respect of flood. 3 “Coastal erosion risk” means a risk in respect of coastal erosion. 4 In each case the potential harmful consequences to be considered in assessing risk include, in particular, consequences for— a human health, b the social and economic welfare of individuals and communities, c infrastructure, and d the environment (including cultural heritage)."
+  ],
+  "labels": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "e"
+  ],
+  "s2_appointments": [
+    [
+      "uksi/2010/2169",
+      "art. 3(2)(b)",
+      "2010-09-01",
+      "qualified"
+    ],
+    [
+      "uksi/2010/2169",
+      "art. 4 Sch.",
+      "2010-10-01",
+      "remainder"
+    ]
+  ],
+  "water_main": {
+    "2010-10-01": "“ water main ” means (subject to subsection (2) below) any pipe, not being a pipe for the time being vested in a person other than the undertaker, which is used or to be used by a water undertaker or licensed water supplier for the purpose of making a general supply of water available to customers or potential customers of the undertaker or supplier, as distinct from for the purpose of providing a supply to particular customers;",
+    "2026-12-11": "“ water main ” means (subject to subsection (2) below) any pipe, not being a pipe for the time being vested in a person other than the undertaker, which is used or to be used by a water undertaker or water supply licensee for the purpose of making a general supply of water available to customers or potential customers of the undertaker or licensee, as distinct from for the purpose of providing a supply to particular customers;",
+    "instruction": "e in the definition of “water main”— i for “licensed water supplier” there is substituted “water supply licensee”; ii for “or supplier” there is substituted “or licensee”;",
+    "remainder_by": "2016-04-01"
+  },
+  "hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100": "8041d30e87e90810d779d096e66ca7046540d8de994e80a70f697170f61a974c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=2": "5ef2d2ee2a64de2534f41d1218168ed843c34b7a1be153996a18aaf5adae357b",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=3": "f584cfc210c62ec12b371a573a884062377cb5f598cf25ed0287ed345898c484",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=4": "6a9a10ffeb454351ce15c3dda207a431a47b3751b6708987ffba08c5f97ea89e",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=5": "76fedfd1b16678346ba1ec96e48b425b18620d51c0731f7ecc0ba71eea1f0845",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2010/2169/data.feed?results-count=100": "eeef8a6e4010449659ab2bbc4dfc69a466f39a71536aabc3f52a245724b589ea",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2016/465/data.feed?results-count=100": "f6b747853c81e9a22d90f38166beaa4b0290810b1e63ff493f158dbf2fdc6979",
+    "https://www.legislation.gov.uk/ukpga/1991/56/section/219/2010-10-01/data.xml": "4d636a2ea7bb3a7cc598c850ba49c7d5b4f23a6ed6dc6773b22ef61b4f779643",
+    "https://www.legislation.gov.uk/ukpga/1991/56/section/219/2026-12-11/data.xml": "202b3fc1215c7ea989713243613abb28428fbc74c7a935e44863469206e8f394",
+    "https://www.legislation.gov.uk/ukpga/2010/29/2026-12-11/data.xml": "cc0b49776be1176b8e8a2bb4b5d6e53939fa4f50abb555ab57026a3d3047fab6",
+    "https://www.legislation.gov.uk/ukpga/2010/29/enacted/data.xml": "4d6b7cde5121f86879028484d6dcf4adc79bbb0422b5c99a5becbd3a00d07a5c",
+    "https://www.legislation.gov.uk/ukpga/2010/29/resources": "710e0fbb1238db6be9a0b592c1c847e8b8749911ea89e0bb7edec88e65aece1d",
+    "https://www.legislation.gov.uk/ukpga/2014/21/enacted/data.xml": "212bb1814489abcd7fdb5df58988b0e2cd21f5befef69bb86bd382c0c43209ca",
+    "https://www.legislation.gov.uk/uksi/2010/2169/made/data.xml": "bf9490bdaa6a9683222cbdfcc7cbee9e7b209c172ee53e75a06dd1ea4700bf2a",
+    "https://www.legislation.gov.uk/uksi/2016/465/made/data.xml": "e34c36c8c7ac9ac35f798b461f82fb21ee3810a0d612b4c4a7178b7f0f00f801"
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2010/westminster-timing/coverage.json": "f4a92fda73789bdf235752b0a0192b2c3518e1683bbc1a6bf9f3290d727c3626",
+    "UKLaw/Legislation/Flood2010.lean": "4f7b9dc9d32f8b2941ae2f913f0016e0000de709c71626bbfac6f682b988afc3",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "audit/flood_2010.py": "314afb5f0cc4b4bde152c3ce9fb9499ea41ce154f8e870df258c0a7bc37791aa",
+    "audit/numbering_2010.py": "9d946d8a58099731999ddc906d319f7181b4a542e3c09742d55794fff6cddc43",
+    "audit/westminster_timing_2010.py": "e6dd59406fd8a1ee005fe9e51a647d8642941c464effa7b96ea7b00e2708d89d"
+  },
+  "classification_cases": {
+    "ruledOut": 33,
+    "established": 5,
+    "unverified": 43
+  },
+  "proof_sha256": "48142038f9f9c4e81e4e2f6c94ee2deeeb8cdd09e720335cded66b185cf55666"
+}

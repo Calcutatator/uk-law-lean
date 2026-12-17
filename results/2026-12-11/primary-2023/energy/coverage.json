@@ -1,0 +1,495 @@
+{
+  "as_of": "2026-12-11",
+  "act": "ukpga/2023/52",
+  "in_force_denominator": null,
+  "baseline_open": 16693,
+  "dependencies": {
+    "results/2026-12-11/primary-2023/coverage.json": "54e16206dc217ddf48860f26785321913f7a2ca092148232d62228143f10458e",
+    "results/2026-12-11/primary-2023/lifecycle.jsonl.gz": "144046c57d11dbaa29c23e8cb12907e2790efa2d974f7bb42d080eef2ffb9db0",
+    "results/2026-12-11/territory-profiles/profiles.json.gz": "642eab92333125e925bb560db26ce5dcd913824034226fa102bf9b4456a3b523",
+    "UKLaw/Legislation/Energy2023.lean": "d537338a7c12b52aee51f57c9fb8a3d1322fe1deeb4acad8a65dbec1db22e012",
+    "audit/energy_2023.py": "c2ae2b94bb921d4536ba8982b2a244ef61d1395e49531cbffbe0fb1a21f3e17e",
+    "audit/finance_originals.py": "0c3fb9fe4c3f5bf766e0458b3925318f0ca20ee7ce350a8ea921bd62dd157608",
+    "audit/primary_2023_orders.py": "d1229ad7f4836410993170de3a9bc2a7f9def4064b562cea2fc9ff54b544fb83",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/energy_commencement.py": "018c8f600b95b0b715fe7638607aa002ed109078d1e3da069028deb1f03889de"
+  },
+  "orders": {
+    "uksi/2024/32": {
+      "made": "2024-01-10",
+      "effects": 4,
+      "clauses": {
+        "regulation/2": "The day appointed for the coming into force of the following provisions of the Act is 11th January 2024—",
+        "regulation/2/a": "in Chapter 4 of Part 2 (carbon dioxide storage licences)—",
+        "regulation/2/a/i": "section 103 and Schedule 6 (specified provisions in carbon dioxide storage licences);",
+        "regulation/2/a/ii": "section 104 (content of storage permits under carbon dioxide storage licences);",
+        "regulation/2/a/iii": "section 105 (offences relating to carbon dioxide storage licences);",
+        "regulation/2/a/iv": "section 106 (power of OGA to require information about change in control of licence holder);",
+        "regulation/2/b": "in Part 9 (energy smart appliances and load control)—",
+        "regulation/2/b/i": "section 238 (energy smart appliances and load control);",
+        "regulation/2/b/ii": "sections 239 to 244 (energy smart appliances);",
+        "regulation/2/b/iii": "sections 245 to 249 and Schedule 19 (licensing of load control);",
+        "regulation/2/c": "in Part 12 (core fuel sector resilience)—",
+        "regulation/2/c/i": "sections 267 and 268 (introduction);",
+        "regulation/2/c/ii": "sections 269 to 271 (directions);",
+        "regulation/2/c/iii": "section 272 (corresponding powers to make regulations);",
+        "regulation/2/c/iv": "sections 273 to 278 (information);",
+        "regulation/2/c/v": "section 279 (appeal against notice or direction);",
+        "regulation/2/c/vi": "sections 280 to 283 (offences);",
+        "regulation/2/c/vii": "section 284 and Schedule 20 (enforcement undertakings);",
+        "regulation/2/c/viii": "sections 285 and 286 (guidance);",
+        "regulation/2/c/ix": "section 287 (financial assistance for resilience and continuity purposes);",
+        "regulation/2/c/x": "section 288 (power to amend thresholds);",
+        "regulation/2/c/xi": "section 289 (interpretation of Part 12);",
+        "regulation/2/d": "in Chapter 2 of Part 13 (oil and gas)—",
+        "regulation/2/d/i": "sections 296 to 298 (environmental protection);",
+        "regulation/2/d/ii": "section 299(1) and (2) (charges in connection with abandonment of offshore installations);",
+        "regulation/2/d/iii": "section 300 and Schedule 21 (model clauses of petroleum licences);",
+        "regulation/2/d/iv": "section 301 (power of OGA to require information about change in control of licensee);",
+        "regulation/2/e": "in Chapter 1 of Part 14 (civil nuclear sites), section 304(3) (excluded disposal sites), only insofar as is necessary for the purposes of making regulations under section 7C of the Nuclear Installations Act 1965 (inserted by section 304(3) of the Act).",
+        "regulation/3": "The day appointed for the coming into force of the following provisions of the Act is 31st January 2024—",
+        "regulation/3/a": "in Part 5 (Independent System Operator and Planner)—",
+        "regulation/3/a/i": "sections 161 and 162 (Independent System Operator and Planner: functions and designation);",
+        "regulation/3/a/ii": "sections 163 to 165 (general duties);",
+        "regulation/3/a/iii": "section 166(1) and (3) to (10) (licensing of electricity system operator activity);",
+        "regulation/3/a/iv": "section 167 (direction for transmission licence to have effect as electricity system operator licence);",
+        "regulation/3/a/v": "section 168(1) and (3) to (5) (licensing of gas system planning activity);",
+        "regulation/3/a/vi": "sections 171 to 173 (advice, analysis and information);",
+        "regulation/3/a/vii": "sections 176 and 177 (financial assistance and funding);",
+        "regulation/3/a/viii": "section 178 (principal objective and general duties of the Secretary of State and GEMA under Part 5) insofar as it is not already in force ;",
+        "regulation/3/a/ix": "section 179 and paragraphs 3, 6, 7 and 8 only of Schedule 11 (minor and consequential amendments);",
+        "regulation/3/b": "in Chapter 1 of Part 14 (civil nuclear sites)—",
+        "regulation/3/b/i": "section 303 (decommissioning of nuclear sites etc.);",
+        "regulation/3/b/ii": "section 304 insofar as not already in force by virtue of regulation 2(e) of these regulations;",
+        "regulation/3/c": "in Chapter 2 of Part 14 (Civil Nuclear Constabulary), section 310 (publication of three-year strategy plan)."
+      },
+      "removal": {
+        "amendment": {
+          "url": "https://www.legislation.gov.uk/uksi/2024/98/made/data.xml",
+          "sha256": "1a31725e2ec881ffb521c2c70ca60e7907a10a6786509084dc63125a9f50ac40"
+        },
+        "amending_clause": "regulation/2",
+        "affected": "reg. 3(b)",
+        "amended_day": "2024-01-30",
+        "making_day_basis": "metadata_and_printed_preliminaries",
+        "commencement_basis": "dayAfterMaking",
+        "original_appointments": {
+          "regulation/3": "2024-01-31"
+        },
+        "revised": {
+          "url": "https://www.legislation.gov.uk/uksi/2024/32/2026-12-11/data.xml",
+          "sha256": "3ddc22ef3ec197d9b9d04b521ba09a6cb52e6f8426cb6aefc77ab1e3a5b1a9d8"
+        }
+      }
+    },
+    "uksi/2024/890": {
+      "made": "2024-09-02",
+      "effects": 0,
+      "clauses": {
+        "regulation/2": "The day appointed for the coming into force of the following provisions of the Energy Act 2023 is 10th September 2024—",
+        "regulation/2/a": "section 156 (fusion energy facilities: nuclear site licence not required);",
+        "regulation/2/b": "in Part 6 (governance of gas and electricity industry codes)—",
+        "regulation/2/b/i": "sections 182 to 184 (key definitions for Part 6);",
+        "regulation/2/b/ii": "section 185 (licence under Gas Act 1986 for performance of code management function);",
+        "regulation/2/b/iii": "section 186 (licence under Electricity Act 1989 for performance of code management function);",
+        "regulation/2/b/iv": "sections 187 to 189 (selection of code manager etc.);",
+        "regulation/2/b/v": "sections 190 and 191 (strategic direction statement for designated documents);",
+        "regulation/2/b/vi": "sections 192 to 195 (modifications and directions);",
+        "regulation/2/b/vii": "sections 196 and 197 (general objectives and reports);",
+        "regulation/2/b/viii": "sections 198 and 199 (regulations and interpretation under Part 6);",
+        "regulation/2/b/ix": "section 200 and Schedules 12 and 13 (transitional provision and pension arrangements);",
+        "regulation/2/b/x": "section 201 and Schedule 14 (minor and consequential amendments);",
+        "regulation/2/c": "section 209 (power to make consequential etc. amendments in connection with sections 205 to 208);",
+        "regulation/2/d": "section 302 (application to the territorial sea of requirement for nuclear site licence)."
+      }
+    },
+    "uksi/2024/957": {
+      "made": "2024-09-13",
+      "effects": 0,
+      "clauses": {
+        "regulation/2": "The day appointed for the coming into force of the following provisions of the Energy Act 2023 is 1st October 2024—",
+        "regulation/2/a": "subsection (2) of section 166 (amendment of section 4(1) of the Electricity Act 1989 to add prohibition on carrying out unlicensed activity);",
+        "regulation/2/b": "subsection (2) of section 168 (amendment of section 5 of the Gas Act 1986 to add prohibition on carrying out unlicensed activity);",
+        "regulation/2/c": "paragraphs 1, 2, 4 and 5 of Schedule 11 (minor and consequential amendments relating to Part 5)."
+      }
+    },
+    "uksi/2025/1173": {
+      "made": "2025-11-06",
+      "effects": 0,
+      "clauses": {
+        "regulation/2": "Section 304 of the Energy Act 2023 (excluded disposal sites) comes into force on 2nd December 2025, insofar as it is not already in force."
+      }
+    },
+    "uksi/2026/846": {
+      "made": "2026-07-16",
+      "effects": 0,
+      "clauses": {
+        "regulation/1/2": "In these Regulations— “the 2012 Regulations” means the Offshore (Oil and Gas) Installation and Pipeline Abandonment Fees Regulations 2012; “the appointed day” means 30th September 2026; “proposal to revise a relevant abandonment programme” means an abandonment programme in relation to an offshore installation, or for a submarine pipeline that is not a carbon capture and storage pipeline; “relevant abandonment programme” means an abandonment programme in relation to— an offshore installation, or a submarine pipeline that is not a carbon capture and storage pipeline.",
+        "regulation/2": "Section 299(3) to (7) of the Energy Act 2023 (amendment of provisions in the Petroleum Act 1998 concerning fees relating to abandonment programmes) comes into force on the appointed day.",
+        "regulation/3/1": "Notwithstanding the coming into force of section 299(3) to (7) of the Energy Act 2023, the legislation specified in paragraph (2) continues to have effect on and after the appointed day as it had effect immediately before that day, for the purposes of paragraphs (3) and (4).",
+        "regulation/3/2": "The legislation is—",
+        "regulation/3/2/a": "sections 29(5) and 34(4) of the Petroleum Act 1998, and",
+        "regulation/3/2/b": "the 2012 Regulations.",
+        "regulation/3/3": "A fee relating to the submission of a relevant abandonment programme must be determined and notified in accordance with the 2012 Regulations and paid in accordance with section 29(5) of the Petroleum Act 1998 where, before the appointed day—",
+        "regulation/3/3/a": "the Secretary of State has received a request to determine a fee relating to that submission, under regulation 3(1)(a) of the 2012 Regulations, or",
+        "regulation/3/3/b": "the Secretary of State has published a draft of that programme.",
+        "regulation/3/4": "A fee relating to a proposal to revise a relevant abandonment programme must be determined and notified in accordance with the 2012 Regulations and paid in accordance with section 34(4) of the Petroleum Act 1998 where, before the appointed day, the Secretary of State has received a request to determine a fee relating to that proposal, under regulation 3(1)(b) of the 2012 Regulations."
+      }
+    }
+  },
+  "notice": {
+    "url": "https://www.gov.uk/government/publications/convention-on-supplementary-compensation-for-nuclear-damage-csc-entry-into-force",
+    "content_api": "https://www.gov.uk/api/content/government/publications/convention-on-supplementary-compensation-for-nuclear-damage-csc-entry-into-force",
+    "sha256": "6ba07c75eac938c9d6dadb3689998a023c3e887496a1e6e6ced41fa8eccf9c69",
+    "published": "2026-01-21T16:48:20+00:00",
+    "entry_into_force": "2026-01-01",
+    "description": "This is a notice that the Convention on Supplementary Compensation for Nuclear Damage (CSC) entered into force in respect of the UK on 1 January 2026."
+  },
+  "control_text": {
+    "section-333": "333 1 The following provisions extend to England and Wales, Scotland and Northern Ireland, subject to subsection (5)— a Part 1, except Chapter 4; b Part 2; c Chapter 1 of Part 4; d Chapter 3 of Part 4, except sections 155 and 159; e section 204; f Chapter 1 of Part 8, except sections 223 and 224; g Parts 10, 11, 12 and 13; h Chapter 1 of Part 14; i section 309; j Chapter 3 of Part 14; k this Part. 2 The following provisions extend to England and Wales and Scotland only, subject to subsection (5)— a Chapter 4 of Part 1; b Part 3; c Chapter 2 of Part 4; d section 155; e section 159; f Parts 5 and 6; g Part 7, except section 204; h section 223; i Part 9; j Chapter 2 of Part 14, except section 309; k Chapter 4 of ​Part 14​. 3 Chapter 2 of Part 8 extends to England and Wales only, subject to subsection (5). 4 Section 224 extends to Scotland only. 5 Any amendment, repeal or revocation has the same extent as the provision amended, repealed or revoked, subject to subsection (6). 6 Paragraph 4 of Schedule 5 extends to England and Wales, Scotland and Northern Ireland.",
+    "section-334": "334 1 The provisions of this Act come into force on such day or days as the Secretary of State may by regulations appoint, subject to subsections (2) to (4). 2 The following provisions come into force on the day on which this Act is passed— a in Chapter 1 of Part 2— i section 56; ii sections 57 and 58, so far as relating to hydrogen production revenue support contracts and a hydrogen production counterparty; iii sections 65 and 66; iv section 81(1) to (3), so far as relating to a designation under section 65; v section 83, so far as relating to hydrogen production revenue support contracts and a hydrogen production counterparty; vi sections 85 and 88, so far as relating to the exercise of any power that comes into force in accordance with this paragraph, and in this paragraph “hydrogen production revenue support contract” and “hydrogen production counterparty” have the same meaning as in that Chapter; b section 129; c Chapter 1 of Part 4; d section 154; e section 157; f section 158; g section 159; h in Part 5— i sections 169 and 170; ii section 174 (including Schedule 9) and section 175 (including Schedule 10); iii section 178(2) and (3), so far as relating to other provisions in force by virtue of this paragraph; iv sections 180 and 181; i section 203 (including Schedule 15); j section 204 (including Schedule 16); k section 215; l Part 8; m Part 11, except sections 264 and 265; n sections 307, 308 and 309; o Chapters 3 and 4 of Part 14; p this Part. 3 The following provisions come into force at the end of the period of 2 months beginning with the day on which this Act is passed— a Part 1; b Chapters 1 to 3, 5 and 6 of Part 2, so far as not already in force by virtue of subsection (2); c Part 3; d section 153; e section 155; f section 160; f section 202; g sections 211 to 214; h Part 10; i sections 264 and 265; j Chapter 1 of Part 13; k section 306. 4 Section 305 (including Schedule 22) comes into force on the day on which the Convention on Supplementary Compensation for Nuclear Damage comes into force in respect of the United Kingdom. 5 The Secretary of State must publish a notice of the date of that day as soon as possible afterwards. 6 Regulations under subsection (1) may appoint different days for different purposes or areas. 7 The Secretary of State may by regulations make transitional, transitory or saving provision in connection with the coming into force of any provision of this Act.",
+    "section-284": "284 1 Subsection (2) applies if— a the Secretary of State has reasonable grounds to suspect that a person has committed an offence falling within subsection (5), b the person offers to the Secretary of State an enforcement undertaking in respect of the relevant act or omission, and c the Secretary of State accepts that undertaking. 2 Unless the person has failed to comply with the undertaking (or any part of it) the person may not at any time be convicted of that offence in respect of the relevant act or omission. 3 In this Part “enforcement undertaking” means an undertaking to take, within any period specified in the undertaking, action— a for any of the purposes in subsection (4), or b of a description specified in regulations made by the Secretary of State. 4 The purposes mentioned in subsection (3) are— a to secure that the offence does not continue or recur, b to secure that the position is, so far as possible, restored to what it would have been if the offence had not been committed, or c to benefit any person affected by the offence. 5 The following offences fall within this subsection— a an offence under— i section 271 (failure to comply with a direction), ii section 275 (contravention of requirement under section 273 or 274), or iii section 280 (false statements etc); b an offence, other than an offence triable only summarily, that is created by regulations under— i section 272 (corresponding powers to make regulations), or ii section 276 (provision of information at regular intervals). 6 The reference in subsection (4)(c) to action to “benefit any person affected by the offence” includes action by way of the payment of a sum of money. 7 Where a person from whom the Secretary of State has accepted an enforcement undertaking has failed to comply fully with the undertaking but has complied with part of it, the partial compliance must be taken into account in any decision whether to institute any criminal proceedings in respect of the offence in question. 8 In this section “relevant act or omission” means an act or omission of the person to which the grounds mentioned in subsection (1)(a) relate. 9 Regulations under subsection (3)(b) are subject to the affirmative procedure. 10 Schedule 20 contains further provision about enforcement undertakings, including provision about— a procedure; b compliance certificates; c appeals.",
+    "schedule-20": "Schedule 20 Enforcement undertakings Section 284 Procedure 1 1 The Secretary of State must publish a procedure for entering into enforcement undertakings. 2 The Secretary of State may revise the procedure (and must publish any revised procedure). 3 The Secretary of State must consult any persons the Secretary of State considers appropriate before publishing or revising the procedure. Variation of terms 2 The terms of an enforcement undertaking (including, in particular, the action specified under it and the period so specified within which the action must be taken) may be varied if both parties agree in writing. Compliance certificates 3 1 Where the Secretary of State is satisfied that an enforcement undertaking has been complied with, the Secretary of State must issue a certificate to that effect (referred to in this Schedule as a “compliance certificate”). 2 A person may at any time apply to the Secretary of State for a compliance certificate. 3 The Secretary of State may specify in what form an application under sub-paragraph (2) must be made and what information (if any) must accompany it. 4 Where an application is made under sub-paragraph (2), the Secretary of State must give the applicant notice in writing of the Secretary of State’s decision on the application within 14 days beginning with the day after the day on which the application is received. Inaccurate, incomplete or misleading information 4 Where the Secretary of State is satisfied that a person who has given an enforcement undertaking has provided inaccurate, misleading or incomplete information in relation to the undertaking, the Secretary of State may treat the person as having failed to comply with the undertaking (and, if the Secretary of State decides so to treat the person, must by notice revoke any compliance certificate given to the person in respect of the enforcement undertaking). Appeal against decision under paragraph 3 or 4 5 1 An appeal lies to the First-tier Tribunal against a decision of the Secretary of State to refuse an application for a compliance certificate or, in reliance on paragraph 4, to treat the person as having failed to comply with an enforcement undertaking. 2 The grounds for appeal are that the decision is— a based on an error of fact, b wrong in law, c unfair or unreasonable, or d wrong for any other reason. 3 On an appeal under this paragraph, the First-tier Tribunal may— a confirm the Secretary of State’s decision or direct that it is not to have effect; b award costs or, in Scotland, expenses."
+  },
+  "linked_schedule_paragraphs": {
+    "1": 4,
+    "2": 13,
+    "3": 10,
+    "4": 13,
+    "5": 9,
+    "7": 7,
+    "8": 6,
+    "18": 74
+  },
+  "commencement_entries": 918,
+  "later_changes": [
+    {
+      "id": "key-8517b3a14e87feb020bb007896c7e739",
+      "affected_label": "s. 165A",
+      "affecting_act": "ukpga/2025/34",
+      "affecting_label": "s. 18(1)",
+      "type": "inserted",
+      "days": [
+        "2025-12-18"
+      ]
+    },
+    {
+      "id": "key-0acfe475c31feddceb7cb6bfca553bce",
+      "affected_label": "s. 89(1)",
+      "affecting_act": "ukpga/2023/52",
+      "affecting_label": "Sch. 14 para. 12(a)(i)",
+      "type": "words inserted",
+      "days": [
+        "2024-09-10"
+      ]
+    },
+    {
+      "id": "key-8ca4d038f6108f9b7f188d748a80fe59",
+      "affected_label": "s. 89(1)",
+      "affecting_act": "ukpga/2023/52",
+      "affecting_label": "Sch. 14 para. 12(a)(ii)",
+      "type": "words inserted",
+      "days": [
+        "2024-09-10"
+      ]
+    },
+    {
+      "id": "key-eeffac6df2007cb5f3a5857b54cc51aa",
+      "affected_label": "s. 89(1)",
+      "affecting_act": "ukpga/2023/52",
+      "affecting_label": "Sch. 14 para. 12(b)",
+      "type": "words inserted",
+      "days": [
+        "2024-09-10"
+      ]
+    },
+    {
+      "id": "key-91df26f935b8009ee7c058e489655ae0",
+      "affected_label": "Sch. 16 para. 5",
+      "affecting_act": "ukpga/2024/13",
+      "affecting_label": "Sch. 6 para. 13(2)",
+      "type": "omitted",
+      "days": [
+        "2024-07-24"
+      ]
+    },
+    {
+      "id": "key-c1ccfe87116674853c42b540508355fc",
+      "affected_label": "Sch. 16 para. 6",
+      "affecting_act": "ukpga/2024/13",
+      "affecting_label": "Sch. 6 para. 13(2)",
+      "type": "omitted",
+      "days": [
+        "2024-07-24"
+      ]
+    },
+    {
+      "id": "key-68b11d8b4354239590110b41982166c7",
+      "affected_label": "Sch. 16 para. 14(2)",
+      "affecting_act": "ukpga/2024/13",
+      "affecting_label": "Sch. 6 para. 13(3)",
+      "type": "omitted",
+      "days": [
+        "2024-07-24"
+      ]
+    },
+    {
+      "id": "key-07d72ac4206a663709d57fb71fd446bc",
+      "affected_label": "s. 218",
+      "affecting_act": "uksi/2026/263",
+      "affecting_label": "reg. 3",
+      "type": "omitted",
+      "days": [
+        "2026-04-06"
+      ]
+    }
+  ],
+  "editorial_citations": {
+    "65": {
+      "note": "S. 65 in force at Royal Assent, see s. 334(3)(a)(iii)",
+      "effect": "key-3648664a06cfe713a5278b8b2113ed8d",
+      "authority": "ukpga/2023/52/section/334/2/a/iii"
+    },
+    "66": {
+      "note": "S. 66 in force at Royal Assent, see s. 334(3)(a)(iii)",
+      "effect": "key-f44503a65f1f6a0848255c73733b989e",
+      "authority": "ukpga/2023/52/section/334/2/a/iii"
+    },
+    "88": {
+      "note": "S. 88 in force at Royal Assent for specified purposes, see s. 334(3)(a)(vi)",
+      "effect": "key-d816bb6165cb5ad74ded7923fed08189",
+      "authority": "ukpga/2023/52/section/334/2/a/vi"
+    }
+  },
+  "prints": {
+    "ukpga_20230052_en.pdf": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/pdfs/ukpga_20230052_en.pdf",
+      "sha256": "2dbf9edc060777a2d775c80f1e93b9f63f85e185e6d5a100e2283d32610c71fa",
+      "page": 316
+    },
+    "ukpgacs_20230052_en_001.pdf": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/pdfs/ukpgacs_20230052_en_001.pdf",
+      "sha256": "dd65e0461544120b513e2b459808206c378f175dba9511937c8ec9abf5491eab",
+      "page": 1
+    }
+  },
+  "wording": {
+    "section-232-8": {
+      "enacted_xml": "8 In subsection (2)(d), “communal heat network” has the meaning given by section 216(2).",
+      "dated_xml": "8 In subsection (2)(d), “communal heat network” has the meaning given by section 217(2)."
+    },
+    "section-248-7": {
+      "enacted_xml": "7 In section 33(1) of the Utilities Act 2000 (standard conditions of electricity licences)— a omit the “or” at the end of paragraph (j), and b after paragraph (k) insert or, l under sections 245 to 247 of the Energy Act 2023.",
+      "dated_xml": "7 In section 33(1) of the Utilities Act 2000 (standard conditions of electricity licences)— a omit the “or” at the end of paragraph (i), and b after paragraph (j) insert or, k under sections 245 to 247 of the Energy Act 2023."
+    },
+    "utilities_33_1": [
+      "kunder or by virtue of section 21 of the Energy Prices Act 2022 ...,",
+      "kunder sections 169, 245 to 247 of, and paragraph 4 of Schedule 12 to, the Energy Act 2023, or"
+    ],
+    "nuclear_7B": [
+      "section-7B-1",
+      "section-7B-2",
+      "section-7B-2B",
+      "section-7B-3",
+      "section-7B-3A",
+      "section-7B-4",
+      "section-7B-5",
+      "section-7B-6",
+      "section-7B-7",
+      "section-7B-7A",
+      "section-7B-8",
+      "section-7B-9"
+    ]
+  },
+  "target_controls": {
+    "ukpga/1989/29": {
+      "notes": 138,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/1986/44": {
+      "notes": 73,
+      "extent_root": "E+W+S+N.I.",
+      "GB_targets": [
+        "7B"
+      ]
+    },
+    "ukpga/2002/40": {
+      "notes": 68,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/2000/27": {
+      "notes": 37,
+      "extent_root": "E+W+S",
+      "GB_targets": [
+        "4",
+        "5",
+        "81/2",
+        "105",
+        "105/1",
+        "105/3"
+      ]
+    },
+    "ukpga/1965/57": {
+      "notes": 32,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/1998/17": {
+      "notes": 10,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/2008/32": {
+      "notes": 41,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/1995/1436": {
+      "notes": 6,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/1999/160": {
+      "notes": 60,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/2004/352": {
+      "notes": 24,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/2008/225": {
+      "notes": 6,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/2014/1686": {
+      "notes": 6,
+      "extent_root": "E+W+S+N.I."
+    },
+    "uksi/2010/2221": {
+      "notes": 4,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/2004/20": {
+      "notes": 33,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/2013/24": {
+      "notes": 3,
+      "extent_root": "E+W+S+N.I."
+    },
+    "ukpga/2008/27": {
+      "notes": 1,
+      "extent_root": "E+W+S+N.I."
+    }
+  },
+  "insertion": {
+    "statutory_day": "2025-12-18",
+    "missing_in_edition": "2025-12-18",
+    "later_text_confirmed": "2026-01-01"
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100": "cdfc698966a6ce9f6717b3dd6e96b9244299c0e6d169ebe008d47a5ed9fd9921",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=10": "514654a7da293442053ccd57b8bf5016b532a2745e96c99c1af2f8acdce57f6d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=2": "39fa0314dfbc1e6942c40a5af2f6e1d756cfd6f016a2f1c5c962b6ca4f3fb740",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=3": "74cc4ba9bb9b47c10bea8f670fc2336913154da33d486d7b3fc016788fb1a858",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=4": "1416456a49c4c071536c684c3cbdd525da1858d7a926fee72e0f86a0e96eee4c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=5": "cf1db71b595b99687639022079eb3fbcec81809f573fae215f54fbb8b13a4b8e",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=6": "66a8087e160d987fdefbd2ae9369b11e3498b1436549b5996fa54cacffa8d804",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=7": "97b8752e95a7b6297b436427c12b7789069b90d1df80e873ff90b207ede6fce8",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=8": "bc6f8f96a5695d363795ab68eace25f8b1adda924a2835439b3d461b9c6afd0f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=9": "9714cea1c30a97026390234b8fa9a54f7472ad9dc97dff8c1acd51037312ad2c",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/32/data.feed?results-count=100": "93741353b520527163e78a604ee19aa0662dcd92cfb48fea7be3776d8e522a60",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/890/data.feed?results-count=100": "b25041c3c6b6a035bc49f7374cc98050d9ac60df5892ad10e60d8296aac52381",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/957/data.feed?results-count=100": "88ae11f3618f949f26fd557f9372275c0886922c2bdedb32f348502db6b2995c",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/98/data.feed?results-count=100": "627fa514ffe2fc71b7ef21ef06a2d6a52f597773c4f0e415142a0f318a33caeb",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/1173/data.feed?results-count=100": "ef873124a505903ba428e8ef6cbbf8b4b117250e1ae9b5f350fc15981575df6f",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/846/data.feed?results-count=100": "dcece649fd6a4b30d769ccaca3d3c66f8feaeff06cfce2c9bd96e4096db067d3",
+    "https://www.legislation.gov.uk/ukpga/1965/57/2026-12-11/data.xml": "39f57c0d710018ee2638cc3fc62f119df371d462364e751ee34a8da0caac41c1",
+    "https://www.legislation.gov.uk/ukpga/1986/44/2026-12-11/data.xml": "111dde2aa6e9b7c031203924ec35a709d47a17a083d516afe48aeb24e40b8ca4",
+    "https://www.legislation.gov.uk/ukpga/1989/29/2026-12-11/data.xml": "9ac0f3274dcb7367eb665988d267c12f489dc8ac21e0429364196e6720dc4989",
+    "https://www.legislation.gov.uk/ukpga/1998/17/2026-12-11/data.xml": "9f4e2b82d4d89eaa355c7a46ba263a09a220be86279cbe5db70852c1db6d3214",
+    "https://www.legislation.gov.uk/ukpga/2000/27/2026-12-11/data.xml": "6785ea0ab2cf581a30d63a87ee872d5c36f2f37bdf5f5fbe31983eb94e153f21",
+    "https://www.legislation.gov.uk/ukpga/2002/40/2026-12-11/data.xml": "f7c86312e56ab9254f351e34265c86192b7da9503c4ce2629e2903e59fd2030a",
+    "https://www.legislation.gov.uk/ukpga/2004/20/2026-12-11/data.xml": "7dd31af5c26ac36cd49eb5a47819f754e34a093c5cbff7d4ecb71d2b8e90bee3",
+    "https://www.legislation.gov.uk/ukpga/2008/27/2026-12-11/data.xml": "f8dfebc5f5c62430a91e79d30dba7ffb6aabc96eeeaeb803a6bebd4ac15dacc3",
+    "https://www.legislation.gov.uk/ukpga/2008/32/2026-12-11/data.xml": "107e9f7bb37c843e77a5119353a914f68f6ae9e760bc0ae62117070e285d790e",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2026-12-11/data.xml": "54c8de1708281362bae23b6c2a35c28bc45fa981881d2674c12d12146c27cf21",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2023-10-26/data.xml": "fffbd9fc57179ecd576d99296ee85074a47cb65183565c9c2bd1e50bb2aaf924",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2023-12-26/data.xml": "3754b167eb5b14f09ff35a3f1de5cfdecc41ad5e726ac5bb80604aa69547e76a",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2024-01-11/data.xml": "9ed79bf85170bb1ea6073221526462d6fd98b778d7bd25b6bc365d6a54fe3468",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2024-01-31/data.xml": "24fdf9d62953a322b94df454a616a7a4a88d91bdd1197e34934d7390ca7db7a3",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2024-09-10/data.xml": "2e5ca3ed550dfbde5c7f46da660db94a7bd70281ddb81ac5a0c39bc4714af165",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2024-10-01/data.xml": "a47a95b32d994564026b3a978121a1eae2242f52ecf5f1d0c79946a296d823c5",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2025-12-02/data.xml": "aa0eff70234c8e4f2d9360311a132e94841acba8fe25a0a57fa7a0586317b8bf",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2025-12-18/data.xml": "bbb8980c6f1bedf8e940f97661349aee3d12be10ccfd183c2a454845134425ad",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2026-01-01/data.xml": "5debcf71d6e9a370e7bc1c06491b07c5997e7e3f54f71085ff006ba4c8e755ef",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2026-09-30/data.xml": "6b33e1574ae019d4c4a35478580e78b8d5f24b3b856e1e6b703c376a87308f1e",
+    "https://www.legislation.gov.uk/ukpga/2023/52/2026-12-11/data.xml": "80ffad1fcb3f6f94abe347cdad0afcd056e77953c53d8674178bffb1e7c99896",
+    "https://www.legislation.gov.uk/ukpga/2023/52/enacted/data.xml": "0505bc8bd267c07392cec6e369ca585ea3a88d16c2089e7ee1ed97f65738fa2f",
+    "https://www.legislation.gov.uk/ukpga/2025/34/enacted/data.xml": "862aae353dd3d74738a6e9f77dfbaa70beba16905ad679944be896efde6e9951",
+    "https://www.legislation.gov.uk/uksi/1995/1436/2026-12-11/data.xml": "3232753cc2a6f3662298ab7bb7c6ab3fe24f24bbc4ad1ed3c42805b30dc0c1ef",
+    "https://www.legislation.gov.uk/uksi/1999/160/2026-12-11/data.xml": "53dbe56349c58abc09f070f07a9f384afc2ae015ddc97c9600947f1d7f620cd6",
+    "https://www.legislation.gov.uk/uksi/2004/352/2026-12-11/data.xml": "d77c83a43613528fbdc4555cd3c80f0da20813ad64af2b67f13fc179e1673c65",
+    "https://www.legislation.gov.uk/uksi/2008/225/2026-12-11/data.xml": "94d7151c928c42aa4952cf442f72f205c6d9f2395a49912041ad5c0e279d30f4",
+    "https://www.legislation.gov.uk/uksi/2010/2221/2026-12-11/data.xml": "6bdda130dfb1eac6a7cfd239bebce11e8275a4888e9348592de9e4e70971a5b6",
+    "https://www.legislation.gov.uk/uksi/2014/1686/2026-12-11/data.xml": "325b72ef8a22a377fa597510dbd7c202413f767ce9a02b9dc903a937b6af266a",
+    "https://www.legislation.gov.uk/uksi/2024/32/2026-12-11/data.xml": "3ddc22ef3ec197d9b9d04b521ba09a6cb52e6f8426cb6aefc77ab1e3a5b1a9d8",
+    "https://www.legislation.gov.uk/uksi/2024/32/made/data.xml": "c523f1fa040537894e366b823e0332c7ccb92fe187499c6dcd9377c1f9ca38a8",
+    "https://www.legislation.gov.uk/uksi/2024/890/made/data.xml": "e949a5ab503d7a999f003039d3af994c204b196550be1281843e223cf9070cd3",
+    "https://www.legislation.gov.uk/uksi/2024/957/made/data.xml": "1ab323bc89df8d3df892db398272da7f1f356333c3dc80b16871320406d0b7f4",
+    "https://www.legislation.gov.uk/uksi/2024/98/made/data.xml": "1a31725e2ec881ffb521c2c70ca60e7907a10a6786509084dc63125a9f50ac40",
+    "https://www.legislation.gov.uk/uksi/2025/1173/made/data.xml": "9c62d3d89d310e623d46cb2ee05b1424dadcbb605c513422c4e246d541b58106",
+    "https://www.legislation.gov.uk/uksi/2026/846/made/data.xml": "2c4da4c2069a2a12826e8e9404ddc55fe8a166c30e22124a34d63e3aaedb652a"
+  },
+  "resolved": 16315,
+  "counts": {
+    "wholeStarted": 15768,
+    "fullyStartedBy": 538,
+    "outsidePublishedExtent": 9
+  },
+  "reserved": {
+    "schedule/16": 1,
+    "schedule/17": 135,
+    "schedule/5": 2,
+    "section/205": 48,
+    "section/206": 42,
+    "section/207": 12,
+    "section/208": 42,
+    "section/210": 3,
+    "section/303": 88,
+    "section/80": 4,
+    "section/91": 1
+  },
+  "historical_editions": {
+    "identical": 4284,
+    "slipDifference": 4,
+    "verifiedInsertion": 4,
+    "caseDifference": 3
+  },
+  "annual_later_effect_flags": {
+    "false": 16240,
+    "true": 75
+  },
+  "dates": {
+    "2023-10-26": 6061,
+    "2023-12-26": 7334,
+    "2024-01-11": 1756,
+    "2024-01-31": 72,
+    "2024-09-10": 810,
+    "2024-10-01": 9,
+    "2025-12-02": 56,
+    "2025-12-18": 12,
+    "2026-01-01": 192,
+    "2026-09-30": 4
+  },
+  "proved_classes": 440,
+  "outputs": {
+    "Checked.lean": "81096aedba2fde8634c65bef9e07f186c708c2deab4eb2c6d00929a08cf540c5",
+    "REPORT.md": "796a651c2f5eff6b8760923c606a566f0297ccd7bd9cb4b49e9080c66f008e22",
+    "resolutions.jsonl.gz": "bc2c4b492ef6fce9b680464e60bb80838915f17e1b243d4de15e846b0f17fb26"
+  }
+}

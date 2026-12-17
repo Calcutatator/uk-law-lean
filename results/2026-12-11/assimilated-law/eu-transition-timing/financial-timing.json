@@ -1,0 +1,1835 @@
+{
+  "audit_day": "2026-12-11",
+  "publication_query": {
+    "query": "PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT DISTINCT ?id ?issue ?day WHERE {\n  VALUES ?id { \"31971R1182\"^^xsd:string \"32009R0903\"^^xsd:string \"32009R0924\"^^xsd:string \"32009R1060\"^^xsd:string \"32012R0260\"^^xsd:string \"32012R0648\"^^xsd:string \"32013R0345\"^^xsd:string \"32013R0346\"^^xsd:string \"32014R0596\"^^xsd:string \"32014R0909\"^^xsd:string \"32015R0751\"^^xsd:string \"32015R2365\"^^xsd:string \"32016R1011\"^^xsd:string \"32016R1033\"^^xsd:string \"32017R1131\"^^xsd:string \"32017R2401\"^^xsd:string \"32018R1229\"^^xsd:string \"32019R0113\"^^xsd:string \"32019R0356\"^^xsd:string \"32019R2088\"^^xsd:string \"32020R0852\"^^xsd:string \"32020R1212\"^^xsd:string \"32021R0070\"^^xsd:string \"32021R1230\"^^xsd:string }\n  ?work cdm:resource_legal_id_celex ?id ; cdm:resource_legal_published_in_official-journal ?issue .\n  ?issue cdm:work_date_document ?day .\n}\nORDER BY ?id ?day\n",
+    "endpoint": "https://publications.europa.eu/webapi/rdf/sparql",
+    "sha256": "38158f60e8f6b2b16a70146bea53c9e214d596ded2a0393012e65b6ac063e674"
+  },
+  "regulations": [
+    {
+      "item": "eur/2009/924",
+      "celex": "32009R0924",
+      "title": "Regulation (EC) No 924/2009 of the European Parliament and of the Council of 16 September 2009 on cross-border payments in the Community and repealing Regulation (EC) No 2560/2001",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/ae491b63-b456-425d-a36e-1819036875af",
+          "day": "2009-10-09"
+        },
+        "offset": 20,
+        "day": "2009-10-29"
+      },
+      "original_general_application": "2009-11-01",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2009/924/adopted/data.xml",
+        "sha256": "17ff46a9db9b937f54c0c3c7cc897bb2b884876c435f25b3ff4719e9c0e7d354",
+        "provision": "article-17",
+        "wording": "This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union. It shall apply from 1 November 2009."
+      },
+      "office": {
+        "item": "eur/2009/924",
+        "lex_document_day": "2009-09-16",
+        "lex_title": "Regulation (EC) No 924/2009 of the European Parliament and of the Council of 16 September 2009 on cross-border payments in the Community and repealing Regulation (EC) No 2560/2001",
+        "celex": "32009R0924",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/e494d3ed-db24-4aca-bfe3-688b482ed3c2"
+        ],
+        "office_document_days": [
+          "2009-09-16"
+        ],
+        "office_english_titles": [
+          "Regulation (EC) No 924/2009 of the European Parliament and of the Council of 16 September 2009 on cross-border payments in the Community and repealing Regulation (EC) No 2560/2001 (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2009/924/oj"
+        ],
+        "recorded_current_eu_status": [
+          "0"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "2021-08-18",
+            "kind": "",
+            "comment": "{A/PAR|http://publications.europa.eu/resource/authority/fd_330/A%2FPAR} 32021R1230"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2009-10-29",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} + 20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 17"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2009-11-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 17"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2009-10-29"
+          ],
+          "application": [
+            "2009-11-01"
+          ],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "oneLastDay",
+            "day": "2021-08-18"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "oneLastDay",
+        "day": "2021-08-18"
+      }
+    },
+    {
+      "item": "eur/2009/1060",
+      "celex": "32009R1060",
+      "title": "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/51664fc9-c81b-48a2-bbb7-da14823c2b16",
+          "day": "2009-11-17"
+        },
+        "offset": 20,
+        "day": "2009-12-07"
+      },
+      "original_general_application": "2009-12-07",
+      "separately_dated": false,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2009/1060/adopted/data.xml",
+        "sha256": "e90eaecf75cdc453ff3be5b9d5199c4240a52f84c93644024aeb9e2ad3023057",
+        "provision": "article-41",
+        "wording": "This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union. It shall apply from its date of entry into force. However: Article 4(1) shall apply from 7 December 2010 and points (f), (g) and (h) of Article 4(3) shall apply from 7 June 2011."
+      },
+      "office": {
+        "item": "eur/2009/1060",
+        "lex_document_day": "2009-09-16",
+        "lex_title": "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies",
+        "celex": "32009R1060",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/6e35c7f1-c976-4c9f-83d9-f5919e956de0"
+        ],
+        "office_document_days": [
+          "2009-09-16"
+        ],
+        "office_english_titles": [
+          "Regulation (EC) No 1060/2009 of the European Parliament and of the Council of 16 September 2009 on credit rating agencies (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2009/1060/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2009-12-07",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} + 20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 41"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2009-12-07",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 41"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2010-12-07",
+            "kind": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 41"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2011-06-07",
+            "kind": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 41"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2009-12-07"
+          ],
+          "application": [
+            "2009-12-07"
+          ],
+          "partial_application": [
+            "2010-12-07",
+            "2011-06-07"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2012/260",
+      "celex": "32012R0260",
+      "title": "Regulation (EU) No 260/2012 of the European Parliament and of the Council of 14 March 2012 establishing technical and business requirements for credit transfers and direct debits in euro and amending Regulation (EC) No 924/2009",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/6bda27b8-5e82-4298-ad27-983caa4f7dc4",
+          "day": "2012-03-30"
+        },
+        "offset": 1,
+        "day": "2012-03-31"
+      },
+      "original_general_application": "2012-03-31",
+      "separately_dated": false,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2012/260/adopted/data.xml",
+        "sha256": "5bddaba0791c1cdaed394cecad9ecb9a1f9b43e9c77a20c73cf99e65d216dcce",
+        "provision": "article-18",
+        "wording": "This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union."
+      },
+      "office": {
+        "item": "eur/2012/260",
+        "lex_document_day": "2012-03-14",
+        "lex_title": "Regulation (EU) No 260/2012 of the European Parliament and of the Council of 14 March 2012 establishing technical and business requirements for credit transfers and direct debits in euro and amending Regulation (EC) No 924/2009",
+        "celex": "32012R0260",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/663569e0-dc97-4f8a-a6ae-499c6b4142d2"
+        ],
+        "office_document_days": [
+          "2012-03-14"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 260/2012 of the European Parliament and of the Council of 14 March 2012 establishing technical and business requirements for credit transfers and direct debits in euro and amending Regulation (EC) No 924/2009  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2012/260/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "2021-08-18",
+            "kind": "",
+            "comment": "{FIN/VAL/PART|http://publications.europa.eu/resource/authority/fd_330/FIN%2FVAL%2FPART} {ART|http://publications.europa.eu/resource/authority/fd_330/ART} 17 {AI/PAR|http://publications.europa.eu/resource/authority/fd_330/AI%2FPAR} 32021R1230"
+          },
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2012-03-31",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +1 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 18"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2012-03-31"
+          ],
+          "application": [],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2012/648",
+      "celex": "32012R0648",
+      "title": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/62b5ffe4-a731-484b-ac82-2613d2f4eda4",
+          "day": "2012-07-27"
+        },
+        "offset": 20,
+        "day": "2012-08-16"
+      },
+      "original_general_application": "2012-08-16",
+      "separately_dated": false,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2012/648/adopted/data.xml",
+        "sha256": "56029888518a261d22489e7b57440d9840f9bdeef3e89f283e5498d6954db853",
+        "provision": "article-91",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."
+      },
+      "office": {
+        "item": "eur/2012/648",
+        "lex_document_day": "2012-07-04",
+        "lex_title": "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories",
+        "celex": "32012R0648",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94"
+        ],
+        "office_document_days": [
+          "2012-07-04"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2012/648/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2012-08-16",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 91"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2012-08-16"
+          ],
+          "application": [],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2013/345",
+      "celex": "32013R0345",
+      "title": "Regulation (EU) No 345/2013 of the European Parliament and of the Council of 17 April 2013 on European venture capital funds",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/25331433-ac28-11e2-ab01-01aa75ed71a1",
+          "day": "2013-04-25"
+        },
+        "offset": 20,
+        "day": "2013-05-15"
+      },
+      "original_general_application": "2013-07-22",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2013/345/adopted/data.xml",
+        "sha256": "dc37a8d9305e945c3f98ab9066678d21e0327ec944b159082688d0e478533836",
+        "provision": "article-28",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from the 22 July 2013, except for Article 9(5), which shall apply from 15 May 2013."
+      },
+      "office": {
+        "item": "eur/2013/345",
+        "lex_document_day": "2013-04-17",
+        "lex_title": "Regulation (EU) No 345/2013 of the European Parliament and of the Council of 17 April 2013 on European venture capital funds",
+        "celex": "32013R0345",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2013-04-17"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 345/2013 of the European Parliament and of the Council of 17 April 2013 on European venture capital funds  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2013/345/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-05-15",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 28"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-05-15",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 28"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-07-22",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 28"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2013-05-15"
+          ],
+          "application": [
+            "2013-07-22"
+          ],
+          "partial_application": [
+            "2013-05-15"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2013/346",
+      "celex": "32013R0346",
+      "title": "Regulation (EU) No 346/2013 of the European Parliament and of the Council of 17 April 2013 on European social entrepreneurship funds",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/25331433-ac28-11e2-ab01-01aa75ed71a1",
+          "day": "2013-04-25"
+        },
+        "offset": 20,
+        "day": "2013-05-15"
+      },
+      "original_general_application": "2013-07-22",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2013/346/adopted/data.xml",
+        "sha256": "2b10a7e03df1e6e341b1fa24f16df256628fc83eb637e4839a5582cf773c9cc1",
+        "provision": "article-29",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from the 22 July 2013, except for Article 3(2), Article 9(5), Article 10(2) and Article 14(4), which shall apply from 15 May 2013."
+      },
+      "office": {
+        "item": "eur/2013/346",
+        "lex_document_day": "2013-04-17",
+        "lex_title": "Regulation (EU) No 346/2013 of the European Parliament and of the Council of 17 April 2013 on European social entrepreneurship funds",
+        "celex": "32013R0346",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/5914d3f1-acc8-11e2-ab01-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2013-04-17"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 346/2013 of the European Parliament and of the Council of 17 April 2013 on European social entrepreneurship funds  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2013/346/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-05-15",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 29"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-05-15",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 29"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2013-07-22",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 29"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2013-05-15"
+          ],
+          "application": [
+            "2013-07-22"
+          ],
+          "partial_application": [
+            "2013-05-15"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2014/596",
+      "celex": "32014R0596",
+      "title": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/5a8abd26-f1f5-11e3-8cd4-01aa75ed71a1",
+          "day": "2014-06-12"
+        },
+        "offset": 20,
+        "day": "2014-07-02"
+      },
+      "original_general_application": "2016-07-03",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2014/596/adopted/data.xml",
+        "sha256": "a1e1d57aa14f89e80bc8cc9442552a9de58536730ed1a4e2e800718cdba159c2",
+        "provision": "article-39",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 3 July 2016 except for Article 4(4) and (5), Article 5(6), Article 6(5) and (6), Article 7(5), Article 11(9), (10) and (11), Article 12(5), Article 13(7) and (11), Article 16(5), the third subparagraph of Article 17(2), Article 17(3), (10) and (11), Article 18(9), Article 19(13), (14) and (15), Article 20(3), Article 24(3), Article 25(9), the second, third and fourth subparagraphs of Article 26(2), Article 32(5) and Article 33(5), which shall apply on 2 July 2014. Member States shall take the necessary measures to comply with Articles 22, 23 and 30, Article 31(1) and Articles 32 and 34 by 3 July 2016. References in this Regulation to Directive 2014/65/EU and Regulation (EU) No 600/2014 shall, before 3 January 2017, be read as references to Directive 2004/39/EC in accordance with the correlation table set out in Annex IV to Directive 2014/65/EU in so far as that correlation table contains provisions referring to Directive 2004/39/EC. Where reference in the provisions of this Regulation is made to OTFs, SME growth markets, emission allowances or auctioned products based thereon, those provisions shall not apply to OTFs, SME growth markets, emission allowances or auctioned products based thereon until 3 January 2017."
+      },
+      "office": {
+        "item": "eur/2014/596",
+        "lex_document_day": "2014-04-16",
+        "lex_title": "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC",
+        "celex": "32014R0596",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2014-04-16"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse (market abuse regulation) and repealing Directive 2003/6/EC of the European Parliament and of the Council and Commission Directives 2003/124/EC, 2003/125/EC and 2004/72/EC  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2014/596/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2014-07-02",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 39.1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2014-07-02",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 39.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-07-03",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 39.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2018-01-03",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 39.2"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2014-07-02"
+          ],
+          "application": [
+            "2016-07-03"
+          ],
+          "partial_application": [
+            "2014-07-02",
+            "2018-01-03"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2014/909",
+      "celex": "32014R0909",
+      "title": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/ea4c0669-2e80-11e4-8c3c-01aa75ed71a1",
+          "day": "2014-08-28"
+        },
+        "offset": 20,
+        "day": "2014-09-17"
+      },
+      "original_general_application": "2014-09-17",
+      "separately_dated": false,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2014/909/adopted/data.xml",
+        "sha256": "ecc2263354a7a1fa2161c1f3a4a479718a742f1c2caecf7d763d187ee4a04497",
+        "provision": "article-76",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. Article 3(1) shall apply from 1 January 2023 to transferable securities issued after that date and from 1 January 2025 to all transferable securities. Article 5(2) shall apply from 1 January 2015. By way of derogation from the first subparagraph of this paragraph, in the case of a trading venue that has access to a CSD referred to in Article 30(5), Article 5(2) shall apply at least six months before such a CSD outsources its activities to the relevant public entity, and in any event from 1 January 2016. The settlement discipline measures referred to in Article 6(1) to (4) shall apply from the date of entry into force of the delegated act adopted by the Commission pursuant to Article 6(5). The settlement discipline measures referred to in Article 7(1) to (13) and the amendment laid down in Article 72 shall apply from the date of entry into force of the delegated act adopted by the Commission pursuant to Article 7(15). An MTF that complies with the criteria laid down in Article 33(3) of Directive 2014/65/EU shall be subject to the second subparagraph of Article 7(3) of this Regulation: until the final determination of its application for registration under Article 33 of Directive 2014/65/EU; or where an MTF has not applied for registration under Article 33 of Directive 2014/65/EU, until 13 June 2017. The reporting measures referred to in Article 9(1) shall apply from the date of entry into force of the implementing act adopted by the Commission pursuant to Article 9(3). References in this Regulation to Directive 2014/65/EU and Regulation (EU) No 600/2014 shall, before 3 January 2017, be read as references to Directive 2004/39/EC in accordance with the correlation table set out in Annex IV to Directive 2014/65/EU in so far as that correlation table contains provisions referring to Directive 2004/39/EC."
+      },
+      "office": {
+        "item": "eur/2014/909",
+        "lex_document_day": "2014-07-23",
+        "lex_title": "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012",
+        "celex": "32014R0909",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/e58428b4-2e81-11e4-8c3c-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2014-07-23"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012  Text with EEA relevance"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2014/909/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2014-09-17",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 76.1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2015-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 76.3"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2023-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 76.2"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2014-09-17"
+          ],
+          "application": [],
+          "partial_application": [
+            "2015-01-01",
+            "2023-01-01"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedApplicationPhasesAcrossTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2015/751",
+      "celex": "32015R0751",
+      "title": "Regulation (EU) 2015/751 of the European Parliament and of the Council of 29 April 2015 on interchange fees for card-based payment transactions",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/763d293e-fdf2-11e4-a4c8-01aa75ed71a1",
+          "day": "2015-05-19"
+        },
+        "offset": 20,
+        "day": "2015-06-08"
+      },
+      "original_general_application": "2015-06-08",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2015/751/adopted/data.xml",
+        "sha256": "98cbc03330484175b2e79f3a88a7f2c36a500ee0e73339c3afacf68024b9bb75",
+        "provision": "article-18",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 8 June 2015, with the exception of Articles 3, 4, 6 and 12, which shall apply from 9 December 2015, and of Articles 7, 8, 9 and 10, which shall apply from 9 June 2016"
+      },
+      "office": {
+        "item": "eur/2015/751",
+        "lex_document_day": "2015-04-29",
+        "lex_title": "Regulation (EU) 2015/751 of the European Parliament and of the Council of 29 April 2015 on interchange fees for card-based payment transactions",
+        "celex": "32015R0751",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/62bab217-fdf3-11e4-a4c8-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2015-04-29"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2015/751 of the European Parliament and of the Council of 29 April 2015 on interchange fees for card-based payment transactions (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2015/751/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2015-06-08",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 18.1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2015-06-08",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 18.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2015-12-09",
+            "kind": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 18.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-06-09",
+            "kind": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 18.2"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2015-06-08"
+          ],
+          "application": [
+            "2015-06-08"
+          ],
+          "partial_application": [
+            "2015-12-09",
+            "2016-06-09"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2015/2365",
+      "celex": "32015R2365",
+      "title": "Regulation (EU) 2015/2365 of the European Parliament and of the Council of 25 November 2015 on transparency of securities financing transactions and of reuse and amending Regulation (EU) No 648/2012",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/397ef7ab-a953-11e5-b528-01aa75ed71a1",
+          "day": "2015-12-23"
+        },
+        "offset": 20,
+        "day": "2016-01-12"
+      },
+      "original_general_application": "2016-01-12",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2015/2365/adopted/data.xml",
+        "sha256": "2972d9551013e1823ec59c62b7f73f6eff6de428e1492043061ecf97230c4319",
+        "provision": "article-33",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. This Regulation shall apply from 12 January 2016, with the exception of: Article 4(1), which shall apply: 12 months after the date of entry into force of the delegated act adopted by the Commission pursuant to Article 4(9) for financial counterparties referred to in points (3)(a) and (b) of Article 3 and third-country entities referred to in point (3)(i) of Article 3 which would require authorisation or registration in accordance with the legislation referred to in points (3)(a) and (b) of Article 3 if they were established in the Union; 15 months after the date of entry into force of the delegated act adopted by the Commission pursuant to Article 4(9) for financial counterparties referred to in points (3)(g) and (h) of Article 3 and third-country entities referred to in point (3)(i) of Article 3 which would require authorisation or registration in accordance with the legislation referred to in points (3)(g) and (h) of Article 3 if they were established in the Union; 18 months after the date of entry into force of the delegated act adopted by the Commission pursuant to Article 4(9) for financial counterparties referred to in points (3)(c) to (f) of Article 3 and third-country entities referred to point (3)(i) of Article 3 which would require authorisation or registration in accordance with the legislation referred to in points (3)(c) to (f) of Article 3 if they were established in the Union; and 21 months after the date of entry into force of the delegated act adopted by the Commission pursuant to Article 4(9) for non-financial counterparties; Article 13, which shall apply from 13 January 2017; Article 14, which shall apply from 13 July 2017 in the case of collective investment undertakings subject to Directive 2009/65/EC or Directive 2011/61/EU that are constituted before 12 January 2016; Article 15, which shall apply from 13 July 2016, including for collateral arrangements existing on that date."
+      },
+      "office": {
+        "item": "eur/2015/2365",
+        "lex_document_day": "2015-11-25",
+        "lex_title": "Regulation (EU) 2015/2365 of the European Parliament and of the Council of 25 November 2015 on transparency of securities financing transactions and of reuse and amending Regulation (EU) No 648/2012",
+        "celex": "32015R2365",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/b73101cd-a953-11e5-b528-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2015-11-25"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2015/2365 of the European Parliament and of the Council of 25 November 2015 on transparency of securities financing transactions and of reuse and amending Regulation (EU) No 648/2012 (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2015/2365/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-01-12",
+            "kind": "{APPLICATION|http://publications.europa.eu/resource/authority/fd_335/APPLICATION}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-01-12",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-07-13",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(d)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2017-01-13",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(b)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2017-07-13",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(c)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2020-04-11",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(a)(i) {ET|http://publications.europa.eu/resource/authority/fd_335/ET} 32019R0356"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2020-07-11",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(a)(ii) {ET|http://publications.europa.eu/resource/authority/fd_335/ET} 32019R0356"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2020-10-11",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(a)(iii) {ET|http://publications.europa.eu/resource/authority/fd_335/ET} 32019R0356"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2021-01-11",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 33.2(a)(iv) {ET|http://publications.europa.eu/resource/authority/fd_335/ET} 32019R0356"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2016-01-12"
+          ],
+          "application": [
+            "2016-01-12"
+          ],
+          "partial_application": [
+            "2016-07-13",
+            "2017-01-13",
+            "2017-07-13",
+            "2020-04-11",
+            "2020-07-11",
+            "2020-10-11",
+            "2021-01-11"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedApplicationPhasesAcrossTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2016/1011",
+      "celex": "32016R1011",
+      "title": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/a461e8ac-3dba-11e6-a825-01aa75ed71a1",
+          "day": "2016-06-29"
+        },
+        "offset": 1,
+        "day": "2016-06-30"
+      },
+      "original_general_application": "2018-01-01",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2016/1011/adopted/data.xml",
+        "sha256": "f2d318d7c4f6a25b825e6fd1c093c2e45f141d64867dca86772bb7a473b93055",
+        "provision": "article-59",
+        "wording": "This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union. It shall apply from 1 January 2018. Notwithstanding the second paragraph of this Article, Articles 3(2), 5(5), 11(5), 13(3), 15(6), 16(5), Article 20 (excluding point (b) of paragraph (6)), Articles 21 and 23, Articles 25(8), 25(9), 26(5), 27(3), 30(5), 32(9), 33(7), 34(8), Article 46, and Articles 47(3) and 51(6) shall apply from 30 June 2016. Notwithstanding the second paragraph of this Article, Article 56 shall apply from 3 July 2016."
+      },
+      "office": {
+        "item": "eur/2016/1011",
+        "lex_document_day": "2016-06-08",
+        "lex_title": "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014",
+        "celex": "32016R1011",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/5f55dd2e-3dbb-11e6-a825-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2016-06-08"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2016/1011 of the European Parliament and of the Council of 8 June 2016 on indices used as benchmarks in financial instruments and financial contracts or to measure the performance of investment funds and amending Directives 2008/48/EC and 2014/17/EU and Regulation (EU) No 596/2014 (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2016/1011/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "2026-11-19",
+            "kind": "",
+            "comment": "{FIN/VAL/PART|http://publications.europa.eu/resource/authority/fd_330/FIN%2FVAL%2FPART} {ART|http://publications.europa.eu/resource/authority/fd_330/ART} 57 {AI/PAR|http://publications.europa.eu/resource/authority/fd_330/AI%2FPAR} 32023L2225"
+          },
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-06-30",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +1 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 59 L 1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-06-30",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 59 L 3"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-07-03",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 59 L 4"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2018-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 59 L 2"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2016-06-30"
+          ],
+          "application": [
+            "2018-01-01"
+          ],
+          "partial_application": [
+            "2016-06-30",
+            "2016-07-03"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2016/1033",
+      "celex": "32016R1033",
+      "title": "Regulation (EU) 2016/1033 of the European Parliament and of the Council of 23 June 2016 amending Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) No 596/2014 on market abuse and Regulation (EU) No 909/2014 on improving securities settlement in the European Union and on central securities depositories",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/b6abd07b-3e83-11e6-af30-01aa75ed71a1",
+          "day": "2016-06-30"
+        },
+        "offset": 1,
+        "day": "2016-07-01"
+      },
+      "original_general_application": "2016-07-01",
+      "separately_dated": false,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2016/1033/adopted/data.xml",
+        "sha256": "a5f44c64fbb35cb100ece93d6b7e95cb54766ec0063e076450015d8f0e409a31",
+        "provision": "article-4",
+        "wording": "This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union."
+      },
+      "office": {
+        "item": "eur/2016/1033",
+        "lex_document_day": "2016-06-23",
+        "lex_title": "Regulation (EU) 2016/1033 of the European Parliament and of the Council of 23 June 2016 amending Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) No 596/2014 on market abuse and Regulation (EU) No 909/2014 on improving securities settlement in the European Union and on central securities depositories",
+        "celex": "32016R1033",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/6b88523f-3e84-11e6-af30-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2016-06-23"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2016/1033 of the European Parliament and of the Council of 23 June 2016 amending Regulation (EU) No 600/2014 on markets in financial instruments, Regulation (EU) No 596/2014 on market abuse and Regulation (EU) No 909/2014 on improving securities settlement in the European Union and on central securities depositories (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2016/1033/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2016-07-01",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +1 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 4"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2016-07-01"
+          ],
+          "application": [],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2017/1131",
+      "celex": "32017R1131",
+      "title": "Regulation (EU) 2017/1131 of the European Parliament and of the Council of 14 June 2017 on money market funds",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/1a9786b9-5d59-11e7-954d-01aa75ed71a1",
+          "day": "2017-06-30"
+        },
+        "offset": 20,
+        "day": "2017-07-20"
+      },
+      "original_general_application": "2018-07-21",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2017/1131/adopted/data.xml",
+        "sha256": "afbcb32c959376a58fa65b4af2433a49f41800ca2f17a65e31fbf2ea78834892",
+        "provision": "article-47",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 21 July 2018, with the exception of Article 11(4), Article 15(7), Article 22 and Article 37(4) which shall apply from 20 July 2017."
+      },
+      "office": {
+        "item": "eur/2017/1131",
+        "lex_document_day": "2017-06-14",
+        "lex_title": "Regulation (EU) 2017/1131 of the European Parliament and of the Council of 14 June 2017 on money market funds",
+        "celex": "32017R1131",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/46d73c29-5d5a-11e7-954d-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2017-06-14"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2017/1131 of the European Parliament and of the Council of 14 June 2017 on money market funds (Text with EEA relevance. )"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2017/1131/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2017-07-20",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 47"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2017-07-20",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 47"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2018-07-21",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 47"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2017-07-20"
+          ],
+          "application": [
+            "2018-07-21"
+          ],
+          "partial_application": [
+            "2017-07-20"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2017/2401",
+      "celex": "32017R2401",
+      "title": "Regulation (EU) 2017/2401 of the European Parliament and of the Council of 12 December 2017 amending Regulation (EU) No 575/2013 on prudential requirements for credit institutions and investment firms",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/8b171352-eb91-11e7-9749-01aa75ed71a1",
+          "day": "2017-12-28"
+        },
+        "offset": 20,
+        "day": "2018-01-17"
+      },
+      "original_general_application": "2019-01-01",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2017/2401/adopted/data.xml",
+        "sha256": "8f6b16da45331307b5e73a4a27156f790c5bdccfd47df1a355962e02db57e36b",
+        "provision": "article-3",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 1 January 2019."
+      },
+      "office": {
+        "item": "eur/2017/2401",
+        "lex_document_day": "2017-12-12",
+        "lex_title": "Regulation (EU) 2017/2401 of the European Parliament and of the Council of 12 December 2017 amending Regulation (EU) No 575/2013 on prudential requirements for credit institutions and investment firms",
+        "celex": "32017R2401",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/de1e318f-eb93-11e7-9749-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2017-12-12"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2017/2401 of the European Parliament and of the Council of 12 December 2017 amending Regulation (EU) No 575/2013 on prudential requirements for credit institutions and investment firms"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2017/2401/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2018-01-17",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 3"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2019-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 3"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2018-01-17"
+          ],
+          "application": [
+            "2019-01-01"
+          ],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2019/113",
+      "celex": "32019R0113",
+      "title": "Regulation (EU) 2019/113 of the European Central Bank of 7 December 2018 amending Regulation (EU) No 1333/2014 concerning statistics on the money markets (ECB/2018/33)",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/e2050e88-2077-11e9-8d04-01aa75ed71a1",
+          "day": "2019-01-25"
+        },
+        "offset": 20,
+        "day": "2019-02-14"
+      },
+      "original_general_application": "2019-03-15",
+      "separately_dated": true,
+      "temporal_finding": "established",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2019/113/adopted/data.xml",
+        "sha256": "7aa63b43e924b05e9398f62e8d432dd879a00c1dcaaf82900c1d63ae5fca3f95",
+        "provision": "article-2",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 15 March 2019."
+      },
+      "office": {
+        "item": "eur/2019/113",
+        "lex_document_day": "2018-12-07",
+        "lex_title": "Regulation (EU) 2019/113 of the European Central Bank of 7 December 2018 amending Regulation (EU) No 1333/2014 concerning statistics on the money markets (ECB/2018/33)",
+        "celex": "32019R0113",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/e351f248-207d-11e9-8d04-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2018-12-07"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2019/113 of the European Central Bank of 7 December 2018 amending Regulation (EU) No 1333/2014 concerning statistics on the money markets (ECB/2018/33)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2019/113/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2019-02-14",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2019-03-15",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 2"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2019-02-14"
+          ],
+          "application": [
+            "2019-03-15"
+          ],
+          "partial_application": [],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedTimingSpansTransition",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    },
+    {
+      "item": "eur/2019/2088",
+      "celex": "32019R2088",
+      "title": "Regulation (EU) 2019/2088 of the European Parliament and of the Council of 27 November 2019 on sustainability-related disclosures in the financial services sector",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/9d2c54d5-1a52-11ea-8c1f-01aa75ed71a1",
+          "day": "2019-12-09"
+        },
+        "offset": 20,
+        "day": "2019-12-29"
+      },
+      "original_general_application": "2021-03-10",
+      "separately_dated": true,
+      "temporal_finding": "ruledOut",
+      "source": {
+        "url": "https://www.legislation.gov.uk/eur/2019/2088/adopted/data.xml",
+        "sha256": "9fb4d929e9ad88b138a99dc7227d339621f8cab78c94d69f2a26b4e3ddf11506",
+        "provision": "article-20",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. This Regulation shall apply from 10 March 2021. By way of derogation from paragraph 2 of this Article, Article 4(6) and (7), Article 8(3), Article 9(5), Article 10(2), Article 11(4), and Article 13(2) shall apply from 29 December 2019 and Article 11(1) to (3) shall apply from 1 January 2022."
+      },
+      "office": {
+        "item": "eur/2019/2088",
+        "lex_document_day": "2019-11-27",
+        "lex_title": "Regulation (EU) 2019/2088 of the European Parliament and of the Council of 27 November 2019 on sustainability-related disclosures in the financial services sector",
+        "celex": "32019R2088",
+        "identity": "numberAndDocumentDate",
+        "linked_identity": true,
+        "works": [
+          "http://publications.europa.eu/resource/cellar/4f50e277-1a53-11ea-8c1f-01aa75ed71a1"
+        ],
+        "office_document_days": [
+          "2019-11-27"
+        ],
+        "office_english_titles": [
+          "Regulation (EU) 2019/2088 of the European Parliament and of the Council of 27 November 2019 on sustainability‐related disclosures in the financial services sector (Text with EEA relevance)"
+        ],
+        "office_resource_types": [
+          "http://publications.europa.eu/resource/authority/resource-type/REG"
+        ],
+        "office_eli": [
+          "http://data.europa.eu/eli/reg/2019/2088/oj"
+        ],
+        "recorded_current_eu_status": [
+          "1"
+        ],
+        "date_notes": [
+          {
+            "property": "resource_legal_date_end-of-validity",
+            "day": "9999-12-31",
+            "kind": "",
+            "comment": ""
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2019-12-29",
+            "kind": "{EV|http://publications.europa.eu/resource/authority/fd_335/EV}",
+            "comment": "{DATPUB|http://publications.europa.eu/resource/authority/fd_335/DATPUB} +20 {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.1"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2019-12-29",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.3(a)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2020-07-12",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.3(b)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2021-03-10",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.2"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2022-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.3(c) {ET|http://publications.europa.eu/resource/authority/fd_335/ET} 20.3(d)"
+          },
+          {
+            "property": "resource_legal_date_entry-into-force",
+            "day": "2023-01-01",
+            "kind": "{MA|http://publications.europa.eu/resource/authority/fd_335/MA}",
+            "comment": "{MA/PART|http://publications.europa.eu/resource/authority/fd_335/MA%2FPART} {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 20.3(c)"
+          }
+        ],
+        "timing_input": {
+          "entry": [
+            "2019-12-29"
+          ],
+          "application": [
+            "2021-03-10"
+          ],
+          "partial_application": [
+            "2019-12-29",
+            "2020-07-12",
+            "2022-01-01",
+            "2023-01-01"
+          ],
+          "taking_effect": [],
+          "last_validity": {
+            "kind": "noFiniteDate"
+          },
+          "other_timing": false
+        },
+        "reading": "recordedEarlierPartBeforeLaterGeneralApplication",
+        "query_sha256": "e56b5b2ac43bad693fc830632876f6cb4d2e8379e7143be7d1cba896ce81bf3c"
+      },
+      "recorded_end": {
+        "kind": "noFiniteDate"
+      }
+    }
+  ],
+  "scoped": {
+    "scopes": [
+      {
+        "item": "eur/2019/2088",
+        "provision_or_purpose": "Original early provisions in Article 20(3)",
+        "application_day": "2019-12-29",
+        "temporal_finding": "established"
+      },
+      {
+        "item": "eur/2019/2088",
+        "provision_or_purpose": "Article 2a standards powers after the 2020 Taxonomy Regulation",
+        "application_day": "2020-07-12",
+        "temporal_finding": "established"
+      },
+      {
+        "item": "eur/2019/2088",
+        "provision_or_purpose": "Regular Article 11 disclosures",
+        "application_day": "2022-01-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2019/2088",
+        "provision_or_purpose": "Articles 8(2a) and 9(4a) for the first two environmental objectives",
+        "application_day": "2022-01-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2019/2088",
+        "provision_or_purpose": "Articles 8(2a) and 9(4a) for the remaining environmental objectives",
+        "application_day": "2023-01-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2014/909",
+        "provision_or_purpose": "Article 3(1) for securities issued after the first specified date",
+        "application_day": "2023-01-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2014/909",
+        "provision_or_purpose": "Article 3(1) for all transferable securities",
+        "application_day": "2025-01-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2014/909",
+        "provision_or_purpose": "Articles 6(1)–(4) and 7(1)–(13) settlement measures and Article 72 amendment, schedule at transition",
+        "application_day": "2021-02-01",
+        "temporal_finding": "ruledOut"
+      },
+      {
+        "item": "eur/2015/2365",
+        "provision_or_purpose": "Article 4(1), the 12-month reporting class",
+        "application_day": "2020-04-11",
+        "temporal_finding": "established"
+      },
+      {
+        "item": "eur/2015/2365",
+        "provision_or_purpose": "Article 4(1), the 15-month reporting class",
+        "application_day": "2020-07-11",
+        "temporal_finding": "established"
+      },
+      {
+        "item": "eur/2015/2365",
+        "provision_or_purpose": "Article 4(1), the 18-month reporting class",
+        "application_day": "2020-10-11",
+        "temporal_finding": "established"
+      },
+      {
+        "item": "eur/2015/2365",
+        "provision_or_purpose": "Article 4(1), non-financial counterparties",
+        "application_day": "2021-01-11",
+        "temporal_finding": "ruledOut"
+      }
+    ],
+    "authorities": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/3/2020-12-31/data.xml",
+        "sha256": "0371fcd983779a4734f496698648f3b24dd92c44cf78ca0d482cd19811633841",
+        "provision": "section-3",
+        "wording": "Direct EU legislation, so far as operative immediately before IP completion day, forms part of domestic law on and after IP completion day. In this Act “direct EU legislation” means— any EU regulation, EU decision or EU tertiary legislation, as it has effect in EU law immediately before IP completion day and so far as— it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, it neither has effect nor is to have effect by virtue of section 7A or 7B, it is not an exempt EU instrument (for which see section 20(1) and Schedule 6), and . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . its effect is not reproduced in an enactment to which section 2(1) applies, any Annex to the EEA agreement, as it has effect in EU law immediately before IP completion day and so far as— it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, it neither has effect nor is to have effect by virtue of section 7A or 7B, it refers to, or contains adaptations of, anything falling within paragraph (a), and its effect is not reproduced in an enactment to which section 2(1) applies, or Protocol 1 to the EEA agreement (which contains horizontal adaptations that apply in relation to EU instruments referred to in the Annexes to that agreement), as it has effect in EU law immediately before IP completion day and so far as— it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and it neither has effect nor is to have effect by virtue of section 7A or 7B. For the purposes of this Act, any direct EU legislation is operative immediately before IP completion day if— in the case of anything which comes into force at a particular time and is stated to apply from a later time, it is in force and applies immediately before IP completion day, in the case of a decision which specifies to whom it is addressed, it has been notified to that person before IP completion day, and in any other case, it is in force immediately before IP completion day. This section— brings into domestic law any direct EU legislation only in the form of the English language version of that legislation, and does not apply to any such legislation for which there is no such version, but paragraph (a) does not affect the use of the other language versions of that legislation for the purposes of interpreting it. This section is subject to section 5 and Schedule 1 (exceptions to savings and incorporation) and section 5A (savings and incorporation: supplementary)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2020/1622/made/data.xml",
+        "sha256": "f9114e66a7de46c732702f95caaae92e8b72254bd8dc7f663bbb375212a12d5f",
+        "provision": "regulation-3",
+        "wording": "The following provisions of EU(W)A 2018 come into force on IP completion day— section 2 (saving for EU-derived domestic legislation); section 3 (incorporation of direct EU legislation); section 4 (saving for rights etc. under section 2(1) of ECA 1972); section 5 (exceptions to savings and incorporation) to the extent that it is not already in force; section 6(1) to (6) (interpretation of retained EU law) to the extent that it is not already in force; section 7 (status of retained EU law) to the extent that it is not already in force; section 12 (retaining EU restrictions in devolution legislation etc.) to the extent that it is not already in force; section 15(2) (publication and rules of evidence) to the extent that it is not already in force; section 23(5) and (7) (consequential and transitional provision) to the extent that it is not already in force; section 23(8) (consequential and transitional provision) insofar as it relates to the repeal of— the EU(A)A 2008 to the extent that it is not already repealed; the European Union (Finance) Act 2015 to the extent it is not already repealed; Schedule 1 (further provision about exceptions to savings and incorporation) to the extent that it is not already in force; Schedule 3 (further amendments of devolution legislation and reporting requirement) to the extent that it is not already in force; paragraph 3 of Schedule 5 (rules of evidence: questions as to meaning of EU law); Schedule 8 (consequential, transitional, transitory and saving provision) to the extent that it is not already in force; Schedule 9 (additional repeals) to the extent that it relates to the repeal of— the EU(A)A 2008 to the extent that it is not already repealed; the European Union (Finance) Act 2015 to the extent it is not already repealed."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/1971/1182/adopted/data.xml",
+        "sha256": "435e032f1d18ee0c7d984f51ca86143fc28d04287998e64a4b40c42442b72ad0",
+        "provision": "article-4",
+        "wording": "Subject to the provisions of this Article, the provisions of Article 3 shall, with the exception of paragraphs 4 and 5, apply to the times and periods of entry into force, taking effect, application, expiry of validity, termination of effect or cessation of application of acts of the Council or Commission or of any provisions of such acts. Entry into force, taking effect or application of acts of the Council or Commission—or of provisions of such acts—fixed at a given date shall occur at the beginning of the first hour of the day falling on that date. This provision shall also apply when entry into force, taking effect or application of the afore-mentioned acts or provisions is to occur within a given number of days following the moment when an event occurs or an action takes place. Expiry of validity, the termination of effect or the cessation of application of acts of the Council or Commission—or of any provisions of such acts— fixed at a given date shall occur on the expiry of the last hour of the day falling on that date. This provision shall also apply when expiry of validity, termination of effect or cessation of application of the afore-mentioned acts or provisions is to occur within a given number of days following the moment when an event occurs or an action takes place."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2014/909/adopted/data.xml",
+        "sha256": "ecc2263354a7a1fa2161c1f3a4a479718a742f1c2caecf7d763d187ee4a04497",
+        "provision": "article-76-2",
+        "wording": "Article 3(1) shall apply from 1 January 2023 to transferable securities issued after that date and from 1 January 2025 to all transferable securities."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2014/909/adopted/data.xml",
+        "sha256": "ecc2263354a7a1fa2161c1f3a4a479718a742f1c2caecf7d763d187ee4a04497",
+        "provision": "article-76-4",
+        "wording": "The settlement discipline measures referred to in Article 6(1) to (4) shall apply from the date of entry into force of the delegated act adopted by the Commission pursuant to Article 6(5)."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2014/909/adopted/data.xml",
+        "sha256": "ecc2263354a7a1fa2161c1f3a4a479718a742f1c2caecf7d763d187ee4a04497",
+        "provision": "article-76-5",
+        "wording": "The settlement discipline measures referred to in Article 7(1) to (13) and the amendment laid down in Article 72 shall apply from the date of entry into force of the delegated act adopted by the Commission pursuant to Article 7(15). An MTF that complies with the criteria laid down in Article 33(3) of Directive 2014/65/EU shall be subject to the second subparagraph of Article 7(3) of this Regulation: until the final determination of its application for registration under Article 33 of Directive 2014/65/EU; or where an MTF has not applied for registration under Article 33 of Directive 2014/65/EU, until 13 June 2017."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2018/1229/adopted/data.xml",
+        "sha256": "8026c55ee1e1d77b37136a05f10ed6be416f327438eeb0975a7eb6c6bca451f0",
+        "provision": "article-42",
+        "wording": "This Regulation shall enter into force 24 months following the day of its publication in the Official Journal of the European Union."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2020/1212/adopted/data.xml",
+        "sha256": "d475a9cc6477140d282431b9a8395228fdefc32fd99f8f716035e309b3cc9b11",
+        "provision": "article-1",
+        "wording": "Article 42 of Delegated Regulation (EU) 2018/1229 is replaced by the following: This Regulation shall enter into force on 1 February 2021."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2019/2088/adopted/data.xml",
+        "sha256": "9fb4d929e9ad88b138a99dc7227d339621f8cab78c94d69f2a26b4e3ddf11506",
+        "provision": "article-20",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. This Regulation shall apply from 10 March 2021. By way of derogation from paragraph 2 of this Article, Article 4(6) and (7), Article 8(3), Article 9(5), Article 10(2), Article 11(4), and Article 13(2) shall apply from 29 December 2019 and Article 11(1) to (3) shall apply from 1 January 2022."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2020/852/adopted/data.xml",
+        "sha256": "8a7f8590a5f681f403b5d0aa294f494c2452482cbb974246e197cd6513860e14",
+        "provision": "article-25",
+        "wording": "Regulation (EU) 2019/2088 is amended as follows: the following Article is inserted: The European Supervisory Authorities established by Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010 of the European Parliament and of the Council (collectively, the ‘ESAs’) shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information in relation to the principle of ‘do no significant harm’ referred to in point (17) of Article 2 of this Regulation consistent with the content, methodologies, and presentation in respect of the sustainability indicators in relation to the adverse impacts referred to in paragraphs 6 and 7 of Article 4 of this Regulation. The ESAs shall submit the draft regulatory technical standards referred to in paragraph 1 to the Commission by 30 December 2020. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in paragraph 1 of this Article in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010. Article 8 is amended as follows: the following paragraph is inserted: Where financial market participants make available a financial product as referred to in Article 6 of Regulation (EU) 2020/852 of the European Parliament and of the Council, they shall include in the information to be disclosed pursuant to Article 6(1) and (3) of this Regulation the information required under Article 6 of Regulation (EU) 2020/852. in paragraph 3, the first subparagraph is replaced by the following: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information to be disclosed pursuant to paragraphs 1 and 2 of this Article. the following paragraph is added: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in paragraph 2a of this Article. When developing the draft regulatory technical standards referred to in the first subparagraph of this paragraph, the ESAs shall take into account the various types of financial products, their characteristics and the differences between them, as well as the objective that disclosures are to be accurate, fair, clear, not misleading, simple and concise and, where necessary to achieve that objective, shall develop draft amendments to the regulatory technical standards referred to in paragraph 3 of this Article. The draft regulatory technical standards shall take into account the respective dates of application set out in points (a) and (b) of Article 27(2) of Regulation (EU) 2020/852 in respect of the environmental objectives set out in Article 9 of that Regulation. The ESAs shall submit the draft regulatory technical standards referred to in the first subparagraph to the Commission: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 of Regulation (EU) 2020/852, by 1 June 2021; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 of Regulation (EU) 2020/852, by 1 June 2022. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010. Article 9 is amended as follows: the following paragraph is inserted: Financial market participants shall include in the information to be disclosed pursuant to Article 6(1) and (3) of this Regulation the information required under Article 5 of Regulation (EU) 2020/852. in paragraph 5, the first subparagraph is replaced by the following: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information to be disclosed pursuant to paragraphs 1 to 4 of this Article. the following paragraph is added: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in paragraph 4a of this Article. When developing the draft regulatory technical standards referred to in the first subparagraph of this paragraph, the ESAs shall take into account the various types of financial products, their objectives as referred to in paragraph 4a of this Article and the differences between them as well as the objective that disclosures are to be accurate, fair, clear, not misleading, simple and concise and, where necessary to achieve that objective, shall develop draft amendments to the regulatory technical standards referred to in paragraph 5 of this Article. The draft regulatory technical standards shall take into account the respective dates of application set out in points (a) and (b) of Article 27(2) of Regulation (EU) 2020/852 in respect of the environmental objectives set out in Article 9 of that Regulation. The ESAs shall submit the draft regulatory technical standards referred to in the first subparagraph to the Commission: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 of Regulation (EU) 2020/852, by 1 June 2021; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 of Regulation (EU) 2020/852, by 1 June 2022. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010. Article 11 is amended as follows: in paragraph 1, the following points are added: for a financial product subject to Article 5 of Regulation (EU) 2020/852, the information required under that Article; for a financial product subject to Article 6 of Regulation (EU) 2020/852, the information required under that Article. in paragraph 4, the first subparagraph is replaced by: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in points (a) and (b) of paragraph 1. the following paragraph is added: The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in points (c) and (d) of paragraph 1. When developing the draft regulatory technical standards referred to in the first subparagraph of this paragraph, the ESAs shall take into account the various types of financial products, their characteristics and objectives and the differences between them and, where necessary, shall develop draft amendments to the regulatory technical standards referred to in paragraph 4 of this Article. The draft regulatory technical standards shall take into account the respective dates of application set out in points (a) and (b) of Article 27(2) of Regulation (EU) 2020/852 in respect of the environmental objectives set out in Article 9 of that Regulation. The ESAs shall update the regulatory technical standards in the light of regulatory and technological developments. The ESAs shall submit the draft regulatory technical standards referred to in the first subparagraph to the Commission: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 of Regulation (EU) 2020/852, by 1 June 2021; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 of Regulation (EU) 2020/852, by 1 June 2022. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulations (EU) No 1093/2010, (EU) No 1094/2010 and (EU) No 1095/2010. in Article 20, paragraph 3 is replaced by the following: By way of derogation from paragraph 2 of this Article: Articles 4(6) and (7), 8(3), 9(5), 10(2), 11(4) and 13(2) shall apply from 29 December 2019; Articles 2a, 8(4), 9(6) and 11(5) shall apply from 12 July 2020; Articles 8(2a) and 9(4a) shall apply: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 of Regulation (EU) 2020/852, from 1 January 2022; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 of Regulation (EU) 2020/852, from 1 January 2023; Article 11(1), (2) and (3) shall apply from 1 January 2022."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2019/356/adopted/data.xml",
+        "sha256": "79ac4be23cedb5a66afa0ef20a19af56c91ccc1147d63014d792e6066df4f90a",
+        "provision": "article-5",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2020/1212/adopted/data.xml",
+        "sha256": "d475a9cc6477140d282431b9a8395228fdefc32fd99f8f716035e309b3cc9b11",
+        "provision": "article-2",
+        "wording": "This Regulation shall enter into force on the third day following that of its publication in the Official Journal of the European Union."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/eur/2020/852/adopted/data.xml",
+        "sha256": "8a7f8590a5f681f403b5d0aa294f494c2452482cbb974246e197cd6513860e14",
+        "provision": "article-27",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. Articles 4, 5, 6 and 7 and Article 8(1), (2) and (3) shall apply: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 from 1 January 2022; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 from 1 January 2023. Article 4 shall not apply to certificate-based tax incentive schemes that exist prior to the entry into force of this Regulation and that set out requirements for financial products that aim to finance sustainable projects."
+      }
+    ],
+    "reporting_reference": {
+      "publication": {
+        "issue": "http://publications.europa.eu/resource/cellar/3a9b7c64-4c6f-11e9-a8ed-01aa75ed71a1",
+        "day": "2019-03-22"
+      },
+      "offset": 20,
+      "day": "2019-04-11"
+    },
+    "reporting_starts": [
+      {
+        "after_months": 12,
+        "day": "2020-04-11"
+      },
+      {
+        "after_months": 15,
+        "day": "2020-07-11"
+      },
+      {
+        "after_months": 18,
+        "day": "2020-10-11"
+      },
+      {
+        "after_months": 21,
+        "day": "2021-01-11"
+      }
+    ],
+    "amending_regulation_starts": {
+      "eur/2020/1212": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/2c21d695-e5ce-11ea-ad25-01aa75ed71a1",
+          "day": "2020-08-24"
+        },
+        "offset": 3,
+        "day": "2020-08-27"
+      },
+      "eur/2020/852": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/dbe49fda-b453-11ea-bb7a-01aa75ed71a1",
+          "day": "2020-06-22"
+        },
+        "offset": 20,
+        "day": "2020-07-12"
+      }
+    },
+    "domestic_edits": {
+      "csd": {
+        "original_order": {
+          "url": "https://www.legislation.gov.uk/uksi/2018/1320/made/data.xml",
+          "sha256": "ef98f05791f0a71b745de452dca19ac7a52367373db32ef88e06c0c22d064e66",
+          "provision": "regulation-22-8",
+          "wording": "In Article 76— omit paragraphs 2, 4 and 5; in paragraph 6, omit “by the Commission”; omit paragraph 7."
+        },
+        "opening": {
+          "url": "https://www.legislation.gov.uk/uksi/2018/1320/made/data.xml",
+          "sha256": "ef98f05791f0a71b745de452dca19ac7a52367373db32ef88e06c0c22d064e66",
+          "provision": "regulation-1-3",
+          "wording": "The other provisions in these Regulations come into force on exit day."
+        },
+        "made_day": "2018-12-06",
+        "dated": {
+          "url": "https://www.legislation.gov.uk/eur/2014/909/2026-12-11/data.xml",
+          "sha256": "6d1aefff49f46633e42bc98291675221a2688266a5167c4632987d991e4d5dfa",
+          "provision": "article-76",
+          "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Article 5(2) shall apply from 1 January 2015. By way of derogation from the first subparagraph of this paragraph, in the case of a trading venue that has access to a CSD referred to in Article 30(5), Article 5(2) shall apply at least six months before such a CSD outsources its activities to the relevant public entity, and in any event from 1 January 2016. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . The reporting measures referred to in Article 9(1) shall apply from the date of entry into force of the implementing act adopted ... pursuant to Article 9(3). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        },
+        "omit_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "continues_to_display": [
+          3
+        ],
+        "applies_on": "implementation_period_completion"
+      },
+      "disclosure": {
+        "authorities": [
+          {
+            "url": "https://www.legislation.gov.uk/uksi/2020/628/made/data.xml",
+            "sha256": "b0b812756b4047d96bb96639e1a3ba66a681614b1fbaa04d5e099c1b8f877171",
+            "provision": "regulation-1",
+            "wording": "These Regulations may be cited as the Financial Services (Miscellaneous Amendments) (EU Exit) Regulations 2020. This regulation and regulations 2, 3, 5, 6, 11 and 16 come into force on the day after the day on which these Regulations are made. Regulations 7 to 10, 12 to 14 and 17 come into force immediately before IP completion day. Regulations 4, 15 and Part 3 come into force on IP completion day."
+          },
+          {
+            "url": "https://www.legislation.gov.uk/uksi/2020/628/made/data.xml",
+            "sha256": "b0b812756b4047d96bb96639e1a3ba66a681614b1fbaa04d5e099c1b8f877171",
+            "provision": "regulation-22",
+            "wording": "Articles 4(6) and (7), 8(3), 9(5), 10(2), 11(4) and 13(2) of Regulation (EU) 2019/2088 of the European Parliament and of the Council of 27 November 2019 on sustainability-related disclosures in the financial services sector are omitted."
+          },
+          {
+            "url": "https://www.legislation.gov.uk/uksi/2020/1385/made/data.xml",
+            "sha256": "017ebf0aba0346e12e0775d0e57265e3d5222fc47190bbace1ad745ec603994b",
+            "provision": "regulation-1",
+            "wording": "These Regulations may be cited as the Securities Financing Transactions, Securitisation and Miscellaneous Amendments (EU Exit) Regulations 2020. This regulation, Parts 2 and 3, and regulations 43, 47, 50(1) and (4) to (6), 54(1), (2) and (5), and 70 come into force on the day after the day on which these Regulations are made. Part 6 come into force on IP completion day. The remainder of these Regulations come into force immediately before IP completion day."
+          },
+          {
+            "url": "https://www.legislation.gov.uk/uksi/2020/1385/made/data.xml",
+            "sha256": "017ebf0aba0346e12e0775d0e57265e3d5222fc47190bbace1ad745ec603994b",
+            "provision": "regulation-78-18-b",
+            "wording": "in paragraph (5) in the inserted paragraph 3 of Article 20 of Regulation (EU) 2019/2088 omit subparagraphs (a) and (b)."
+          }
+        ],
+        "dated": {
+          "url": "https://www.legislation.gov.uk/eur/2019/2088/2026-12-11/data.xml",
+          "sha256": "bcaec3c4b4b1b9b2dbbc01b7b9eb50aa6d6c7fb54ac7a4825246748b21f17616",
+          "provision": "article-20",
+          "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. This Regulation shall apply from 10 March 2021. By way of derogation from paragraph 2 of this Article: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Articles 8(2a) and 9(4a) shall apply: in respect of the environmental objectives referred to in points (a) and (b) of Article 9 of Regulation (EU) 2020/852, from 1 January 2022; and in respect of the environmental objectives referred to in points (c) to (f) of Article 9 of Regulation (EU) 2020/852, from 1 January 2023; Article 11(1), (2) and (3) shall apply from 1 January 2022."
+        },
+        "applies_on": "implementation_period_completion"
+      }
+    }
+  },
+  "proof": {
+    "file": "FinancialEUTransition.lean",
+    "checks": 66,
+    "section3_exclusions": 8,
+    "sha256": "7efbdf0335ea842f6fc023afc840057da0e94d24cf4b0501073ac9824bd0e73b"
+  }
+}

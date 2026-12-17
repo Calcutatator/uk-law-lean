@@ -1,0 +1,492 @@
+{
+  "years": [
+    2024,
+    2025
+  ],
+  "feeds": [
+    {
+      "path": "/changes/affected/ssi/2024-2025/data.feed",
+      "total_reported": 1393,
+      "unique_entries": 1393,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2024-2025/data.feed?results-count=500",
+          "sha256": "2a8283c53e830786dcb4b413bfcd3ea59f243dd00ed481f98d69a5b01eb4c218",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T11:47:05.697741Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2024-2025/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "b238a2e9f3c1bdb255044fafa19934dc77834b4b9e9a91f2b67f1a6788a8fa53",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T11:48:54.570178Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2024-2025/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "b220c296e4b62f9dea948ed411019d58ddf79764d9edf8a5e88be4f848c3d09f",
+          "start": 1001,
+          "entries": 393,
+          "updated": "2026-12-12T11:49:36.39637Z",
+          "effect_entries": 393
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/nisr/2024-2025/data.feed",
+      "total_reported": 1820,
+      "unique_entries": 1820,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2024-2025/data.feed?results-count=500",
+          "sha256": "baf664f841bec361f02002222f779f3bb2441a977e004d5f9213dd3da04ca9df",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T11:49:59.915115Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2024-2025/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "b0f4878e5de970d836c76acdd8e4b49386901c4b06c8382cfa08ef33be11c958",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T11:50:24.914659Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2024-2025/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "b10f3953e1666cc4d82e503c636e613a0154b5a2a828d8a558fa07afd9a37958",
+          "start": 1001,
+          "entries": 500,
+          "updated": "2026-12-12T11:51:00.745424Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2024-2025/data.feed?results-count=500&sort=modified&page=4",
+          "sha256": "da77c5bdfbe00eb0885983a115566569a0f6ab0d6155061cfc4e1ecf68445263",
+          "start": 1501,
+          "entries": 320,
+          "updated": "2026-12-12T11:51:25.778673Z",
+          "effect_entries": 320
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/wsi/2024-2025/data.feed",
+      "total_reported": 2335,
+      "unique_entries": 2335,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2024-2025/data.feed?results-count=500",
+          "sha256": "921596746081dbaa7a2314cbbd9e99a11cde30d709f05151e2d6a8af647fdca2",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T11:51:50.810475Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2024-2025/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "e37478a4899b47299d79ebeecfe48028b10b686e9f247a302ef8d47d2e15f528",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T11:52:20.87048Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2024-2025/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "c3406f1ff0adcff19d8e546651c02f4aedc825571b713e0a3d6122f5f8bb8248",
+          "start": 1001,
+          "entries": 500,
+          "updated": "2026-12-12T11:52:51.099704Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2024-2025/data.feed?results-count=500&sort=modified&page=4",
+          "sha256": "de2d24cf1a54c8f40100d064fd7375a884061d9fd9edd12c70ae6f8bf5adb07e",
+          "start": 1501,
+          "entries": 500,
+          "updated": "2026-12-12T11:53:20.942298Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2024-2025/data.feed?results-count=500&sort=modified&page=5",
+          "sha256": "2222e4ee96c3c7941f50a7b1aa706c9a7c4fa2ce3caad1dd31ac464cfc4ea42d",
+          "start": 2001,
+          "entries": 335,
+          "updated": "2026-12-12T11:53:40.972846Z",
+          "effect_entries": 335
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/uksi/2024-2025/data.feed",
+      "total_reported": 21469,
+      "unique_entries": 21469,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500",
+          "sha256": "b0f4b08eda70f0da62566f8a0a101bd14ac64789c402d6b3dea550abed9926e5",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T11:54:06.035653Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "cc45e8eafe7c2e7031857c761729065df6cd46c137f8c670da5410fd138ab8e1",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T11:54:36.31149Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "651deae94c209b69bd75d621e9113984b08414e0447e69761e3a38138e8df575",
+          "start": 1001,
+          "entries": 500,
+          "updated": "2026-12-12T11:55:06.204635Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=4",
+          "sha256": "0d7a59df5006c0ad2b8f341370061e4b7dcb16337a34b187b4cb1806ed4086b5",
+          "start": 1501,
+          "entries": 500,
+          "updated": "2026-12-12T11:55:36.330244Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=5",
+          "sha256": "05c37d8e9e4774fd112c36a22c74cb7e9276c2cb6c49e33d27c783a716276c68",
+          "start": 2001,
+          "entries": 500,
+          "updated": "2026-12-12T11:56:06.194175Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=6",
+          "sha256": "663543b644f91379ccbb4b54f0b3f18f41cbf91aee755b15fee8b6cec45c35d3",
+          "start": 2501,
+          "entries": 500,
+          "updated": "2026-12-12T11:56:31.232053Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=7",
+          "sha256": "9cd785f4736b6e09b674999179ac9ef51ce26f2269b9451d3323082f5661883b",
+          "start": 3001,
+          "entries": 500,
+          "updated": "2026-12-12T11:56:56.267006Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=8",
+          "sha256": "ef39e3d5ae2650094b2a980152f93be08cc4c81a5eca275d94c187212ac45cee",
+          "start": 3501,
+          "entries": 500,
+          "updated": "2026-12-12T11:57:21.290228Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=9",
+          "sha256": "ec8d0d2d807e97a0ebf8dcb70b46704b5d2caf19e4b0a4a509c251b876193783",
+          "start": 4001,
+          "entries": 500,
+          "updated": "2026-12-12T11:57:46.321377Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=10",
+          "sha256": "39a1cac59eb476e489d8f290cbf5a7c6ac19e362069502469b9a796840ca4520",
+          "start": 4501,
+          "entries": 500,
+          "updated": "2026-12-12T11:58:11.362364Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=11",
+          "sha256": "a5dba6cb9655b90c4e2550aa00e5901dea6db13a3bc7cab427a01778471de40e",
+          "start": 5001,
+          "entries": 500,
+          "updated": "2026-12-12T11:58:46.419975Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=12",
+          "sha256": "7d5138fb77d842d596d3dde08ed4eab9ac58643364ca6de88354eb22d54258a7",
+          "start": 5501,
+          "entries": 500,
+          "updated": "2026-12-12T11:59:06.45506Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=13",
+          "sha256": "20d9d610a26b485a2e77f1f7e19bdf4861a1d6c0db928df52a315e5f52eff179",
+          "start": 6001,
+          "entries": 500,
+          "updated": "2026-12-12T11:59:26.485805Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=14",
+          "sha256": "66bad9f9018604d0c8e7e3d649a5945dfb432b77f6e792bef5079c3501444956",
+          "start": 6501,
+          "entries": 500,
+          "updated": "2026-12-12T12:00:08.684465Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=15",
+          "sha256": "5f8a7e1f6c30d4f621ba2b60c05a1a212f420c03c44acf799f30c1aee37584dd",
+          "start": 7001,
+          "entries": 500,
+          "updated": "2026-12-12T12:00:28.661165Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=16",
+          "sha256": "db5ad252b659cca309983edee37a90e9e78a9fd8ca0a6ad9c1e3e58ead99d323",
+          "start": 7501,
+          "entries": 500,
+          "updated": "2026-12-12T12:00:48.497661Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=17",
+          "sha256": "590305b5ef271c510c7f1245802dad341bc956798c1e392ff0207b4175bde726",
+          "start": 8001,
+          "entries": 500,
+          "updated": "2026-12-12T12:01:08.528414Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=18",
+          "sha256": "ce30eb6d7e516ae5ee8d39a22b9d6beb6f8b040ea265cf4ce749bd35a913dcbf",
+          "start": 8501,
+          "entries": 500,
+          "updated": "2026-12-12T12:01:43.589234Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=19",
+          "sha256": "ca4c043c020f997eb6b88187dc9cdd215287c57e4a5e8bf9a1876d1d9282ab21",
+          "start": 9001,
+          "entries": 500,
+          "updated": "2026-12-12T12:01:58.630125Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=20",
+          "sha256": "336065ff840d54db42194afa6eeb2a1b56bd27bcca74aa0af8c0a121d08d55aa",
+          "start": 9501,
+          "entries": 500,
+          "updated": "2026-12-12T12:02:13.626099Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=21",
+          "sha256": "c5c6803c49510fde6447c5fcb39d36f5b6bebd2e985eec28c3c47c4eb4be71f7",
+          "start": 10001,
+          "entries": 500,
+          "updated": "2026-12-12T12:02:29.535804Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=22",
+          "sha256": "b0e2314ffbff7d19e3d41964295299a1de3031e97eff2feacf011380c3bb59c1",
+          "start": 10501,
+          "entries": 500,
+          "updated": "2026-12-12T12:02:44.214379Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=23",
+          "sha256": "5d577eb25b7615411dc0ee44e5bc79aa18eb083566da1c3c49d6ef017a6849e0",
+          "start": 11001,
+          "entries": 500,
+          "updated": "2026-12-12T12:02:59.814167Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=24",
+          "sha256": "a30ce3fdc7152218cf637d5052c8d27881486d45fb09cc6042556b3332b7caf3",
+          "start": 11501,
+          "entries": 500,
+          "updated": "2026-12-12T12:03:14.418792Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=25",
+          "sha256": "b0e8360dada8830f8708158040c4316f293382d7a6598cac5fc48e514993ea35",
+          "start": 12001,
+          "entries": 500,
+          "updated": "2026-12-12T12:03:29.264677Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=26",
+          "sha256": "0676cf74729a4425fb67f0124ee34aef94f799447457937d720f8933b62b36f1",
+          "start": 12501,
+          "entries": 500,
+          "updated": "2026-12-12T12:04:00.16139Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=27",
+          "sha256": "e6903132088ac0976786c41ca87ff9b6d58d5c8d923eebe73eaea24656c8f5b9",
+          "start": 13001,
+          "entries": 500,
+          "updated": "2026-12-12T12:04:39.215817Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=28",
+          "sha256": "bb3aad52c6fed3bfc9bd7b1b60025dbd999163378a8a4fedc9b6c7a35f3523e9",
+          "start": 13501,
+          "entries": 500,
+          "updated": "2026-12-12T12:05:27.701656Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=29",
+          "sha256": "9d99a12ebf994feaf7d73dd7804268b56e3ddf58086d8664970689bb414bac13",
+          "start": 14001,
+          "entries": 500,
+          "updated": "2026-12-12T12:05:59.161896Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=30",
+          "sha256": "e7bc3dc284f5e0c2ac4e2649d57ff7caeaaeb7b446ab9ff3e9a6089eda3c06b1",
+          "start": 14501,
+          "entries": 500,
+          "updated": "2026-12-12T12:06:35.172619Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=31",
+          "sha256": "ee60df07516a51212a388a5fcb0e7ccbf679c59abd0a02ea6086bbe18ba29cf9",
+          "start": 15001,
+          "entries": 500,
+          "updated": "2026-12-12T12:07:17.356529Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=32",
+          "sha256": "ef114bd26a79540a976d3d21f204e2440316347936438435d5cdbc2a805733ac",
+          "start": 15501,
+          "entries": 500,
+          "updated": "2026-12-12T12:08:01.937418Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=33",
+          "sha256": "650382bf75cf83fb8069d368a972cd3747e6656baf90e68ca9cee65282752239",
+          "start": 16001,
+          "entries": 500,
+          "updated": "2026-12-12T12:08:39.080449Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=34",
+          "sha256": "9b3464cb01f909b0d8353aea7ad72caa33ab39d2f445ac672e0491f969ebd994",
+          "start": 16501,
+          "entries": 500,
+          "updated": "2026-12-12T12:09:15.023032Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=35",
+          "sha256": "1204c0bcdd09af940c043a7c68813531b3bd6ceb0133c6b0ac25ec565d252bf1",
+          "start": 17001,
+          "entries": 500,
+          "updated": "2026-12-12T12:10:00.982869Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=36",
+          "sha256": "fd558dcc073dd14e89fc13840ccd8182ca07586db36049ab10fa5478d6ea3113",
+          "start": 17501,
+          "entries": 500,
+          "updated": "2026-12-12T12:10:35.87863Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=37",
+          "sha256": "40669d821b89400531fab9acd8eb667c826efb14ad3af4922aaea9d281640d73",
+          "start": 18001,
+          "entries": 500,
+          "updated": "2026-12-12T12:11:06.297677Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=38",
+          "sha256": "2c2c05cee537d099933819a16e311a82f0b6c92dc47fb6672f4c1dc4a375269e",
+          "start": 18501,
+          "entries": 500,
+          "updated": "2026-12-12T12:11:35.872927Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=39",
+          "sha256": "b08e898060e31941fcca311b83cd9ffa1d7f77692af6eae28b57fec2243ffbe8",
+          "start": 19001,
+          "entries": 500,
+          "updated": "2026-12-12T12:12:05.918189Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=40",
+          "sha256": "737c24e4f7e012f895b94690c9e56447978451533ad3f47070a8129ef095f9ab",
+          "start": 19501,
+          "entries": 500,
+          "updated": "2026-12-12T12:12:35.974085Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=41",
+          "sha256": "09d307762a9a2c810bfe3f53f7a96faa6000aa385da27b3e783be324117d6ac0",
+          "start": 20001,
+          "entries": 500,
+          "updated": "2026-12-12T12:13:01.351883Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=42",
+          "sha256": "46f9f77692d90626766561d5d8ec3b8ea52ba11a1b950dbbc41e696d4718fdbd",
+          "start": 20501,
+          "entries": 500,
+          "updated": "2026-12-12T12:13:39.569221Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024-2025/data.feed?results-count=500&sort=modified&page=43",
+          "sha256": "3d161f698a0ee2064e8c7f442800180ce02b61c371237db437abc79ccef30e97",
+          "start": 21001,
+          "entries": 469,
+          "updated": "2026-12-12T12:14:17.317405Z",
+          "effect_entries": 469
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  ]
+}

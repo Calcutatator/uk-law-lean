@@ -1,0 +1,6554 @@
+{
+  "as_of": "2026-12-11",
+  "counts": {
+    "direct": 16,
+    "orders": 19,
+    "appointments": 126,
+    "checks": 549,
+    "whole": 70,
+    "qualified": 43,
+    "remainder": 13
+  },
+  "in_force_denominator": null,
+  "if_inside_extent_wales_sections": {
+    "wholeStarted": 419,
+    "fullyStartedBy": 42,
+    "noWholeAuthorityLocated": 38
+  },
+  "measures": {
+    "mwa/2011/1": {
+      "direct": [
+        {
+          "clause": "mwa/2011/1/section/156/1/a",
+          "day": "2011-02-09",
+          "included": [
+            "mwa/2011/1/part/1",
+            "mwa/2011/1/section/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/1/section/156/1/b",
+          "day": "2011-02-09",
+          "included": [
+            "mwa/2011/1/part/11",
+            "mwa/2011/1/section/150",
+            "mwa/2011/1/section/151",
+            "mwa/2011/1/section/152",
+            "mwa/2011/1/section/153",
+            "mwa/2011/1/section/154",
+            "mwa/2011/1/section/155",
+            "mwa/2011/1/section/156",
+            "mwa/2011/1/section/157"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [
+        {
+          "clause": "wsi/2011/1586/article/2/a",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/schedule/1/paragraph/3",
+            "mwa/2011/1/schedule/1/paragraph/7",
+            "mwa/2011/1/schedule/1/paragraph/8",
+            "mwa/2011/1/schedule/1/paragraph/13",
+            "mwa/2011/1/schedule/1/paragraph/21"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/1586/article/2/a",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/section/2/2",
+            "mwa/2011/1/section/2/3"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/1586/article/2/b",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/section/138"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/1586/article/2/c",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/section/139"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/1586/article/2/d",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/schedule/12/paragraph/1",
+            "mwa/2011/1/schedule/12/paragraph/2",
+            "mwa/2011/1/schedule/12/paragraph/6"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/1586/article/2/d",
+          "day": "2011-06-28",
+          "included": [
+            "mwa/2011/1/section/146"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1096/article/2/a",
+          "day": "2012-04-17",
+          "included": [
+            "mwa/2011/1/section/22"
+          ],
+          "excluded": [
+            "mwa/2011/1/section/22/2/b",
+            "mwa/2011/1/section/22/2/c",
+            "mwa/2011/1/section/22/2/d",
+            "mwa/2011/1/section/22/9"
+          ],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1096/article/2/b",
+          "day": "2012-04-17",
+          "included": [
+            "mwa/2011/1/section/24"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1096/article/2/c",
+          "day": "2012-04-17",
+          "included": [
+            "mwa/2011/1/section/44"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1423/article/2/a",
+          "day": "2012-06-01",
+          "included": [
+            "mwa/2011/1/section/4",
+            "mwa/2011/1/section/11"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1423/article/2/b",
+          "day": "2012-06-01",
+          "included": [
+            "mwa/2011/1/section/144/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1423/article/2/c",
+          "day": "2012-06-01",
+          "included": [
+            "mwa/2011/1/section/144/3/a"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/223/article/2/a",
+          "day": "2012-02-05",
+          "included": [
+            "mwa/2011/1/section/148"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/223/article/2/b",
+          "day": "2012-02-05",
+          "included": [
+            "mwa/2011/1/section/149"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/46/article/2/a",
+          "day": "2012-01-10",
+          "included": [
+            "mwa/2011/1/section/23/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/46/article/2/b",
+          "day": "2012-01-10",
+          "included": [
+            "mwa/2011/1/schedule/4/paragraph/1",
+            "mwa/2011/1/schedule/4/paragraph/5",
+            "mwa/2011/1/schedule/4/paragraph/10",
+            "mwa/2011/1/schedule/4/paragraph/11"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/46/article/2/b",
+          "day": "2012-01-10",
+          "included": [
+            "mwa/2011/1/section/23/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/a",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/2",
+            "mwa/2011/1/section/23",
+            "mwa/2011/1/section/138",
+            "mwa/2011/1/section/139",
+            "mwa/2011/1/section/146"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/b",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/schedule/1",
+            "mwa/2011/1/schedule/4",
+            "mwa/2011/1/schedule/12"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/c",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/3",
+            "mwa/2011/1/section/5",
+            "mwa/2011/1/section/6"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/d",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/7"
+          ],
+          "excluded": [
+            "mwa/2011/1/section/7/2",
+            "mwa/2011/1/section/7/6",
+            "mwa/2011/1/section/7/3/b",
+            "mwa/2011/1/section/7/4",
+            "mwa/2011/1/section/7/8",
+            "mwa/2011/1/section/7/10"
+          ],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/e",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/schedule/2"
+          ],
+          "excluded": [
+            "mwa/2011/1/schedule/2/paragraph/8/2/a"
+          ],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/f",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/8",
+            "mwa/2011/1/section/9",
+            "mwa/2011/1/section/10",
+            "mwa/2011/1/section/12",
+            "mwa/2011/1/section/13",
+            "mwa/2011/1/section/14",
+            "mwa/2011/1/section/15"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/g",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/16"
+          ],
+          "excluded": [
+            "mwa/2011/1/section/16/2/a",
+            "mwa/2011/1/section/16/2/b"
+          ],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/h",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/17",
+            "mwa/2011/1/section/18",
+            "mwa/2011/1/section/19"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/i/i",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/part/4/chapter/2",
+            "mwa/2011/1/section/26",
+            "mwa/2011/1/section/27",
+            "mwa/2011/1/section/28",
+            "mwa/2011/1/section/29",
+            "mwa/2011/1/section/30",
+            "mwa/2011/1/section/31",
+            "mwa/2011/1/section/32",
+            "mwa/2011/1/part/4/chapter/3",
+            "mwa/2011/1/section/33",
+            "mwa/2011/1/section/34",
+            "mwa/2011/1/section/35",
+            "mwa/2011/1/part/4/chapter/4",
+            "mwa/2011/1/section/36",
+            "mwa/2011/1/section/37",
+            "mwa/2011/1/section/38",
+            "mwa/2011/1/part/4/chapter/5",
+            "mwa/2011/1/section/39",
+            "mwa/2011/1/section/40",
+            "mwa/2011/1/section/41",
+            "mwa/2011/1/section/42",
+            "mwa/2011/1/section/43"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/i/ii",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/part/4/chapter/8",
+            "mwa/2011/1/section/61",
+            "mwa/2011/1/section/62",
+            "mwa/2011/1/section/63",
+            "mwa/2011/1/section/64",
+            "mwa/2011/1/section/65",
+            "mwa/2011/1/section/66"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/i/iii",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/67",
+            "mwa/2011/1/section/68",
+            "mwa/2011/1/section/70"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/j",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/schedule/5",
+            "mwa/2011/1/schedule/6",
+            "mwa/2011/1/schedule/7",
+            "mwa/2011/1/schedule/8",
+            "mwa/2011/1/schedule/9"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/k",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/part/6",
+            "mwa/2011/1/section/111",
+            "mwa/2011/1/section/112",
+            "mwa/2011/1/section/113",
+            "mwa/2011/1/section/114",
+            "mwa/2011/1/section/115",
+            "mwa/2011/1/section/116",
+            "mwa/2011/1/section/117",
+            "mwa/2011/1/section/118",
+            "mwa/2011/1/section/119"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/l",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/schedule/11/paragraph/9",
+            "mwa/2011/1/schedule/11/paragraph/18"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/l",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/120/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/m",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/134",
+            "mwa/2011/1/section/135",
+            "mwa/2011/1/section/136",
+            "mwa/2011/1/section/137"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/n",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/140"
+          ],
+          "excluded": [
+            "mwa/2011/1/section/140/1/c",
+            "mwa/2011/1/section/140/1/d",
+            "mwa/2011/1/section/140/1/e"
+          ],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/o",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/141"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/969/article/2/p",
+          "day": "2012-04-01",
+          "included": [
+            "mwa/2011/1/section/142",
+            "mwa/2011/1/section/143",
+            "mwa/2011/1/section/144/3/b",
+            "mwa/2011/1/section/147"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/a",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/120/2"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/b",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/120/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/c",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/120/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/d",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/123"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/e",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/124"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/f",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/125"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/g",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/127"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/h",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/128"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/i",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/131"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/j",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/section/133"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2013/3140/article/2/k",
+          "day": "2014-01-07",
+          "included": [
+            "mwa/2011/1/schedule/11"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1217/article/2",
+          "day": "2015-04-30",
+          "included": [
+            "mwa/2011/1/part/7",
+            "mwa/2011/1/section/120",
+            "mwa/2011/1/section/121",
+            "mwa/2011/1/section/122",
+            "mwa/2011/1/section/123",
+            "mwa/2011/1/section/124",
+            "mwa/2011/1/section/125",
+            "mwa/2011/1/section/126",
+            "mwa/2011/1/section/127",
+            "mwa/2011/1/section/128",
+            "mwa/2011/1/section/129",
+            "mwa/2011/1/section/130",
+            "mwa/2011/1/section/131",
+            "mwa/2011/1/section/132",
+            "mwa/2011/1/section/133"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/2/a",
+          "day": "2015-07-06",
+          "included": [
+            "mwa/2011/1/section/144/3/a"
+          ],
+          "excluded": [],
+          "territories": [
+            "scotland",
+            "northernIreland"
+          ],
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/2/b",
+          "day": "2015-07-06",
+          "included": [
+            "mwa/2011/1/section/145/2"
+          ],
+          "excluded": [],
+          "territories": [
+            "scotland",
+            "northernIreland"
+          ],
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/a",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/part/2",
+            "mwa/2011/1/section/2",
+            "mwa/2011/1/section/3",
+            "mwa/2011/1/section/4",
+            "mwa/2011/1/section/5",
+            "mwa/2011/1/section/6",
+            "mwa/2011/1/section/7",
+            "mwa/2011/1/section/8",
+            "mwa/2011/1/section/9",
+            "mwa/2011/1/section/10",
+            "mwa/2011/1/section/11",
+            "mwa/2011/1/section/12",
+            "mwa/2011/1/section/13",
+            "mwa/2011/1/section/14",
+            "mwa/2011/1/section/15",
+            "mwa/2011/1/section/16",
+            "mwa/2011/1/section/17",
+            "mwa/2011/1/section/18",
+            "mwa/2011/1/section/19",
+            "mwa/2011/1/section/20",
+            "mwa/2011/1/section/21",
+            "mwa/2011/1/section/22"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/b",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/part/4",
+            "mwa/2011/1/section/25",
+            "mwa/2011/1/section/26",
+            "mwa/2011/1/section/27",
+            "mwa/2011/1/section/28",
+            "mwa/2011/1/section/29",
+            "mwa/2011/1/section/30",
+            "mwa/2011/1/section/31",
+            "mwa/2011/1/section/32",
+            "mwa/2011/1/section/33",
+            "mwa/2011/1/section/34",
+            "mwa/2011/1/section/35",
+            "mwa/2011/1/section/36",
+            "mwa/2011/1/section/37",
+            "mwa/2011/1/section/38",
+            "mwa/2011/1/section/39",
+            "mwa/2011/1/section/40",
+            "mwa/2011/1/section/41",
+            "mwa/2011/1/section/42",
+            "mwa/2011/1/section/43",
+            "mwa/2011/1/section/44",
+            "mwa/2011/1/section/45",
+            "mwa/2011/1/section/46",
+            "mwa/2011/1/section/47",
+            "mwa/2011/1/section/48",
+            "mwa/2011/1/section/49",
+            "mwa/2011/1/section/50",
+            "mwa/2011/1/section/51",
+            "mwa/2011/1/section/52",
+            "mwa/2011/1/section/53",
+            "mwa/2011/1/section/54",
+            "mwa/2011/1/section/55",
+            "mwa/2011/1/section/56",
+            "mwa/2011/1/section/57",
+            "mwa/2011/1/section/58",
+            "mwa/2011/1/section/59",
+            "mwa/2011/1/section/60",
+            "mwa/2011/1/section/61",
+            "mwa/2011/1/section/62",
+            "mwa/2011/1/section/63",
+            "mwa/2011/1/section/64",
+            "mwa/2011/1/section/65",
+            "mwa/2011/1/section/66",
+            "mwa/2011/1/section/67",
+            "mwa/2011/1/section/68",
+            "mwa/2011/1/section/69",
+            "mwa/2011/1/section/70"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/c",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/section/71",
+            "mwa/2011/1/section/72",
+            "mwa/2011/1/section/73",
+            "mwa/2011/1/section/74",
+            "mwa/2011/1/section/75",
+            "mwa/2011/1/section/76",
+            "mwa/2011/1/section/77",
+            "mwa/2011/1/section/78",
+            "mwa/2011/1/section/79",
+            "mwa/2011/1/section/80",
+            "mwa/2011/1/section/81",
+            "mwa/2011/1/section/82",
+            "mwa/2011/1/section/83",
+            "mwa/2011/1/section/84",
+            "mwa/2011/1/section/85",
+            "mwa/2011/1/section/86",
+            "mwa/2011/1/section/87",
+            "mwa/2011/1/section/88",
+            "mwa/2011/1/section/89",
+            "mwa/2011/1/section/90",
+            "mwa/2011/1/section/91",
+            "mwa/2011/1/section/92",
+            "mwa/2011/1/section/93",
+            "mwa/2011/1/section/94",
+            "mwa/2011/1/section/95",
+            "mwa/2011/1/section/96",
+            "mwa/2011/1/section/97",
+            "mwa/2011/1/section/98",
+            "mwa/2011/1/section/99",
+            "mwa/2011/1/section/100",
+            "mwa/2011/1/section/101",
+            "mwa/2011/1/section/102",
+            "mwa/2011/1/section/103",
+            "mwa/2011/1/section/104",
+            "mwa/2011/1/section/105",
+            "mwa/2011/1/section/106",
+            "mwa/2011/1/section/107",
+            "mwa/2011/1/section/109",
+            "mwa/2011/1/section/110"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/d",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/part/8",
+            "mwa/2011/1/section/134",
+            "mwa/2011/1/section/135",
+            "mwa/2011/1/section/136",
+            "mwa/2011/1/section/137",
+            "mwa/2011/1/section/138",
+            "mwa/2011/1/section/139",
+            "mwa/2011/1/section/140",
+            "mwa/2011/1/section/141",
+            "mwa/2011/1/section/142"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/e",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/section/144/1",
+            "mwa/2011/1/section/144/2",
+            "mwa/2011/1/section/144/3/a"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/f",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/schedule/2"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/g",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/schedule/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2015/1413/article/3/h",
+          "day": "2015-07-07",
+          "included": [
+            "mwa/2011/1/schedule/10"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2015/985/article/2",
+          "day": "2015-03-25",
+          "included": [
+            "mwa/2011/1/section/108"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        }
+      ],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/1/section/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/2",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/3",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-06-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/7",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-06-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/13",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/14",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/15",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/16",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/17",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/18",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/19",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/20",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/21",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/22",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/23",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/24",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-17"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/25",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/26",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/27",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/28",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/29",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/30",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/31",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/32",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/33",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/34",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/35",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/36",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/37",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/38",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/39",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/40",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/41",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/42",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/43",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/44",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-17"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/45",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/46",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/47",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/48",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/49",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/50",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/51",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/52",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/53",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/54",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/55",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/56",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/57",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/58",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/59",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/60",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/61",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/62",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/63",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/64",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/65",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/66",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/67",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/68",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/69",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/70",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/71",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/72",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/73",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/74",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/75",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/76",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/77",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/78",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/79",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/80",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/81",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/82",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/83",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/84",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/85",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/86",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/87",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/88",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/89",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/90",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/91",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/92",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/93",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/94",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/95",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/96",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/97",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/98",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/99",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/100",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/101",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/102",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/103",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/104",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/105",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/106",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/107",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/108",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/109",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/110",
+          "wales",
+          [
+            "wholeStarted",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/111",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/112",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/113",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/114",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/115",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/116",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/117",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/118",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/119",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/120",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/121",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/122",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/123",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/124",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/125",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/126",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/127",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/128",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/129",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/130",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/131",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/132",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/133",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-01-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/134",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/135",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/136",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/137",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/138",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-06-28"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/139",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-06-28"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/140",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/141",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/142",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/143",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/144",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/145",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/146",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/147",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/148",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-02-05"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/149",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-02-05"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/150",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/151",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/152",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/153",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/154",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/155",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/156",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/157",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-02-09"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/7/2",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/7/3/a",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/7/3/b",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/16/2/b",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/16/2/c",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/22/2/a",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-17"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/22/2/b",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/22/9",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/140/1/b",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/140/1/c",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/144/3/a",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/145/2",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/1/schedule/2/paragraph/8/2/a",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/schedule/2/paragraph/8/2/b",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/138",
+          "england",
+          [
+            "fullyStartedBy",
+            "2012-04-01"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/144/3/a",
+          "england",
+          [
+            "fullyStartedBy",
+            "2015-07-07"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/145/2",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/144/3/a",
+          "scotland",
+          [
+            "fullyStartedBy",
+            "2015-07-06"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/145/2",
+          "scotland",
+          [
+            "fullyStartedBy",
+            "2015-07-06"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/144/3/a",
+          "northernIreland",
+          [
+            "fullyStartedBy",
+            "2015-07-06"
+          ]
+        ],
+        [
+          "mwa/2011/1/section/145/2",
+          "northernIreland",
+          [
+            "fullyStartedBy",
+            "2015-07-06"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/2": {
+      "direct": [
+        {
+          "clause": "mwa/2011/2/section/11",
+          "day": "2011-05-16",
+          "included": [
+            "mwa/2011/2"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/2/section/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/2",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/3",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/7",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ],
+        [
+          "mwa/2011/2/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-16"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/3": {
+      "direct": [
+        {
+          "clause": "mwa/2011/3/section/9/2/b",
+          "day": "2011-04-08",
+          "included": [
+            "mwa/2011/3/section/6",
+            "mwa/2011/3/section/7",
+            "mwa/2011/3/section/8"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/3/section/9/2/c",
+          "day": "2011-04-08",
+          "included": [
+            "mwa/2011/3/section/9"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [
+        {
+          "clause": "wsi/2013/2727/article/2/1/a",
+          "day": "2014-04-30",
+          "included": [
+            "mwa/2011/3/section/1/1",
+            "mwa/2011/3/section/1/2",
+            "mwa/2011/3/section/1/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2727/article/2/1/b",
+          "day": "2014-04-30",
+          "included": [
+            "mwa/2011/3/section/1/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2727/article/2/1/c",
+          "day": "2014-04-30",
+          "included": [
+            "mwa/2011/3/section/1/5"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2727/article/2/1/a",
+          "day": "2016-01-01",
+          "included": [
+            "mwa/2011/3/section/1/1",
+            "mwa/2011/3/section/1/2",
+            "mwa/2011/3/section/1/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2727/article/2/1/b",
+          "day": "2016-01-01",
+          "included": [
+            "mwa/2011/3/section/1/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2727/article/2/1/c",
+          "day": "2016-01-01",
+          "included": [
+            "mwa/2011/3/section/1/5"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        }
+      ],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/3/section/1",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/2",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/3",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/4",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/5",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-04-08"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/7",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-04-08"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-04-08"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-04-08"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/1/1",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/1/4",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/3/section/3/1",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/4": {
+      "direct": [
+        {
+          "clause": "mwa/2011/4/section/178/1/a",
+          "day": "2011-05-11",
+          "included": [
+            "mwa/2011/4/section/58",
+            "mwa/2011/4/section/77",
+            "mwa/2011/4/section/79",
+            "mwa/2011/4/section/80",
+            "mwa/2011/4/section/159"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/1/b",
+          "day": "2011-05-11",
+          "included": [
+            "mwa/2011/4/section/172",
+            "mwa/2011/4/section/173",
+            "mwa/2011/4/section/174",
+            "mwa/2011/4/section/175",
+            "mwa/2011/4/section/177",
+            "mwa/2011/4/section/178",
+            "mwa/2011/4/section/179"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/1/c",
+          "day": "2011-05-11",
+          "included": [
+            "mwa/2011/4/schedule/4/part/E"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/2/a",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/4/part/3",
+            "mwa/2011/4/section/34",
+            "mwa/2011/4/section/35",
+            "mwa/2011/4/section/36",
+            "mwa/2011/4/part/4",
+            "mwa/2011/4/section/37",
+            "mwa/2011/4/section/38",
+            "mwa/2011/4/section/39",
+            "mwa/2011/4/section/40",
+            "mwa/2011/4/section/41",
+            "mwa/2011/4/section/42",
+            "mwa/2011/4/section/43",
+            "mwa/2011/4/section/44",
+            "mwa/2011/4/section/45",
+            "mwa/2011/4/section/46",
+            "mwa/2011/4/section/47",
+            "mwa/2011/4/section/48",
+            "mwa/2011/4/section/49",
+            "mwa/2011/4/section/50",
+            "mwa/2011/4/section/51",
+            "mwa/2011/4/section/52",
+            "mwa/2011/4/section/53",
+            "mwa/2011/4/section/54"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/2/b",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/4/section/55",
+            "mwa/2011/4/section/76"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/2/c",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/4/part/7/chapter/2",
+            "mwa/2011/4/section/100",
+            "mwa/2011/4/section/101",
+            "mwa/2011/4/section/102",
+            "mwa/2011/4/section/103",
+            "mwa/2011/4/section/104",
+            "mwa/2011/4/section/105",
+            "mwa/2011/4/section/106",
+            "mwa/2011/4/section/107",
+            "mwa/2011/4/section/108",
+            "mwa/2011/4/section/109",
+            "mwa/2011/4/section/110",
+            "mwa/2011/4/section/111",
+            "mwa/2011/4/section/112",
+            "mwa/2011/4/section/113",
+            "mwa/2011/4/section/114",
+            "mwa/2011/4/section/115",
+            "mwa/2011/4/part/7/chapter/3",
+            "mwa/2011/4/section/116",
+            "mwa/2011/4/section/117",
+            "mwa/2011/4/part/7/chapter/4",
+            "mwa/2011/4/section/118",
+            "mwa/2011/4/section/119",
+            "mwa/2011/4/section/120",
+            "mwa/2011/4/section/121",
+            "mwa/2011/4/part/7/chapter/5",
+            "mwa/2011/4/section/122",
+            "mwa/2011/4/section/123",
+            "mwa/2011/4/section/124",
+            "mwa/2011/4/section/125",
+            "mwa/2011/4/part/7/chapter/6",
+            "mwa/2011/4/section/126",
+            "mwa/2011/4/section/127",
+            "mwa/2011/4/section/128",
+            "mwa/2011/4/part/7/chapter/7",
+            "mwa/2011/4/section/129",
+            "mwa/2011/4/part/7/chapter/8",
+            "mwa/2011/4/section/130",
+            "mwa/2011/4/section/131",
+            "mwa/2011/4/section/132",
+            "mwa/2011/4/section/133",
+            "mwa/2011/4/part/7/chapter/9",
+            "mwa/2011/4/section/134",
+            "mwa/2011/4/section/135",
+            "mwa/2011/4/section/136",
+            "mwa/2011/4/section/137",
+            "mwa/2011/4/section/138",
+            "mwa/2011/4/section/139",
+            "mwa/2011/4/section/140"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/4/section/178/2/d",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/4/schedule/4/part/B",
+            "mwa/2011/4/schedule/4/part/C"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [
+        {
+          "clause": "wsi/2011/2011/article/2/a",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/1",
+            "mwa/2011/4/section/2",
+            "mwa/2011/4/section/3"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/b",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/141"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/e",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/144"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/g",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/146"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/q",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/158"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/r",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/161"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/c",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/142"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/d",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/143"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/f",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/145"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/h",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/148"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/i",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/149"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/j",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/150"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/k",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/151"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/l",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/152"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/m",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/154"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/o",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/156"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/p",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/157"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/n",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/155/2",
+            "mwa/2011/4/section/155/3",
+            "mwa/2011/4/section/155/4"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/s",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/section/162",
+            "mwa/2011/4/section/163",
+            "mwa/2011/4/section/164",
+            "mwa/2011/4/section/165",
+            "mwa/2011/4/section/166",
+            "mwa/2011/4/section/167",
+            "mwa/2011/4/section/168",
+            "mwa/2011/4/section/169",
+            "mwa/2011/4/section/170",
+            "mwa/2011/4/section/171"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2011/article/2/t",
+          "day": "2011-08-31",
+          "included": [
+            "mwa/2011/4/schedule/2"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/a",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/5",
+            "mwa/2011/4/section/6",
+            "mwa/2011/4/section/7"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/b",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/8",
+            "mwa/2011/4/section/9",
+            "mwa/2011/4/section/10",
+            "mwa/2011/4/section/11",
+            "mwa/2011/4/section/12",
+            "mwa/2011/4/section/13",
+            "mwa/2011/4/section/14",
+            "mwa/2011/4/section/15",
+            "mwa/2011/4/section/16",
+            "mwa/2011/4/section/17",
+            "mwa/2011/4/section/18",
+            "mwa/2011/4/section/19",
+            "mwa/2011/4/section/20",
+            "mwa/2011/4/section/21",
+            "mwa/2011/4/section/22"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/c",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/23",
+            "mwa/2011/4/section/24",
+            "mwa/2011/4/section/25",
+            "mwa/2011/4/section/26",
+            "mwa/2011/4/section/27",
+            "mwa/2011/4/section/28",
+            "mwa/2011/4/section/29",
+            "mwa/2011/4/section/30",
+            "mwa/2011/4/section/31",
+            "mwa/2011/4/section/32",
+            "mwa/2011/4/section/33"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/d",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/56",
+            "mwa/2011/4/section/57"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/e",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/61"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/f",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/62"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/g",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/63",
+            "mwa/2011/4/section/64",
+            "mwa/2011/4/section/65"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/h",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/66",
+            "mwa/2011/4/section/67",
+            "mwa/2011/4/section/68",
+            "mwa/2011/4/section/69",
+            "mwa/2011/4/section/70",
+            "mwa/2011/4/section/71",
+            "mwa/2011/4/section/72",
+            "mwa/2011/4/section/73",
+            "mwa/2011/4/section/74",
+            "mwa/2011/4/section/75"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/i",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/78"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/j",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/81",
+            "mwa/2011/4/section/82",
+            "mwa/2011/4/section/83",
+            "mwa/2011/4/section/84",
+            "mwa/2011/4/section/85",
+            "mwa/2011/4/section/86",
+            "mwa/2011/4/section/87"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/k",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/88",
+            "mwa/2011/4/section/89",
+            "mwa/2011/4/section/90",
+            "mwa/2011/4/section/91",
+            "mwa/2011/4/section/92",
+            "mwa/2011/4/section/93",
+            "mwa/2011/4/section/94",
+            "mwa/2011/4/section/95",
+            "mwa/2011/4/section/96",
+            "mwa/2011/4/section/97",
+            "mwa/2011/4/section/98",
+            "mwa/2011/4/section/99"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/l",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/147"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/m",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/153"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/n",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/155/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/o",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/160"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/p",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/176/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/1/q",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/schedule/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/a",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/142",
+            "mwa/2011/4/section/143"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/b",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/145"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/c",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/148"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/d",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/149"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/e",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/150"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/f",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/151"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/g",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/152"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/h",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/154"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/i",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/155/2",
+            "mwa/2011/4/section/155/3",
+            "mwa/2011/4/section/155/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/j",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/156"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/k",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/157"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/l",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/section/176/2"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/1187/article/2/2/m",
+          "day": "2012-04-30",
+          "included": [
+            "mwa/2011/4/schedule/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2014/453/article/2/a",
+          "day": "2014-02-28",
+          "included": [
+            "mwa/2011/4/section/4"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2014/453/article/2/b",
+          "day": "2014-02-28",
+          "included": [
+            "mwa/2011/4/section/155/5"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/4/section/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/2",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/3",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-02-28"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/7",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/13",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/14",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/15",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/16",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/17",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/18",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/19",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/20",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/21",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/22",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/23",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/24",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/25",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/26",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/27",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/28",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/29",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/30",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/31",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/32",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/33",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/34",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/35",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/36",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/37",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/38",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/39",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/40",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/41",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/42",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/43",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/44",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/45",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/46",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/47",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/48",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/49",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/50",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/51",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/52",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/53",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/54",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/55",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/56",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/57",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/58",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/59",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/60",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/61",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/62",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/63",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/64",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/65",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/66",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/67",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/68",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/69",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/70",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/71",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/72",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/73",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/74",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/75",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/76",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/77",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/78",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/79",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/80",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/81",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/82",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/83",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/84",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/85",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/86",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/87",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/88",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/89",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/90",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/91",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/92",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/93",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/94",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/95",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/96",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/97",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/98",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/99",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/100",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/101",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/102",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/103",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/104",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/105",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/106",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/107",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/108",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/109",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/110",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/111",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/112",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/113",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/114",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/115",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/116",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/117",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/118",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/119",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/120",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/121",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/122",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/123",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/124",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/125",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/126",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/127",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/128",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/129",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/130",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/131",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/132",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/133",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/134",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/135",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/136",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/137",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/138",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/139",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/140",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/141",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/142",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/143",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/144",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/145",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/146",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/147",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/148",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/149",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/150",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/151",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/152",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/153",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/154",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/155",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/156",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/157",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/158",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/159",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/160",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/161",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/162",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/163",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/164",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/165",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/166",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/167",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/168",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/169",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/170",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/171",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-08-31"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/172",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/173",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/174",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/175",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/176",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/177",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/178",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/179",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/155/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/155/2",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/155/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-02-28"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/176/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-04-30"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/176/2",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/A",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/B",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/C",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/D",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/E",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-05-11"
+          ]
+        ],
+        [
+          "mwa/2011/4/schedule/4/part/F",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/1",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/4/section/142",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/5": {
+      "direct": [
+        {
+          "clause": "mwa/2011/5/section/90/1",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/5/part/3",
+            "mwa/2011/5/section/89",
+            "mwa/2011/5/section/90",
+            "mwa/2011/5/section/91"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [
+        {
+          "clause": "wsi/2011/2475/article/2",
+          "day": "2011-10-18",
+          "included": [
+            "mwa/2011/5/section/35",
+            "mwa/2011/5/section/36",
+            "mwa/2011/5/section/52",
+            "mwa/2011/5/section/57",
+            "mwa/2011/5/section/64",
+            "mwa/2011/5/section/72",
+            "mwa/2011/5/section/76",
+            "mwa/2011/5/section/88"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2011/2475/article/2",
+          "day": "2011-10-18",
+          "included": [
+            "mwa/2011/5/section/37",
+            "mwa/2011/5/section/39",
+            "mwa/2011/5/section/40",
+            "mwa/2011/5/section/41",
+            "mwa/2011/5/section/43",
+            "mwa/2011/5/section/44",
+            "mwa/2011/5/section/45",
+            "mwa/2011/5/section/46",
+            "mwa/2011/5/section/47",
+            "mwa/2011/5/section/48",
+            "mwa/2011/5/section/49",
+            "mwa/2011/5/section/50",
+            "mwa/2011/5/section/51",
+            "mwa/2011/5/section/53",
+            "mwa/2011/5/section/54",
+            "mwa/2011/5/section/55",
+            "mwa/2011/5/section/56",
+            "mwa/2011/5/section/58",
+            "mwa/2011/5/section/59",
+            "mwa/2011/5/section/60",
+            "mwa/2011/5/section/61",
+            "mwa/2011/5/section/62",
+            "mwa/2011/5/section/63",
+            "mwa/2011/5/section/65",
+            "mwa/2011/5/section/66",
+            "mwa/2011/5/section/67",
+            "mwa/2011/5/section/68",
+            "mwa/2011/5/section/69",
+            "mwa/2011/5/section/70",
+            "mwa/2011/5/section/71",
+            "mwa/2011/5/section/73",
+            "mwa/2011/5/section/74",
+            "mwa/2011/5/section/75",
+            "mwa/2011/5/section/77",
+            "mwa/2011/5/section/78",
+            "mwa/2011/5/section/79",
+            "mwa/2011/5/section/80",
+            "mwa/2011/5/section/81",
+            "mwa/2011/5/section/82",
+            "mwa/2011/5/section/83",
+            "mwa/2011/5/section/84",
+            "mwa/2011/5/section/85",
+            "mwa/2011/5/section/86",
+            "mwa/2011/5/section/87",
+            "mwa/2011/5/schedule/paragraph/1",
+            "mwa/2011/5/schedule/paragraph/2",
+            "mwa/2011/5/schedule/paragraph/3",
+            "mwa/2011/5/schedule/paragraph/9",
+            "mwa/2011/5/schedule/paragraph/10",
+            "mwa/2011/5/schedule/paragraph/11",
+            "mwa/2011/5/schedule/paragraph/12",
+            "mwa/2011/5/schedule/paragraph/13",
+            "mwa/2011/5/schedule/paragraph/14",
+            "mwa/2011/5/schedule/paragraph/15",
+            "mwa/2011/5/schedule/paragraph/16",
+            "mwa/2011/5/schedule/paragraph/17",
+            "mwa/2011/5/schedule/paragraph/18",
+            "mwa/2011/5/schedule/paragraph/19",
+            "mwa/2011/5/schedule/paragraph/20"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2475/article/3",
+          "day": "2011-12-02",
+          "included": [
+            "mwa/2011/5/section/38",
+            "mwa/2011/5/section/42",
+            "mwa/2011/5/schedule/paragraph/4",
+            "mwa/2011/5/schedule/paragraph/5",
+            "mwa/2011/5/schedule/paragraph/6",
+            "mwa/2011/5/schedule/paragraph/7",
+            "mwa/2011/5/schedule/paragraph/8"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        {
+          "clause": "wsi/2011/2475/article/3",
+          "day": "2011-12-02",
+          "included": [
+            "mwa/2011/5/section/35",
+            "mwa/2011/5/section/36",
+            "mwa/2011/5/section/52",
+            "mwa/2011/5/section/57",
+            "mwa/2011/5/section/64",
+            "mwa/2011/5/section/72",
+            "mwa/2011/5/section/76"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "remainder"
+        },
+        {
+          "clause": "wsi/2011/2475/article/3",
+          "day": "2011-12-02",
+          "included": [
+            "mwa/2011/5/section/88"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2012/2091/article/2",
+          "day": "2012-09-03",
+          "included": [
+            "mwa/2011/5/part/1",
+            "mwa/2011/5/section/1",
+            "mwa/2011/5/section/2",
+            "mwa/2011/5/section/3",
+            "mwa/2011/5/section/4",
+            "mwa/2011/5/section/5",
+            "mwa/2011/5/section/6",
+            "mwa/2011/5/section/7",
+            "mwa/2011/5/section/8",
+            "mwa/2011/5/section/9",
+            "mwa/2011/5/section/10",
+            "mwa/2011/5/section/11",
+            "mwa/2011/5/section/12",
+            "mwa/2011/5/section/13",
+            "mwa/2011/5/section/14",
+            "mwa/2011/5/section/15",
+            "mwa/2011/5/section/16",
+            "mwa/2011/5/section/17",
+            "mwa/2011/5/section/18",
+            "mwa/2011/5/section/19",
+            "mwa/2011/5/section/20",
+            "mwa/2011/5/section/21",
+            "mwa/2011/5/section/22",
+            "mwa/2011/5/section/23",
+            "mwa/2011/5/section/24",
+            "mwa/2011/5/section/25",
+            "mwa/2011/5/section/26",
+            "mwa/2011/5/section/27",
+            "mwa/2011/5/section/28",
+            "mwa/2011/5/section/29",
+            "mwa/2011/5/section/30",
+            "mwa/2011/5/section/31",
+            "mwa/2011/5/section/32",
+            "mwa/2011/5/section/33",
+            "mwa/2011/5/section/34"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        }
+      ],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/5/section/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/2",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/3",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/7",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/13",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/14",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/15",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/16",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/17",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/18",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/19",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/20",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/21",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/22",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/23",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/24",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/25",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/26",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/27",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/28",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/29",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/30",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/31",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/32",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/33",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/34",
+          "wales",
+          [
+            "wholeStarted",
+            "2012-09-03"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/35",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/36",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/37",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/38",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/39",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/40",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/41",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/42",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/43",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/44",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/45",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/46",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/47",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/48",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/49",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/50",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/51",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/52",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/53",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/54",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/55",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/56",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/57",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/58",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/59",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/60",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/61",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/62",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/63",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/64",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/65",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/66",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/67",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/68",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/69",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/70",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/71",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/72",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/73",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/74",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/75",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/76",
+          "wales",
+          [
+            "fullyStartedBy",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/77",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/78",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/79",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/80",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/81",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/82",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/83",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/84",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/85",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/86",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/87",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/88",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/89",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/90",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/91",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/5/schedule/paragraph/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/schedule/paragraph/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/schedule/paragraph/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-12-02"
+          ]
+        ],
+        [
+          "mwa/2011/5/schedule/paragraph/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/schedule/paragraph/20",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-10-18"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/1",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/35",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/38",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/5/section/89",
+          "england",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/6": {
+      "direct": [
+        {
+          "clause": "mwa/2011/6/section/16/1",
+          "day": "2014-10-01",
+          "included": [
+            "mwa/2011/6/section/1"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        {
+          "clause": "mwa/2011/6/section/16/2",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/6"
+          ],
+          "excluded": [
+            "mwa/2011/6/section/1"
+          ],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/6/section/1",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-10-01"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/2",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/3",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/4",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/5",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/6",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/7",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/8",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/9",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/13",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/14",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/15",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/16",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/6/section/17",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ]
+      ]
+    },
+    "mwa/2011/7": {
+      "direct": [
+        {
+          "clause": "mwa/2011/7/section/33/1",
+          "day": "2011-07-10",
+          "included": [
+            "mwa/2011/7/section/26",
+            "mwa/2011/7/section/27",
+            "mwa/2011/7/section/28",
+            "mwa/2011/7/section/29",
+            "mwa/2011/7/section/30",
+            "mwa/2011/7/section/31",
+            "mwa/2011/7/section/32",
+            "mwa/2011/7/section/33",
+            "mwa/2011/7/section/34"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        }
+      ],
+      "appointments": [
+        {
+          "clause": "wsi/2012/2656/article/2",
+          "day": "2012-11-16",
+          "included": [
+            "mwa/2011/7/section/1",
+            "mwa/2011/7/section/2",
+            "mwa/2011/7/section/3",
+            "mwa/2011/7/section/4",
+            "mwa/2011/7/section/5",
+            "mwa/2011/7/section/6",
+            "mwa/2011/7/section/7",
+            "mwa/2011/7/section/8",
+            "mwa/2011/7/section/9"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2013/2090/article/2",
+          "day": "2013-08-22",
+          "included": [
+            "mwa/2011/7/section/22",
+            "mwa/2011/7/section/23",
+            "mwa/2011/7/section/24",
+            "mwa/2011/7/section/25"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "qualified"
+        },
+        {
+          "clause": "wsi/2014/1066/article/2",
+          "day": "2014-04-28",
+          "included": [
+            "mwa/2011/7/section/10",
+            "mwa/2011/7/section/11",
+            "mwa/2011/7/section/12",
+            "mwa/2011/7/section/13",
+            "mwa/2011/7/section/14",
+            "mwa/2011/7/section/15",
+            "mwa/2011/7/section/17",
+            "mwa/2011/7/section/18",
+            "mwa/2011/7/section/19",
+            "mwa/2011/7/section/20",
+            "mwa/2011/7/section/21"
+          ],
+          "excluded": [],
+          "territories": [
+            "wales"
+          ],
+          "quality": "whole"
+        }
+      ],
+      "conditional_scope_checks": [
+        [
+          "mwa/2011/7/section/1",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/2",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/3",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/4",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/5",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/6",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/7",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/8",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/9",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/10",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/11",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/12",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/13",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/14",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/15",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/16",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/17",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/18",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/19",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/20",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/21",
+          "wales",
+          [
+            "wholeStarted",
+            "2014-04-28"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/22",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/23",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/24",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/25",
+          "wales",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/26",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/27",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/28",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/29",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/30",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/31",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/32",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/33",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/34",
+          "wales",
+          [
+            "wholeStarted",
+            "2011-07-10"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/1",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/10",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/16",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ],
+        [
+          "mwa/2011/7/section/22",
+          "england",
+          [
+            "noWholeAuthorityLocated"
+          ]
+        ]
+      ]
+    }
+  },
+  "welsh_order_editions": [
+    "wsi/2011/2475",
+    "wsi/2012/1187",
+    "wsi/2012/2656",
+    "wsi/2012/969",
+    "wsi/2013/2090",
+    "wsi/2015/1413",
+    "wsi/2015/985"
+  ],
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/1586/data.feed?results-count=100": "bb9473ab96c85c260c369ba40732b1f3923ecc29aba1842f97322675d2b1767d",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/2011/data.feed?results-count=100": "e730c7574caa0f86fb93d0b65819a1712ed40194856209ee0a082e6b32113674",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2011/2475/data.feed?results-count=100": "a90c4114858f8896d3fa8f733499f9bf8c5de3c9aa5bfe4cce8c3c2d5e45dfea",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/1096/data.feed?results-count=100": "a1d538d3fb1fde4bb5109f166f1ae40704ea6d62965fcf2e41a378e8387b2b58",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/1187/data.feed?results-count=100": "c452e5ef8c0b5fff6c8266ce21b94bba43939dccc5274f980d08774b3bad01c0",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/1423/data.feed?results-count=100": "e09f20972e971412a7b709dc6b6ece28b4cbc856d961cc44fd2cd41f177260d2",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/2091/data.feed?results-count=100": "bbaa515afcae15e5996ac8bb15026b274b80093ed409de37da26310742ddafe7",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/223/data.feed?results-count=100": "5a8df18a9dbb28aad7187cb061c161a122176c51169ca8db067d92265fc04be6",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/2656/data.feed?results-count=100": "ae350c1a362ad12bf7136587029dbe5d1fef8bce3b058568c008c7cf37c0e4b8",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/46/data.feed?results-count=100": "efc7e9c3accf4e565c14742c9f7eea49f96a73ae8faedbcb6f1c573a6564268c",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2012/969/data.feed?results-count=100": "46e947571bb5930bf022f468b072e1598a202b52d1ce31a845ac98e20d952397",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/2090/data.feed?results-count=100": "2b8c25e7979dd91b2ec5a2e5d0ae7e8544fcdaa279eff56c41179550650040ce",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/2727/data.feed?results-count=100": "2bc6f4fa22b8a56a2771ee46e2cba4b540a6b5c7323719b7a835e1cdf09d7eb8",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/3140/data.feed?results-count=100": "219429037ca583ceef37a05a744cfeb556369ab2e3617b39a010298b92b85f96",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2014/1066/data.feed?results-count=100": "f6b627b9879572b19d91070e6a89f6de51643b1ee2583293c0ccb4e4b0eec428",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2014/453/data.feed?results-count=100": "4b4e492b610916f9753c96ff3896afa76c35e5c913c348ef802c2fc275601ceb",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2015/1217/data.feed?results-count=100": "26dfd6846748bf866e1610c29204c3a9866a27b8102bbdf44fe259cd1bf92b19",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2015/1413/data.feed?results-count=100": "c032fecfe18757972c30ef34c8bd6ce82eeee11ac491c11262d17c75a580f3bc",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2015/985/data.feed?results-count=100": "db9771559a252babcb8fd96be04a7621f9eb01cf2732bd18922c1e057fb05045",
+    "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/data.xml": "dc7d0fe40cf5c3d5c280ecaeee852d55f1fb0ed59a0b25e7333a894244771641",
+    "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/welsh/data.xml": "32b2528558fc6432994571b84f8f4f42c0b227003dd8c79dfd9816a7e8c71d9a",
+    "https://www.legislation.gov.uk/mwa/2011/1/enacted/data.xml": "f4143fc52662ee763a38aea26ae23fbe0f30438c51dd44ea1faf3f74b36ee5df",
+    "https://www.legislation.gov.uk/mwa/2011/1/enacted/welsh/data.xml": "5cbfba95ceea715fd2a146ffc3e02d23401c0d3f471dcc2490765371ff660c2c",
+    "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/data.xml": "ba39ae4d2650cfc3b606338a548dab67295eec0a944789a11c85b08083661e2f",
+    "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/welsh/data.xml": "b40402ed07c713616462307de84ad404821ceb5985dd0a829c85c1e465a4f22e",
+    "https://www.legislation.gov.uk/mwa/2011/2/enacted/data.xml": "b856cbe6b8a9db91f66d1e98373fc0bd72445f65e3ddc62981d4242219ba91e7",
+    "https://www.legislation.gov.uk/mwa/2011/2/enacted/welsh/data.xml": "b2809cd1fb690e6e7274d38014d15183d68a189461e5452b213b494d4e1ce4c6",
+    "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/data.xml": "825290b2213d782abd4fc09fee6eef11c62dfadd1e1330566fdbf6f0a090b37b",
+    "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/welsh/data.xml": "d042af3f3b0203d082f45ff2644ee5298b2dd9d15915fd84458dd34737670deb",
+    "https://www.legislation.gov.uk/mwa/2011/3/enacted/data.xml": "f52f973cc76231cee49eb9835f7dcd66836846d71bcc5c244bab8d1af443edd9",
+    "https://www.legislation.gov.uk/mwa/2011/3/enacted/welsh/data.xml": "bfa00a105f9d23e57ccffcede70526bf162d5306e1af42cd88869b01293318e7",
+    "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/data.xml": "65549c0544f2dc010f1755dd4ea5a70089d7a6e5033df28e88f4bea8fe96f347",
+    "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/welsh/data.xml": "e8e9706d40dff31a1290c46e455d9827d38620bd2f3018ccaf454d83b4da8845",
+    "https://www.legislation.gov.uk/mwa/2011/4/enacted/data.xml": "91464c62e4f6f25a9fcdf956703e0c63cc43370f298c56f0f0899a6b7ca07e96",
+    "https://www.legislation.gov.uk/mwa/2011/4/enacted/welsh/data.xml": "77c712011402874cecadb34391259cde13c95132aba7c5c783738e4fd10ab53c",
+    "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/data.xml": "2027707f2336ecb8a6daf9efa591df456d4425060d06bed2750aa566f0b0c8b1",
+    "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/welsh/data.xml": "b06a4bfa0c13c9e1b139efd7cbbe8708e7b5181fb1fc6d2de0c45480262d60fc",
+    "https://www.legislation.gov.uk/mwa/2011/5/enacted/data.xml": "ebcfb4b8a4779bc7da2bb4d6066cae43efcc92798398824fd540d585eec57134",
+    "https://www.legislation.gov.uk/mwa/2011/5/enacted/welsh/data.xml": "f810d0b44de790212e73fa360b7cde3fcf6be587727ea53aeeb5437e7b3b739e",
+    "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/data.xml": "63b042afbeeb0f9d19d9199fbede6ac9d9aec30a5805379e75ef2c80e25731dd",
+    "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/welsh/data.xml": "1d101bd1795587f23ad7d9f206077731ed64c793c41886bb69496932eb1d17fc",
+    "https://www.legislation.gov.uk/mwa/2011/6/enacted/data.xml": "7f9f2792fee728804aafe883dad229f73037fce5f12ba17faf14f17b31531ee2",
+    "https://www.legislation.gov.uk/mwa/2011/6/enacted/welsh/data.xml": "a223705f51424cb37663670bdbdb8e929cb1afbb06ebb3e284b988b11fea73c0",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/data.xml": "b6ac3fa551c5add13466fba9989f1c4ec50ada686caed12ee95022a310121a27",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/welsh/data.xml": "88450df4b7f690a1abd95b7688ff200c90a58a0b453228dcbb7ac8ac841949e7",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/data.xml": "f791950b652cc8b9ff0dcdbfebe865c13317b43ae4970f9ce50d2677f22fbc1e",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/welsh/data.xml": "d092793cdd9d297abf76aef895b82308a82543eecd2f69109cdbdca84c36ec02",
+    "https://www.legislation.gov.uk/wsi/2011/1586/made/data.xml": "39907ca3791b59bd2ed368bae3f5a68ca9f8cb6ce86f1fa5ab32c51cee537878",
+    "https://www.legislation.gov.uk/wsi/2011/2011/made/data.xml": "256b9bc27b91785150d968a73826a09b899f12f86282d5afc6531a73bc7273f3",
+    "https://www.legislation.gov.uk/wsi/2011/2475/made/data.xml": "3644225f5a0b82a2d6efdd979b90f9b9f9a518e80cbe598e29753990ca7c06cf",
+    "https://www.legislation.gov.uk/wsi/2011/2475/made/welsh/data.xml": "ba0b7e652d27fec68637e0dc12ede9232a9cee0b8b24e0b4801b8dc4b23fcef5",
+    "https://www.legislation.gov.uk/wsi/2012/1096/made/data.xml": "579233200ca54eb23dc917c4b54e9d4beb28c864c2d9458797eb3dd00fc3a5b5",
+    "https://www.legislation.gov.uk/wsi/2012/1187/made/data.xml": "6c0166091393cdb88703c27edc5b7226e9d510a55a7688cb6fc5a6a9be19ea08",
+    "https://www.legislation.gov.uk/wsi/2012/1187/made/welsh/data.xml": "64870b8cfc7bfed9e176c95835544b69fdca259322150461c9f3643b9234514d",
+    "https://www.legislation.gov.uk/wsi/2012/1423/made/data.xml": "7bf0c16b33cd9f6f03d5af87fe1dbabbd44f44b9a06f8e61ad8b6ce915d2a75b",
+    "https://www.legislation.gov.uk/wsi/2012/2091/made/data.xml": "17043af46f798768714e6060b47c1ab971b83e7d01ce8a4bb2a58e6be8556fb0",
+    "https://www.legislation.gov.uk/wsi/2012/223/made/data.xml": "139abf1f6a6d3924c622fe7bd1be25295c9bd2ba8837da4519f56390fc5e0acc",
+    "https://www.legislation.gov.uk/wsi/2012/2656/made/data.xml": "e5d9310fa5f8840710feed6a98d4612b2563a2b5ec2e34c36f5bec0602c919bd",
+    "https://www.legislation.gov.uk/wsi/2012/2656/made/welsh/data.xml": "ee875c214d46a1d1b89d192b30bd91b6b466bbbbdc623138f330b120f78065db",
+    "https://www.legislation.gov.uk/wsi/2012/46/made/data.xml": "3175fa5f3040f86680f60bda2abc4bc5cc2292aa989c08fc4a210f91eca4f9cf",
+    "https://www.legislation.gov.uk/wsi/2012/969/made/data.xml": "f7f7f70dcc9c9a8b91fb01edc22c34650a046e565855ff9a14602cd4d3e4153d",
+    "https://www.legislation.gov.uk/wsi/2012/969/made/welsh/data.xml": "f06ed69ed069373fb41a7e59253f02791379cbd3d537a114cfc5e6570a10ddd4",
+    "https://www.legislation.gov.uk/wsi/2013/2090/made/data.xml": "5c8965c8bd5f3b10b77bbdac69aff365352d066b4d240dea2273fa97a7042f14",
+    "https://www.legislation.gov.uk/wsi/2013/2090/made/welsh/data.xml": "cb73a2ceb8b87e5ea5540840c2e7760586a60741c643f45060b7be41dcd291d2",
+    "https://www.legislation.gov.uk/wsi/2013/2727/made/data.xml": "cb8ae5c9a06af0854de0467eb1462d3a6ae4f0c344e86c2092703371680e2382",
+    "https://www.legislation.gov.uk/wsi/2013/3140/made/data.xml": "874ce96ab7621b0c98ff924290a76bb92d7919da6a13a178020afe03acaf987f",
+    "https://www.legislation.gov.uk/wsi/2014/1066/made/data.xml": "b90fa6521e19182f80f656a28bbadfda97987268523ee628e6202ef86c5dfb9e",
+    "https://www.legislation.gov.uk/wsi/2014/453/made/data.xml": "08cebcb635f7df872beb4d349b1e641a17035db6afc33779be2f61fff7db9d02",
+    "https://www.legislation.gov.uk/wsi/2015/1217/made/data.xml": "446bb383a3377760b91e407bdc7e66f72d51dc10120c4a4e671eba33756ed412",
+    "https://www.legislation.gov.uk/wsi/2015/1413/made/data.xml": "8bd8bd4eabad53cc077ee5280861949a97e075f6e3a93446062ffee07e41d69d",
+    "https://www.legislation.gov.uk/wsi/2015/1413/made/welsh/data.xml": "1c0bee2c7ee9f93a1ab661d512985ea407e2a16f39780a895c4ad16dfdf55d54",
+    "https://www.legislation.gov.uk/wsi/2015/985/made/data.xml": "dc2d887b9784a953d476a13bba528c228d1fb7dc0351be9084c007c0c24f7fee",
+    "https://www.legislation.gov.uk/wsi/2015/985/made/welsh/data.xml": "c06afca2e56b7483e8029ac3c1e05922318c7491c6923e1ef4c2d290578962d7"
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2011/welsh-measures/sources.json": "777b46091418066138cfc518d276a93205ad056528975753dc4b25fa603b99ff",
+    "results/2026-12-11/primary-2011/primary-timing/coverage.json": "5dd6d166c3a35f1e64728c95706ec97553b74805b543b48a9ef8988491c43162",
+    "results/2026-12-11/primary-2011/welsh-orders/sources.json": "f942ac05742cfd10d648faeba9d47c26258b1f835f6979a62670eb1dd6398386",
+    "results/2026-12-11/primary-2011/welsh-orders/coverage.json": "007886f4804ca1f1079d096add9ec1d99462516b9123d1ae186f426d457970fa",
+    "audit/measure_scope_2011.py": "3231837be68da8b2903e04290677b376f07c1f29c7e1991bf789f465f3c35370",
+    "audit/welsh_orders_2011.py": "3204373b87a37460486cb50e702f7272f0292ba656d8e399329b7b3911de7e39",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_lifecycle.py": "bd30bf9662a4dba7e0f7381f05643ea38b4730553279e2c7968971c2a0c17eba",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+    "UKLaw/Interpretation/ProvisionAssessment.lean": "6dbe59b519da70b7da3c0e2e3c57d779795da601549640efb3c7f38bd0473c54"
+  },
+  "artifact_hashes": {
+    "Checked.lean": "22feb7733218341003d8a6b85695c492a1455e59dded9c01ed01157682d60ab4",
+    "segments.json": "4ea5f6304db51c2cadd0c81408831f221c7c8d94bd4118e8fba943d589290039",
+    "README.md": "4af71a6cbc975e59fde03bbfcd2613baa053d8509e999734e901304620e74dcb"
+  }
+}

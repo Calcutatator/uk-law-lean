@@ -1,0 +1,92 @@
+{
+  "text": {
+    "uksi/2014/1641@made": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1641/made/data.xml",
+      "sha256": "4968ab7aa257768e2aa035f80df98c09dfe68d18baa2648c8f7c4cec926fdaa3"
+    },
+    "uksi/2014/1641@2014-11-01": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1641/2014-11-01/data.xml",
+      "sha256": "8164d7d30f57068a94552abd85f7f313f75634c94a32e7596ea4c7db33331761"
+    },
+    "uksi/2014/1675@made": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1675/made/data.xml",
+      "sha256": "be6ba2199208199226be2af30b63c196e70a03f37f22224b4d38334b56cb316a"
+    },
+    "uksi/2014/1641@2026-12-11": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1641/2026-12-11/data.xml",
+      "sha256": "03c31166e42bead76774d4f2498bc1d5e4db21e88b463e49328ddc369fe321be"
+    },
+    "uksi/2014/2665@made": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2665/made/data.xml",
+      "sha256": "d0e330f996eb84f26c43debf55821151e4d01240e8cfc0967a4f765a93473a92"
+    },
+    "uksi/2014/2646@made": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2646/made/data.xml",
+      "sha256": "566d502f6199e109e0db7db38481a92adf4bb02e5a8df4e7b62d083009836f6f"
+    }
+  },
+  "changes": {
+    "uksi/2014/1641": {
+      "path": "/changes/affected/uksi/2014/1641/data.feed",
+      "total_reported": 15,
+      "unique_entries": 15,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/1641/data.feed?results-count=100",
+          "sha256": "30f4f5ef8ac68c6a1aacaaab40bdb96f0e2459afcb391fd488a16bed29903dc2",
+          "start": 1,
+          "entries": 15,
+          "updated": "2026-12-12T13:27:41.412698Z",
+          "effect_entries": 15
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2014/1675": {
+      "path": "/changes/affected/uksi/2014/1675/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/1675/data.feed?results-count=100",
+          "sha256": "4a890f1fb76d34d8c5d856c878b2a47ec7f6fae0f568f3e4b31d77f035c6a5fc",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T13:28:57.214072Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2014/2665": {
+      "path": "/changes/affected/uksi/2014/2665/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/2665/data.feed?results-count=100",
+          "sha256": "06f8b0e20785625db071f37e79b76ac08f9e5aa77c782d0a37f08b1151e28eb5",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T13:29:42.302024Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "audit_day": "2026-12-11",
+  "print": {
+    "url": "https://www.legislation.gov.uk/uksi/2014/1641/pdfs/uksi_20141641_en.pdf",
+    "sha256": "11afc4f0cc8223a4885061d9d6614bab5601e0c23cafe5c808a34b67f27797d7"
+  }
+}

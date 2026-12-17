@@ -1,0 +1,419 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/uksi/2026/1065/made/data.xml",
+    "sha256": "b499ec12ab447a2d59592e9ede3bd36ec5f9faf64179c9d97baa5f9ecc7c1b71"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/ukpga/2025/36/enacted/data.xml",
+    "sha256": "fb64f0f0b0696f7acdc3f39cf314487827d579f22a5b83e8b6411f4c3cbf196f"
+  },
+  "changes_to_order": {
+    "path": "/changes/affected/uksi/2026/1065/data.feed",
+    "total_reported": 0,
+    "unique_entries": 0,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/1065/data.feed?results-count=100",
+        "sha256": "824a9f8ca1d44a1051de907daedeac647676f3af860684c7e993341399660d59",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-11T18:02:51.244125Z",
+        "effect_entries": 0
+      }
+    ]
+  },
+  "day": "2026-10-30",
+  "old_schedule": {
+    "url": "https://www.legislation.gov.uk/ukpga/1992/52/schedule/A1/2026-10-29/data.xml",
+    "sha256": "2050b090a0fc29e7fe503e7ca0c71a399f74a0a5796cd7a9497fa36e7b067446"
+  },
+  "revised_schedule": {
+    "url": "https://www.legislation.gov.uk/ukpga/1992/52/schedule/A1/2026-12-11/data.xml",
+    "sha256": "0900dd3e7ca2c315e7ef03d76f5b134d3eb52ae274e4317399bebcf65f5ee9da"
+  },
+  "transitional_groups": [
+    {
+      "number": 1,
+      "wording": "Paragraphs 3, 4, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 66(2)(a), 66(2)(b), 66(3), 66(5)(a), 66(5)(b), 66(5)(c) and 66(5)(d) of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 11 or 12 of Schedule A1 to the 1992 Act (application in the event that employer rejects request for recognition or negotiations fail) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/3",
+        "schedule/6/paragraph/4",
+        "schedule/6/paragraph/6",
+        "schedule/6/paragraph/7",
+        "schedule/6/paragraph/8",
+        "schedule/6/paragraph/11",
+        "schedule/6/paragraph/12",
+        "schedule/6/paragraph/13",
+        "schedule/6/paragraph/14",
+        "schedule/6/paragraph/15",
+        "schedule/6/paragraph/16",
+        "schedule/6/paragraph/17",
+        "schedule/6/paragraph/18",
+        "schedule/6/paragraph/22",
+        "schedule/6/paragraph/23",
+        "schedule/6/paragraph/24",
+        "schedule/6/paragraph/25",
+        "schedule/6/paragraph/26",
+        "schedule/6/paragraph/29",
+        "schedule/6/paragraph/30",
+        "schedule/6/paragraph/31",
+        "schedule/6/paragraph/32",
+        "schedule/6/paragraph/33",
+        "schedule/6/paragraph/66/2/a",
+        "schedule/6/paragraph/66/2/b",
+        "schedule/6/paragraph/66/3",
+        "schedule/6/paragraph/66/5/a",
+        "schedule/6/paragraph/66/5/b",
+        "schedule/6/paragraph/66/5/c",
+        "schedule/6/paragraph/66/5/d"
+      ],
+      "remainder_only": false,
+      "applications": [
+        11,
+        12
+      ]
+    },
+    {
+      "number": 2,
+      "wording": "Paragraphs 5, 9, 10, 19, 20, 21, 27 and 28 of Schedule 6 to the 2025 Act, in so far as not already in force before 30th October 2026, do not apply in cases where an application under paragraph 11 or 12 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/5",
+        "schedule/6/paragraph/9",
+        "schedule/6/paragraph/10",
+        "schedule/6/paragraph/19",
+        "schedule/6/paragraph/20",
+        "schedule/6/paragraph/21",
+        "schedule/6/paragraph/27",
+        "schedule/6/paragraph/28"
+      ],
+      "remainder_only": true,
+      "applications": [
+        11,
+        12
+      ]
+    },
+    {
+      "number": 3,
+      "wording": "Paragraph 35 of Schedule 6 to the 2025 Act does not apply in cases where an application under paragraph 55, 58 or 59 of Schedule A1 to the 1992 Act (application related to type of agreement, method of collective bargaining, or failure to carry out agreement as to a method) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/35"
+      ],
+      "remainder_only": false,
+      "applications": [
+        55,
+        58,
+        59
+      ]
+    },
+    {
+      "number": 4,
+      "wording": "Paragraphs 36, 37, 38, 39, 45, 46 and 66(5)(e) of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 66 or 75 of Schedule A1 to the 1992 Act (application where either party believes bargaining unit is no longer appropriate, or where employer believes that unit has ceased to exist) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/36",
+        "schedule/6/paragraph/37",
+        "schedule/6/paragraph/38",
+        "schedule/6/paragraph/39",
+        "schedule/6/paragraph/45",
+        "schedule/6/paragraph/46",
+        "schedule/6/paragraph/66/5/e"
+      ],
+      "remainder_only": false,
+      "applications": [
+        66,
+        75
+      ]
+    },
+    {
+      "number": 5,
+      "wording": "Paragraphs 40 and 41 of Schedule 6 to the 2025 Act, in so far as not already in force before 30th October 2026, do not apply in cases where an application under paragraph 66 or 75 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/40",
+        "schedule/6/paragraph/41"
+      ],
+      "remainder_only": true,
+      "applications": [
+        66,
+        75
+      ]
+    },
+    {
+      "number": 6,
+      "wording": "Paragraphs 49, 50, 51, 52, 53, 54, 55, 66(2)(c) and 66(4) of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 106, 107 or 112 of Schedule A1 to the 1992 Act (application related to employer’s request to end bargaining arrangements, or workers’ application to end arrangements) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/49",
+        "schedule/6/paragraph/50",
+        "schedule/6/paragraph/51",
+        "schedule/6/paragraph/52",
+        "schedule/6/paragraph/53",
+        "schedule/6/paragraph/54",
+        "schedule/6/paragraph/55",
+        "schedule/6/paragraph/66/2/c",
+        "schedule/6/paragraph/66/4"
+      ],
+      "remainder_only": false,
+      "applications": [
+        106,
+        107,
+        112
+      ]
+    },
+    {
+      "number": 7,
+      "wording": "Paragraphs 47 and 48 of Schedule 6 to the 2025 Act, in so far as not already in force before 30th October 2026, do not apply in cases where an application under paragraph 106, 107 or 112 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/47",
+        "schedule/6/paragraph/48"
+      ],
+      "remainder_only": true,
+      "applications": [
+        106,
+        107,
+        112
+      ]
+    },
+    {
+      "number": 8,
+      "wording": "Paragraphs 56, 57 and 58 of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 128 of Schedule A1 to the 1992 Act (application related to employer’s request to end bargaining arrangements where recognition automatic) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/56",
+        "schedule/6/paragraph/57",
+        "schedule/6/paragraph/58"
+      ],
+      "remainder_only": false,
+      "applications": [
+        128
+      ]
+    },
+    {
+      "number": 9,
+      "wording": "Paragraphs 59 and 60 of Schedule 6 to the 2025 Act, in so far as not already in force before 30th October 2026, do not apply in cases where an application under paragraph 128 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/59",
+        "schedule/6/paragraph/60"
+      ],
+      "remainder_only": true,
+      "applications": [
+        128
+      ]
+    },
+    {
+      "number": 10,
+      "wording": "Paragraphs 61 and 66(5)(f) of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 106, 107, 112 or 128 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/61",
+        "schedule/6/paragraph/66/5/f"
+      ],
+      "remainder_only": false,
+      "applications": [
+        106,
+        107,
+        112,
+        128
+      ]
+    },
+    {
+      "number": 11,
+      "wording": "Paragraphs 62 and 63 of Schedule 6 to the 2025 Act, in so far as not already in force before 30th October 2026, do not apply in cases where an application under paragraph 137 of Schedule A1 to the 1992 Act (workers’ application to end bargaining arrangements where the union is not independent) was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/62",
+        "schedule/6/paragraph/63"
+      ],
+      "remainder_only": true,
+      "applications": [
+        137
+      ]
+    },
+    {
+      "number": 12,
+      "wording": "Paragraphs 64 and 66(5)(g) of Schedule 6 to the 2025 Act do not apply in cases where an application under paragraph 137 of Schedule A1 to the 1992 Act was received by the Central Arbitration Committee before 30th October 2026.",
+      "targets": [
+        "schedule/6/paragraph/64",
+        "schedule/6/paragraph/66/5/g"
+      ],
+      "remainder_only": false,
+      "applications": [
+        137
+      ]
+    }
+  ],
+  "reviewed_transitional_clauses": [
+    {
+      "clause": "regulation/5/1",
+      "wording": "This regulation applies after paragraph 33 of Schedule 6 to the 2025 Act comes into force."
+    },
+    {
+      "clause": "regulation/6/1",
+      "wording": "This regulation applies after paragraphs 56 and 57 of Schedule 6 to the 2025 Act come into force."
+    }
+  ],
+  "regulations_5_and_6": {
+    "regulation/5/2": "Where paragraph 33 applies to an application concerning a declaration that was issued by the Central Arbitration Committee before 30th October 2026, then paragraph 49(1) of Schedule A1 to the 1992 Act is to be read as though the references to paragraphs 116E(5) and 116K(5) of Schedule A1 included references to paragraphs 119D(4) and 119H(5) of Schedule A1 as they stood prior to 30th October 2026.",
+    "regulation/6/2": "Where paragraph 56 applies in relation to an application for derecognition made on or after 30th October 2026 and there was a declaration by the Central Arbitration Committee under paragraph 27D(3) of Schedule A1 to the 1992 Act, then paragraph 122 of Schedule A1 is to be read as though reference to a declaration under paragraph 19P(4) of Schedule A1 included reference to a declaration under paragraph 27D(3) of Schedule A1 as it stood prior to 30th October 2026.",
+    "regulation/6/3": "Where paragraph 57 applies in relation to an application for derecognition made on or after 30th October 2026 and there was a declaration by the Central Arbitration Committee under paragraph 27D(3) of Schedule A1, then paragraph 123 of Schedule A1 to the 1992 Act is to be read as though reference to a declaration under paragraph 19P(4) of Schedule A1 included reference to paragraph 27D(3) as it stood prior to 30th October 2026."
+  },
+  "trigger_effects": {
+    "feed": {
+      "path": "/changes/affected/ukpga/2025/36/data.feed",
+      "total_reported": 965,
+      "unique_entries": 965,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100",
+          "sha256": "63f7ac24dabcc9547f0ba49813415dd47ac41b6f3c1cbef89b8e941ed2f6f84a",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:27.168445Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "395ac5ad2bf935ee7e3ad2dcd18b81a391898352b7a94840fe07cbee6f39e17c",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:32.488729Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "090d9408b3610b2e051a3c2372d8d042dc16c0350f2ba1d859793b5de90a1560",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:37.210174Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "84e291935d3376fbef2b2790a271847ea5a67d3c7d307e04b40572d15c98cfda",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:42.536247Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "8236a01685826973631f3b917956d4f0e99c52109097b4cfc2228a68de0479af",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:47.195733Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "34f93fe0917198cf16e3d36655855313c9e162588455ba169af6dcb6904fe6e9",
+          "start": 501,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:52.208515Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=7",
+          "sha256": "a8ff1609b6b252443515634fac89a3a567e9eb70a54b7f2da74169388f3b73dd",
+          "start": 601,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:57.201892Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=8",
+          "sha256": "13d4f6514e8cc6ffacc943d7c86bba6d1d72ebd706faa4f5426bcabf914532ce",
+          "start": 701,
+          "entries": 100,
+          "updated": "2026-12-11T17:38:02.214225Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=9",
+          "sha256": "67be7c3b9fca5f652a393b36bd60be8f267b33dea0286697cc1a95bcf1d9aaa5",
+          "start": 801,
+          "entries": 100,
+          "updated": "2026-12-11T17:38:07.219669Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=10",
+          "sha256": "406f6aa6ff841472d24a7bd34c9ca4bab5b796b909b51959dfbf66c099ce6167",
+          "start": 901,
+          "entries": 65,
+          "updated": "2026-12-11T17:38:12.216578Z",
+          "effect_entries": 65
+        }
+      ]
+    },
+    "effects": [
+      {
+        "target": "Sch. 6 para. 33",
+        "type": "coming into force",
+        "day": "2026-10-30",
+        "effect_id": "key-359e5ced00abe7dd7a6f07b024912021",
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=8",
+        "sha256": "13d4f6514e8cc6ffacc943d7c86bba6d1d72ebd706faa4f5426bcabf914532ce"
+      },
+      {
+        "target": "Sch. 6 para. 56",
+        "type": "coming into force",
+        "day": "2026-10-30",
+        "effect_id": "key-4e989716f9ce9667af917db901995c15",
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=8",
+        "sha256": "13d4f6514e8cc6ffacc943d7c86bba6d1d72ebd706faa4f5426bcabf914532ce"
+      },
+      {
+        "target": "Sch. 6 para. 57",
+        "type": "coming into force",
+        "day": "2026-10-30",
+        "effect_id": "key-fdab8177d445865df7c7d580a1d3f653",
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=8",
+        "sha256": "13d4f6514e8cc6ffacc943d7c86bba6d1d72ebd706faa4f5426bcabf914532ce"
+      }
+    ]
+  },
+  "time_off_and_equality_clauses": [
+    "The amendments made by section 64 of the 2025 Act do not apply to any employment tribunal claim brought under section 168(4)(a) or section 168A(9)(a) of the 1992 Act (time off for carrying out trade union duties or for union learning representatives) in respect of an employer’s failure to permit an employee to take time off, where the date of the failure occurs before 30th October 2026.",
+    "8 For the purposes of section 168B of the 1992 Act (time off for union equality representatives), the requirements of subsection (3) of that section (notice to employer and training condition) are treated as satisfied in relation to an employee if— a immediately before 30th October 2026, the employee has the function of carrying out any or all of the activities mentioned in section 168B(2) in relation to qualifying members of the trade union and has had that function for a continuous period of six months or more, and b the employee acquired that function by reason of being appointed or elected, in accordance with the rules of the trade union, to carry it out."
+  ],
+  "time_off_and_equality_sources": {
+    "168": {
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/168/2026-12-11/data.xml",
+      "sha256": "fbff56af32b25aed14f1b3d8e29c740eff69374bf69030241e5861040671767e"
+    },
+    "168A": {
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/168A/2026-12-11/data.xml",
+      "sha256": "e942093ea00f834b0dde6e038f18ef54877fb75d43a04f67c2926d972647d1f8"
+    },
+    "168B": {
+      "url": "https://www.legislation.gov.uk/ukpga/1992/52/section/168B/2026-12-11/data.xml",
+      "sha256": "9917c88bf2e3e78c329f9c5433da1313e2a7a873a505e07d88263275359d79f7"
+    }
+  },
+  "january": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/3/made/data.xml",
+      "sha256": "39740643ef2e4e6764eb33359c613869bd2cb3ca5470ad8e39b0167d4d5e6ce2"
+    },
+    "current": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/3/2026-12-11/data.xml",
+      "sha256": "15ab45f285cdce89aa2906e83b500dd916a05d8bb1e2ec14a80c726f5c338053"
+    },
+    "day": "2026-01-06",
+    "scope": "37 In Schedule 6 (trade union recognition)— a paragraph 1, to the extent that it relates to the provisions specified in sub-paragraph (b); b paragraphs 9, 10, 40, 41, 47, 48, 59, 60, 62 and 63, for the purposes of issuing a Code of Practice regarding access and unfair practices during the recognition and derecognition processes by— i ACAS under section 199 of the 1992 Act, or ii the Secretary of State under section 203 of that Act (issue of Codes of Practice by the Secretary of State)."
+  },
+  "april": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/323/made/data.xml",
+      "sha256": "0ea4b56a445aa6af6ed842074880bdbd959827d25ceabb62bd8c7632f92ee373"
+    },
+    "current": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/323/2026-12-11/data.xml",
+      "sha256": "8d6ff6f8f954c31617cd2978f7ea2f6eaecbf6ae995c4c91953400e7574f7dd3"
+    },
+    "day": "2026-04-06",
+    "scope": "27 In Schedule 6 (trade union recognition)— a paragraph 1, to the extent it relates to the provisions specified in sub-paragraphs (b) to (j); b in paragraph 5— i sub-paragraph (1), to the extent it relates to the provisions specified in paragraph (ii); ii sub-paragraphs (3), (4), (6) and (7); c in paragraph 19— i sub-paragraph (1), to the extent it relates to the provisions specified in paragraph (ii); ii sub-paragraphs (3) and (4); d in paragraph 20— i sub-paragraph (1), to the extent it relates to the provisions specified in paragraph (ii); ii sub-paragraph (3); e paragraph 21, to the extent it substitutes a new sub-paragraph (1) in paragraph 36 of Schedule A1 to the 1992 Act; f in paragraph 27— i sub-paragraph (1), to the extent it relates to the provisions specified in paragraph (ii); ii sub-paragraph (3); g paragraph 28, to the extent it substitutes a new sub-paragraph (1) in paragraph 45 of Schedule A1 to the 1992 Act; h paragraph 34; i paragraphs 42 to 44; j paragraph 65."
+  },
+  "lean_facts_sha256": "10991fd5f25524eaf1571fa9941f73842c4ef48e744327d34918c65500c7a781"
+}

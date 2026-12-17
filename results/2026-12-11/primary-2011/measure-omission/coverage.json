@@ -1,0 +1,278 @@
+{
+  "as_of": "2026-12-11",
+  "act": "mwa/2011/7",
+  "approval": "2011-05-10",
+  "start": "2011-07-10",
+  "last_day": "2013-09-30",
+  "first_omitted_day": "2013-10-01",
+  "english_paths": [
+    "mwa/2011/7/section/26",
+    "mwa/2011/7/section/26/1",
+    "mwa/2011/7/section/26/2",
+    "mwa/2011/7/section/26/2/a",
+    "mwa/2011/7/section/26/2/b",
+    "mwa/2011/7/section/26/2/c",
+    "mwa/2011/7/section/26/3",
+    "mwa/2011/7/section/26/4",
+    "mwa/2011/7/section/27",
+    "mwa/2011/7/section/27/1",
+    "mwa/2011/7/section/27/2",
+    "mwa/2011/7/section/27/2/a",
+    "mwa/2011/7/section/27/2/b",
+    "mwa/2011/7/section/27/2/c",
+    "mwa/2011/7/section/27/3",
+    "mwa/2011/7/section/27/3/a",
+    "mwa/2011/7/section/27/3/b",
+    "mwa/2011/7/section/28",
+    "mwa/2011/7/section/28/1",
+    "mwa/2011/7/section/28/1/a",
+    "mwa/2011/7/section/28/1/b",
+    "mwa/2011/7/section/28/2",
+    "mwa/2011/7/section/28/3",
+    "mwa/2011/7/section/29",
+    "mwa/2011/7/section/29/1",
+    "mwa/2011/7/section/29/1/a",
+    "mwa/2011/7/section/29/1/b",
+    "mwa/2011/7/section/29/2",
+    "mwa/2011/7/section/29/3",
+    "mwa/2011/7/section/29/3/a",
+    "mwa/2011/7/section/29/3/b",
+    "mwa/2011/7/section/29/3/c",
+    "mwa/2011/7/section/30",
+    "mwa/2011/7/section/30/1",
+    "mwa/2011/7/section/30/1/a",
+    "mwa/2011/7/section/30/1/b",
+    "mwa/2011/7/section/30/2",
+    "mwa/2011/7/section/30/3"
+  ],
+  "english_rows": 38,
+  "section_counts": {
+    "26": 8,
+    "27": 9,
+    "28": 6,
+    "29": 9,
+    "30": 6
+  },
+  "extent": [
+    "england",
+    "wales"
+  ],
+  "application_marker": [
+    "wales"
+  ],
+  "effect": {
+    "type": "omitted",
+    "attributes": {
+      "AffectingYear": "2013",
+      "RequiresWelshApplied": "true",
+      "AffectingEffectsExtent": "E+W",
+      "AffectedTerritorialApplication": "W",
+      "AffectingClass": "WelshNationalAssemblyAct",
+      "AffectedEffectsExtent": "E+W",
+      "URI": "http://www.legislation.gov.uk/id/effect/key-4b2985482d92645b77f7735ad9e9c7f9",
+      "AffectedNumber": "7",
+      "AffectedClass": "WelshAssemblyMeasure",
+      "AffectedURI": "http://www.legislation.gov.uk/id/mwa/2011/7",
+      "Applied": "true",
+      "WelshAppliedModified": "2023-03-03T11:24:49.055027Z",
+      "EffectId": "key-4b2985482d92645b77f7735ad9e9c7f9",
+      "AffectingProvisions": "Sch. 5 para. 29(6)",
+      "AffectingURI": "http://www.legislation.gov.uk/id/anaw/2013/1",
+      "AffectedYear": "2011",
+      "Modified": "2015-02-13T17:05:05Z",
+      "AppliedModified": "2015-07-13T16:29:19.349+01:00",
+      "AffectedProvisions": "s. 26-30",
+      "Row": "261",
+      "Type": "omitted",
+      "AffectingNumber": "1",
+      "RequiresApplied": "true",
+      "AffectedExtent": "E+W",
+      "WelshApplied": "true"
+    },
+    "id": "key-4b2985482d92645b77f7735ad9e9c7f9",
+    "affected_act": "mwa/2011/7",
+    "affecting_act": "anaw/2013/1",
+    "affected_label": "s. 26-30",
+    "affecting_label": "Sch. 5 para. 29(6)",
+    "affected_refs": [
+      {
+        "tag": "SectionRange",
+        "text": "s. 26-30",
+        "path": "mwa/2011/7/section/26",
+        "up_to": "mwa/2011/7/section/30",
+        "attributes": {
+          "Start": "section-26",
+          "URI": "http://www.legislation.gov.uk/id/mwa/2011/7/section/26",
+          "End": "section-30",
+          "UpTo": "http://www.legislation.gov.uk/id/mwa/2011/7/section/30"
+        }
+      },
+      {
+        "tag": "Section",
+        "text": "s. 26",
+        "path": "mwa/2011/7/section/26",
+        "up_to": "",
+        "attributes": {
+          "Ref": "section-26",
+          "URI": "http://www.legislation.gov.uk/id/mwa/2011/7/section/26"
+        }
+      },
+      {
+        "tag": "Section",
+        "text": "30",
+        "path": "mwa/2011/7/section/30",
+        "up_to": "",
+        "attributes": {
+          "Ref": "section-30",
+          "URI": "http://www.legislation.gov.uk/id/mwa/2011/7/section/30"
+        }
+      }
+    ],
+    "affecting_refs": [
+      {
+        "tag": "Section",
+        "text": "Sch. 5",
+        "path": "anaw/2013/1/schedule/5",
+        "up_to": "",
+        "attributes": {
+          "Ref": "schedule-5",
+          "URI": "http://www.legislation.gov.uk/id/anaw/2013/1/schedule/5"
+        }
+      },
+      {
+        "tag": "Section",
+        "text": "para. 29(6)",
+        "path": "anaw/2013/1/schedule/5/paragraph/29/6",
+        "up_to": "",
+        "attributes": {
+          "Ref": "schedule-5-paragraph-29-6",
+          "URI": "http://www.legislation.gov.uk/id/anaw/2013/1/schedule/5/paragraph/29/6"
+        }
+      }
+    ],
+    "affected_path": null,
+    "affecting_path": null,
+    "savings": [],
+    "commencement_authority_refs": [
+      {
+        "tag": "Section",
+        "text": "s. 100(4)",
+        "path": "anaw/2013/1/section/100/4",
+        "up_to": "",
+        "attributes": {
+          "Ref": "section-100-4",
+          "URI": "http://www.legislation.gov.uk/id/anaw/2013/1/section/100/4"
+        }
+      }
+    ],
+    "stages": [
+      {
+        "attributes": {
+          "Applied": "false",
+          "WelshApplied": "false",
+          "Prospective": "true",
+          "Qualification": ""
+        },
+        "day": "",
+        "invalid_date": false,
+        "prospective": true,
+        "qualification": "unspecified",
+        "additional_scope": true,
+        "result": "undatedProspective",
+        "commencing_refs": [],
+        "commencing_savings": []
+      },
+      {
+        "attributes": {
+          "CommencingURI": "http://www.legislation.gov.uk/id/wsi/2013/1800",
+          "CommencingClass": "WelshStatutoryInstrument",
+          "Date": "2013-10-01",
+          "Applied": "true",
+          "WelshApplied": "true",
+          "Qualification": "wholly in force",
+          "CommencingYear": "2013",
+          "CommencingNumber": "1800",
+          "Comments": "Part 2 of Schedule 5"
+        },
+        "day": "2013-10-01",
+        "invalid_date": false,
+        "prospective": false,
+        "qualification": "whole",
+        "additional_scope": true,
+        "result": "datedQualifiedStage",
+        "commencing_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 3(j)",
+            "path": "wsi/2013/1800/article/3/j",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-3-j",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2013/1800/article/3/j"
+            }
+          }
+        ],
+        "commencing_savings": []
+      }
+    ]
+  },
+  "classification": "omittedSubjectToSavings",
+  "in_force_denominator": null,
+  "annual_ledger_hashes": {
+    "provisions.jsonl.gz": "1e0c5bdf3c4e83a36ec6f492c46f6586e7ddcbab8be23087d4f97a7502397248",
+    "lifecycle.jsonl.gz": "c36941f1685bafbb83dc4d54688d2b3717b86ecd4daec9b96f4b11771c7c4889",
+    "changes.jsonl.gz": "2be3f8f1c9625bd4bc5d95eb676f65bafabd943997eee12d70d878596063cebd"
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/anaw/2013/1/2026-12-11/data.xml": "0b2be5abc42fb480e2795dcbf843871e6e11db9d7f7907c81c2f1c142bb1f66c",
+    "https://www.legislation.gov.uk/anaw/2013/1/enacted/data.xml": "508ab70cc646579772c8f81c3d077cd479d0133323d18676d16a54b1fc6b5394",
+    "https://www.legislation.gov.uk/anaw/2013/1/enacted/welsh/data.xml": "a729cdc6f8e6b894e1b0e801b37b52a16c6e0edddac56d6f01ab4d0f827b14f0",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100": "708167fa7cd04ab809697c77a3a18e3dd0365fd7d69d0679844ccf60c38638e6",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100&sort=modified&page=2": "d0e6fb3ed3464a73d37c1ed2e19f821884ce63eb44d72cc77e7eb22fce80444b",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100&sort=modified&page=3": "b90596579cf9478536f750a7f230513e589a01f153b029d293477717d9c42c9d",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100&sort=modified&page=4": "b9d9430e7d515492eed4e0a783c8274a12a1feafb6dc05b75342847de1ddb1f4",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100&sort=modified&page=5": "cd31454e72c5c85b26a7735d6918861e08b63dbcb1b5301777f4f043d6cdd646",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/1/data.feed?results-count=100&sort=modified&page=6": "e08918e2642ba65b2e2efa7b9b9027c6a94d23daca24a9aa8441f3cdfa91d6f5",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2011/7/data.feed?results-count=100": "41e2d656a418934de66ae264200a37db19d9958bfcec77ca4df9d9cb60bdb9f5",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/1000/data.feed?results-count=100": "5db08493e4955ff1309ceea25d29664f99a2d3759b769bd488b7028469f8379c",
+    "https://www.legislation.gov.uk/changes/affected/wsi/2013/1800/data.feed?results-count=100": "e0b1fdf501052f16837ddc708d7b3ead260a8b8cc4f2085b752a7efb05c49825",
+    "https://www.legislation.gov.uk/mwa/2011/7/2013-09-30/data.xml": "7ca95f743d77353e49a793fca9fef560a94e22979b0feb91d311f217a961d935",
+    "https://www.legislation.gov.uk/mwa/2011/7/2013-10-01/data.xml": "5bf46f307090ffafdc63a96b7698af1458823a992be1b04ad5f750801827eb08",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/data.xml": "b6ac3fa551c5add13466fba9989f1c4ec50ada686caed12ee95022a310121a27",
+    "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/welsh/data.xml": "88450df4b7f690a1abd95b7688ff200c90a58a0b453228dcbb7ac8ac841949e7",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/data.xml": "f791950b652cc8b9ff0dcdbfebe865c13317b43ae4970f9ce50d2677f22fbc1e",
+    "https://www.legislation.gov.uk/mwa/2011/7/enacted/welsh/data.xml": "d092793cdd9d297abf76aef895b82308a82543eecd2f69109cdbdca84c36ec02",
+    "https://www.legislation.gov.uk/ukpga/1978/30/2013-10-01/data.xml": "982e1b9250793a89213af06c02573b615f2808567c806c5d23d60431f19529c9",
+    "https://www.legislation.gov.uk/ukpga/2006/32/2013-03-04/data.xml": "2a6f7e85d7a2c4f68f616f68aa82bca0568c2c33b6226da6cb36885601e5f0bd",
+    "https://www.legislation.gov.uk/wsi/2013/1000/made/data.xml": "b7eac2f2e6142c4ff36a0999e70ff5d8b3243ec31e4c209816a30ba0eba1c413",
+    "https://www.legislation.gov.uk/wsi/2013/1800/made/data.xml": "2fd01288c21edf796e792163c2ce6ddbb697a8363504297d57efb9819e7edc82",
+    "https://www.legislation.gov.uk/wsi/2013/1800/made/welsh/data.xml": "36d0fa3addb21205bcf8baa58f9a1b796db554fd4d2a1839147a3054af560bbb"
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2011/welsh-measures/sources.json": "777b46091418066138cfc518d276a93205ad056528975753dc4b25fa603b99ff",
+    "results/2026-12-11/primary-2011/primary-timing/coverage.json": "5dd6d166c3a35f1e64728c95706ec97553b74805b543b48a9ef8988491c43162",
+    "results/2026-12-11/primary-2011/welsh-orders/sources.json": "f942ac05742cfd10d648faeba9d47c26258b1f835f6979a62670eb1dd6398386",
+    "results/2026-12-11/primary-2011/welsh-orders/coverage.json": "007886f4804ca1f1079d096add9ec1d99462516b9123d1ae186f426d457970fa",
+    "audit/measure_scope_2011.py": "3231837be68da8b2903e04290677b376f07c1f29c7e1991bf789f465f3c35370",
+    "audit/welsh_orders_2011.py": "3204373b87a37460486cb50e702f7272f0292ba656d8e399329b7b3911de7e39",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_lifecycle.py": "bd30bf9662a4dba7e0f7381f05643ea38b4730553279e2c7968971c2a0c17eba",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+    "UKLaw/Interpretation/ProvisionAssessment.lean": "6dbe59b519da70b7da3c0e2e3c57d779795da601549640efb3c7f38bd0473c54",
+    "audit/measure_omission_2011.py": "d40088ed4441a5cf23fbb814baeda9edc71d9d84b689b3fefbce83d9c61dd37f",
+    "audit/primary_2024_events.py": "f83bedc78340c8fe69da4d8396110a421405b89770e86a238ff20855c38a88c8",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "results/2026-12-11/primary-2011/provision-assessment/coverage.json": "e0554845d5d0b6578532173c569ec79068e52ea79c328ed1a9ab2b2bf8a4b636"
+  },
+  "proof_sha256": "3785b5aa8450fba3c18eb514e68d101b3dc4a22234e859599f0ad4abd74786c2",
+  "report_sha256": "f163ee036e8d63d4cb43d7ead4a765ff3b987af86312273d9eddbfc00af22fc3"
+}

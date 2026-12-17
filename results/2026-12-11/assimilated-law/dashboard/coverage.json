@@ -1,0 +1,1241 @@
+{
+  "dashboard": {
+    "url": "https://assets.publishing.service.gov.uk/media/6a55eabd1228eb26a4cab8d9/reul_dashboard_update_december_2025_June_2026.csv",
+    "sha256": "a096295ed29e8b5609243ca98fc50f1efc375813008f2f293b10a88d76fb6b0f",
+    "as_of": "2026-06-23",
+    "report": "https://assets.publishing.service.gov.uk/media/6a54b938c3d64d94cacab81a/assimilated_law_parliamentary_report_december_2025_to_june_2026.pdf#page=13",
+    "rows": 6921,
+    "labels": {
+      "Unchanged": 4221,
+      "Amended": 929,
+      "Repealed": 1634,
+      "Replaced": 62,
+      "Expired": 75
+    },
+    "financial_notes": {
+      "Unchanged": 349,
+      "Amended": 0,
+      "Repealed": 2,
+      "Replaced": 0,
+      "Expired": 0
+    }
+  },
+  "schedule_title_matches": {
+    "schedule_rows": 587,
+    "unique": 228,
+    "multiple": 0,
+    "no_match": 359
+  },
+  "case": {
+    "dashboard_row": 6148,
+    "item": "uksi/2019/335",
+    "appointment": "uksi/2026/1266",
+    "provision": "regulation/2",
+    "extent_of_revocation": "part/5",
+    "appointed_day": "2027-01-01",
+    "scope_wording": "in Part 2 (subordinate legislation) of Schedule 1 (revocation of assimilated law relating to financial services), the revocation of Part 5 of the Over the Counter Derivatives, Central Counterparties and Trade Repositories (Amendment, etc., and Transitional Provision) (EU Exit) Regulations 2019.",
+    "published_editions": [
+      {
+        "edition_requested": "2026-12-11",
+        "published_text": [
+          "regulation-79",
+          "regulation-80",
+          "regulation-81",
+          "regulation-82",
+          "regulation-83",
+          "regulation-84"
+        ],
+        "url": "https://www.legislation.gov.uk/uksi/2019/335/part/5/2026-12-11/data.xml"
+      },
+      {
+        "edition_requested": "2027-01-01",
+        "published_text": [
+          "regulation-79",
+          "regulation-80",
+          "regulation-81",
+          "regulation-82",
+          "regulation-83",
+          "regulation-84"
+        ],
+        "url": "https://www.legislation.gov.uk/uksi/2019/335/part/5/2027-01-01/data.xml"
+      }
+    ]
+  },
+  "official_sources": {
+    "https://www.legislation.gov.uk/uksi/data.feed?title=Financial+Services+and+Markets+Act+2023+%28Commencement&results-count=100": "f99e355a90616789433f65e5ada3a782f9d7b7621dcd0f9ee85387a56cd665f2",
+    "https://www.legislation.gov.uk/uksi/2026/1266/made/data.xml": "90f6d2a12ca55d74918ccfd03d8d7b858b61659457b4617a9dd5b3c71b4c1999",
+    "https://www.legislation.gov.uk/uksi/2026/682/made/data.xml": "1d67b1658f8d421fa02feeeee181b7c7a791327e2d50e970e65b68350b712faa",
+    "https://www.legislation.gov.uk/uksi/2026/587/made/data.xml": "5b73f1345253f8ff86984265b5d797d153f497bea49a7811301d10fcb0d5c210",
+    "https://www.legislation.gov.uk/uksi/2026/174/made/data.xml": "a93f65a6beb4bbd550a02cc301de74f63efe1ad12bff627fe85a587c62c3a480",
+    "https://www.legislation.gov.uk/uksi/2026/45/made/data.xml": "2710e28f05d7d03fc4585a0eab7253833192532f1aa4ce115d694c994bbde0df",
+    "https://www.legislation.gov.uk/uksi/2025/1293/made/data.xml": "d448aa5c186cd3d2839e6d5537218a524be0185db8ceeda082635e38100f3794",
+    "https://www.legislation.gov.uk/uksi/2025/1078/made/data.xml": "c3c0064e665c2cd43adecb95a303bd61e8f11d1c3cebf8ea722d352d25030abf",
+    "https://www.legislation.gov.uk/uksi/2025/873/made/data.xml": "3a6e3de779326fedd633ab7004fe78b720739c71a0ecae53ec36ae0d7716746e",
+    "https://www.legislation.gov.uk/uksi/2025/572/made/data.xml": "1de0b509cf43f4e2b5471630f3bf2c900318d400dbe09f9f27f59030c805f26d",
+    "https://www.legislation.gov.uk/uksi/2024/1071/made/data.xml": "69fd6c4a5cbfc196f1481f4718e4687dec06f0c4ad96943d724139a2ad4601f7",
+    "https://www.legislation.gov.uk/uksi/2024/891/made/data.xml": "03f3a5ecf78a289876241288fa37762a38165be21f54ae5c87f8b2c926686e81",
+    "https://www.legislation.gov.uk/uksi/2024/620/made/data.xml": "a526a90e3422ee86f26f3f2b3a3da6130df43e8b1beb53e98cda314d745be5db",
+    "https://www.legislation.gov.uk/uksi/2024/250/made/data.xml": "9559bbdbe8434ba82eacf698c91c837cdab7f4add64b74c83b574e1acb39a140",
+    "https://www.legislation.gov.uk/uksi/2023/1382/made/data.xml": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc",
+    "https://www.legislation.gov.uk/uksi/2023/937/made/data.xml": "209df3873a94d7750441aae1d6877ee91597d41f85bec552560bd8d08c9c20a1",
+    "https://www.legislation.gov.uk/uksi/2023/936/made/data.xml": "1a8ce102bfa1a91d6cdf1bbe3a94d0bd1d1ae73e7678e06ee8bf07a429537eae",
+    "https://www.legislation.gov.uk/uksi/2023/779/made/data.xml": "c32dcc0c26cec978f2faec8c36c4ddfb380bf86419a8af9a6ba2767ac128e2ee",
+    "https://www.legislation.gov.uk/ukpga/2023/29/schedule/1/2026-12-11/data.xml": "83496a500be113ef0a209aa05777ef140754f1d7560a30eeffffc6575c27c65b",
+    "https://www.legislation.gov.uk/ukpga/2023/29/section/1/2026-12-11/data.xml": "554b938938c3402e2b7788f6dce002d0c11fc0a8ad7b1fdfb4f93fc732e52f78",
+    "https://www.legislation.gov.uk/ukpga/2023/29/section/86/2026-12-11/data.xml": "087ae5ffe9c7e22fa112c452f8f41c023491c1a9c2ad595e6bd5b6833b4f6012",
+    "https://www.legislation.gov.uk/uksi/2019/335/part/5/2026-12-11/data.xml": "c82cbd3d2d6a43f5cb503b9928dae3cd06f8f9c861e0cb5bde2423b0dd60401a",
+    "https://www.legislation.gov.uk/uksi/2019/335/part/5/2027-01-01/data.xml": "0e10c1fcc5f2b5ab896bc9a5c8a7dc0b202bbeaf367bd8fc79cbc30465edc476"
+  },
+  "named_appointments": [
+    {
+      "item": "uksi/2026/1266",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1266/made/data.xml",
+      "sha256": "90f6d2a12ca55d74918ccfd03d8d7b858b61659457b4617a9dd5b3c71b4c1999"
+    },
+    {
+      "item": "uksi/2026/682",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026",
+      "url": "https://www.legislation.gov.uk/uksi/2026/682/made/data.xml",
+      "sha256": "1d67b1658f8d421fa02feeeee181b7c7a791327e2d50e970e65b68350b712faa"
+    },
+    {
+      "item": "uksi/2026/587",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 14) Regulations 2026",
+      "url": "https://www.legislation.gov.uk/uksi/2026/587/made/data.xml",
+      "sha256": "5b73f1345253f8ff86984265b5d797d153f497bea49a7811301d10fcb0d5c210"
+    },
+    {
+      "item": "uksi/2026/174",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 13) Regulations 2026",
+      "url": "https://www.legislation.gov.uk/uksi/2026/174/made/data.xml",
+      "sha256": "a93f65a6beb4bbd550a02cc301de74f63efe1ad12bff627fe85a587c62c3a480"
+    },
+    {
+      "item": "uksi/2026/45",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026",
+      "url": "https://www.legislation.gov.uk/uksi/2026/45/made/data.xml",
+      "sha256": "2710e28f05d7d03fc4585a0eab7253833192532f1aa4ce115d694c994bbde0df"
+    },
+    {
+      "item": "uksi/2025/1293",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 10 and Saving Provisions) (Amendment) Regulations 2025",
+      "url": "https://www.legislation.gov.uk/uksi/2025/1293/made/data.xml",
+      "sha256": "d448aa5c186cd3d2839e6d5537218a524be0185db8ceeda082635e38100f3794"
+    },
+    {
+      "item": "uksi/2025/1078",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+      "url": "https://www.legislation.gov.uk/uksi/2025/1078/made/data.xml",
+      "sha256": "c3c0064e665c2cd43adecb95a303bd61e8f11d1c3cebf8ea722d352d25030abf"
+    },
+    {
+      "item": "uksi/2025/873",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 10 and Saving Provisions) Regulations 2025",
+      "url": "https://www.legislation.gov.uk/uksi/2025/873/made/data.xml",
+      "sha256": "3a6e3de779326fedd633ab7004fe78b720739c71a0ecae53ec36ae0d7716746e"
+    },
+    {
+      "item": "uksi/2025/572",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 9) Regulations 2025",
+      "url": "https://www.legislation.gov.uk/uksi/2025/572/made/data.xml",
+      "sha256": "1de0b509cf43f4e2b5471630f3bf2c900318d400dbe09f9f27f59030c805f26d"
+    },
+    {
+      "item": "uksi/2024/1071",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 8) Regulations 2024",
+      "url": "https://www.legislation.gov.uk/uksi/2024/1071/made/data.xml",
+      "sha256": "69fd6c4a5cbfc196f1481f4718e4687dec06f0c4ad96943d724139a2ad4601f7"
+    },
+    {
+      "item": "uksi/2024/891",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 7) Regulations 2024",
+      "url": "https://www.legislation.gov.uk/uksi/2024/891/made/data.xml",
+      "sha256": "03f3a5ecf78a289876241288fa37762a38165be21f54ae5c87f8b2c926686e81"
+    },
+    {
+      "item": "uksi/2024/620",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 6) Regulations 2024",
+      "url": "https://www.legislation.gov.uk/uksi/2024/620/made/data.xml",
+      "sha256": "a526a90e3422ee86f26f3f2b3a3da6130df43e8b1beb53e98cda314d745be5db"
+    },
+    {
+      "item": "uksi/2024/250",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 5) Regulations 2024",
+      "url": "https://www.legislation.gov.uk/uksi/2024/250/made/data.xml",
+      "sha256": "9559bbdbe8434ba82eacf698c91c837cdab7f4add64b74c83b574e1acb39a140"
+    },
+    {
+      "item": "uksi/2023/1382",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 4 and Transitional and Saving Provisions) (Amendment) Regulations 2023",
+      "url": "https://www.legislation.gov.uk/uksi/2023/1382/made/data.xml",
+      "sha256": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc"
+    },
+    {
+      "item": "uksi/2023/937",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 3) (Amendment) Regulations 2023",
+      "url": "https://www.legislation.gov.uk/uksi/2023/937/made/data.xml",
+      "sha256": "209df3873a94d7750441aae1d6877ee91597d41f85bec552560bd8d08c9c20a1"
+    },
+    {
+      "item": "uksi/2023/936",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 2 and Transitional Provisions) Regulations 2023",
+      "url": "https://www.legislation.gov.uk/uksi/2023/936/made/data.xml",
+      "sha256": "1a8ce102bfa1a91d6cdf1bbe3a94d0bd1d1ae73e7678e06ee8bf07a429537eae"
+    },
+    {
+      "item": "uksi/2023/779",
+      "title": "The Financial Services and Markets Act 2023 (Commencement No. 1) Regulations 2023",
+      "url": "https://www.legislation.gov.uk/uksi/2023/779/made/data.xml",
+      "sha256": "c32dcc0c26cec978f2faec8c36c4ddfb380bf86419a8af9a6ba2767ac128e2ee"
+    }
+  ],
+  "model_sha256": "a342b04f3f81043a1080ff6320c5ded1a1819e9749aee4c318fa93b7f159b548",
+  "proof_batches": [
+    {
+      "file": "Catalogue01.lean",
+      "sha256": "af6e9fd043e7d1639ea8306744123448e648c81208618891cb6e4f6ced329834",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 48,
+        "Amended": 53,
+        "Repealed": 14,
+        "Replaced": 12,
+        "Expired": 1
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue02.lean",
+      "sha256": "946629c96c48acc184738e22a9f06d4d91627a68e57add2679f489d11025c376",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 87,
+        "Amended": 34,
+        "Repealed": 4,
+        "Replaced": 3,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue03.lean",
+      "sha256": "ff4d7fcf704058142d84751a7045bff2b955196c0730b56d6f8f283d58b38147",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 96,
+        "Amended": 9,
+        "Repealed": 19,
+        "Replaced": 2,
+        "Expired": 2
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue04.lean",
+      "sha256": "cd55410718f30bd3b4f89bb58ec0174652cd26e11bfe552ddff44b1fc682e770",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 28,
+        "Amended": 73,
+        "Repealed": 14,
+        "Replaced": 0,
+        "Expired": 13
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue05.lean",
+      "sha256": "48897acf24465b14080ee80117f8a97e8571549a7ce9ff6e4672348a5fb9b4d0",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 50,
+        "Amended": 39,
+        "Repealed": 39,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue06.lean",
+      "sha256": "4117df3e5b9f82e78d8191455505cfcb88d820806512073410ea5eda6b1ba994",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 70,
+        "Amended": 23,
+        "Repealed": 35,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue07.lean",
+      "sha256": "383bb76debd49bcafa6f97d2c1da0de3f6cba6bfcaf78aafc3ca307e7580a56d",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 62,
+        "Amended": 23,
+        "Repealed": 43,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue08.lean",
+      "sha256": "c069fd5ddfb4e2b2a54b41f58b9ea2fa6313ed7391df562b6170b4e20924e064",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 67,
+        "Amended": 17,
+        "Repealed": 44,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue09.lean",
+      "sha256": "ae09beff674bc9321f0cf69d9f3b39256967874d9e66d8756dead2a666df2297",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 63,
+        "Amended": 14,
+        "Repealed": 51,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue10.lean",
+      "sha256": "a4c53092a79e6e3c2bb16770df90703f26dd94bd9a1b3dbaa9849dbb29f48045",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 45,
+        "Amended": 10,
+        "Repealed": 73,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue11.lean",
+      "sha256": "8555ee744277c3e83f9abb0fdbf7addb2dfd627aeccff4736806bdbe1a395e0f",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 81,
+        "Amended": 7,
+        "Repealed": 40,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue12.lean",
+      "sha256": "f67b591607221be4de8273784aeece5267233fdc0f71e9f30a3aa09497dd4ee8",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 99,
+        "Amended": 23,
+        "Repealed": 6,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue13.lean",
+      "sha256": "61cdb8854f60fb73513d0de051ce70fc4a9849a2fa8636c46e9559751704b230",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 59,
+        "Amended": 16,
+        "Repealed": 53,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue14.lean",
+      "sha256": "70251a8563173dd6fe6417b02816415416b24c2b94d733db90ea679dceeb4cc7",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 59,
+        "Amended": 40,
+        "Repealed": 29,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue15.lean",
+      "sha256": "b2bc03b15e963ce54e021ba081b3c530441353d816dd7715b03a47e31f58feab",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 44,
+        "Amended": 33,
+        "Repealed": 51,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue16.lean",
+      "sha256": "ad9ed33006a194723a014c944d86dc1898b79cd5d268b645657b59db53ebcd0c",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 64,
+        "Amended": 23,
+        "Repealed": 41,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue17.lean",
+      "sha256": "cb495aca69055ec4c72d64f7a994db3d306aff2ee093c98d5cd05821cdaea48c",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 87,
+        "Amended": 12,
+        "Repealed": 29,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue18.lean",
+      "sha256": "00f161e06bcdc0975f6a84f72902cd44227db53e365be351cc5ef08c9c5f5197",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 68,
+        "Amended": 5,
+        "Repealed": 55,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue19.lean",
+      "sha256": "ad882105da1fdb696bda4ba6070671b3fca82753a07ac667851b39ead9f22faf",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 52,
+        "Amended": 6,
+        "Repealed": 70,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue20.lean",
+      "sha256": "a03fe67c89f782900053c6cca692cede69aecd999863b224f8279213b55b11d4",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 57,
+        "Amended": 21,
+        "Repealed": 49,
+        "Replaced": 1,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue21.lean",
+      "sha256": "7ede09aeb32398ff4094fe7381aedddfaab11f77f831cd2807896b206f2bb685",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 75,
+        "Amended": 7,
+        "Repealed": 29,
+        "Replaced": 17,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue22.lean",
+      "sha256": "d2320920b29b43bf867e9a02b945b21a9bd27869bb4213dedfefd4243f7cc3ce",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 95,
+        "Amended": 4,
+        "Repealed": 24,
+        "Replaced": 1,
+        "Expired": 4
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue23.lean",
+      "sha256": "733d364891334276c1d2f2f081aa7a376e933747ed412c30bd5e099de1ca5fd5",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 58,
+        "Amended": 24,
+        "Repealed": 46,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue24.lean",
+      "sha256": "7932439090a8b74a6bc56f5e847c2e17815551bf596f116b8f8cafb543635be1",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 103,
+        "Amended": 10,
+        "Repealed": 11,
+        "Replaced": 4,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue25.lean",
+      "sha256": "32cc62939f6eb31b9b2b01b46e8aa14042a4f041cf054d8f1c4fe2db622b1f28",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 40,
+        "Amended": 42,
+        "Repealed": 6,
+        "Replaced": 0,
+        "Expired": 40
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue26.lean",
+      "sha256": "5490a660f4387d11ea8f0ef878d3cbfa6f8296e16a4ea8aae0cba4b7422eba47",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 116,
+        "Amended": 12,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue27.lean",
+      "sha256": "8ae83c6c5a518f28ead314b957343582eab6fb599ea88a8508c7f03a4aa2ff3f",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 99,
+        "Amended": 25,
+        "Repealed": 4,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue28.lean",
+      "sha256": "9478719fff97e270a396e01977f240884a865d4a22af2bec4d7d2a659a1c7cbb",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 51,
+        "Amended": 25,
+        "Repealed": 43,
+        "Replaced": 9,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue29.lean",
+      "sha256": "22820d5018ec5cc5121fa09d2e057ac7525ffffbe62ec256d9103a33bee1c436",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 88,
+        "Amended": 16,
+        "Repealed": 22,
+        "Replaced": 1,
+        "Expired": 1
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue30.lean",
+      "sha256": "cfd5c0b2cc6e362e86752fab3498689fb466a1e757e1ab25d5b42dfb246c9087",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 64,
+        "Amended": 5,
+        "Repealed": 59,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue31.lean",
+      "sha256": "0ce3fc6ec8b63c77a3a50dc713d91b452e1ff14adbc712c2b866eaf58ffa3f81",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 67,
+        "Amended": 41,
+        "Repealed": 20,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue32.lean",
+      "sha256": "34176c1a46cf10252c9ec34764a39eb0695ddc4534d183e1f3ef1f25cadd7a29",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 93,
+        "Amended": 8,
+        "Repealed": 14,
+        "Replaced": 1,
+        "Expired": 12
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue33.lean",
+      "sha256": "9beacb4d07d4153bbde03092431dd683ffa1e0216cc221c77501a9d7e24fd38c",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 112,
+        "Amended": 14,
+        "Repealed": 2,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue34.lean",
+      "sha256": "a067816112684c821701a5748628d178fb571008310409c46c70695e9683ff09",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 81,
+        "Amended": 33,
+        "Repealed": 14,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue35.lean",
+      "sha256": "fcc900fc749cb6415b37b0dc8faea54ea9d9cb0a5a35100a0a48ae9e2fe99a4e",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 102,
+        "Amended": 16,
+        "Repealed": 7,
+        "Replaced": 3,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue36.lean",
+      "sha256": "7401fd54ba160a2d4bbda9cf407113f44b8fed5974987b3fd628d88e5bc305d8",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 116,
+        "Amended": 2,
+        "Repealed": 9,
+        "Replaced": 1,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue37.lean",
+      "sha256": "4caace80db64e6748e7af566ae9418591d7cc5c9dff51b3f1bc4f02d9dc403c4",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 125,
+        "Amended": 3,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue38.lean",
+      "sha256": "cca92564b7297b34805af4260f4a42207d7190fe51e32d39d8daa317dd249872",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 121,
+        "Amended": 6,
+        "Repealed": 1,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue39.lean",
+      "sha256": "adc5b7734b4a0575f19cf4f6572734ca19404e1feb48428de96e04c6ff9d7a57",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 109,
+        "Amended": 10,
+        "Repealed": 8,
+        "Replaced": 1,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue40.lean",
+      "sha256": "f1477f5bc60234ff037bc8f51e8457586559c671322730f0fd7017577a51519c",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 128,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue41.lean",
+      "sha256": "edea0a6b6e8dff083d68c1823d6693ff1243201f3b4f8366b8844ca5ec59110e",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 92,
+        "Amended": 4,
+        "Repealed": 32,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue42.lean",
+      "sha256": "644b8e72eb50bf9b45d3785e068747d25e08feb4b4df7fd8022941d3310c097d",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 76,
+        "Amended": 25,
+        "Repealed": 26,
+        "Replaced": 0,
+        "Expired": 1
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue43.lean",
+      "sha256": "891874faa9a0f895804c0a2c99d076774453bc9942d26101cb5ce36c1cad6ae4",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 89,
+        "Amended": 20,
+        "Repealed": 18,
+        "Replaced": 1,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue44.lean",
+      "sha256": "b2225fa59b274ae7dad5733f88fa87cc2e9f7d9fe0e5ddb8f36bffd168f5dfd3",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 121,
+        "Amended": 3,
+        "Repealed": 4,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue45.lean",
+      "sha256": "711ef9e75dcba8a3dfcef439fc2015373537a3c2b4bf5fe53d6ba1009906985c",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 103,
+        "Amended": 12,
+        "Repealed": 12,
+        "Replaced": 1,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue46.lean",
+      "sha256": "77520d680bc6b742675f8847f050a35dec9b32202219795d96c58bb3cf091483",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 72,
+        "Amended": 0,
+        "Repealed": 56,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 68,
+        "Amended": 0,
+        "Repealed": 2,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue47.lean",
+      "sha256": "f0f426c9cf1fbd41151a4f7709ee48f4641242532e72c62df650822e0ff581b3",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 100,
+        "Amended": 0,
+        "Repealed": 28,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 100,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue48.lean",
+      "sha256": "7bf616af4bb69a8442de6628963c751048487b57c7747e6151d6d38a6defae99",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 64,
+        "Amended": 0,
+        "Repealed": 64,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 64,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue49.lean",
+      "sha256": "5e03e6214f31e44c533d5216efdfad71852da52498e68d71b79f01cb633b204f",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 50,
+        "Amended": 0,
+        "Repealed": 78,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 40,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue50.lean",
+      "sha256": "eb062e03905f262f19daa85df4180716a8045d5d45cd7e35fc5dc9e738556caa",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 48,
+        "Amended": 0,
+        "Repealed": 80,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 48,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue51.lean",
+      "sha256": "45180ce51fd3182050be5b448955add4c7a5b22888200579cce2c990519f351f",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 29,
+        "Amended": 0,
+        "Repealed": 99,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 29,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue52.lean",
+      "sha256": "7376bcdef53a9f4823e235e802c3ff82db031bdc1941b7390727b1db36b67cda",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 52,
+        "Amended": 34,
+        "Repealed": 42,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue53.lean",
+      "sha256": "191c3dd71ffe7b6e7bb58e5be17c7f5f4ee229e90cb76ede48262c146868ee0e",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 119,
+        "Amended": 8,
+        "Repealed": 1,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue54.lean",
+      "sha256": "4cb495b8f878c408d5c1004c8dec5fccac94b2a888329421827d636d893c0661",
+      "rows": 128,
+      "label_counts": {
+        "Unchanged": 68,
+        "Amended": 39,
+        "Repealed": 16,
+        "Replaced": 4,
+        "Expired": 1
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    },
+    {
+      "file": "Catalogue55.lean",
+      "sha256": "6453fed2afcc4fbb729e68a4da58b74af7c328aabcee68e6cf616790dc5396d7",
+      "rows": 9,
+      "label_counts": {
+        "Unchanged": 9,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      },
+      "financial_notes": {
+        "Unchanged": 0,
+        "Amended": 0,
+        "Repealed": 0,
+        "Replaced": 0,
+        "Expired": 0
+      }
+    }
+  ]
+}

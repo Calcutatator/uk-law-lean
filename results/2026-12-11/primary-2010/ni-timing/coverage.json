@@ -1,0 +1,4482 @@
+{
+  "year": 2010,
+  "inventory_sha256": "2283a9b820c253a86af36578414482ac4ab7941fc5853711ee82e32497b2d4a2",
+  "acts": {
+    "nia/2010/1": {
+      "act": "nia/2010/1",
+      "title": "Diseases of Animals Act (Northern Ireland) 2010",
+      "day": "2010-01-22",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/1/enacted/data.xml",
+        "sha256": "7d7f3eeb7ae05442dc165e2dfe03a11ff24c3c6f7a2f0578d340b912211d6a7b"
+      },
+      "clauses": {
+        "section/22/1": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "schedule/3",
+            "section/1",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/2",
+            "section/20",
+            "section/21",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "This Act, except this section and section 23, shall come into operation on such day or days as the Department of Agriculture and Rural Development may by order appoint."
+        }
+      },
+      "default": {
+        "scope": [
+          "section/22",
+          "section/23"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-01-22/data.xml",
+        "day": "2010-01-22"
+      },
+      "limits": [
+        "Section 22(2) permits transitional provisions."
+      ],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-01-22",
+          "roots": [
+            "section/22",
+            "section/23"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {
+        "section/22/1": "This Act, except this section and section 23, shall come into operation on such day or days as the Department of Agriculture and Rural Development may by order appoint.",
+        "section/22/2": "An order made under subsection (1) may contain such transitional provisions as appear to the Department of Agriculture and Rural Development to be necessary or expedient in connection with the provisions brought into operation by the order."
+      },
+      "mixed_or_qualified": [],
+      "sections": 23,
+      "schedules": 3,
+      "addresses": 69,
+      "counts": {
+        "byOrder": 65,
+        "statutoryDefault": 4
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 15
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/2": {
+      "act": "nia/2010/2",
+      "title": "Goods Vehicles (Licensing of Operators) Act (Northern Ireland) 2010",
+      "day": "2010-01-22",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/2/enacted/data.xml",
+        "sha256": "49a3580346be6fc9475f9d9d1dee9f73aa7d13d41dc3695cedce5d7c4baacddf"
+      },
+      "clauses": {
+        "section/60/1": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 0,
+          "route": "assent",
+          "day": "2010-01-22",
+          "scope": [
+            "section/54",
+            "section/57",
+            "section/58",
+            "section/60",
+            "section/61"
+          ],
+          "text": "The following provisions of this Act come into operation on Royal Assent—"
+        },
+        "section/60/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "schedule/3",
+            "schedule/4",
+            "section/1",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/2",
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/3",
+            "section/30",
+            "section/31",
+            "section/32",
+            "section/33",
+            "section/34",
+            "section/35",
+            "section/36",
+            "section/37",
+            "section/38",
+            "section/39",
+            "section/4",
+            "section/40",
+            "section/41",
+            "section/42",
+            "section/43",
+            "section/44",
+            "section/45",
+            "section/46",
+            "section/47",
+            "section/48",
+            "section/49",
+            "section/5",
+            "section/50",
+            "section/51",
+            "section/52",
+            "section/53",
+            "section/55",
+            "section/56",
+            "section/59",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint."
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 60(3) permits savings, transitions and consequential amendments."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/2/section/60/1",
+          "day": "2010-01-22",
+          "roots": [
+            "section/54",
+            "section/57",
+            "section/58",
+            "section/60",
+            "section/61"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/60/1": "The following provisions of this Act come into operation on Royal Assent—",
+        "section/60/1/a": "section 54;",
+        "section/60/1/b": "section 57;",
+        "section/60/1/c": "section 58;",
+        "section/60/1/d": "this section; and",
+        "section/60/1/e": "section 61.",
+        "section/60/2": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint.",
+        "section/60/3": "An order under subsection (2) may contain— as the Department considers necessary or expedient in connection with the coming into operation of any of the provisions of this Act.",
+        "section/60/3/a": "such transitional provisions and savings;",
+        "section/60/3/b": "such supplementary, incidental or consequential provisions (including any provision amending this Act),"
+      },
+      "mixed_or_qualified": [],
+      "sections": 61,
+      "schedules": 4,
+      "addresses": 862,
+      "counts": {
+        "byOrder": 813,
+        "assent": 49
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 18
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 15
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 20
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 15
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 29
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 31
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 21
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 28
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 30
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 18
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 32
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 19
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 12
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            28,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 12
+        },
+        {
+          "subject": [
+            "body",
+            29,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "body",
+            30,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            31,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            33,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            35,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            36,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "body",
+            37,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            38,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 19
+        },
+        {
+          "subject": [
+            "body",
+            39,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            40,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 17
+        },
+        {
+          "subject": [
+            "body",
+            41,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            42,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            43,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            44,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            45,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            46,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            47,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 20
+        },
+        {
+          "subject": [
+            "body",
+            48,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            49,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            50,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            51,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            52,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            53,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            54,
+            0
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            55,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            56,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            57,
+            0
+          ],
+          "route": "assent",
+          "addresses": 29
+        },
+        {
+          "subject": [
+            "body",
+            58,
+            0
+          ],
+          "route": "assent",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            59,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            60,
+            0
+          ],
+          "route": "assent",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            61,
+            0
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 59
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 94
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "schedule",
+            4,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/3": {
+      "act": "nia/2010/3",
+      "title": "Department of Justice Act (Northern Ireland) 2010",
+      "day": "2010-02-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/3/enacted/data.xml",
+        "sha256": "b908a2eb397ebd68c033945a52d9c0414d983d3ddad22899fa7f130ab98e2829"
+      },
+      "clauses": {
+        "section/3/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule",
+            "section/1",
+            "section/2"
+          ],
+          "text": "Sections 1 and 2 and the Schedule come into operation on such day or days as the First Minister and deputy First Minister, acting jointly, may by order appoint."
+        }
+      },
+      "default": {
+        "scope": [
+          "section/3"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-02-12/data.xml",
+        "day": "2010-02-12"
+      },
+      "limits": [
+        "Section 3(2) requires the First Minister and deputy First Minister to act jointly."
+      ],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-02-12",
+          "roots": [
+            "section/3"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {
+        "section/3/1": "This Act may be cited as the Department of Justice Act (Northern Ireland) 2010.",
+        "section/3/2": "Sections 1 and 2 and the Schedule come into operation on such day or days as the First Minister and deputy First Minister, acting jointly, may by order appoint."
+      },
+      "mixed_or_qualified": [],
+      "sections": 3,
+      "schedules": 1,
+      "addresses": 50,
+      "counts": {
+        "byOrder": 47,
+        "statutoryDefault": 3
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 33
+        }
+      ]
+    },
+    "nia/2010/4": {
+      "act": "nia/2010/4",
+      "title": "Pensions Regulator Tribunal (Transfer of Functions) Act (Northern Ireland) 2010",
+      "day": "2010-02-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/4/enacted/data.xml",
+        "sha256": "59a54f472532437fc815846f8e0642397ced2338eed45fc98bbdb66271a629dd"
+      },
+      "clauses": {
+        "section/5/1": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 1,
+          "route": "nextDay",
+          "day": "2010-02-13",
+          "scope": [
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6"
+          ],
+          "text": "Sections 2 and 4 to 6 come into operation on the day after the day on which this Act receives Royal Assent."
+        },
+        "section/5/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "schedule/3",
+            "section/1",
+            "section/3"
+          ],
+          "text": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint."
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [],
+      "bindings": [
+        {
+          "clause": "nia/2010/4/section/5/1",
+          "day": "2010-02-13",
+          "roots": [
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/5/1": "Sections 2 and 4 to 6 come into operation on the day after the day on which this Act receives Royal Assent.",
+        "section/5/2": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint."
+      },
+      "mixed_or_qualified": [],
+      "sections": 6,
+      "schedules": 3,
+      "addresses": 95,
+      "counts": {
+        "byOrder": 84,
+        "nextDay": 11
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 62
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/5": {
+      "act": "nia/2010/5",
+      "title": "Water and Sewerage Services (Amendment) Act (Northern Ireland) 2010",
+      "day": "2010-03-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/5/enacted/data.xml",
+        "sha256": "3871634f2d53ae4160164ddb0d4b58dec1e55ab0158ece6494c61d9956753d8f"
+      },
+      "clauses": {},
+      "default": {
+        "scope": [
+          "section/1",
+          "section/2"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-03-12/data.xml",
+        "day": "2010-03-12"
+      },
+      "limits": [],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-03-12",
+          "roots": [
+            "section/1",
+            "section/2"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {},
+      "mixed_or_qualified": [],
+      "sections": 2,
+      "schedules": 0,
+      "addresses": 2,
+      "counts": {
+        "statutoryDefault": 2
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/7": {
+      "act": "nia/2010/7",
+      "title": "Local Government (Miscellaneous Provisions) Act (Northern Ireland) 2010",
+      "day": "2010-03-26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/7/enacted/data.xml",
+        "sha256": "256b28372438d56c52137f9736788ce64aefa212e06bb330519d966e58836fb8"
+      },
+      "clauses": {
+        "section/26/1": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 1,
+          "route": "nextDay",
+          "day": "2010-03-27",
+          "scope": [
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/3/7",
+            "section/9"
+          ],
+          "text": "The following provisions come into operation on the day after the day on which this Act receives Royal Assent—",
+          "qualification": "regulationPowerOnlyInSection3"
+        },
+        "section/26/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "section/1",
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8"
+          ],
+          "text": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint."
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 26(1)(a) covers only regulation-making under s 3. Section 3(7) is an express grant. No whole date is assigned to s 3 or the other subsections. Section 24(1)(a) requires affirmative procedure."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/7/section/26/1",
+          "day": "2010-03-27",
+          "roots": [
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/3/7",
+            "section/9"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/26/1": "The following provisions come into operation on the day after the day on which this Act receives Royal Assent—",
+        "section/26/1/a": "section 3 insofar as it confers power to make regulations;",
+        "section/26/1/b": "Part 2; and",
+        "section/26/1/c": "this Part.",
+        "section/26/2": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint."
+      },
+      "mixed_or_qualified": [
+        "section/3",
+        "section/3/1",
+        "section/3/2",
+        "section/3/2/a",
+        "section/3/2/b",
+        "section/3/2/c",
+        "section/3/2/d",
+        "section/3/2/e",
+        "section/3/2/f",
+        "section/3/2/g",
+        "section/3/3",
+        "section/3/4",
+        "section/3/5",
+        "section/3/5/a",
+        "section/3/5/b",
+        "section/3/6",
+        "section/3/6/a",
+        "section/3/6/b"
+      ],
+      "sections": 27,
+      "schedules": 0,
+      "addresses": 218,
+      "counts": {
+        "byOrder": 57,
+        "nextDay": 143,
+        "mixed": 18
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 12
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            1
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            2
+          ],
+          "route": "mixed",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            3
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            4
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            5
+          ],
+          "route": "mixed",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            6
+          ],
+          "route": "mixed",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            7
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 20
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 12
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 19
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 15
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/9": {
+      "act": "nia/2010/9",
+      "title": "Housing (Amendment) Act (Northern Ireland) 2010",
+      "day": "2010-04-13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/9/enacted/data.xml",
+        "sha256": "40f3170529d73a3c5a9e21149a20b232143f53028b528c4e08aa39628301f206"
+      },
+      "clauses": {
+        "section/19/1": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "section/1",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "Sections 1 to 17 shall come into operation on such day or days as the Department for Social Development may by order appoint."
+        }
+      },
+      "default": {
+        "scope": [
+          "section/18",
+          "section/19",
+          "section/20"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-04-13/data.xml",
+        "day": "2010-04-13"
+      },
+      "limits": [
+        "Section 19(2) permits transitional provisions."
+      ],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-04-13",
+          "roots": [
+            "section/18",
+            "section/19",
+            "section/20"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {
+        "section/19/1": "Sections 1 to 17 shall come into operation on such day or days as the Department for Social Development may by order appoint.",
+        "section/19/2": "An order under subsection (1) may contain transitional provisions."
+      },
+      "mixed_or_qualified": [],
+      "sections": 20,
+      "schedules": 0,
+      "addresses": 40,
+      "counts": {
+        "byOrder": 35,
+        "statutoryDefault": 5
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/10": {
+      "act": "nia/2010/10",
+      "title": "Forestry Act (Northern Ireland) 2010",
+      "day": "2010-06-28",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/10/enacted/data.xml",
+        "sha256": "fe8477c02f240035c944e8b41f593f330c1bbed71ef133b5014548e90e65cca0"
+      },
+      "clauses": {
+        "section/39/1": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "section/1",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/2",
+            "section/20",
+            "section/21",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/25",
+            "section/26",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/3",
+            "section/30",
+            "section/31",
+            "section/32",
+            "section/33",
+            "section/34",
+            "section/38",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "Sections 1 to 34 and 38 (and the Schedules) come into operation on such day or days as the Department may by order appoint."
+        }
+      },
+      "default": {
+        "scope": [
+          "section/35",
+          "section/36",
+          "section/37",
+          "section/39",
+          "section/40"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-06-28/data.xml",
+        "day": "2010-06-28"
+      },
+      "limits": [
+        "Section 39(2) requires a laid and approved draft for an order concerning s 10. Section 39(3) permits transitional or saving provisions."
+      ],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-06-28",
+          "roots": [
+            "section/35",
+            "section/36",
+            "section/37",
+            "section/39",
+            "section/40"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {
+        "section/39/1": "Sections 1 to 34 and 38 (and the Schedules) come into operation on such day or days as the Department may by order appoint.",
+        "section/39/2": "No order may be made under subsection (1) in relation to any provision of section 10 unless a draft of the order has been laid before, and approved by a resolution of, the Assembly.",
+        "section/39/3": "An order under subsection (1) may contain such transitional or saving provisions as the Department thinks appropriate."
+      },
+      "mixed_or_qualified": [],
+      "sections": 40,
+      "schedules": 2,
+      "addresses": 401,
+      "counts": {
+        "byOrder": 383,
+        "statutoryDefault": 18
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 18
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 23
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 12
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 17
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 16
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            28,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            29,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            30,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            31,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 18
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 15
+        },
+        {
+          "subject": [
+            "body",
+            33,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            35,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            36,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            37,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            38,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            39,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            40,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 40
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/12": {
+      "act": "nia/2010/12",
+      "title": "Employment Act (Northern Ireland) 2010",
+      "day": "2010-08-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/12/enacted/data.xml",
+        "sha256": "cd566b27b3441d51a1bb9ecaff2d4b503933efb840a8add2fa81493f71f46392"
+      },
+      "clauses": {
+        "section/8/2": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 1,
+          "route": "nextDay",
+          "day": "2010-08-03",
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "section/1",
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "The remaining provisions of this Act come into operation on the day after that on which this Act receives Royal Assent."
+        },
+        "section/8/1": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "section/3"
+          ],
+          "text": "Section 3 comes into operation on such day as the Department for Employment and Learning may by order appoint."
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 8(3) permits transitional or saving provisions."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/12/section/8/2",
+          "day": "2010-08-03",
+          "roots": [
+            "schedule/1",
+            "schedule/2",
+            "section/1",
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/8/1": "Section 3 comes into operation on such day as the Department for Employment and Learning may by order appoint.",
+        "section/8/2": "The remaining provisions of this Act come into operation on the day after that on which this Act receives Royal Assent.",
+        "section/8/3": "An order under subsection (1) may contain such transitional or saving provisions as the Department for Employment and Learning thinks appropriate."
+      },
+      "mixed_or_qualified": [],
+      "sections": 9,
+      "schedules": 2,
+      "addresses": 52,
+      "counts": {
+        "nextDay": 51,
+        "byOrder": 1
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 17
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/13": {
+      "act": "nia/2010/13",
+      "title": "Welfare Reform Act (Northern Ireland) 2010",
+      "day": "2010-08-13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/13/enacted/data.xml",
+        "sha256": "885f4960b304ac47094e4e8ec3b3e659caad075919adbe0264ce14639ae4f8d4"
+      },
+      "clauses": {
+        "section/36/1": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 0,
+          "route": "assent",
+          "day": "2010-08-13",
+          "scope": [
+            "schedule/3",
+            "section/1",
+            "section/14",
+            "section/19",
+            "section/2",
+            "section/20",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/3",
+            "section/30",
+            "section/32/3",
+            "section/33",
+            "section/34/2",
+            "section/34/3",
+            "section/35",
+            "section/36",
+            "section/37",
+            "section/8"
+          ],
+          "text": "The following provisions come into operation on Royal Assent—",
+          "qualification": "selectedPart2EntriesOnly"
+        },
+        "section/36/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/21",
+            "section/25",
+            "section/26",
+            "section/31",
+            "section/32/1",
+            "section/32/2",
+            "section/34/1",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/9"
+          ],
+          "text": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint"
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 36(1)(p) covers only part of Schedule 4 Part 2. Sections 14 and 34(2) set a separate day of effect. Preserve the s 14 exceptions, corrected s 34(3) saving and s 36(3) order power."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/13/section/36/1",
+          "day": "2010-08-13",
+          "roots": [
+            "schedule/3",
+            "section/1",
+            "section/14",
+            "section/19",
+            "section/2",
+            "section/20",
+            "section/22",
+            "section/23",
+            "section/24",
+            "section/27",
+            "section/28",
+            "section/29",
+            "section/3",
+            "section/30",
+            "section/32/3",
+            "section/33",
+            "section/34/2",
+            "section/34/3",
+            "section/35",
+            "section/36",
+            "section/37",
+            "section/8"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/36/1": "The following provisions come into operation on Royal Assent—",
+        "section/36/1/a": "sections 1 and 2;",
+        "section/36/1/b": "section 3;",
+        "section/36/1/c": "section 8;",
+        "section/36/1/d": "section 14;",
+        "section/36/1/e": "section 19 and Schedule 3;",
+        "section/36/1/f": "section 20;",
+        "section/36/1/g": "section 22;",
+        "section/36/1/h": "section 23;",
+        "section/36/1/i": "section 24;",
+        "section/36/1/j": "section 27;",
+        "section/36/1/k": "section 28;",
+        "section/36/1/l": "section 29;",
+        "section/36/1/m": "section 30;",
+        "section/36/1/n": "section 32(3);",
+        "section/36/1/o": "section 33;",
+        "section/36/1/p": "section 34(2) and (3) and Part 2 of Schedule 4 so far as relating to the repeals and revocation mentioned in section 34(2); and",
+        "section/36/1/q": "section 35, this section and section 37.",
+        "section/36/2": "The other provisions of this Act come into operation on such day or days as the Department may by order appoint",
+        "section/36/3": "An order under subsection (2) may make such provision as the Department considers necessary or expedient for transitory, transitional or saving purposes in connection with the coming into operation of any provision falling within that subsection."
+      },
+      "mixed_or_qualified": [
+        "schedule/4",
+        "section/32",
+        "section/34"
+      ],
+      "sections": 37,
+      "schedules": 4,
+      "addresses": 373,
+      "counts": {
+        "byOrder": 200,
+        "assent": 170,
+        "mixed": 3
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "assent",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "assent",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "assent",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 21
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "assent",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 13
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            11,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            12,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            13,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            14,
+            0
+          ],
+          "route": "assent",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            15,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            16,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            17,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            18,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            19,
+            0
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            20,
+            0
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            21,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            22,
+            0
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            23,
+            0
+          ],
+          "route": "assent",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            24,
+            0
+          ],
+          "route": "assent",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            25,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            26,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 11
+        },
+        {
+          "subject": [
+            "body",
+            27,
+            0
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            28,
+            0
+          ],
+          "route": "assent",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            29,
+            0
+          ],
+          "route": "assent",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            30,
+            0
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            31,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            1
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            2
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            32,
+            3
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            33,
+            0
+          ],
+          "route": "assent",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            1
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            2
+          ],
+          "route": "assent",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            34,
+            3
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            35,
+            0
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            36,
+            0
+          ],
+          "route": "assent",
+          "addresses": 21
+        },
+        {
+          "subject": [
+            "body",
+            37,
+            0
+          ],
+          "route": "assent",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 69
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0,
+            0
+          ],
+          "route": "assent",
+          "addresses": 45
+        },
+        {
+          "subject": [
+            "schedule",
+            4,
+            0,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/14": {
+      "act": "nia/2010/14",
+      "title": "Roads (Miscellaneous Provisions) Act (Northern Ireland) 2010",
+      "day": "2010-08-13",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/14/enacted/data.xml",
+        "sha256": "7a405cfe1d0e7e677ea24d8c386eabc717563b744ed5f1c31d6d7a4d94551821"
+      },
+      "clauses": {
+        "section/9/1": {
+          "role": "commencement",
+          "kind": "daysFromAssent",
+          "value": 1,
+          "route": "nextDay",
+          "day": "2010-08-14",
+          "scope": [
+            "schedule/2/paragraph/1",
+            "schedule/2/paragraph/2",
+            "schedule/2/paragraph/6/3",
+            "schedule/2/paragraph/6/4",
+            "schedule/2/paragraph/7",
+            "section/1",
+            "section/10",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/7",
+            "section/9"
+          ],
+          "text": "Except as provided by subsection (2), this Act comes into operation on the day after that on which it receives Royal Assent."
+        },
+        "section/9/2": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule/1",
+            "schedule/2/paragraph/3",
+            "schedule/2/paragraph/4",
+            "schedule/2/paragraph/5",
+            "schedule/2/paragraph/6/1",
+            "schedule/2/paragraph/6/2",
+            "section/6"
+          ],
+          "text": "The following provisions come into operation on such day as the Department may by order appoint—",
+          "qualification": "partialScheduleIntroductions"
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 9(2)(c),(d) splits the introduction of schedules in s 8 by subject. Neither subsection of s 8 takes a whole date."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/14/section/9/1",
+          "day": "2010-08-14",
+          "roots": [
+            "schedule/2/paragraph/1",
+            "schedule/2/paragraph/2",
+            "schedule/2/paragraph/6/3",
+            "schedule/2/paragraph/6/4",
+            "schedule/2/paragraph/7",
+            "section/1",
+            "section/10",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/7",
+            "section/9"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/9/1": "Except as provided by subsection (2), this Act comes into operation on the day after that on which it receives Royal Assent.",
+        "section/9/2": "The following provisions come into operation on such day as the Department may by order appoint—",
+        "section/9/2/a": "section 6;",
+        "section/9/2/b": "Schedule 1;",
+        "section/9/2/c": "in Schedule 2, paragraphs 3 to 5 and 6(1) and (2) (and section 8(1) so far as relating to those paragraphs);",
+        "section/9/2/d": "in Schedule 3, the entries relating to the Street Works (Northern Ireland) Order 1995 and the Street Works (Amendment) (Northern Ireland) Order 2007 (and section 8(2) so far as relating to those entries)."
+      },
+      "mixed_or_qualified": [
+        "schedule/2",
+        "schedule/2/paragraph/6",
+        "schedule/3",
+        "section/8",
+        "section/8/1",
+        "section/8/2"
+      ],
+      "sections": 10,
+      "schedules": 3,
+      "addresses": 96,
+      "counts": {
+        "byOrder": 10,
+        "mixed": 6,
+        "nextDay": 80
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 9
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 14
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 39
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 4
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            1
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            2
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 7
+        },
+        {
+          "subject": [
+            "body",
+            10,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            0,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            1,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            2,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            5,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6,
+            1
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6,
+            2
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6,
+            3
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            6,
+            4
+          ],
+          "route": "nextDay",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            2,
+            7,
+            0
+          ],
+          "route": "nextDay",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "schedule",
+            3,
+            0,
+            0
+          ],
+          "route": "mixed",
+          "addresses": 1
+        }
+      ]
+    },
+    "nia/2010/15": {
+      "act": "nia/2010/15",
+      "title": "Unsolicited Services (Trade and Business Directories) Act (Northern Ireland) 2010",
+      "day": "2010-12-15",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/15/enacted/data.xml",
+        "sha256": "f5553073a2ba0d01c4511dbf2a217482a2f950fe33f610285f2ff10979c25404"
+      },
+      "clauses": {
+        "section/9/2": {
+          "role": "commencement",
+          "kind": "monthsFromAssent",
+          "value": 2,
+          "route": "twoMonths",
+          "day": "2011-02-15",
+          "scope": [
+            "schedule",
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "text": "This Act comes into operation two months after the day on which it receives Royal Assent."
+        }
+      },
+      "default": {
+        "scope": []
+      },
+      "limits": [
+        "Section 9(3) excludes payments under earlier contracts or contracts accepting earlier offers."
+      ],
+      "bindings": [
+        {
+          "clause": "nia/2010/15/section/9/2",
+          "day": "2011-02-15",
+          "roots": [
+            "schedule",
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "authority_text": {
+        "section/9/1": "This Act may be cited as the Unsolicited Services (Trade and Business Directories) Act (Northern Ireland) 2010.",
+        "section/9/2": "This Act comes into operation two months after the day on which it receives Royal Assent.",
+        "section/9/3": "Nothing in this Act applies to a payment due under a contract entered into—",
+        "section/9/3/a": "before this Act comes into operation; or",
+        "section/9/3/b": "by the acceptance of an offer made before this Act comes into operation."
+      },
+      "mixed_or_qualified": [],
+      "sections": 9,
+      "schedules": 1,
+      "addresses": 80,
+      "counts": {
+        "twoMonths": 80
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 8
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 22
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 5
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "twoMonths",
+          "addresses": 21
+        }
+      ]
+    },
+    "nia/2010/16": {
+      "act": "nia/2010/16",
+      "title": "Debt Relief Act (Northern Ireland) 2010",
+      "day": "2010-12-15",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/16/enacted/data.xml",
+        "sha256": "a828f0995451c7c3bb5634cba689a3a46f24415644f96a2f20727dc82947b6d2"
+      },
+      "clauses": {
+        "section/7/1": {
+          "role": "commencement",
+          "kind": "byAppointment",
+          "value": "",
+          "route": "byOrder",
+          "day": null,
+          "scope": [
+            "schedule",
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/6"
+          ],
+          "text": "This Act (except for section 5, this section and sections 8 and 9) comes into operation on such day or days as the Department may by order appoint."
+        }
+      },
+      "default": {
+        "scope": [
+          "section/5",
+          "section/7",
+          "section/8",
+          "section/9"
+        ],
+        "authority": "apni/1954/33/section/14/1",
+        "url": "https://www.legislation.gov.uk/apni/1954/33/2010-12-15/data.xml",
+        "day": "2010-12-15"
+      },
+      "limits": [
+        "Section 7(2) permits transitional and saving provisions."
+      ],
+      "bindings": [
+        {
+          "clause": "apni/1954/33/section/14/1",
+          "day": "2010-12-15",
+          "roots": [
+            "section/5",
+            "section/7",
+            "section/8",
+            "section/9"
+          ],
+          "basis": "statutoryDefault"
+        }
+      ],
+      "authority_text": {
+        "section/7/1": "This Act (except for section 5, this section and sections 8 and 9) comes into operation on such day or days as the Department may by order appoint.",
+        "section/7/2": "An order under this section may include transitional and saving provisions."
+      },
+      "mixed_or_qualified": [],
+      "sections": 9,
+      "schedules": 1,
+      "addresses": 78,
+      "counts": {
+        "byOrder": 67,
+        "statutoryDefault": 11
+      },
+      "groups": [
+        {
+          "subject": [
+            "body",
+            1,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            2,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            3,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            4,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 10
+        },
+        {
+          "subject": [
+            "body",
+            5,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 6
+        },
+        {
+          "subject": [
+            "body",
+            6,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            7,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 3
+        },
+        {
+          "subject": [
+            "body",
+            8,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "body",
+            9,
+            0
+          ],
+          "route": "statutoryDefault",
+          "addresses": 1
+        },
+        {
+          "subject": [
+            "schedule",
+            1,
+            0,
+            0
+          ],
+          "route": "byOrder",
+          "addresses": 51
+        }
+      ]
+    }
+  },
+  "counts": {
+    "sections": 256,
+    "schedules": 24,
+    "addresses": 2416,
+    "acts": 13,
+    "routes": {
+      "byOrder": 1762,
+      "statutoryDefault": 43,
+      "assent": 219,
+      "nextDay": 285,
+      "mixed": 27,
+      "twoMonths": 80
+    },
+    "dated": 627
+  },
+  "law": {
+    "2010-01-22": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-01-22/data.xml",
+      "sha256": "7fca9043173781d00ac8abc823398dc72103d2b4542073bd4e6f4ecf07c6ccb1",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-02-12": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-02-12/data.xml",
+      "sha256": "c2b296f9d5eaaeb7dd3d8efd872eb2ba3c19b2154f221d8df8041991da143970",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-03-12": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-03-12/data.xml",
+      "sha256": "1b6552efcece87614eeb943f672dd3b3002eab4d5e2eeef3c99394ac3c76ea7a",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-03-26": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-03-26/data.xml",
+      "sha256": "19f90515fd619733701165468a7ca43d041d4d35d6551915f2864d186416c877",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-04-13": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-04-13/data.xml",
+      "sha256": "a8f619c5ae0d83c59718803d60bc6bc41eaa02d177d729e2d09db900d1cec8bc",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-06-28": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-06-28/data.xml",
+      "sha256": "7723f7bccc14a59819414917b07cc64ffdbcc7f4a8f5ac120bbfe16294d1ca94",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-08-02": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-08-02/data.xml",
+      "sha256": "63b2ac7a961d8d0526715763b34d0bbea68af2cecd50dc13e27b4e7af2baa8b0",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-08-13": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-08-13/data.xml",
+      "sha256": "c06d3a4a83741bc40e6e3fa48ca34964b9b9302aec8c3fa32baa1d43b02bea8f",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    },
+    "2010-12-15": {
+      "url": "https://www.legislation.gov.uk/apni/1954/33/2010-12-15/data.xml",
+      "sha256": "a3eaf0315cf3eee36d28a4e386655bffa173abe21a793f5c2847eacf89c54b6d",
+      "terms": {
+        "section/1/a": "“Act” means an Act of the Parliament of Northern Ireland or an Act of the Assembly;",
+        "section/1/b": "“enactment” means an Act or a statutory instrument or any provision of an Act or statutory instrument;",
+        "section/2/1": "Every provision of this Act shall extend and apply to every enactment, whether passed or made before or after the passing of this Act, unless a contrary intention appears in this Act or in the enactment.",
+        "section/13/1": "The date of the passing of every Act shall be the date on which the Bill for that Act receives the Royal Assent.",
+        "section/14/1": "Every enactment which is not expressed to come into force or operation on a particular day shall come into operation immediately on the expiration of the day before the date of the passing thereof, or, where the enactment is a statutory instrument, of the making thereof.",
+        "section/14/2": "Where an enactment is expressed to come into force or operation on a particular day (whether such day is before or after the date of the passing of such enactment, or where the enactment is a statutory instrument, of the making thereof, and whether such day is named in the enactment or is to be appointed or fixed or ascertained in any other manner) the enactment shall be construed as coming into force immediately on the expiration of the day before that particular day.",
+        "section/39/2": "Where in an enactment a period of time is expressed to begin on, or to be reckoned from, a particular day, that day shall not be included in the period.",
+        "section/39/3": "Where in an enactment a period of time is expressed to end on, or to be reckoned to, a particular day, that day shall be included in the period.",
+        "section/39/6/c": "a reference to a month shall be construed as a reference to a calendar month;"
+      }
+    }
+  },
+  "tables": {
+    "roads": [
+      {
+        "row": 1,
+        "title": "The Towns Improvement (Ireland) Act 1854 (c. 103)",
+        "item": "Section 70.",
+        "route": "nextDay"
+      },
+      {
+        "row": 2,
+        "title": "The Belfast Corporation Act (Northern Ireland) 1930 (c. ii)",
+        "item": "Section 59.",
+        "route": "nextDay"
+      },
+      {
+        "row": 3,
+        "title": "The Street Works (Northern Ireland) Order 1995 (NI 19)",
+        "item": "Article 12A.",
+        "route": "byOrder"
+      },
+      {
+        "row": 4,
+        "title": "The Street Works (Northern Ireland) Order 1995 (NI 19)",
+        "item": "In Article 59(1) the words “12A(8),”.",
+        "route": "byOrder"
+      },
+      {
+        "row": 5,
+        "title": "The Road Traffic Regulation (Northern Ireland) Order 1997 (NI 2)",
+        "item": "In Schedule 1, paragraph 4.",
+        "route": "nextDay"
+      },
+      {
+        "row": 6,
+        "title": "The Road Traffic Regulation (Northern Ireland) Order 1997 (NI 2)",
+        "item": "In Schedule 2, paragraph 5.",
+        "route": "nextDay"
+      },
+      {
+        "row": 7,
+        "title": "The Road Traffic Regulation (Northern Ireland) Order 1997 (NI 2)",
+        "item": "In Schedule 4, paragraph 4.",
+        "route": "nextDay"
+      },
+      {
+        "row": 8,
+        "title": "The Road Traffic Regulation (Northern Ireland) Order 1997 (NI 2)",
+        "item": "In Schedule 4A, paragraph 4.",
+        "route": "nextDay"
+      },
+      {
+        "row": 9,
+        "title": "The Road Traffic Regulation (Northern Ireland) Order 1997 (NI 2)",
+        "item": "In Schedule 5, paragraph 4.",
+        "route": "nextDay"
+      },
+      {
+        "row": 10,
+        "title": "The Street Works (Amendment) (Northern Ireland) Order 2007 (NI 1)",
+        "item": "Article 3.",
+        "route": "byOrder"
+      }
+    ],
+    "welfare": [
+      {
+        "row": 1,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "In section 20(1)(d), the words “(with increase for adult dependants)”.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 2,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "In section 63(c), the words “(with increase for adult dependants)”.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 3,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "Section 82.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 4,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "Sections 88 to 92.",
+        "members": [
+          {
+            "member": 88,
+            "route": "byOrder"
+          },
+          {
+            "member": 89,
+            "route": "byOrder"
+          },
+          {
+            "member": 90,
+            "route": "assent"
+          },
+          {
+            "member": 91,
+            "route": "byOrder"
+          },
+          {
+            "member": 92,
+            "route": "byOrder"
+          }
+        ]
+      },
+      {
+        "row": 5,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "In section 114(4), the word “82”.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 6,
+        "title": "The Social Security Contributions and Benefits (Northern Ireland) Act 1992 (c. 7)",
+        "item": "In Part 4 of Schedule 4, paragraphs 3 and 9.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 7,
+        "title": "The Social Security (Incapacity for Work) (Northern Ireland) Order 1994 (NI 12)",
+        "item": "In Schedule 1, paragraphs 25 to 27.",
+        "members": [
+          {
+            "member": 0,
+            "route": "byOrder"
+          }
+        ]
+      },
+      {
+        "row": 8,
+        "title": "The Jobseekers (Northern Ireland) Order 1995 (NI 15)",
+        "item": "In Schedule 2, paragraphs 7 and 10.",
+        "members": [
+          {
+            "member": 7,
+            "route": "assent"
+          },
+          {
+            "member": 10,
+            "route": "byOrder"
+          }
+        ]
+      },
+      {
+        "row": 9,
+        "title": "The Welfare Reform and Pensions (Northern Ireland) Order 1999 (NI 11)",
+        "item": "In Schedule 8, paragraph 25.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 10,
+        "title": "The Tax Credits Act 2002 (c. 21)",
+        "item": "In Schedule 3, paragraph 46.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 11,
+        "title": "The Deregulation (Carer’s Allowance) Order (Northern Ireland) 2002 (SR 2002/321)",
+        "item": "Article 2(2)(a)(iv).",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 12,
+        "title": "The Civil Partnership Act 2004 (c. 33)",
+        "item": "In Schedule 24, paragraph 89.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 13,
+        "title": "The Child Benefit Act 2005 (c. 6)",
+        "item": "In Schedule 1, paragraph 31.",
+        "members": [
+          {
+            "member": 0,
+            "route": "assent"
+          }
+        ]
+      },
+      {
+        "row": 14,
+        "title": "The Pensions (2004 Act and 2005 Order) (PPF Payments and FAS Payments) (Consequential Provisions) Order (Northern Ireland) 2006 (SR 2006/37)",
+        "item": "In the Schedule, paragraph 1(3).",
+        "members": [
+          {
+            "member": 0,
+            "route": "byOrder"
+          }
+        ]
+      },
+      {
+        "row": 15,
+        "title": "The Welfare Reform Act (Northern Ireland) 2007 (c. 2)",
+        "item": "In Schedule 3, paragraph 3(7) and (8).",
+        "members": [
+          {
+            "member": 0,
+            "route": "byOrder"
+          }
+        ]
+      },
+      {
+        "row": 16,
+        "title": "The Pensions Act (Northern Ireland) 2008 (c. 1)",
+        "item": "In Schedule 1, paragraphs 14 and 15.",
+        "members": [
+          {
+            "member": 0,
+            "route": "byOrder"
+          }
+        ]
+      }
+    ],
+    "welfare_terms": {
+      "section/14/1": "The following provisions of the Contributions and Benefits Act are omitted on the day after Royal Assent (in this section referred to as “the relevant date”)—",
+      "section/14/1/a": "section 82 (maternity allowance: increase for adult dependants); and",
+      "section/14/1/b": "section 90 (carer’s allowance: increase for adult dependants).",
+      "section/14/2": "Nothing in subsection (1) or Part 2 of Schedule 4 applies in relation to—",
+      "section/14/2/a": "the amount of a maternity allowance payable for a maternity allowance period (within the meaning of section 35(2) of the Contributions and Benefits Act) which begins before the relevant date but ends on or after that date, or",
+      "section/14/2/b": "the amount of a carer’s allowance payable to a qualifying person at any time on or after the relevant date but before the appropriate date.",
+      "section/14/3": "In subsection (2)(b)— “a qualifying person” means a person who— has, before the relevant date, made a claim for an increase in a carer’s allowance under section 90 of the Contributions and Benefits Act; and immediately before that date is either entitled to the increase claimed or a beneficiary to whom section 92 of the Contributions and Benefits Act applies in respect of that increase (continuation of awards where fluctuating earnings); “the appropriate date” means whichever is the earlier of— 6 April 2020; and the date when the qualifying person ceases to be either entitled to that increase or a beneficiary to whom section 92 of the Contributions and Benefits Act applies in respect of that increase.",
+      "section/34/2": "The following repeals and revocation in Part 2 of that Schedule (which are made in consequence of section 14(1)) have effect on the day after Royal Assent—",
+      "section/34/2/a": "the repeals in the Contributions and Benefits Act other than those of sections 88, 89, 91 and 92;",
+      "section/34/2/b": "the repeal of paragraph 7 of Schedule 2 to the Jobseekers Order;",
+      "section/34/2/c": "the repeals in the 1999 Order, the Tax Credits Act 2002 (c. 21), the Civil Partnership Act 2004 (c. 33) and the Child Benefit Act 2005 (c. 6); and",
+      "section/34/2/d": "the revocation in the Deregulation (Carer’s Allowance) Order (Northern Ireland) 2002 (S.R. 2002 No. 321).",
+      "section/34/3": "The repeal in that Part of paragraph 9 of Part 4 of Schedule 4 to the Contributions and Benefits Act is not to be taken as affecting the operation of Article 2 of the Tax Credits Act 2002 (Transitional Provisions and Savings) Order (Northern Ireland) 2003 (S.I. 2003 No. 212) (savings in relation to the abolition of child dependency increases)."
+    },
+    "welfare_effect": "2010-08-14"
+  },
+  "correction": {
+    "printed": {
+      "url": "https://www.legislation.gov.uk/nia/2010/13/pdfs/nia_20100013_en.pdf",
+      "sha256": "23f6c7e19a1f0b1d88672e16e806b13e780f4e0f021d2b64692d18e7b650f2a7",
+      "pdf_page": 42,
+      "date": "2010-08-13"
+    },
+    "slip": {
+      "url": "https://www.legislation.gov.uk/nia/2010/13/pdfs/niacs_20100013_en.pdf",
+      "sha256": "db9c7f528e331b52d2d4b32127d0c7df24874737f6c930cb47a704bad41f5e6b",
+      "pdf_page": 1,
+      "date": "2010-11-23"
+    },
+    "printed_page": 39,
+    "enacted_text": "The repeal in that Part of paragraph 9 of Part 4 of Schedule 4 to the Contributions and Benefits Act is not to be taken as affecting the operation of Article 2 of the Tax Credits Act 2002 (Transitional Provisions and Savings) Order (Northern Ireland) 2003 (S.I. 2003 No. 212) (savings in relation to the abolition of child dependency increases).",
+    "enacted_link": "http://www.legislation.gov.uk/id/uksi/2003/212",
+    "correct_reference": "nisr/2003/212/article/2",
+    "instrument": {
+      "url": "https://www.legislation.gov.uk/nisr/2003/212/made/data.xml",
+      "sha256": "2fbe6c2e626140561593bba27a9f947f37d60eacbf394b2b63691f9e361ecc64"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/nia/2010/13/2026-12-11/data.xml",
+      "sha256": "d096c9cc92bfab2af8f71914fa5ca8c211cec9570a94041bdca3125a4a6bcde9"
+    },
+    "dated_text": "The repeal in that Part of paragraph 9 of Part 4 of Schedule 4 to the Contributions and Benefits Act is not to be taken as affecting the operation of Article 2 of the Tax Credits Act 2002 (Transitional Provisions and Savings) Order (Northern Ireland) 2003 (S.R. 2003 No. 212).",
+    "finding": "enactedXmlCitationOnly"
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/apni/1954/33/2010-01-22/data.xml": "7fca9043173781d00ac8abc823398dc72103d2b4542073bd4e6f4ecf07c6ccb1",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-02-12/data.xml": "c2b296f9d5eaaeb7dd3d8efd872eb2ba3c19b2154f221d8df8041991da143970",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-03-12/data.xml": "1b6552efcece87614eeb943f672dd3b3002eab4d5e2eeef3c99394ac3c76ea7a",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-03-26/data.xml": "19f90515fd619733701165468a7ca43d041d4d35d6551915f2864d186416c877",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-04-13/data.xml": "a8f619c5ae0d83c59718803d60bc6bc41eaa02d177d729e2d09db900d1cec8bc",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-06-28/data.xml": "7723f7bccc14a59819414917b07cc64ffdbcc7f4a8f5ac120bbfe16294d1ca94",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-08-02/data.xml": "63b2ac7a961d8d0526715763b34d0bbea68af2cecd50dc13e27b4e7af2baa8b0",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-08-13/data.xml": "c06d3a4a83741bc40e6e3fa48ca34964b9b9302aec8c3fa32baa1d43b02bea8f",
+    "https://www.legislation.gov.uk/apni/1954/33/2010-12-15/data.xml": "a3eaf0315cf3eee36d28a4e386655bffa173abe21a793f5c2847eacf89c54b6d",
+    "https://www.legislation.gov.uk/nia/2010/1/enacted/data.xml": "7d7f3eeb7ae05442dc165e2dfe03a11ff24c3c6f7a2f0578d340b912211d6a7b",
+    "https://www.legislation.gov.uk/nia/2010/10/enacted/data.xml": "fe8477c02f240035c944e8b41f593f330c1bbed71ef133b5014548e90e65cca0",
+    "https://www.legislation.gov.uk/nia/2010/12/enacted/data.xml": "cd566b27b3441d51a1bb9ecaff2d4b503933efb840a8add2fa81493f71f46392",
+    "https://www.legislation.gov.uk/nia/2010/13/2026-12-11/data.xml": "d096c9cc92bfab2af8f71914fa5ca8c211cec9570a94041bdca3125a4a6bcde9",
+    "https://www.legislation.gov.uk/nia/2010/13/enacted/data.xml": "885f4960b304ac47094e4e8ec3b3e659caad075919adbe0264ce14639ae4f8d4",
+    "https://www.legislation.gov.uk/nia/2010/14/enacted/data.xml": "7a405cfe1d0e7e677ea24d8c386eabc717563b744ed5f1c31d6d7a4d94551821",
+    "https://www.legislation.gov.uk/nia/2010/15/enacted/data.xml": "f5553073a2ba0d01c4511dbf2a217482a2f950fe33f610285f2ff10979c25404",
+    "https://www.legislation.gov.uk/nia/2010/16/enacted/data.xml": "a828f0995451c7c3bb5634cba689a3a46f24415644f96a2f20727dc82947b6d2",
+    "https://www.legislation.gov.uk/nia/2010/2/enacted/data.xml": "49a3580346be6fc9475f9d9d1dee9f73aa7d13d41dc3695cedce5d7c4baacddf",
+    "https://www.legislation.gov.uk/nia/2010/3/enacted/data.xml": "b908a2eb397ebd68c033945a52d9c0414d983d3ddad22899fa7f130ab98e2829",
+    "https://www.legislation.gov.uk/nia/2010/4/enacted/data.xml": "59a54f472532437fc815846f8e0642397ced2338eed45fc98bbdb66271a629dd",
+    "https://www.legislation.gov.uk/nia/2010/5/enacted/data.xml": "3871634f2d53ae4160164ddb0d4b58dec1e55ab0158ece6494c61d9956753d8f",
+    "https://www.legislation.gov.uk/nia/2010/7/enacted/data.xml": "256b28372438d56c52137f9736788ce64aefa212e06bb330519d966e58836fb8",
+    "https://www.legislation.gov.uk/nia/2010/9/enacted/data.xml": "40f3170529d73a3c5a9e21149a20b232143f53028b528c4e08aa39628301f206",
+    "https://www.legislation.gov.uk/nisr/2003/212/made/data.xml": "2fbe6c2e626140561593bba27a9f947f37d60eacbf394b2b63691f9e361ecc64"
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2010/originals/sources.json": "2283a9b820c253a86af36578414482ac4ab7941fc5853711ee82e32497b2d4a2",
+    "UKLaw/Legislation/NorthernIrelandTiming2010.lean": "fd49849e2cf2893d1f2d7e5e737669906b7ba6f026c8145882ace0bf51438cb3",
+    "audit/ni_timing_2010.py": "fb9bb1f413b228f5f136f8c50384a10f11928999130e840a8a4b1cd8ef2b3b7c",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_cohort_events.py": "2888ecf4fb31c2a4f0ad94849531e5df829b247ab8caf9ee2a11f966ad7ed215",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/local_act_prints.py": "6449b032c9a85798efbbd0e57d443de08955c51cac0afb31c81bb64372bbe4dd",
+    "UKLaw/Interpretation/NorthernIrelandPeriods.lean": "c14e3cd77d1d03473ad5e352951aa7c2d09bd1d47ddebc61ed0f7c9cce103fb8",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  },
+  "proof_sha256": "9001e23347ef6ad91170618330bbd0bbe009b76af921cd0f16f377ece2d3060a",
+  "report_sha256": "9c042aec091d06349b0f9c551e34de89c5a98ac953caa67dd3732e922d218c91"
+}

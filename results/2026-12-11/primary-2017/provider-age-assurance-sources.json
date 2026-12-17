@@ -1,0 +1,319 @@
+{
+  "as_of": "2026-12-11",
+  "former_original": {
+    "url": "https://www.legislation.gov.uk/ukpga/2017/30/enacted/data.xml",
+    "sha256": "abb611edae360b61fc6ef8a67141ea24179b1b0ebe909188428556daac4b5d94",
+    "clauses": {
+      "section/14/1": "A person contravenes this subsection if the person makes pornographic material available on the internet to persons in the United Kingdom on a commercial basis other than in a way that secures that, at any given time, the material is not normally accessible by persons under the age of 18.",
+      "section/14/2": "The Secretary of State may make regulations specifying, for the purposes of this Part, circumstances in which material is or is not to be regarded as made available on a commercial basis.",
+      "section/118/6": "The other provisions of this Act come into force on whatever day the Secretary of State appoints by regulations made by statutory instrument.",
+      "section/118/7": "Different days may be appointed for different purposes or different areas."
+    }
+  },
+  "former_dated": {
+    "url": "https://www.legislation.gov.uk/ukpga/2017/30/2026-12-11/data.xml",
+    "sha256": "b2773f9da8dc485f41240847ea220c015d9732155895c73b4d30245f0aa42d89"
+  },
+  "preparation": {
+    "url": "https://www.legislation.gov.uk/uksi/2017/765/made/data.xml",
+    "sha256": "a9295a14a2004ccbac4b4faeae44845f0c118df6a54716aa131c0e30565e609b",
+    "clauses": {
+      "regulation/2": "The following provisions of the 2017 Act come into force on 31st July 2017—",
+      "regulation/2/d": "section 14 (internet pornography: requirement to prevent access by persons under 18) but only for the purpose of making regulations under subsection (2);"
+    },
+    "day": "2017-07-31",
+    "effect": {
+      "type": "coming into force",
+      "attributes": {
+        "RequiresApplied": "true",
+        "Modified": "2025-07-01T11:38:27Z",
+        "AffectedYear": "2017",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2017/765",
+        "Applied": "true",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "Comments": "but only for the purpose of making regulations under subsection (2)",
+        "EffectId": "key-cc897d423ced53da4261e05c6ac13a28",
+        "Type": "coming into force",
+        "Row": "15",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+        "AffectingProvisions": "reg. 2(d)",
+        "AffectedProvisions": "s. 14",
+        "AffectingYear": "2017",
+        "AffectedNumber": "30",
+        "AffectingNumber": "765",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-cc897d423ced53da4261e05c6ac13a28",
+        "AffectedExtent": "E+W+S+N.I.",
+        "AppliedModified": "2017-10-09T08:14:44.734345+01:00"
+      },
+      "id": "key-cc897d423ced53da4261e05c6ac13a28",
+      "affected_act": "ukpga/2017/30",
+      "affecting_act": "uksi/2017/765",
+      "affected_label": "s. 14",
+      "affecting_label": "reg. 2(d)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 14",
+          "path": "ukpga/2017/30/section/14",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-14",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/30/section/14"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 2(d)",
+          "path": "uksi/2017/765/regulation/2/d",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-2-d",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2017/765/regulation/2/d"
+          }
+        }
+      ],
+      "affected_path": "ukpga/2017/30/section/14",
+      "affecting_path": "uksi/2017/765/regulation/2/d",
+      "savings": [],
+      "commencement_authority_refs": [],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2017-07-31",
+            "Qualification": "for specified purposes"
+          },
+          "day": "2017-07-31",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "qualified",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "repeal": {
+    "day": "2023-10-26",
+    "effect": {
+      "type": "omitted",
+      "attributes": {
+        "RequiresApplied": "true",
+        "AffectingClass": "UnitedKingdomPublicGeneralAct",
+        "AppliedModified": "2023-12-22T12:51:07.249304Z",
+        "Type": "omitted",
+        "EffectId": "key-47c01bc08d56d286b5d0bcbc60b343da",
+        "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2023/50",
+        "AffectingProvisions": "s. 212(2)(a)",
+        "AffectingYear": "2023",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "Row": "6",
+        "Applied": "true",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-47c01bc08d56d286b5d0bcbc60b343da",
+        "AffectedYear": "2017",
+        "AffectedNumber": "30",
+        "AffectedProvisions": "Pt. 3",
+        "Modified": "2026-10-01T16:24:24Z",
+        "AffectingNumber": "50",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct"
+      },
+      "id": "key-47c01bc08d56d286b5d0bcbc60b343da",
+      "affected_act": "ukpga/2017/30",
+      "affecting_act": "ukpga/2023/50",
+      "affected_label": "Pt. 3",
+      "affecting_label": "s. 212(2)(a)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "Pt. 3",
+          "path": "ukpga/2017/30/part/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "part-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2017/30/part/3"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 212(2)(a)",
+          "path": "ukpga/2023/50/section/212/2/a",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-212-2-a",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/50/section/212/2/a"
+          }
+        }
+      ],
+      "affected_path": null,
+      "affecting_path": "ukpga/2023/50/section/212/2/a",
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 240(4)",
+          "path": "ukpga/2023/50/section/240/4",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-240-4",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2023/50/section/240/4"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2023-10-26",
+            "Qualification": "wholly in force"
+          },
+          "day": "2023-10-26",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "successor": {
+    "url": "https://www.legislation.gov.uk/ukpga/2023/50/2026-12-11/data.xml",
+    "sha256": "a51cc6b8a10c299237410a5ddfc5775f4b5644360d854d4a02610a97b9e552e4",
+    "clauses": {
+      "section/79/2": "“Provider pornographic content”, in relation to an internet service, means pornographic content that is published or displayed on the service by the provider of the service or by a person acting on behalf of the provider, including pornographic content published or displayed on the service by means of—",
+      "section/79/2/a": "software or an automated tool or algorithm applied by the provider or by a person acting on behalf of the provider, or",
+      "section/79/2/b": "an automated tool or algorithm made available on the service by the provider or by a person acting on behalf of the provider.",
+      "section/79/3": "“Regulated provider pornographic content”, in relation to an internet service, means provider pornographic content other than content within subsection (4) or (5).",
+      "section/79/4/a": "consists only of text, or",
+      "section/79/4/b/i": "a GIF which is not itself pornographic content,",
+      "section/79/4/b/ii": "an emoji or other symbol, or",
+      "section/79/5": "Content is within this subsection if it consists of a paid-for advertisement (see section 236).",
+      "section/80/2/a": "regulated provider pornographic content is published or displayed on the service,",
+      "section/80/2/b": "the service is not exempt, and",
+      "section/80/2/c": "the service has links with the United Kingdom.",
+      "section/80/3/a": "a user-to-user service or a search service of a description that is exempt as provided for by Schedule 1, or",
+      "section/80/3/b": "an internet service of a kind described in Schedule 9.",
+      "section/80/4/a": "the service has a significant number of United Kingdom users, or",
+      "section/80/4/b": "United Kingdom users form one of the target markets for the service (or the only target market).",
+      "section/80/6": "This Part does not apply in relation to a part of a regulated service if that part is an on-demand programme service or a non-UK on-demand programme service that is a Tier 1 service ....",
+      "section/80/8": "The duties set out in section 81 extend only to the design, operation and use of an internet service in the United Kingdom.",
+      "section/81/2": "A duty to ensure, by the use of age verification or age estimation (or both), that children are not normally able to encounter content that is regulated provider pornographic content in relation to the service.",
+      "section/81/3": "The age verification or age estimation must be of such a kind, and used in such a way, that it is highly effective at correctly determining whether or not a particular user is a child.",
+      "section/81/4": "In relation to the duty set out in subsection (2), a duty to make and keep a written record, in an easily understandable form, of—",
+      "section/81/4/a": "the kinds of age verification or age estimation used, and how they are used, and",
+      "section/81/4/b": "the way in which the provider, when deciding on the kinds of age verification or age estimation and how they should be used, has had regard to the importance of protecting United Kingdom users from a breach of any statutory provision or rule of law concerning privacy that is relevant to the use or operation of a regulated service (including, but not limited to, any such provision or rule concerning the processing of personal data).",
+      "section/81/5": "A duty to summarise the written record in a publicly available statement, so far as the record concerns compliance with the duty set out in subsection (2), including details about which kinds of age verification or age estimation a provider is using and how they are used.",
+      "section/212/2/a": "Part 3 (online pornography), and",
+      "section/240/4": "The following provisions come into force on the day on which this Act is passed—",
+      "section/240/4/z1": "section 212;"
+    }
+  },
+  "media_amendment": {
+    "url": "https://www.legislation.gov.uk/ukpga/2024/15/enacted/data.xml",
+    "sha256": "61baa8887380a7d0cf46fa58f8bea1fc7d5969b536802e9dde8ff3a4cf541684",
+    "clauses": {
+      "schedule/7/paragraph/5/2/a/i": "after “programme service” insert “or a non-UK on-demand programme service that is a Tier 1 service”;"
+    }
+  },
+  "media_appointment": {
+    "url": "https://www.legislation.gov.uk/uksi/2024/858/made/data.xml",
+    "sha256": "90f8331cfeb6f61126fa26dfecb261835de29bdfed8b2fd24b2ee919868481e7",
+    "clauses": {
+      "regulation/2/1": "The following provisions of the 2024 Act come into force on 23rd August 2024—",
+      "regulation/2/1/z1": "Schedule 7 (tier 1 services: amendments of other legislation);"
+    }
+  },
+  "duty": {
+    "url": "https://www.legislation.gov.uk/uksi/2024/1333/made/data.xml",
+    "sha256": "a3db7372ab812730e8ad49a17b838251ac7eaadda79e571dfe7e1d0eb4e82047",
+    "clauses": {
+      "regulation/2/1": "The following provisions of the Online Safety Act 2023 come into force on 17th January 2025—",
+      "regulation/2/1/a": "section 81 (duties about regulated provider pornographic content);"
+    },
+    "day": "2025-01-17"
+  },
+  "former_effects_feed": {
+    "path": "/changes/affected/ukpga/2017/30/data.feed",
+    "total_reported": 655,
+    "unique_entries": 655,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100",
+        "sha256": "c1ca8d177dc82f2fd83ffdf8f768560893988b6c8c41c846a47c9b50ef684f31",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-12T06:37:33.486209Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "c734d628c1a37848b58c2fe3ee2cd60283a9b62a69302bac9bf125ec15deb965",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-12T06:37:47.987999Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "0ffbfc4eff69e2ce1cfddbad6ac74984c8bbe0658c4a9fab4c8df5c8b1bb112b",
+        "start": 201,
+        "entries": 100,
+        "updated": "2026-12-12T06:38:03.429973Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=4",
+        "sha256": "fd9790ff6b6f326ef909f132c438c3e0d4c6d1da2cb1460f1913a7e5276c6c21",
+        "start": 301,
+        "entries": 100,
+        "updated": "2026-12-12T06:38:18.059117Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=5",
+        "sha256": "98e89b30d7edd82ed55cc07dc6c2bd9772bc5975c349f9c65ce845b1cede8788",
+        "start": 401,
+        "entries": 100,
+        "updated": "2026-12-12T06:38:33.417897Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=6",
+        "sha256": "acc2f446b86269adda4d9f8e8a80ac47d8790e63b5839fbd0cc7c008c77ccdb2",
+        "start": 501,
+        "entries": 100,
+        "updated": "2026-12-12T06:38:48.785945Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2017/30/data.feed?results-count=100&sort=modified&page=7",
+        "sha256": "53e7a45f10a41f6e529096b0b11f5dd4b048a7eb14ceb167a9599f8ed644714e",
+        "start": 601,
+        "entries": 55,
+        "updated": "2026-12-12T06:39:03.754217Z",
+        "effect_entries": 55
+      }
+    ],
+    "entry_identity": "atom_id_and_official_effect_uri"
+  },
+  "feed_sha256": "8fa8533d2fecbcb12d4823a7a8dfc7c0a72ee9bccfd81e7f52f72a68ba7630fd",
+  "model_sha256": "bed55b36ba94b9c261a4d7c52244313e1c20f9fd74671db3181b2d89e78f07f9",
+  "script_sha256": "7365017d20f91b8f3caace7b7359fa03f89006ca9e1f7b814d0e4191392e6a65",
+  "proof": {
+    "file": "ProviderAgeAssuranceCases.lean",
+    "sha256": "dffc72282204c4d8f109ce08f36948e63ddabb5f05ce2537fb3e2350958a6419"
+  }
+}

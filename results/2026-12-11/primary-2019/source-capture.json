@@ -1,0 +1,2121 @@
+{
+  "year": 2019,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "asp/2019/1": {
+      "title": "Scottish Crown Estate Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/1/enacted/data.xml",
+        "sha256": "799dc975217e46d0b42d6e74071584a6e2fcb3765ab2b88650e6304f7f71c52e"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/1/data.feed",
+        "total_reported": 61,
+        "unique_entries": 61,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/1/data.feed?results-count=100",
+            "sha256": "4b8953b6170842051e99b6011966153aa64e97085be9a20bb3e136233db20bc1",
+            "start": 1,
+            "entries": 61,
+            "updated": "2026-12-12T05:30:02.716459Z",
+            "effect_entries": 61
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/1/2026-12-11/data.xml",
+        "sha256": "7e3d769b9c04397b690f7a5e8ae03f0db9ab5d1fc599e44956b98c9fd7ebca48"
+      }
+    },
+    "asp/2019/2": {
+      "title": "Pow of Inchaffray Drainage Commission (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/2/enacted/data.xml",
+        "sha256": "1ff95dd699cb228834b116482796b433a25a7b5e546e81dbc5e81aa4d9de1fa5"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/2/data.feed?results-count=100",
+            "sha256": "fb86833a76eca9dce84d471382b5c43354f6d2634bc592e8f4404e65cf83ab0d",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:30:07.935217Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/2/2026-12-11/data.xml",
+        "sha256": "2c5e2eeb5622ace21eae0a8db02a8f831cebb53abd19a559467017af92578e36"
+      }
+    },
+    "asp/2019/3": {
+      "title": "Budget (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/3/enacted/data.xml",
+        "sha256": "6d7ed1dcf5e255b7b2d2d3e16f6d923bee33ae1b77a8ffd42d9264aebbed785f"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/3/data.feed",
+        "total_reported": 72,
+        "unique_entries": 72,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/3/data.feed?results-count=100",
+            "sha256": "34b75bfe8c8328f0c98a304cb5758c68e3a776da39a3830bb8f07e64b22d97c6",
+            "start": 1,
+            "entries": 72,
+            "updated": "2026-12-12T05:30:12.729153Z",
+            "effect_entries": 72
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/3/2026-12-11/data.xml",
+        "sha256": "d29801e32bd147724e2a92cad4fc18a85d7d3d840159eb66a621504d302607dd"
+      }
+    },
+    "asp/2019/4": {
+      "title": "Damages (Investment Returns and Periodical Payments) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/4/enacted/data.xml",
+        "sha256": "fe8fed4eb755712d8c2bcebf8d38220eaaf5482190cfcb39b85bd5fc6e90b148"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/4/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/4/data.feed?results-count=100",
+            "sha256": "6899fdd58173a74d92e2b7b0691036282deb9e152ddf114149314763decf9121",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T05:30:17.746598Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/4/2026-12-11/data.xml",
+        "sha256": "3121bd63f7fb7a4473b6a1ed814a1a19ac97fc4e5fa9af3f178c5327d0cb6f28"
+      }
+    },
+    "asp/2019/5": {
+      "title": "Hutchesons' Hospital Transfer and Dissolution (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/5/enacted/data.xml",
+        "sha256": "3feb02f2534780e7afebb4bc76e6ecfd92a2511471e43f18736220c896705628"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/5/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/5/data.feed?results-count=100",
+            "sha256": "dd382711f48595b2403304ef4bdb3f6c96f93bd7a83a91a15af6d71f89247f12",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:30:22.773607Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/5/2026-12-11/data.xml",
+        "sha256": "3109f721e96e85bbeb314f1d9a1604883ff5f05e1adceab81eca57e409f8f8b3"
+      }
+    },
+    "asp/2019/6": {
+      "title": "Health and Care (Staffing) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/6/enacted/data.xml",
+        "sha256": "64db5f245f8002f90d46e0f0a4740bf1a3ddb439dd57572312dacf3c0005526c"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/6/data.feed",
+        "total_reported": 51,
+        "unique_entries": 51,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/6/data.feed?results-count=100",
+            "sha256": "d314fcbdd04b6337ccbbda88d10b3708f52f2458c16277d2832dde0bab34e2ee",
+            "start": 1,
+            "entries": 51,
+            "updated": "2026-12-12T05:30:27.933998Z",
+            "effect_entries": 51
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/6/2026-12-11/data.xml",
+        "sha256": "690143ce1690eff7c9522d323eceda9895e4a8bc226bea0a6220ac8eee9bec88"
+      }
+    },
+    "asp/2019/7": {
+      "title": "Age of Criminal Responsibility (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/7/enacted/data.xml",
+        "sha256": "46f1c297c3da5735af604c4947f2467520c1646e11999c595a11c861c3face6b"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/7/data.feed",
+        "total_reported": 143,
+        "unique_entries": 143,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/7/data.feed?results-count=100",
+            "sha256": "003bec087c1ff7729408623403a40baac0ebd6c0c2ac3f239b70c794908e5fbf",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:30:32.766214Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/7/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "b530c7b173cc7ba7d07914262b54f9a6a930fceffdad5db8abd3a036acfbef2f",
+            "start": 101,
+            "entries": 43,
+            "updated": "2026-12-12T05:30:42.786025Z",
+            "effect_entries": 43
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/7/2026-12-11/data.xml",
+        "sha256": "29468018b01768f5624ff16359dcc9db11ef8efea14639870e3faed4572d5cd1"
+      }
+    },
+    "asp/2019/8": {
+      "title": "Vulnerable Witnesses (Criminal Evidence) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/8/enacted/data.xml",
+        "sha256": "65a046d3e1a5fa76120ce2ed07987953c22322c11735d9ef410228d8e4946d41"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/8/data.feed",
+        "total_reported": 11,
+        "unique_entries": 11,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/8/data.feed?results-count=100",
+            "sha256": "8547d7eecff2f559bd0844871b189bd626ad1a14db54db9e9ba2935c7d0d6d73",
+            "start": 1,
+            "entries": 11,
+            "updated": "2026-12-12T05:30:52.757845Z",
+            "effect_entries": 11
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/8/2026-12-11/data.xml",
+        "sha256": "c2a519e0d05e06f9bf495ecb04bb62315c3e5e6ccbb0be0b0a9e91a4a01d766c"
+      }
+    },
+    "asp/2019/9": {
+      "title": "South of Scotland Enterprise Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/9/enacted/data.xml",
+        "sha256": "f81e6a0479945b080ac15000c9da2573ba11c4542018d484df90189071d5cfb8"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/9/data.feed",
+        "total_reported": 48,
+        "unique_entries": 48,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/9/data.feed?results-count=100",
+            "sha256": "02a8c6302459b21c863a404aba55d04d5f95f9c337d09757ddba569473ad4eb5",
+            "start": 1,
+            "entries": 48,
+            "updated": "2026-12-12T05:31:02.795574Z",
+            "effect_entries": 48
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/9/2026-12-11/data.xml",
+        "sha256": "7573633d33ba75f44105f0b914805d7a9d71cd0a519e69325d0e24cf0df44eb8"
+      }
+    },
+    "asp/2019/10": {
+      "title": "Fuel Poverty (Targets, Definition and Strategy) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/10/enacted/data.xml",
+        "sha256": "1fdfea6a75eab3feb167ee5efa3db70e694a7bfafa3cb01a977403f6c3944f7d"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/10/data.feed",
+        "total_reported": 26,
+        "unique_entries": 26,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/10/data.feed?results-count=100",
+            "sha256": "7a11ac60ea41689bc75fae07f17c504bebc85317617456d80c5e5555d5761543",
+            "start": 1,
+            "entries": 26,
+            "updated": "2026-12-12T05:31:12.779383Z",
+            "effect_entries": 26
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/10/2026-12-11/data.xml",
+        "sha256": "22d9db95b057425941f862104921d65c4754ad7fa9e4836b7c066d394b79cc76"
+      }
+    },
+    "asp/2019/11": {
+      "title": "Human Tissue (Authorisation) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/11/enacted/data.xml",
+        "sha256": "41f47e34dd564afd0d88fa2f32308a3483c04be0219095d9526b7b785e18bdab"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/11/data.feed",
+        "total_reported": 28,
+        "unique_entries": 28,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/11/data.feed?results-count=100",
+            "sha256": "97c0c4f6598416c2c41e7449067561a9c3a6fed8ef0c23f88baa825158f0f1e6",
+            "start": 1,
+            "entries": 28,
+            "updated": "2026-12-12T05:31:22.833991Z",
+            "effect_entries": 28
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/11/2026-12-11/data.xml",
+        "sha256": "7f3fef7742e171f480c00f3178e25156531951aa1254dc1b447b5d347e18e027"
+      }
+    },
+    "asp/2019/12": {
+      "title": "Census (Amendment) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/12/enacted/data.xml",
+        "sha256": "dc83930ecae71ab020f78bbd024e12a2872a0bbf7efe9a39cc798437aba8ed89"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/12/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/12/data.feed?results-count=100",
+            "sha256": "763dc83cd48096c25a2349f6d7b47475415e89e9e16ba0d76790a9d54a37f84c",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:31:32.82328Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/12/2026-12-11/data.xml",
+        "sha256": "5b4ea3d478e554234bc5091a392cea3759ff66deb114a1b3394c0aebebe7f15b"
+      }
+    },
+    "asp/2019/13": {
+      "title": "Planning (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/13/enacted/data.xml",
+        "sha256": "4d239a3ccdade0574bf991289848a10cb1b8e4a87b3afba5788196ab68747119"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/13/data.feed",
+        "total_reported": 85,
+        "unique_entries": 85,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/13/data.feed?results-count=100",
+            "sha256": "3fd641c160b98377eb29b61f34ade9234b295d64cddb6988dc27e8269bd5bc86",
+            "start": 1,
+            "entries": 85,
+            "updated": "2026-12-12T05:31:42.8213Z",
+            "effect_entries": 85
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/13/2026-12-11/data.xml",
+        "sha256": "5afa706dea15666332d1999cf842920a569048ba94e414f7e655231728f58816"
+      }
+    },
+    "asp/2019/14": {
+      "title": "Management of Offenders (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/14/enacted/data.xml",
+        "sha256": "01e176c2e07d9665f652da4fc5535e1f3b4894d04acf6a103a782d1924e95bee"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/14/data.feed",
+        "total_reported": 83,
+        "unique_entries": 83,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/14/data.feed?results-count=100",
+            "sha256": "5a09fb63904dddefa93258ba1f20186be9028a612115ce3ce8e82598704503f9",
+            "start": 1,
+            "entries": 83,
+            "updated": "2026-12-12T05:31:52.940211Z",
+            "effect_entries": 83
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/14/2026-12-11/data.xml",
+        "sha256": "a0a410a35280cd0807db84de19048348c4be0a848f62435655c831016db09ceb"
+      }
+    },
+    "asp/2019/15": {
+      "title": "Climate Change (Emissions Reduction Targets) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/15/enacted/data.xml",
+        "sha256": "a2773618f214ce222b549c501ed4c6850ea40e07d80c7de1bea2d19f34fd838c"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/15/data.feed",
+        "total_reported": 44,
+        "unique_entries": 44,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/15/data.feed?results-count=100",
+            "sha256": "9dee173952b252ac0f37b74f1207749ba0ed50cc53d9a5543d44e355a44d59eb",
+            "start": 1,
+            "entries": 44,
+            "updated": "2026-12-12T05:32:02.966525Z",
+            "effect_entries": 44
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/15/2026-12-11/data.xml",
+        "sha256": "350b18c12128691583cd784ac562d61c8d028dac2ea51466e6809395d9f76059"
+      }
+    },
+    "asp/2019/16": {
+      "title": "Children (Equal Protection from Assault) (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/16/enacted/data.xml",
+        "sha256": "972d7ea387f2a5e3daa2e3d8b90d85a1ab7a820a5c0448d915280427269fb42f"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/16/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/16/data.feed?results-count=100",
+            "sha256": "7292c121b2e3e2efc6806d3426d64a7fa1234bee591e95bcb7e4303afd7ba4b6",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:32:13.682352Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/16/2026-12-11/data.xml",
+        "sha256": "54ec67f7f2c8a50fa32d7e090db21a4bd74e7ba9261b83b0bb346d0562df73a1"
+      }
+    },
+    "asp/2019/17": {
+      "title": "Transport (Scotland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2019/17/enacted/data.xml",
+        "sha256": "ddc006a4d96e55b2309d4d52d739d443f34f2ceda61091e23506a509fe207244"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2019/17/data.feed",
+        "total_reported": 128,
+        "unique_entries": 128,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/17/data.feed?results-count=100",
+            "sha256": "4fceab3876dbb587d9833b493db4b49130e6efca225c5aa9d2961d4c04696276",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:32:27.891785Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2019/17/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3290f36d3ce910008da090719c8ae0bc0bf6b927746743a7096f98e77efd3952",
+            "start": 101,
+            "entries": 28,
+            "updated": "2026-12-12T05:32:37.884148Z",
+            "effect_entries": 28
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2019/17/2026-12-11/data.xml",
+        "sha256": "16e7feaa783e23e8f4dd2fd68a844f76c9f881fbd662794701d605b3102099e0"
+      }
+    },
+    "ukcm/2019/1": {
+      "title": "Church Representation and Ministers Measure 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2019/1/enacted/data.xml",
+        "sha256": "f45d0b8fba84e5db656148866d172b9a97ffbf4e3c2b7329e4393f217807a958"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2019/1/data.feed",
+        "total_reported": 55,
+        "unique_entries": 55,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2019/1/data.feed?results-count=100",
+            "sha256": "ac0d6cd2d8eac781b6e6aaaf5c9044c02ae657f74e3ec63b972fb656770cca56",
+            "start": 1,
+            "entries": 55,
+            "updated": "2026-12-12T05:32:47.944367Z",
+            "effect_entries": 55
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2019/1/2026-12-11/data.xml",
+        "sha256": "cef54de7e63f1f8276fcf67898b3db3d4dc9780d2cf121e775af29977b89a0f8"
+      }
+    },
+    "ukpga/2019/1": {
+      "title": "Finance Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/1/enacted/data.xml",
+        "sha256": "23e1dfafa53165df3bcdabf26bbccc896af8bd43c8be5cfd336ce3f67029336e"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/1/data.feed",
+        "total_reported": 137,
+        "unique_entries": 137,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/1/data.feed?results-count=100",
+            "sha256": "35a0923b605d2016ac566e82a0b67954296a970cfdc6836731df2e2a4e7e5228",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:32:57.947351Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "7ebacb21989ec3a03554d47b70fdba0f409123010c7901c151ce35bde1b06d60",
+            "start": 101,
+            "entries": 37,
+            "updated": "2026-12-12T05:33:07.9719Z",
+            "effect_entries": 37
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/1/2026-12-11/data.xml",
+        "sha256": "04a5896395d026620e3834b597df961b5505cafa02b373f68ed89c788959769d"
+      }
+    },
+    "ukpga/2019/2": {
+      "title": "Voyeurism (Offences) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/2/enacted/data.xml",
+        "sha256": "9528fff2413643feaebc7104755f0ba04613bacf96faf4319a90cc67cb4b802d"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/2/data.feed?results-count=100",
+            "sha256": "447148b4c7254e4995f7525841e6224b492c32641b4f95fd01c0e611b977b8c6",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:33:17.98302Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/2/2026-12-11/data.xml",
+        "sha256": "a70c05e7574c712becfc0f0d233d68dd9d21875249a1a3a28710950ea7583851"
+      }
+    },
+    "ukpga/2019/3": {
+      "title": "Counter-Terrorism and Border Security Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/3/enacted/data.xml",
+        "sha256": "fa1825f5ae3a1030aa4de93369bd4da2b017050c642a44c67e9af90258aa13e2"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/3/data.feed",
+        "total_reported": 144,
+        "unique_entries": 144,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/3/data.feed?results-count=100",
+            "sha256": "55a51c2f0595bfd4045dab36113755264d3996bccef5fc5a9e48d4e8dc808be8",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:33:23.008271Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/3/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c6f9ff88d9d1cd6deacb40c99ac9c7a25196c646426e1f84c723c220f9d02439",
+            "start": 101,
+            "entries": 44,
+            "updated": "2026-12-12T05:33:33.028321Z",
+            "effect_entries": 44
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/3/2026-12-11/data.xml",
+        "sha256": "4c2ac83961187aecac9bcaa7320a2d7ef5baa6cb06572928d4b51f1533b4c562"
+      }
+    },
+    "ukpga/2019/4": {
+      "title": "Tenant Fees Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/enacted/data.xml",
+        "sha256": "4ae5ac5b4fbc429d7e8bcdb79c7a5187bb5a150c94e5de2b1abc77f390a4fdbf"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/4/data.feed",
+        "total_reported": 88,
+        "unique_entries": 88,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/4/data.feed?results-count=100",
+            "sha256": "c1a705f975a30ce03975b976f7a69989a26a198ff12e44698f791e1943d41a79",
+            "start": 1,
+            "entries": 88,
+            "updated": "2026-12-12T05:33:43.076461Z",
+            "effect_entries": 88
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/4/2026-12-11/data.xml",
+        "sha256": "a0ff4ef6b2f989b764511f5cc505a69bb0c79f36dfc9914836194d83cbb0f684"
+      }
+    },
+    "ukpga/2019/5": {
+      "title": "Crime (Overseas Production Orders) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/5/enacted/data.xml",
+        "sha256": "92d2ce1fa9cf56c737153c36ca82d2d8bf9e4a53a957b0392a2ebaa44ed288b9"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/5/data.feed",
+        "total_reported": 63,
+        "unique_entries": 63,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/5/data.feed?results-count=100",
+            "sha256": "fd1fd849196fb279080a247ac2eafd0fe94e9bbb71d55794fbe97eb2d055f205",
+            "start": 1,
+            "entries": 63,
+            "updated": "2026-12-12T05:33:53.044587Z",
+            "effect_entries": 63
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/5/2026-12-11/data.xml",
+        "sha256": "573df49bde3e278d98decdceeb95f76e6e3aa67f5a3974f34d2a4d5ec8af926b"
+      }
+    },
+    "ukpga/2019/6": {
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/6/enacted/data.xml",
+        "sha256": "9c6bdd9984958721cb8ab7e004f5a85158d9a3b1043fc73e7503b3eecfcb11cf"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/6/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/6/data.feed?results-count=100",
+            "sha256": "aa405498415d03c89a8e135371704bdce1cc09856bbbeb2a5eb3c1b2f04507b6",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:34:03.054197Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/6/2026-12-11/data.xml",
+        "sha256": "ae6bb8ff0defd1d5ddad30945c9b1712894e916ca057ec17a1b6ce130a7f3cb4"
+      }
+    },
+    "ukpga/2019/7": {
+      "title": "Organ Donation (Deemed Consent) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/7/enacted/data.xml",
+        "sha256": "fb377172dbee7bf50b8c2f0a42f3ae55d04a4242776125e43f5e85c6f57344a0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/7/data.feed",
+        "total_reported": 9,
+        "unique_entries": 9,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/7/data.feed?results-count=100",
+            "sha256": "c27f6f2689b103b5c9a26cc270b7c6a1ff97b1e349a707f11394cb26b033e177",
+            "start": 1,
+            "entries": 9,
+            "updated": "2026-12-12T05:34:13.091659Z",
+            "effect_entries": 9
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/7/2026-12-11/data.xml",
+        "sha256": "64d47b466dedd8be2f0191356685d125f9ddb585120eaa3cfbbc423f19b3da0e"
+      }
+    },
+    "ukpga/2019/8": {
+      "title": "Parking (Code of Practice) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/8/enacted/data.xml",
+        "sha256": "bec90f175bd634856551edeeb18cf65913b177bec6e33c1244e55095f2b62a7b"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/8/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/8/data.feed?results-count=100",
+            "sha256": "bddc51f1280617ba2deaa8737b02ad954e25d9972142e0afca9a799b9e713196",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-12T05:34:18.084364Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/8/2026-12-11/data.xml",
+        "sha256": "41d2cea3114535c6da13895e8676a33fd3258505fd62a2bd8ce43f8e533328af"
+      }
+    },
+    "ukpga/2019/9": {
+      "title": "Stalking Protection Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/9/enacted/data.xml",
+        "sha256": "1cf81cae0041f02e921d035a2c4d6125aae4cca947d699414029f461c5abcaf0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/9/data.feed",
+        "total_reported": 51,
+        "unique_entries": 51,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/9/data.feed?results-count=100",
+            "sha256": "8c232387ec54df4d5f0d5e47cd40fa703bdeedda104da4ecb3588b41176141b7",
+            "start": 1,
+            "entries": 51,
+            "updated": "2026-12-12T05:34:23.110614Z",
+            "effect_entries": 51
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/9/2026-12-11/data.xml",
+        "sha256": "e9dd596a5c0518dcd5a2b249a418c8f116a6048395e5624abd60f8087fb40749"
+      }
+    },
+    "ukpga/2019/10": {
+      "title": "Children Act 1989 (Amendment) (Female Genital Mutilation) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/10/enacted/data.xml",
+        "sha256": "bebb84d5d23aff765644e39eff54449cd5f2d172996815f97575895e7a4c8522"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/10/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/10/data.feed?results-count=100",
+            "sha256": "b9ee6eeb153b0756d751a2c535c3a5c36a782382caf0912939d5cfd1d1196f2f",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:34:28.150642Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/10/2026-12-11/data.xml",
+        "sha256": "4c9e7b6ed0ce04b3d70b0eb37eb68cf3cbeafe9176466d147dfc02eefdeb60f9"
+      }
+    },
+    "ukpga/2019/11": {
+      "title": "Northern Ireland Budget (Anticipation and Adjustments) Act 2019 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/11/enacted/data.xml",
+        "sha256": "3cfa4e23e2501242094eed2414535ae30ad9d574493068ccba97c18b5fb9ded4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/11/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/11/data.feed?results-count=100",
+            "sha256": "fddc20e63e834e840462ac2dd7a30a66e87dd4822a2749d66521c6323896b879",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:34:33.394384Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/11/2026-12-11/data.xml",
+        "sha256": "ea37c6b1e535e92601e63244b0e6329c981085856068522b79aa5c51f4d15204"
+      }
+    },
+    "ukpga/2019/12": {
+      "title": "Civil Partnerships, Marriages and Deaths (Registration etc) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/12/enacted/data.xml",
+        "sha256": "fdf6ac07f2afbe7be04548bc83db12a76f88332a651439b6bea8e2e9d93f88af"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/12/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/12/data.feed?results-count=100",
+            "sha256": "e733fff6856a6afd5276cf1658e0c55fb9802d6d628a4ee941db5b30abf202d0",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:34:38.397587Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/12/2026-12-11/data.xml",
+        "sha256": "9d8cc0541e52d9c15078aba29f59dd70081068c09a3e6ae7a9b844eb4d30ffa6"
+      }
+    },
+    "ukpga/2019/13": {
+      "title": "Northern Ireland (Regional Rates and Energy) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/13/enacted/data.xml",
+        "sha256": "67167c188ecc86d3413af2f16dc5213032c6d6a649d1b4c62912d156ca696a84"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/13/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/13/data.feed?results-count=100",
+            "sha256": "9d9636d2b76db06ed2adde2dbec544e67de622a1da95d322b90eb56ac2f8201a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:34:48.12942Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/13/2026-12-11/data.xml",
+        "sha256": "1225e7224a14d92cdc2759dafde050eba70920d40c0f0e36f49ba75db3a62ce1"
+      }
+    },
+    "ukpga/2019/14": {
+      "title": "Healthcare (International Arrangements) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/14/enacted/data.xml",
+        "sha256": "3579c9c8a1896555157edee17fa73cfd1492766150fab2d178ccc7f6097b97be"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/14/data.feed",
+        "total_reported": 11,
+        "unique_entries": 11,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/14/data.feed?results-count=100",
+            "sha256": "eb854b2e4582251df30ee4c90baa1f186d4a1ea7e7cce49936652aad09f5a20e",
+            "start": 1,
+            "entries": 11,
+            "updated": "2026-12-12T05:35:03.195124Z",
+            "effect_entries": 11
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/14/2026-12-11/data.xml",
+        "sha256": "11179a61e8864ef95e24ab2bc61fbec6125c5cf6415450b0855c00f53078a7d6"
+      }
+    },
+    "ukpga/2019/15": {
+      "title": "Animal Welfare (Service Animals) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/15/enacted/data.xml",
+        "sha256": "9f9060fcef90de5e74fb18c1a720fa71fd9ac0f4b7bd27bbc5a79e6eb034e5a1"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/15/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/15/data.feed?results-count=100",
+            "sha256": "ffb08702a20c2929628acfa404534e7d4c51f849ff874e025eb69981dd23c809",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:35:13.181203Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/15/2026-12-11/data.xml",
+        "sha256": "fcdb6d2ff7a10720e21c3cb3268ec962e3986dd5082eb936ffb1a64cb1bf9404"
+      }
+    },
+    "ukpga/2019/16": {
+      "title": "European Union (Withdrawal) Act 2019 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/16/enacted/data.xml",
+        "sha256": "6b53f3c5a5eb85f1d0663a63e25201237abf04e92ae5f95e1d106e0afb3261f6"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/16/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/16/data.feed?results-count=100",
+            "sha256": "e169b5662aa43b6c48283a53cd1caf721959ad0f13e1aa5394e0eda8c8d9ba4e",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:35:28.443071Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/16/2026-12-11/data.xml",
+        "sha256": "8f0f4484b43fd45d6433531529c10aaa918efb485ebd3e8a17a75405d688d2d8"
+      }
+    },
+    "ukpga/2019/17": {
+      "title": "Offensive Weapons Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/17/enacted/data.xml",
+        "sha256": "c975e1cbe8bf8396ac6ad6a00f6d66066d48425302db4b553bcde0b92b7191fd"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/17/data.feed",
+        "total_reported": 203,
+        "unique_entries": 203,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/17/data.feed?results-count=100",
+            "sha256": "7582f92f97452095b7c852fa90a723d804abb102d17eab224a7bf44a639962b0",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:35:38.227923Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/17/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "98e79a8f174819dac46c839cf9148ba8183f848873fc29f09c37d903c58fdf84",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T05:35:48.2169Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/17/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "fb83cd8d541932919d8ff603167c623a94cc439a10e0bd7ccef8858da49b0e60",
+            "start": 201,
+            "entries": 3,
+            "updated": "2026-12-12T05:35:58.502048Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/17/2026-12-11/data.xml",
+        "sha256": "fc6737c4d0f2990574fc6b57076d417b2af76fc6b1432dda5279bafc22728d17"
+      }
+    },
+    "ukpga/2019/18": {
+      "title": "Mental Capacity (Amendment) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/18/enacted/data.xml",
+        "sha256": "cf924dbe6d8d79b0e647de286e09582576dac3cd351c7a9272a16842238f6dab"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/18/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/18/data.feed?results-count=100",
+            "sha256": "bcab34b696fbd3e68b85fe67acf1d83317e638149b65de51149a756c1345cce4",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:36:13.330013Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/18/2026-12-11/data.xml",
+        "sha256": "7e30fc2f5c7cae4cf324b1b0743698c9d74f8edef7a276e83dd2da4a68cab376"
+      }
+    },
+    "ukpga/2019/19": {
+      "title": "Non-Domestic Rating (Preparation for Digital Services) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/19/enacted/data.xml",
+        "sha256": "9216e61263608807baf46a4dee4059d6f1c668b3742d0f9ae5cc3958769473a9"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/19/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/19/data.feed?results-count=100",
+            "sha256": "572619db19aa4a5c2167b51c0a74bb99963c2808d61a35ee26bcc38168e0d7df",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:36:23.348821Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/19/2026-12-11/data.xml",
+        "sha256": "d69102b04d769ddb41dfbf5f60019e422a0987612a22a0ae9b82ad471a38baab"
+      }
+    },
+    "ukpga/2019/20": {
+      "title": "Holocaust (Return of Cultural Objects) (Amendment) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/20/enacted/data.xml",
+        "sha256": "13f3938e5252ba0c2f735200bc67039792af6e3c58264c7bffb9c3d907924a0a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/20/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/20/data.feed?results-count=100",
+            "sha256": "de2ccc86837e99888bddcbba0a7416e8f13a41273a7b00e1392902f8d093622a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:36:33.470926Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/20/2026-12-11/data.xml",
+        "sha256": "8ebc51b167f7c937b1a1d36c498da6a475a05b3dac96dc6e9201ba44cb2522d2"
+      }
+    },
+    "ukpga/2019/21": {
+      "title": "Supply and Appropriation (Main Estimates) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/21/enacted/data.xml",
+        "sha256": "e0fdfe11b21f24d4d010c609dd443fac4cd93f22dcf566267ce07e5836835e30"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/21/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/21/data.feed?results-count=100",
+            "sha256": "665a45288d4d4f1534cfea5d0278d6b0dca4378a7f1ee8257c7a6843725222ae",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T05:36:43.504527Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/21/2026-12-11/data.xml",
+        "sha256": "069b0e417af25db71c1dd0858c28846c54ebc15d3f9311e75a2289fc60a3d180"
+      }
+    },
+    "ukpga/2019/22": {
+      "title": "Northern Ireland (Executive Formation etc) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/22/enacted/data.xml",
+        "sha256": "3c46adfd6f8956f4aecc2e03b1309ae3bf5277ab53f3dfd7b70fd016d490ce13"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/22/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/22/data.feed?results-count=100",
+            "sha256": "ea8255501602d290940a6209e54b422d563ab0142570d667e692eb3c011f600f",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:36:48.396036Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/22/2026-12-11/data.xml",
+        "sha256": "3d1ac25e62f8f414685c0940962c256ed4af1945d6cda22b9eac1459c62a9909"
+      }
+    },
+    "ukpga/2019/23": {
+      "title": "National Insurance Contributions (Termination Awards and Sporting Testimonials) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/23/enacted/data.xml",
+        "sha256": "8bf46ff22dbc0a3f460e3faf99062c988fce0d98222e761b62a7affb460dca50"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/23/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/23/data.feed?results-count=100",
+            "sha256": "df4e45bcc2aeb5d6ddaaa4d8f453ae7da26ae7645578591e6af89e49b0d77a99",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T05:36:58.781737Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/23/2026-12-11/data.xml",
+        "sha256": "ed56b09b000edb37135c91ef03e4e5caf967e896ea7d32801c06f79401217b2d"
+      }
+    },
+    "ukpga/2019/24": {
+      "title": "Wild Animals in Circuses Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/24/enacted/data.xml",
+        "sha256": "04e75537831730e5cf2c6feabfa64ded3ad1afaad9942c93ad6824b50407bcb4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/24/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/24/data.feed?results-count=100",
+            "sha256": "1211d9627609c68327c177a8c4e1df50ebdf0153650e22a7ead973840722b192",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:37:13.664354Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/24/2026-12-11/data.xml",
+        "sha256": "c72d4c79349eade4ec7c7792730d1275a244880cb7a72752aa26e4472463f13c"
+      }
+    },
+    "ukpga/2019/25": {
+      "title": "Kew Gardens (Leases) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/25/enacted/data.xml",
+        "sha256": "6f0fc3db225e466db889304c7704ac98faa25ac0d3935f286341423b54864e6a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/25/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/25/data.feed?results-count=100",
+            "sha256": "a12acdab38891a6bc250c408fced2ef860f7ecf80cd7868f52500627fb921b4e",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:37:28.710595Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/25/2026-12-11/data.xml",
+        "sha256": "6e86d7e459b98dccbc47eb4aa7a6025ea11421015a2442bfbbce303c1b6f78dd"
+      }
+    },
+    "ukpga/2019/26": {
+      "title": "European Union (Withdrawal) (No. 2) Act 2019 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/26/enacted/data.xml",
+        "sha256": "ea8462d5ed4145357017d1d5ae6eb3d51a738e3ce6504e2ebc7561e8c5482cde"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/26/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/26/data.feed?results-count=100",
+            "sha256": "505c36efb538a623f9d94d271cfb3c6f1d54d0e0c2a71474e561d3326f77b991",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:37:38.744792Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/26/2026-12-11/data.xml",
+        "sha256": "f352b17cc9415e365c138ae39476c950718daec1f3c0d9a6caffe29a22f8631d"
+      }
+    },
+    "ukpga/2019/27": {
+      "title": "Parliamentary Buildings (Restoration and Renewal) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/27/enacted/data.xml",
+        "sha256": "db9e39b1dfcc8b047ac33e4c13ebbe933217092daae94c07330281642ea76666"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/27/data.feed",
+        "total_reported": 29,
+        "unique_entries": 29,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/27/data.feed?results-count=100",
+            "sha256": "1d5cecf96e9f20377262eda859a6da017a862f49082dd18e0f237cb0ef91c2a1",
+            "start": 1,
+            "entries": 29,
+            "updated": "2026-12-12T05:37:53.865222Z",
+            "effect_entries": 29
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/27/2026-12-11/data.xml",
+        "sha256": "744484c1ffdbd65027e63201962b29ff68dbcc01c7ab3590d6a03cf4d36b7af3"
+      }
+    },
+    "ukpga/2019/28": {
+      "title": "Census (Return Particulars and Removal of Penalties) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/28/enacted/data.xml",
+        "sha256": "990aecd75cd5edc83b33c8a6a209f7fb511af070f1889fcce9a87dc6133585a5"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/28/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/28/data.feed?results-count=100",
+            "sha256": "4aa0e6e4182eb860d579c35f71b8e68df7bcf4376292d94af5b8a245216d73cc",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T05:37:58.79835Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/28/2026-12-11/data.xml",
+        "sha256": "f7112926432d8e7e3fc7b5e76f9872f371c08bb01ab31004456fd36b244db65a"
+      }
+    },
+    "ukpga/2019/29": {
+      "title": "Early Parliamentary General Election Act 2019 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/29/enacted/data.xml",
+        "sha256": "6f13402bdcd5f9c8e248a9eab3aa2921e0d1799059598ffbc4a9c9ff0739b251"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/29/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/29/data.feed?results-count=100",
+            "sha256": "145c2d6a94fb0eb54005c065056db2ed9fdc97eb46694f9865ff3f7b5c308c98",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:38:13.8789Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/29/2026-12-11/data.xml",
+        "sha256": "dbed10ab85180c21fb8ad3b40db2820fe1d06ae12cbf2157a0096a5efd50ab48"
+      }
+    },
+    "ukpga/2019/30": {
+      "title": "Northern Ireland Budget Act 2019 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/30/enacted/data.xml",
+        "sha256": "63ee82d10e0d3e407f6ec2e2ce777cab69880d101387cd49d56844d284c9283a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/30/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/30/data.feed?results-count=100",
+            "sha256": "b58547b62e39c789660ffb1275da2acba912fcbbf36d0dc9960ca7bd99c4dec8",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T05:38:24.005712Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/30/2026-12-11/data.xml",
+        "sha256": "17145ad15486e4ff97918c156521c0cc729a10c5fec83f06de83ddd8f2b4d145"
+      }
+    },
+    "ukpga/2019/31": {
+      "title": "Historical Institutional Abuse (Northern Ireland) Act 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/31/enacted/data.xml",
+        "sha256": "2a1a8096446eed77099f68ad99ca31244b53f744308a0fee7445a2ed7820e1e0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2019/31/data.feed",
+        "total_reported": 60,
+        "unique_entries": 60,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/31/data.feed?results-count=100",
+            "sha256": "aac6fedf3e2b92b5c3335d4911ef14834d6696aede5a8b0176ee468f52179311",
+            "start": 1,
+            "entries": 60,
+            "updated": "2026-12-12T05:38:29.011708Z",
+            "effect_entries": 60
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2019/31/2026-12-11/data.xml",
+        "sha256": "f925a688f6b83f250d66a56142fb2e4faf48bff2888d3b969130386eb23b5506"
+      }
+    },
+    "anaw/2019/1": {
+      "title": "Childcare Funding (Wales) Act 2019 / Deddf Cyllido Gofal Plant (Cymru) 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/1/enacted/data.xml",
+        "sha256": "42e36173a39b946671f880df27fd34b0a8e4075a8367f51856dce622c44f4fd9"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2019/1/data.feed",
+        "total_reported": 17,
+        "unique_entries": 17,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/1/data.feed?results-count=100",
+            "sha256": "2eca82541360d8f1d6bd6f2fa6ecbff4feb12879d0466dedcaedb3270b4d75f3",
+            "start": 1,
+            "entries": 17,
+            "updated": "2026-12-12T05:34:53.166474Z",
+            "effect_entries": 17
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/1/2026-12-11/data.xml",
+        "sha256": "937c0b472d5dd7a3d210520bf22efe66bc51118f815a63c32b8149c9849f64c7"
+      }
+    },
+    "anaw/2019/2": {
+      "title": "Renting Homes (Fees, Discrimination etc.) (Wales) Act 2019 / Deddf Rhentu Cartrefi (Ffioedd, Gwahaniaethu etc.) (Cymru) 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/2/enacted/data.xml",
+        "sha256": "8ad8c6946302a90ca1a5e3b7bc40c2a791cf9eda9ddaf3a7daf44880f7d32f4d"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2019/2/data.feed",
+        "total_reported": 148,
+        "unique_entries": 148,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/2/data.feed?results-count=100",
+            "sha256": "47b81b890d49a2bb371576745d26e2735fd451c2f08fcd8d3ca38c23bb287f5c",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:35:18.169618Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "f4fbd197d89f656148ad53cf3a499d1ea7c3be6655c697b410f86c404222d64f",
+            "start": 101,
+            "entries": 48,
+            "updated": "2026-12-12T05:35:23.211062Z",
+            "effect_entries": 48
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/2/2026-12-11/data.xml",
+        "sha256": "2cb97f964811da3651bdf7c3385d211261997259a0c7f51cbdcc298b65beeb09"
+      }
+    },
+    "anaw/2019/3": {
+      "title": "Public Services Ombudsman (Wales) Act 2019 / Deddf Ombwdsmon Gwasanaethau Cyhoeddus (Cymru) 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/3/enacted/data.xml",
+        "sha256": "18e1b75459acf60d86789d153103dcfbf64c1f0b0a8e97b8370a9ceea5927947"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2019/3/data.feed",
+        "total_reported": 331,
+        "unique_entries": 331,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/3/data.feed?results-count=100",
+            "sha256": "a3b8ecf5383fcef26bd21346d8079f68a131cbc14e995a4a79699f335aa9d187",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:35:53.291954Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/3/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "147ad18883d9754d2c01085bf0084f5f4f0d326e1601b78c4942c5f9fcfeb1a0",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T05:36:03.310747Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/3/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "5064a86efa7425b2bde5025befd93e60635179842c2519b530cd6785d4a82542",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T05:36:08.604031Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/3/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "c80bd28f4b3df21ab7c43ec96ab96cc7a068a341b4e7ac6745f9161dfd1efcba",
+            "start": 301,
+            "entries": 31,
+            "updated": "2026-12-12T05:36:18.516505Z",
+            "effect_entries": 31
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/3/2026-12-11/data.xml",
+        "sha256": "e45ef18d6ec48b3d6f054091bf4a1ea4eda2e9e2a4f095133a8b39505dd86bc4"
+      }
+    },
+    "anaw/2019/4": {
+      "title": "Legislation (Wales) Act 2019 / Deddf Deddfwriaeth (Cymru) 2019",
+      "source": "https://www.legislation.gov.uk/primary/2019/data.feed?results-count=200",
+      "catalogue_page_sha256": "eb8a6771d69590de19855dfd0050f2ba12056fcc17fca314e85609b4f10e0814",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/4/enacted/data.xml",
+        "sha256": "7bda8e366790527f6bd9c72879dda498d5078b34b254ce652ba6519b470950a6"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2019/4/data.feed",
+        "total_reported": 204,
+        "unique_entries": 204,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/4/data.feed?results-count=100",
+            "sha256": "0f31bd435ae58b1461cfd26ca1ed768e3baa5583cfa30f51bb0fb1ff58d7bd32",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T05:36:38.374271Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/4/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "dab13a6a72e2d4baaa49a2ba2eacd779fe9f55b2fc52f36e6bc2a9186a5c2de2",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T05:36:53.465735Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2019/4/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "f4e7a9ed5754b56e6c988c1d9608d716ff44d87ac19c3014fae003bc53dee9d3",
+            "start": 201,
+            "entries": 4,
+            "updated": "2026-12-12T05:37:03.920771Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/4/2026-12-11/data.xml",
+        "sha256": "abacdab08eca16a0a48ccb10d61bd432c33ef7df2397a0d254d59e0a35436da0"
+      }
+    }
+  },
+  "orders": {
+    "nisr/2020/229": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/229/made/data.xml",
+      "sha256": "a602ac9858248a1bfccc3a2396c7c5d64390002d0c45b1820f44aeec9dcba223"
+    },
+    "nisr/2020/48": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/48/made/data.xml",
+      "sha256": "65ceb59efbc07c0e4a8c87b59f9eaeceeef65d72ddea6acf6db844a5e55f95da"
+    },
+    "nisr/2022/235": {
+      "url": "https://www.legislation.gov.uk/nisr/2022/235/made/data.xml",
+      "sha256": "38974feb10494708553a7f30ba9ce91f824a3efe4daef7627ab0c1ec9f53061e"
+    },
+    "ssi/2019/170": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/170/made/data.xml",
+      "sha256": "f6b85815c2b26f43f33ac3c38ce36f851d104cd8551dc1ab7aef213a2cc7cc27"
+    },
+    "ssi/2019/197": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/197/made/data.xml",
+      "sha256": "fa6c981e54ad19a42885e9bee00df24879760c986b1c7fdeac44d603d7b5319f"
+    },
+    "ssi/2019/277": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/277/made/data.xml",
+      "sha256": "435c34f8d7fd56e3912f0596a6a949fe6788a36cc70fbd3d0cd9880bfaf18793"
+    },
+    "ssi/2019/305": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/305/made/data.xml",
+      "sha256": "9b0a012ef8f4108b73655a9f02237d5e549dab062fa2cbd5c22da463902f490e"
+    },
+    "ssi/2019/308": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/308/made/data.xml",
+      "sha256": "af0a908f31415133b424aa33b8e77f2d76fb71744244496da998d5fb66760e6c"
+    },
+    "ssi/2019/309": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/309/made/data.xml",
+      "sha256": "0b8a9f7da7b50012416967eec54bf5056a87ea6688a2d42b6bd99fdfbcf4e519"
+    },
+    "ssi/2019/314": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/314/made/data.xml",
+      "sha256": "19698936def42173a38d8d9b491bec9d557dabb9b441ff99c11cf068ba1f643f"
+    },
+    "ssi/2019/349": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/349/made/data.xml",
+      "sha256": "6662ce3833daa4240aacbfbd058e9af07a8e6c2fd888928ebf09b48b072bfaa6"
+    },
+    "ssi/2019/377": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/377/made/data.xml",
+      "sha256": "0eee132dade9e3b0e7eaf170ad82defc2b2e541741f3c7a7835069e9d2a20951"
+    },
+    "ssi/2019/385": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/385/made/data.xml",
+      "sha256": "7877308b08c25fd5c069adae5dc96d2a8dd32913a301dee25cff323c916b32a2"
+    },
+    "ssi/2019/392": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/392/made/data.xml",
+      "sha256": "072e580ddc239faff46a0696d1df6b2033ff4f2e673740b6f79de2fc18d3b288"
+    },
+    "ssi/2019/413": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/413/made/data.xml",
+      "sha256": "17f7aeb6ae470328d2679bd825f245b5652f88084ff4f2b663930c2021124bf9"
+    },
+    "ssi/2019/417": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/417/made/data.xml",
+      "sha256": "e1686befd5289fe87b6ae31fe64d96199f7678bc95a83b24fa6ed4580753259d"
+    },
+    "ssi/2019/428": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/428/made/data.xml",
+      "sha256": "8950ed80679a6699621cec0dc014a9e9a1d717e3cf45fa2aef8ed5dce524e351"
+    },
+    "ssi/2020/245": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/245/made/data.xml",
+      "sha256": "f3ed1ed2d4040578fb284a35de1ad27f02cfa3c47dcea58a1d88a9280cf1e44d"
+    },
+    "ssi/2020/283": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/283/made/data.xml",
+      "sha256": "5f74dc783d7d10c62ba033f9b983679b749c5e26229a970bf79d9c5f4e44f3cf"
+    },
+    "ssi/2020/294": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/294/made/data.xml",
+      "sha256": "4cdb529f6acef33311ceb0c5a6be2a8aa3898d07e7fe9c02a19db507c36209ad"
+    },
+    "ssi/2020/369": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/369/made/data.xml",
+      "sha256": "665903ecc022f9482ccafe01d9d07ecddad5276e99ecfc0c3c831b907cef9895"
+    },
+    "ssi/2020/410": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/410/made/data.xml",
+      "sha256": "8f09b3906feb7c41c5ddd37eacf57afd7cd645501dc2863d27d2c5974cda3576"
+    },
+    "ssi/2020/429": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/429/made/data.xml",
+      "sha256": "a865ffdda84a73dc2f721aee069bedf6b5654634309b6b289349fd923d6cd071"
+    },
+    "ssi/2020/66": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/66/made/data.xml",
+      "sha256": "026d117f4c9277b3fa2227571c745dd697dfd36216ea28f979268a5f424d97be"
+    },
+    "ssi/2020/67": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/67/made/data.xml",
+      "sha256": "97a3e332ee247938de822e339e6424c409ad08412e1ebd542005d96523416c1e"
+    },
+    "ssi/2020/68": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/68/made/data.xml",
+      "sha256": "02e5d98a908487d4dd9c9705e33ef9336e15069be5be065302dcdc9226875b30"
+    },
+    "ssi/2020/74": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/74/made/data.xml",
+      "sha256": "a7c129793093b83019c24b3b8dbcf0492bcdb27bf0b98c86634de2bc31092e9f"
+    },
+    "ssi/2020/77": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/77/made/data.xml",
+      "sha256": "4c546a9d094e3887eda3e0ed7c178222e3bbff291af958d8bc17d8bc22b2a4b9"
+    },
+    "ssi/2021/101": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/101/made/data.xml",
+      "sha256": "12402b726345abc7a40e16c870a92aeeaa4603228c0317c3aec615f993a905b7"
+    },
+    "ssi/2021/108": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/108/made/data.xml",
+      "sha256": "e13c1362520b077e6c1344c127c941598db69b8a38d0c2c0e2f650851bd865f4"
+    },
+    "ssi/2021/244": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/244/made/data.xml",
+      "sha256": "9372597e3560c17b9dfeae33e7df725bef7b9bfa445164ffba21e8764a52dbf0"
+    },
+    "ssi/2021/308": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/308/made/data.xml",
+      "sha256": "a78706a6670ef7df612db692f1a9933880733f0201512a82d7183d07e34cf0ac"
+    },
+    "ssi/2021/332": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/332/made/data.xml",
+      "sha256": "4074a1bc4d3857f19aed6c3a1b2e7e5714dda7623710eb1c5f0fc4a92d32b446"
+    },
+    "ssi/2021/428": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/428/made/data.xml",
+      "sha256": "700c6ca0f28b69901239383762c911c8b8fcd7460508dabcf6f5d1ef78de1ef0"
+    },
+    "ssi/2021/449": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/449/made/data.xml",
+      "sha256": "e1bf999137360dc90bf0be91694a89075b0c4973285bbb6a925161eb4a6787e1"
+    },
+    "ssi/2021/480": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/480/made/data.xml",
+      "sha256": "cebe3ec18a15f956778e0fc76770395e904d877a05705bd2cd0c1135686be0f6"
+    },
+    "ssi/2022/150": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/150/made/data.xml",
+      "sha256": "e2a3927e778b0e1f26d3182182f066b848dd58bdba3f096b2fa74d4ca75391da"
+    },
+    "ssi/2022/204": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/204/made/data.xml",
+      "sha256": "ee5553b6ea01667ca45feaf698935cffba9c78cd5bc883a49713b692fc9a9bca"
+    },
+    "ssi/2022/275": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/275/made/data.xml",
+      "sha256": "665392a2424fc07ebf6184905fe44c03524a334ec2e17f367bc20a6293449759"
+    },
+    "ssi/2022/332": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/332/made/data.xml",
+      "sha256": "72223b25998a3c9511e8f06f5d76bc961f73bf81e7996e5985274ef20321829b"
+    },
+    "ssi/2022/386": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/386/made/data.xml",
+      "sha256": "b8d174b86e8077665756567180f65cd7af834e96a974ad0449daea13a1b38014"
+    },
+    "ssi/2022/94": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/94/made/data.xml",
+      "sha256": "54408a8054de9944b4bc20c7513530e0ddcec3958a5b14ab4607d2bbe955eb94"
+    },
+    "ssi/2023/10": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/10/made/data.xml",
+      "sha256": "bf2345e5e3eaec5118823cd89e80208a93ada2dc9ff596685c7dcc2dcabc7868"
+    },
+    "ssi/2023/100": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/100/made/data.xml",
+      "sha256": "d4249d24673ab17e281cd0b2ab45373acf205a073d6f07f17077062ea7b73668"
+    },
+    "ssi/2023/131": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/131/made/data.xml",
+      "sha256": "f257ca77d2067d70f2119bcd434db9e59fd1de252052e9f52750188b1926ac16"
+    },
+    "ssi/2023/182": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/182/made/data.xml",
+      "sha256": "92fd144ec33bffacfe038603b1c6cd88259876eb7c6659316cc4968e5501bf15"
+    },
+    "ssi/2023/250": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/250/made/data.xml",
+      "sha256": "53573e23048e58b9b5ab1da87af799a7bfbc68a60f535296cedf1e09d1e98aae"
+    },
+    "ssi/2023/72": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/72/made/data.xml",
+      "sha256": "a446f40f75a45c9d7b86488a1d368dacb032eeb365c6b099fa18e62628afbd27"
+    },
+    "ssi/2024/20": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/20/made/data.xml",
+      "sha256": "def86be15df170eb1a744a7b27953b1d9b8b3876b91c94efddc54aec014ea95b"
+    },
+    "ssi/2024/252": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/252/made/data.xml",
+      "sha256": "f136e86df5d7803ee1c5825db82c97f890bf3451959f25d8c55c04f83eefb112"
+    },
+    "ssi/2024/375": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/375/made/data.xml",
+      "sha256": "5d81ec9da61dfe4be9b325428542a4fdf1fc0a501542460c4798a6fb602a6232"
+    },
+    "ssi/2024/79": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/79/made/data.xml",
+      "sha256": "f590405d0a208549a9e00d0df5798f6c37be690c638059ecb12ecc7154cc6f9c"
+    },
+    "ssi/2025/179": {
+      "url": "https://www.legislation.gov.uk/ssi/2025/179/made/data.xml",
+      "sha256": "91380a69f79a1ed20e7a64ece5724b14936b6e233e0e1ef3f65d23a537e562e3"
+    },
+    "ssi/2026/136": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/136/made/data.xml",
+      "sha256": "5e49ca6b40db9514ede146d7bc97cb6dfe061d7fef07c71b976c991c3571779d"
+    },
+    "ssi/2026/280": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/280/made/data.xml",
+      "sha256": "ed7970a8a0dce22644b9eb7e5f47a85179f58755a31905e5addacc1fe215d827"
+    },
+    "ssi/2026/319": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/319/made/data.xml",
+      "sha256": "b739e35a008fc0103c03c0b4b18b1e445ec1672a9f4d2df8a6bca470c3a43642"
+    },
+    "ssi/2026/326": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/326/made/data.xml",
+      "sha256": "c66c61e38426941159205b5eeabc73bcbc641944b3d62fad45744a7a09c349f1"
+    },
+    "uksi/2019/1262": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1262/made/data.xml",
+      "sha256": "9dd028c1a245b75f23c48076037dc0ebf8db8d22f734294fd3c734363319f59c"
+    },
+    "uksi/2019/1318": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1318/made/data.xml",
+      "sha256": "1faa50c1b480507b4ea33596cbba6b6d34da091bec7505d22afc7c090723c9f2"
+    },
+    "uksi/2019/1348": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1348/made/data.xml",
+      "sha256": "e7ddac3e7af32daf3bb6afac269872ebd8e0929e74035d7b45641445715c0347"
+    },
+    "uksi/2019/1460": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1460/made/data.xml",
+      "sha256": "e4c6f1250ecaad4cf298edf29dfbc231d1f62003386a860d73d3694a77a6f94e"
+    },
+    "uksi/2019/260": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/260/made/data.xml",
+      "sha256": "624f341ba368346fda5d6fe7536b148037b17ad6b4b1ce7bd48a22b7c147b8e8"
+    },
+    "uksi/2019/428": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/428/made/data.xml",
+      "sha256": "ea8df71c3cf03679f26f85b3c889677ae60834f1468b75ffa8ec76c6d84238a8"
+    },
+    "uksi/2019/857": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/857/made/data.xml",
+      "sha256": "d7a96b557f297481149b49ff442d305531e51cfa92aa03e082d70149d3686bb6"
+    },
+    "uksi/2019/981": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/981/made/data.xml",
+      "sha256": "4827145a825a3c5c00c174662db6b2896fca8c7902aec3a78480baab4069098d"
+    },
+    "uksi/2020/1480": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/1480/made/data.xml",
+      "sha256": "1d2b9d596a5880e6b2b71349205194f81c539e060a97e7026c58ea4e4a07635a"
+    },
+    "uksi/2020/26": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/26/made/data.xml",
+      "sha256": "bf97cf0ef4deb18f2bf868116b82295dc6c03505b386b7cbb9af08047140f7e2"
+    },
+    "uksi/2020/285": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/285/made/data.xml",
+      "sha256": "eb45e9866bfdf0a4d505372fe3380979163cce9c105cc8cbecb4a9b2c60d0659"
+    },
+    "uksi/2020/520": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/520/made/data.xml",
+      "sha256": "9bc474ff485d0c33934129956889258ed8c5b3305f069573be690e40bedaf01e"
+    },
+    "uksi/2020/792": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/792/made/data.xml",
+      "sha256": "2c0b0207a28f3eac1b7eeddb24ef9fb785cd60d3f2a6742c8fcc9cc41a318326"
+    },
+    "uksi/2020/86": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/86/made/data.xml",
+      "sha256": "77abe39a231b4a8f05234789bf19f75efcc4a051d3cecd7f52f8d1bf8cc7e3e1"
+    },
+    "uksi/2021/146": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/146/made/data.xml",
+      "sha256": "75cabbd135799b5497d291292c6b2c7dcea60c337422ab39901c54baf3fd0259"
+    },
+    "uksi/2021/622": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/622/made/data.xml",
+      "sha256": "55e1f2baceb5ccf46c9db3b7aecdc718e8829f097774893b22e4d8f0d532e27d"
+    },
+    "uksi/2021/762": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/762/made/data.xml",
+      "sha256": "4e4df67584d1e38b279c9b321474949cf9e4b525a2e917a5d8a4ca916aaff74d"
+    },
+    "uksi/2021/819": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/819/made/data.xml",
+      "sha256": "64aff352e872b570bb290a548fe156e6ef408e347256a8c2d47605e2cdb0b2ac"
+    },
+    "uksi/2022/418": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/418/made/data.xml",
+      "sha256": "c1a6b97a7f48f08a880e6c9b2dd4ee49d3273b73ff9b5ace7b9539c5713d5e68"
+    },
+    "uksi/2024/653": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/653/made/data.xml",
+      "sha256": "f928853777a8f383a31a3900c9fd32972ae4d1f70b7534b3713beb14a446fcbd"
+    },
+    "wsi/2019/1096": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/1096/made/data.xml",
+      "sha256": "e0ca8ca97b41f1ffa07fcb2a98d877c84e2dda95ab02094432024dc9380b6f2b"
+    },
+    "wsi/2019/1150": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/1150/made/data.xml",
+      "sha256": "a169552f22b6b7a8f3ee5b114cc7d5834558f847ff0f4dad4b73178445ef6055"
+    },
+    "wsi/2019/1333": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/1333/made/data.xml",
+      "sha256": "752fc0543128d25e8170d11c21f385e01d9e62fbc9f9dafdc44c062e3a0e0135"
+    }
+  }
+}

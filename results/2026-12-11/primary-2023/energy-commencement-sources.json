@@ -1,0 +1,158 @@
+{
+  "as_of": "2026-12-11",
+  "act": {
+    "title": "Energy Act 2023",
+    "source": "https://www.legislation.gov.uk/primary/2023/data.feed?results-count=200",
+    "catalogue_page_sha256": "aecae00377478ff987642ff84d49e96484014fb376f308b0c9c79dfb16dac277",
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/enacted/data.xml",
+      "sha256": "0505bc8bd267c07392cec6e369ca585ea3a88d16c2089e7ee1ed97f65738fa2f"
+    },
+    "effects": {
+      "path": "/changes/affected/ukpga/2023/52/data.feed",
+      "total_reported": 926,
+      "unique_entries": 926,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100",
+          "sha256": "cdfc698966a6ce9f6717b3dd6e96b9244299c0e6d169ebe008d47a5ed9fd9921",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-09T12:30:49.515709Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "39fa0314dfbc1e6942c40a5af2f6e1d756cfd6f016a2f1c5c962b6ca4f3fb740",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T01:42:48.468455Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "74cc4ba9bb9b47c10bea8f670fc2336913154da33d486d7b3fc016788fb1a858",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-12T01:42:53.47148Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "1416456a49c4c071536c684c3cbdd525da1858d7a926fee72e0f86a0e96eee4c",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-12T01:42:59.619814Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "cf1db71b595b99687639022079eb3fbcec81809f573fae215f54fbb8b13a4b8e",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-12T01:43:08.461441Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "66a8087e160d987fdefbd2ae9369b11e3498b1436549b5996fa54cacffa8d804",
+          "start": 501,
+          "entries": 100,
+          "updated": "2026-12-12T01:43:13.387711Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=7",
+          "sha256": "97b8752e95a7b6297b436427c12b7789069b90d1df80e873ff90b207ede6fce8",
+          "start": 601,
+          "entries": 100,
+          "updated": "2026-12-12T01:43:14.824212Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=8",
+          "sha256": "bc6f8f96a5695d363795ab68eace25f8b1adda924a2835439b3d461b9c6afd0f",
+          "start": 701,
+          "entries": 100,
+          "updated": "2026-12-12T01:43:19.867263Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=9",
+          "sha256": "9714cea1c30a97026390234b8fa9a54f7472ad9dc97dff8c1acd51037312ad2c",
+          "start": 801,
+          "entries": 100,
+          "updated": "2026-12-12T01:43:30.466097Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2023/52/data.feed?results-count=100&sort=modified&page=10",
+          "sha256": "514654a7da293442053ccd57b8bf5016b532a2745e96c99c1af2f8acdce57f6d",
+          "start": 901,
+          "entries": 26,
+          "updated": "2026-12-12T01:43:31.882132Z",
+          "effect_entries": 26
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/2026-12-11/data.xml",
+      "sha256": "80ffad1fcb3f6f94abe347cdad0afcd056e77953c53d8674178bffb1e7c99896"
+    }
+  },
+  "print_sources": {
+    "ukpga_20230052_en.pdf": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/pdfs/ukpga_20230052_en.pdf",
+      "sha256": "2dbf9edc060777a2d775c80f1e93b9f63f85e185e6d5a100e2283d32610c71fa",
+      "page": 316
+    },
+    "ukpgacs_20230052_en_001.pdf": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/52/pdfs/ukpgacs_20230052_en_001.pdf",
+      "sha256": "dd65e0461544120b513e2b459808206c378f175dba9511937c8ec9abf5491eab",
+      "page": 1
+    }
+  },
+  "duplicate_paragraphs": [
+    {
+      "label": "f",
+      "target_section": 160,
+      "path": "ukpga/2023/52/part/15/section/334/3/fn1"
+    },
+    {
+      "label": "f",
+      "target_section": 202,
+      "path": "ukpga/2023/52/part/15/section/334/3/fn2"
+    }
+  ],
+  "timing_passages": {
+    "section/334/2": "The following provisions come into force on the day on which this Act is passed—",
+    "section/334/2/p": "this Part.",
+    "section/334/3": "The following provisions come into force at the end of the period of 2 months beginning with the day on which this Act is passed—"
+  },
+  "assent": "2023-10-26",
+  "recorded_commencements": {
+    "s. 160": [
+      "s. 334(3)(f)",
+      [
+        "2023-12-26"
+      ]
+    ],
+    "s. 202": [
+      "s. 334(3)",
+      [
+        "2023-12-26"
+      ]
+    ],
+    "s. 334": [
+      "s. 334(2)(p)",
+      [
+        "2023-10-26"
+      ]
+    ]
+  },
+  "proof_sha256": "4de47ebe78ca872694e49eae4c64280b55a6c0b9741e7d1b5d04bb286f750410"
+}

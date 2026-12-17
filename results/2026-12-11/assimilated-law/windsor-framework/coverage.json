@@ -1,0 +1,98 @@
+{
+  "as_of": "2026-12-11",
+  "printed_indents": 393,
+  "committee_additions": 2,
+  "annex_entries": 395,
+  "annex_counts": {
+    "1": 6,
+    "2": 307,
+    "3": 21,
+    "4": 7,
+    "5": 54
+  },
+  "entry_kinds": {
+    "namedAct": 351,
+    "sourceClass": 4,
+    "treatyProvision": 3,
+    "guidanceOrNotice": 37
+  },
+  "direct_scope_qualifications": 38,
+  "entries_with_scope_wording": 105,
+  "brake_positions": 267,
+  "distinct_annex_act_identifiers": 344,
+  "queried_act_identifiers": 348,
+  "office_links": 32078,
+  "distinct_office_relationships": 31264,
+  "identifiers_with_office_links": 333,
+  "office_link_relations": {
+    "resource_legal_amends_resource_legal": 2562,
+    "resource_legal_based_on_resource_legal": 28066,
+    "resource_legal_corrects_resource_legal": 1295,
+    "resource_legal_repeals_resource_legal": 112,
+    "resource_legal_implicitly_repeals_resource_legal": 43
+  },
+  "office_link_readings": {
+    "amendment": 2562,
+    "possibleSupplementOrImplementation": 20657,
+    "otherLegalBasisWork": 6140,
+    "publicationUnresolved": 1290,
+    "correction": 1273,
+    "replacementOrEnding": 155,
+    "inconsistentDates": 1
+  },
+  "reviewed_case_checks": [
+    "november-decisions-entry",
+    "ai-prohibitions-before-addition",
+    "ai-prohibitions-in-reviewed-product-scope",
+    "ai-new-prohibitions",
+    "ai-outside-product-scope",
+    "ai-article-103-existing-amendment-route",
+    "ai-article-102-excluded",
+    "ai-article-108-excluded",
+    "ai-article-110-excluded",
+    "ai-annex-iii-high-risk-phase",
+    "ai-annex-i-high-risk-phase",
+    "forced-labour-prohibition",
+    "forced-labour-earlier-commission-role",
+    "forced-labour-whistleblowing-amendment",
+    "november-ministerial-route",
+    "machinery-early-approval-conditions-met",
+    "machinery-ordinary-scope",
+    "customs-entry",
+    "customs-no-brake-after-rejected-request",
+    "customs-procedural-tests-without-local-impact",
+    "customs-ordinary-phase",
+    "customs-early-article-35",
+    "customs-fee-cross-instrument-start-date",
+    "customs-article-20-fee-supplement",
+    "customs-article-5-fee-exemption",
+    "customs-article-5-risk-undetermined",
+    "stormont-brake-before-fourteen-day-boundary",
+    "stormont-brake-at-fourteen-day-boundary",
+    "stormont-brake-after-request-for-explanation",
+    "official-controls-section-3-timing",
+    "official-controls-relevant-delegated-rule",
+    "official-controls-amendment-under-framework-at-entry",
+    "effect-under-section-7a-needs-own-evidence",
+    "retail-electricity-outside-the-wholesale-route",
+    "state-aid-requires-evidence-about-trade",
+    "relevant-eu-authority-on-referenced-eu-law",
+    "new-act-requires-addition",
+    "democratic-consent-division",
+    "democratic-consent-next-boundary"
+  ],
+  "lean_proofs": {
+    "annex-checks": {
+      "checks": 368,
+      "sha256": "0be6f9259a757650b061199e70cd73ff2ad45b30dcdfceedf9718bae417950fc"
+    },
+    "relation-checks": {
+      "checks": 16448,
+      "sha256": "c8f078daec19277be8941c31ac3c4d1fa5647e582dade9c5a31f84e5de86976b"
+    },
+    "case-checks": {
+      "checks": 39,
+      "sha256": "bd4da724466366b6b9febff3223459a451185a42b12f82d2af4094fb651cdf3e"
+    }
+  }
+}

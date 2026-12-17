@@ -1,0 +1,1179 @@
+{
+  "as_of": "2026-12-11",
+  "original": {
+    "url": "https://www.legislation.gov.uk/ukpga/1999/31/enacted/data.xml",
+    "sha256": "33f0bf5ec328ab849b46707675d1d53a9b3598b6a38ae4af2577ef6a20a3a3a3"
+  },
+  "dated": {
+    "url": "https://www.legislation.gov.uk/ukpga/1999/31/2026-12-11/data.xml",
+    "sha256": "c610d670d2f1d7aa1010a70c1af9f0d53819651bac5f6ce0f11b943bd0a0fad7"
+  },
+  "operative_wording_sha256": {
+    "section/1/1": "dde8da2d1382fea96520100f3fc63dc0c19162764491388ff7cda9ce23030bc0",
+    "section/1/1/a": "9cf2e7fb05a48ab38cf1a72367863c3381a600eed97dd988f75be42cca5018c5",
+    "section/1/1/b": "8cc563573e48966470a178a177fb7991c1d1ddc60b3ce2c40ead70c12d705dd9",
+    "section/1/2": "06026c675d0aee81ed3e0a4fadeea14640eca994dde30da63d7c317130445b59",
+    "section/1/3": "c3a41a503da518194c256779a1292f2c1b4e38443a4d8d5cc5fb0b2ff216e3e6",
+    "section/1/4": "62b47a2dadbe39e4a95e8be0b0afb2cfaaebc3db094a236e521928ff05f5d70d",
+    "section/1/5": "b137a184a3f54258911f9fd5388f0488c75b13c8225763b87dc2ac0832545ef1",
+    "section/1/6": "cf00a80f138adacc0338de3f261b8a2704a630602735f737f0d8fbff0c244cd7",
+    "section/1/7": "b433dca85870433e7684a61d88a1a705a94f6738b8780b6ee7d7ae5d191a99f2",
+    "section/2/1": "21d71a061111cd864189843217d9decc6aa30f49c8a828ffdd7f90acd55d9cf4",
+    "section/2/1/a": "c9561eb1eeb47a36af5cca3112ff13e264efd090564ea7732e7fd9486906bb95",
+    "section/2/1/b": "1e5ba336c303f905de99e5563437542ce08ec7943fdbcf68656e7ee499e7dac6",
+    "section/2/1/c": "7f7c26c14703c4c32648583889cbc4de34e8eb209f0232c479fb2ee16a98926d",
+    "section/2/2": "035446578d3385af2e0a0c0008b40b351de05040e6a9a68b11e27d210e56a706",
+    "section/2/2/a": "723e179d63200fb7a66b732f093b4a7e2ac703a04990bdeb5e90a4aa127f256d",
+    "section/2/2/b": "80cef5b2fd9540c2513790a855f73d680667c2815817b6e732b49349c74ab8e8",
+    "section/2/3": "1159dc605b0e5027e33211a3811e89ed85d14b673d76eea2d5ef5c4d5cdb2382",
+    "section/2/3/a": "6d5f870e9f1e9ea245f4467ff0e054df03d8be67935123896d06ce2991935007",
+    "section/2/3/b": "4cdb4e84fae03db9c40e310d58afd7c6bdf715ce8cfd27bf8e2b09340894949b",
+    "section/2/4": "b831bcb659da7c5923d6641e28e356e0853561663f9adebe068425881fdd3bc4",
+    "section/2/4/a": "8770d7a2f89b66807ce2bec7aac7e3f433c0634882b03bb6b67347e6bac478e0",
+    "section/2/4/b": "363f50e7df88b5e40ef60bd2a3c88ec7b382be98d852f0dbfff91767a803e876",
+    "section/2/5": "0cd49bde6f2751564b2ea759e6eab58f74a6cca750141045ff1671100309c656",
+    "section/2/6": "7bfdda0941b98537f07f63988b8f317da68ac1643aafe61ad9a1d4fba4f05a9c",
+    "section/2/7": "2898e5a7212817941a266157317aae881168ba6cde16bbc8a6c0b048073b2231",
+    "section/3/1": "1c71a5096d4a53c542323c27a2eb6b54bc8d80ff111ec8fd0b0a72a375154ce5",
+    "section/3/2": "21bbb46561851d56bd95ef1771ab4af0df7903b4925632205b95f9d45b7858b4",
+    "section/3/2/a": "0ea2ddd910476dce903c21bd530ccc4d133ba24508122b612b195b9de9ef4354",
+    "section/3/2/b": "06ffbf7645fb9e3afe458b9de4e38053a2ead213ca44ed2d6633d83fea2a5ee3",
+    "section/3/3": "ba3071c6186675d647e26eb1b66b16ff5a009033c760ded72ee315f1d1b2ff83",
+    "section/3/3/a": "bd1969297475c9a3a1dd41ebb103e8ee49237657b06e9e9173e50ffef5459efb",
+    "section/3/3/b": "0066e39072e17d1a874a69f32835cc87ad852849fa6e4fbbe61376ea567752c4",
+    "section/3/4": "3a71f8d27408b3ffc6c4f4342de8ffa0d2292ad0588bea503ce66a0cb59e49da",
+    "section/3/4/a": "074a7680b911f07b6aa51b9a9615b357c8d69141292ea64a614a7a7aa7de9484",
+    "section/3/4/b": "93529eae211bfb0e91ae862a14560d8bfefad975e414cd923a3e2302d887d981",
+    "section/3/5": "a742d79f3738d160149cd920fc57280384dda579549c820d387691b52b0c7429",
+    "section/3/6": "abd0471f084266c98a538578a0c551c7138942bbcf1a71181cb3cfd67e19bf91",
+    "section/4": "107ac902063f2654c7d7163da077346181fc8c4cbd69f13a98db544d826c7d74",
+    "section/5": "d178b4af5911a88e6854d68c0f8d072932315e01e0107f07eb0172e0f3cea8b7",
+    "section/5/a": "b0ffb29f11f45cbfa5c5c6fc20a35f2fd339183e4808492797c020d777bb181b",
+    "section/5/b": "56260e35ec2a6124d9d314048ca533c5bfd8bd05ac2bf1ac82e1cfa6ce4aafa9",
+    "section/6/1": "0ccbeedbcb2409dc02fd407ac9969861061c940d8253f56ffce63ed818f5ab42",
+    "section/6/2": "647fa5281457a9dcf4524b418cdd69b1663311a3dba656dd59138ab28f13443e",
+    "section/6/2A": "4753c085b5c40bd4de732d50b94195535d086ed3cd3e10cd71e269b2a7a66c40",
+    "section/6/3": "9f26b45180502df7820aaf1e9e5310897f5c4d3080a651fbd0f6f8d513d1640b",
+    "section/6/3/a": "7998b5f0f3c72dd332f3691e8f11ba67f0e76ea4cf227234a93a4d5fc71e17e1",
+    "section/6/3/b": "1bda99d6ce0884d2396c635afd387d61227074450f00a5b88fca5323fdb641a7",
+    "section/6/3/c": "989afd34f260d46001f2d3024ca0fcc8b5bbdbc9e0daa9a6cbbdd2e47cf08ee6",
+    "section/6/4": "bcc383bad1d1ffc2b437525a710f96580078b1ef0a5e5d2861f9387737f1b386",
+    "section/6/4/a": "8f9931ec28fc8590837121b8d00f8a406566905837a0d5898ef1fe5bb0f889b9",
+    "section/6/4/b": "470e5b052b5f1499c84142f495d8eb3cd6636d2763edb5f1ea75c5f6c1b30acd",
+    "section/6/4/c": "ef3dc64dd37e34cb31c45146aaee3505e848cf7c06a1ecead21dc5319b4783ac",
+    "section/6/4/d": "3d93b44e0e9ec474aaf6d6e861f775309a8e9acdc10bf356af5b9beb70a27172",
+    "section/6/5": "64c3fce90da8897b0e9e63208b28f76d22767c2eb7e88ad92ebf72da1d315c91",
+    "section/6/5/a": "93ebb87e276afeb6a8244e2c88e94ef51d1fd6ae5523511d6c05dd9ca437fc3a",
+    "section/6/5/b": "d9888fa52b98c58f683154d9f405c5f93aa4c12760f917086c142155dc933e01",
+    "section/6/6": "31459ab26d07f004481dbb6a8dd270564c9f5427f76622fbaac81365312f7dda",
+    "section/6/6/a": "b5c13b36b5e3cd63ae5c3f4f989db0e65d7662d57d00511d744cfe42a501ed59",
+    "section/6/6/b": "c057fc6f98847882919e9fbcbc49d8985155fd10d2bd4efb2c9b3639ba1bcc10",
+    "section/6/7": "d306ad5c0ee7b86b326b61d09cc21e00ccce7daf908b335372e66f35cb42d74c",
+    "section/6/7/a": "3cd5505cf739410cd1377fb18e3f965484c51f7617afe5b23909402ab18a17de",
+    "section/6/7/b": "31ece9e8536ea5a3dde7d6e832f005f02e2d959f7718787a12cdde6b026ae9c1",
+    "section/6/8": "6a2a0ca4cf1f3bf5deb02eaa09aee8020ba05b33bf01f5e6644edfc9a9eed695",
+    "section/6/8/a": "b1b13ab6636390d0df8fae9051ad17e2ef6377969e5d41fb89a0dbfe559966cc",
+    "section/6/8/b": "e388f82e8ba14a4f847265111a160783e5e4519839d4930c706d91b54a871bec",
+    "section/6/8/c": "9e09d1f0324bdcc39e35b2327898a12d70827e610bfd4245114fd0158054c195",
+    "section/6/8/c/i": "9d7986907e4302827814be3ca76f2a50392420c3d5a80e46297155142c6b28c6",
+    "section/6/8/c/ii": "f4a8c586a6557916fbbc0599dc25b58c2d56329239be19c8476167b6382e2811",
+    "section/6/8/c/iii": "22c3f0438c1a567a282007e942678ec858eebcffc173db59e29f9fcb0a254c46",
+    "section/7/1": "db18c2fe640a9dbad539d365d3a543534cf803daa5e93beba77e21b609ba6520",
+    "section/7/2": "baf1214db417fa8b2a8a0a7bae4b8ddd2ee25a5032bc3d9322e55e0100c364c4",
+    "section/7/3": "b184fb846c1670c58d709c4c53d512f239754222c20154cc207970ce5e1702f0",
+    "section/7/4": "9ad0c1ae6f636c8c18a981d7345a967217cdb23aefea4d3763c40d2a4e0daad1",
+    "section/8/1": "90ce52256921643ebdbd9423cf187316adf2b65a1ce288021f0a0d13e7114ef0",
+    "section/8/1/a": "376436abf4e01a9be754fc39fa25a71e265b4f8d2dd8a01c827ceb03c054ba55",
+    "section/8/1/b": "4da8b5067dce60fd0edc331cc92276dab7d8de0c7962f20f57e2ddb18ff96800",
+    "section/8/2": "69da07cd07469ffee63e4268096b415da206bf4a9fe33e139bf440b4cf9e1ea6",
+    "section/8/2/a": "6a30a8abd5b2a51955684f9e154be9a912313b6c9001531268aa10de259a056f",
+    "section/8/2/b": "34440d89c1472cd01ecbffdc920f3b6f9130be56f9fa8de7ea53bdd3d46a5b2b",
+    "section/8/2/c": "e1b47fc53508aa55000934c2efb49dbf8e5c8853d98d9cc2868d70f1bd6017bf",
+    "section/9/1": "243f44b568e05988283b809f5094cf99365952e24940ba69dd2105baa5830954",
+    "section/9/3": "bd2035d165382711e4d085ac21c5dee5926af96dfbe7e833aca25cbcb050482d",
+    "section/9/4": "32bba26013585b66c6d8e6a66ea751e7da07e041156f4afdc1189c041ac393d8",
+    "section/9/4/a": "fba97f1fb2408a5cc9c529ae703e072f62bf2aa87b39e866303ab64b5e063072",
+    "section/9/4/b": "7c62adff3d812c6034281b06fa52f05165a5d4914c49c906852e3e4e0a0c975d",
+    "section/10/1": "dfaf8a3d94827b58ec77b25d06d0403f1f0afb245750b9cca8015d41a9ef5247",
+    "section/10/2": "17cc486ffc2bccf68d288d2be35e64040bc0e3b5791df339a32e6bd5a1bccf51",
+    "section/10/3": "25ed33560af2118ff1177b6c97a38ed13eb7b34bd74c79e686ef719ad7e0416d",
+    "section/10/3/a": "8d8755785e5099fd2ccbcc30a4685eb01635c232b713ec085a8c3d6ffd685269",
+    "section/10/3/b": "99ce0d23bb1f77d50157a37e7a9af9380cb51ed16766f090f2cee20f171fea2b",
+    "section/10/4": "ff64a0bfb8eebc077b8e6e81b08d5d8975b0c37dedb81cf92a3b6e815ab3388a",
+    "section/10/4/a": "1a662d646f11e0f914cd2b7e0aabad361cdb0b71b487509dd1ddb2f7b5400fc4",
+    "section/10/4/b": "f07fb2fa92b6e740d755f90f5db0eb46e88c2169d196b7ab55b84db5729369a0"
+  },
+  "assent": "1999-11-11",
+  "ordinary_application": "2000-05-11",
+  "application_clauses": {
+    "section/10/2": "This Act comes into force on the day on which it is passed but, subject to subsection (3), does not apply in relation to a contract entered into before the end of the period of six months beginning with that day.",
+    "section/10/3/a": "is entered into on or after the day on which this Act is passed, and",
+    "section/10/3/b": "expressly provides for the application of this Act.",
+    "section/10/4/a": "section 9 extends to Northern Ireland only;",
+    "section/10/4/b": "the remaining provisions extend to England and Wales and Northern Ireland only."
+  },
+  "partnerships": {
+    "england_and_wales": {
+      "url": "https://www.legislation.gov.uk/uksi/2001/1090/made/data.xml",
+      "sha256": "be16fb2361474a3815a37f5953342265a315cdfbce8c773ec5c480c07fbd013f",
+      "day": "2001-04-06",
+      "clauses": {
+        "regulation/1": "These Regulations may be cited as the Limited Liability Partnerships Regulations 2001 and shall come into force on 6th April 2001.",
+        "schedule/5/paragraph/20": "In section 6, after subsection (2) insert—"
+      },
+      "insertion": "20 In section 6, after subsection (2) insert— 2A Section 1 confers no rights on a third party in the case of any incorporation document of a limited liability partnership or any limited liability partnership agreement as defined in the Limited Liability Partnerships Regulations 2001 (S.I. No. 2001/ )."
+    },
+    "northern_ireland": {
+      "url": "https://www.legislation.gov.uk/nisr/2004/307/made/data.xml",
+      "sha256": "551d0c3e5e6237caf1255a3c62aa06e7bf876b14083e70aa7e53a24cf43ce137",
+      "day": "2004-09-13",
+      "clauses": {
+        "regulation/1": "These Regulations may be cited as the Limited Liability Partnerships Regulations (Northern Ireland) 2004 and shall come into operation on 13th September 2004.",
+        "schedule/4/paragraph/16": "In section 6, after subsection (2) insert –"
+      },
+      "insertion": "16 In section 6, after subsection (2) insert – 2A Section 1 confers no rights on a third party in the case of any incorporation document of a limited liability partnership or any limited liability partnership agreement as defined in the Limited Liability Partnerships Regulations (Northern Ireland) 2004. ."
+    }
+  },
+  "companies": {
+    "url": "https://www.legislation.gov.uk/uksi/2009/1941/made/data.xml",
+    "sha256": "1e1908a3606376c41134abe021810464b23ba13577ab06f0fb0ff74874ef6869",
+    "day": "2009-10-01",
+    "amending_clauses": {
+      "article/1/2": "The provisions of this Order come into force on 1st October 2009.",
+      "schedule/1/paragraph/179/2/a": "in subsection (2) (memorandum and articles of company), for “section 14 of the Companies Act 1985” substitute “section 33 of the Companies Act 2006 (effect of company’s constitution)”;",
+      "schedule/1/paragraph/179/2/b": "in subsection (2A) (constitution of limited liability partnership) for the words from “or any limited liability partnership agreement” to the end substitute “or any agreement (express or implied) between the members of a limited liability partnership, or between a limited liability partnership and its members, that determines the mutual rights and duties of the members and their rights and duties in relation to the limited liability partnership.”.",
+      "schedule/1/paragraph/179/3": "In section 9 (application to Northern Ireland), omit subsection (2)."
+    },
+    "company_reference": {
+      "section/6/2": "Section 1 confers no rights on a third party in the case of any contract binding on a company and its members under section 33 of the Companies Act 2006 (effect of company's constitution)."
+    }
+  },
+  "courts": {
+    "day": "2014-04-22",
+    "order": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/954/made/data.xml",
+      "sha256": "87ae7c8d28984bd400858516948b5c205d2b20519f0f862171bef085bbd85613",
+      "clauses": {
+        "article/2": "The following provisions of the Crime and Courts Act 2013, so far as not already in force, come into force on 22nd April 2014—",
+        "article/2/c": "Schedule 9 (Single County Court in England and Wales);",
+        "article/3": "Any judgment, order, warrant, direction or other act of a county court before 22nd April 2014 (except one in relation to proceedings under jurisdiction transferred to the family court established under section 31A of the Matrimonial and Family Proceedings Act 1984) is to have the same effect on and after that date as if it had been a judgment, direction, order or other act of the county court established under section A1 of the County Courts Act 1984."
+      }
+    },
+    "amendment": {
+      "url": "https://www.legislation.gov.uk/ukpga/2013/22/schedule/9/paragraph/71/enacted/data.xml",
+      "sha256": "8c7cd8734e77a07417e096fb792f64289fda8299065fb9bf0fac53010665a329",
+      "clauses": {
+        "schedule/9/paragraph/71": "In section 2(7) of the Contracts (Rights of Third Parties) Act 1999 after “exercisable” insert “in England and Wales by both the High Court and the county court and in Northern Ireland”."
+      }
+    },
+    "published_wording": "The jurisdiction conferred on the court by subsections (4) to (6) is exercisablein England and Wales by both the High Court and the county court and in Northern Ireland by both the High Court and a county court.",
+    "publication_issue": "missing_word_separator"
+  },
+  "northern_ireland_reference": {
+    "section": "section/9/1",
+    "wording": "In its application to Northern Ireland, this Act has effect with the modifications specified in subsections (2) and (3).",
+    "cites": [
+      2,
+      3
+    ],
+    "available": [
+      1,
+      3,
+      4
+    ],
+    "omitted": [
+      2
+    ],
+    "limitation_substitution": "In Articles 4(a) and 15 of the Limitation (Northern Ireland) Order 1989, the references to an action founded on a simple contract and an action upon an instrument under seal shall respectively include references to an action brought in reliance on section 1 relating to a simple contract and an action brought in reliance on that section relating to a contract under seal.",
+    "omission_effect": {
+      "type": "omitted",
+      "attributes": {
+        "URI": "http://www.legislation.gov.uk/id/effect/key-2397b0263d8178581f7c73261114a22f",
+        "EffectId": "key-2397b0263d8178581f7c73261114a22f",
+        "AppliedModified": "2014-06-11T16:29:51.474+01:00",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AffectingProvisions": "Sch. 1 para. 179(3)",
+        "AffectedProvisions": "s. 9(2)",
+        "RequiresApplied": "true",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingYear": "2009",
+        "AffectedNumber": "31",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "AffectingNumber": "1941",
+        "Type": "omitted",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2009/1941",
+        "Modified": "2013-05-03T15:21:42.575+01:00",
+        "AffectedYear": "1999",
+        "Applied": "true"
+      },
+      "id": "key-2397b0263d8178581f7c73261114a22f",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2009/1941",
+      "affected_label": "s. 9(2)",
+      "affecting_label": "Sch. 1 para. 179(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 9(2)",
+          "path": "ukpga/1999/31/section/9/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-9-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/9/2"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 1",
+          "path": "uksi/2009/1941/schedule/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 179(3)",
+          "path": "uksi/2009/1941/schedule/1/paragraph/179/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1-paragraph-179-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1/paragraph/179/3"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/9/2",
+      "affecting_path": null,
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "art. 10",
+          "path": "uksi/2009/1941/article/10",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-10",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/10"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 1(2)",
+          "path": "uksi/2009/1941/article/1/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/1/2"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Date": "2009-10-01",
+            "Qualification": "wholly in force",
+            "Applied": "true"
+          },
+          "day": "2009-10-01",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "rail": {
+    "url": "https://www.legislation.gov.uk/uksi/2005/2092/made/data.xml",
+    "sha256": "c53f85b9d7735b0894d460e822403d1af5c5a79d6bdc95d4cc68fe29e608243c",
+    "clauses": {
+      "regulation/1": "These Regulations may be cited as the Railways (Convention on International Carriage by Rail) Regulations 2005 and shall come into force on the date, specified in the London, Edinburgh and Belfast Gazettes, on which the Protocol enters into force in respect of the United Kingdom.",
+      "schedule/3/paragraph/3": "In section 6(8)(a) of the Contracts (Rights of Third Parties) Act 1999, for “section 1 of the International Transport Conventions Act 1983” substitute “regulation 3 of the Railways (Convention on International Carriage by Rail) Regulations 2005”."
+    },
+    "recorded_effect": {
+      "type": "words substituted",
+      "attributes": {
+        "AffectingNumber": "2092",
+        "AffectingProvisions": "Sch. 3 para. 3",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "AffectedNumber": "31",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "Row": "20",
+        "AffectedProvisions": "s. 6(8)(a)",
+        "AffectingYear": "2005",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-0283c38b52038bc79349dba4700aca24",
+        "AffectedYear": "1999",
+        "EffectId": "key-0283c38b52038bc79349dba4700aca24",
+        "Applied": "true",
+        "Type": "words substituted",
+        "Modified": "2022-10-26T10:15:02Z",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2005/2092",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AppliedModified": "2022-10-26T10:15:02Z",
+        "RequiresApplied": "true"
+      },
+      "id": "key-0283c38b52038bc79349dba4700aca24",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2005/2092",
+      "affected_label": "s. 6(8)(a)",
+      "affecting_label": "Sch. 3 para. 3",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(8)(a)",
+          "path": "ukpga/1999/31/section/6/8/a",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-8-a",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/8/a"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 3",
+          "path": "uksi/2005/2092/schedule/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/schedule/3"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 3",
+          "path": "uksi/2005/2092/schedule/3/paragraph/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-3-paragraph-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/schedule/3/paragraph/3"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/8/a",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2005/2092/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/regulation/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2005-07-26",
+            "Qualification": "coming into force in accordance with",
+            "OtherQualification": "reg. 1"
+          },
+          "day": "2005-07-26",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "qualified",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "type": "words substituted",
+      "attributes": {
+        "AffectingNumber": "2092",
+        "AffectingProvisions": "Sch. 3 para. 3",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "AffectedNumber": "31",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "Row": "20",
+        "AffectedProvisions": "s. 6(8)(a)",
+        "AffectingYear": "2005",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-0283c38b52038bc79349dba4700aca24",
+        "AffectedYear": "1999",
+        "EffectId": "key-0283c38b52038bc79349dba4700aca24",
+        "Applied": "true",
+        "Type": "words substituted",
+        "Modified": "2022-10-26T10:15:02Z",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2005/2092",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AppliedModified": "2022-10-26T10:15:02Z",
+        "RequiresApplied": "true"
+      },
+      "id": "key-0283c38b52038bc79349dba4700aca24",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2005/2092",
+      "affected_label": "s. 6(8)(a)",
+      "affecting_label": "Sch. 3 para. 3",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(8)(a)",
+          "path": "ukpga/1999/31/section/6/8/a",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-8-a",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/8/a"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 3",
+          "path": "uksi/2005/2092/schedule/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/schedule/3"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 3",
+          "path": "uksi/2005/2092/schedule/3/paragraph/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-3-paragraph-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/schedule/3/paragraph/3"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/8/a",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "uksi/2005/2092/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2005/2092/regulation/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Date": "2005-07-26",
+            "Qualification": "coming into force in accordance with",
+            "OtherQualification": "reg. 1"
+          },
+          "day": "2005-07-26",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "qualified",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "words inserted",
+      "attributes": {
+        "Row": "1143",
+        "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2013/22",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-f92815bc5bd9efc6fd94d7389a98c088",
+        "RequiresApplied": "true",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "AffectingNumber": "22",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "Applied": "true",
+        "Modified": "2021-09-29T12:02:29Z",
+        "Type": "words inserted",
+        "AffectingClass": "UnitedKingdomPublicGeneralAct",
+        "AffectingProvisions": "Sch. 9 para. 71",
+        "AffectingYear": "2013",
+        "AffectingEffectsExtent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+        "AffectedYear": "1999",
+        "AffectedProvisions": "s. 2(7)",
+        "AppliedModified": "2015-03-16T16:49:00.599Z",
+        "EffectId": "key-f92815bc5bd9efc6fd94d7389a98c088",
+        "AffectedNumber": "31"
+      },
+      "id": "key-f92815bc5bd9efc6fd94d7389a98c088",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "ukpga/2013/22",
+      "affected_label": "s. 2(7)",
+      "affecting_label": "Sch. 9 para. 71",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 2(7)",
+          "path": "ukpga/1999/31/section/2/7",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-2-7",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/2/7"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 9",
+          "path": "ukpga/2013/22/schedule/9",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-9",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/22/schedule/9"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 71",
+          "path": "ukpga/2013/22/schedule/9/paragraph/71",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-9-paragraph-71",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/22/schedule/9/paragraph/71"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/2/7",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 61(3)",
+          "path": "ukpga/2013/22/section/61/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-61-3",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/2013/22/section/61/3"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Applied": "true",
+            "Prospective": "true",
+            "Qualification": ""
+          },
+          "day": "",
+          "invalid_date": false,
+          "prospective": true,
+          "qualification": "unspecified",
+          "additional_scope": false,
+          "result": "undatedProspective",
+          "commencing_refs": [],
+          "commencing_savings": []
+        },
+        {
+          "attributes": {
+            "CommencingURI": "http://www.legislation.gov.uk/id/uksi/2014/954",
+            "CommencingClass": "UnitedKingdomStatutoryInstrument",
+            "Date": "2014-04-22",
+            "Qualification": "wholly in force",
+            "CommencingYear": "2014",
+            "CommencingNumber": "954",
+            "AppendedCommentary": "(with transitional provisions and savings in S.I. 2014/956, arts. 3-11)"
+          },
+          "day": "2014-04-22",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [
+            {
+              "tag": "Section",
+              "text": "art. 2(c)",
+              "path": "uksi/2014/954/article/2/c",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-2-c",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2014/954/article/2/c"
+              }
+            }
+          ],
+          "commencing_savings": [
+            {
+              "tag": "Section",
+              "text": "art. 3",
+              "path": "uksi/2014/954/article/3",
+              "up_to": "",
+              "attributes": {
+                "Ref": "article-3",
+                "URI": "http://www.legislation.gov.uk/id/uksi/2014/954/article/3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "",
+      "attributes": {
+        "AffectingYear": "2001",
+        "AffectedProvisions": "s. 6(2A)",
+        "AffectedYear": "1999",
+        "EffectId": "key-448356876ddf8e4f7f01e34bfe7b29f9",
+        "Type": "",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectedNumber": "31",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "RequiresApplied": "true",
+        "Modified": "2013-10-11T23:08:22.123+01:00",
+        "URI": "http://www.legislation.gov.uk/id/effect/toes-2001-8078",
+        "Created": "2013-10-11T23:08:22.123+01:00",
+        "Comments": "Amended entry CA 21.5.02.",
+        "AffectingNumber": "1090",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2001/1090",
+        "Applied": "true",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "AffectingProvisions": "Sch. 5 para. 20"
+      },
+      "id": "key-448356876ddf8e4f7f01e34bfe7b29f9",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2001/1090",
+      "affected_label": "s. 6(2A)",
+      "affecting_label": "Sch. 5 para. 20",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(2A)",
+          "path": "ukpga/1999/31/section/6/2A",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-2A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/2A"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 5",
+          "path": "uksi/2001/1090/schedule/5",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-5",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2001/1090/schedule/5"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 20",
+          "path": "uksi/2001/1090/schedule/5/paragraph/20",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-5-paragraph-20",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2001/1090/schedule/5/paragraph/20"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/2A",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [],
+      "stages": [
+        {
+          "attributes": {
+            "Prospective": "true",
+            "Qualification": "",
+            "Applied": "true"
+          },
+          "day": "",
+          "invalid_date": false,
+          "prospective": true,
+          "qualification": "unspecified",
+          "additional_scope": true,
+          "result": "undatedProspective",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "inserted",
+      "attributes": {
+        "Type": "inserted",
+        "AffectedProvisions": "s. 6(2A)",
+        "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2004/307",
+        "Created": "2013-06-28T12:45:41.773+01:00",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "Applied": "true",
+        "EffectId": "key-241520f523cd2e83a2f9916e8fb0077f",
+        "AffectingClass": "NorthernIrelandStatutoryRule",
+        "AffectingNumber": "307",
+        "Modified": "2013-06-28T12:45:41.773+01:00",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-241520f523cd2e83a2f9916e8fb0077f",
+        "RequiresApplied": "true",
+        "AffectingYear": "2004",
+        "AffectedYear": "1999",
+        "AffectedNumber": "31",
+        "AppliedModified": "2014-06-11T16:29:51.474+01:00",
+        "AffectingEffectsExtent": "N.I.",
+        "AffectingProvisions": "Sch. 4 para. 16",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct"
+      },
+      "id": "key-241520f523cd2e83a2f9916e8fb0077f",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "nisr/2004/307",
+      "affected_label": "s. 6(2A)",
+      "affecting_label": "Sch. 4 para. 16",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(2A)",
+          "path": "ukpga/1999/31/section/6/2A",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-2A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/2A"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 4",
+          "path": "nisr/2004/307/schedule/4",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2004/307/schedule/4"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 16",
+          "path": "nisr/2004/307/schedule/4/paragraph/16",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-4-paragraph-16",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2004/307/schedule/4/paragraph/16"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/2A",
+      "affecting_path": null,
+      "savings": [],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "reg. 1",
+          "path": "nisr/2004/307/regulation/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "regulation-1",
+            "URI": "http://www.legislation.gov.uk/id/nisr/2004/307/regulation/1"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Date": "2004-09-13",
+            "Qualification": "wholly in force",
+            "Applied": "true"
+          },
+          "day": "2004-09-13",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": false,
+          "result": "recordedWholeByDay",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "words substituted",
+      "attributes": {
+        "RequiresApplied": "true",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-1a21b042eead982b9c0430ce18e9d368",
+        "Applied": "true",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "AppliedModified": "2014-06-11T16:29:51.474+01:00",
+        "AffectingYear": "2009",
+        "AffectedYear": "1999",
+        "AffectingNumber": "1941",
+        "AffectingProvisions": "Sch. 1 para. 179(2)(a)",
+        "Type": "words substituted",
+        "AffectedProvisions": "s. 6(2)",
+        "Modified": "2013-05-03T15:21:42.575+01:00",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "EffectId": "key-1a21b042eead982b9c0430ce18e9d368",
+        "AffectedNumber": "31",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2009/1941"
+      },
+      "id": "key-1a21b042eead982b9c0430ce18e9d368",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2009/1941",
+      "affected_label": "s. 6(2)",
+      "affecting_label": "Sch. 1 para. 179(2)(a)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(2)",
+          "path": "ukpga/1999/31/section/6/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/2"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 1",
+          "path": "uksi/2009/1941/schedule/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 179(2)(a)",
+          "path": "uksi/2009/1941/schedule/1/paragraph/179/2/a",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1-paragraph-179-2-a",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1/paragraph/179/2/a"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/2",
+      "affecting_path": null,
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "art. 10",
+          "path": "uksi/2009/1941/article/10",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-10",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/10"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 1(2)",
+          "path": "uksi/2009/1941/article/1/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/1/2"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Date": "2009-10-01",
+            "Qualification": "wholly in force",
+            "Applied": "true"
+          },
+          "day": "2009-10-01",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "words substituted",
+      "attributes": {
+        "AppliedModified": "2014-06-11T16:29:51.474+01:00",
+        "AffectingYear": "2009",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "Type": "words substituted",
+        "RequiresApplied": "true",
+        "AffectedNumber": "31",
+        "AffectingNumber": "1941",
+        "AffectedYear": "1999",
+        "EffectId": "key-5ddd8cfe5e687526794871b600bb1f72",
+        "AffectedProvisions": "s. 6(2A)",
+        "AffectingProvisions": "Sch. 1 para. 179(2)(b)",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "URI": "http://www.legislation.gov.uk/id/effect/key-5ddd8cfe5e687526794871b600bb1f72",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2009/1941",
+        "Modified": "2013-05-03T15:21:42.575+01:00",
+        "Applied": "true",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct"
+      },
+      "id": "key-5ddd8cfe5e687526794871b600bb1f72",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2009/1941",
+      "affected_label": "s. 6(2A)",
+      "affecting_label": "Sch. 1 para. 179(2)(b)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 6(2A)",
+          "path": "ukpga/1999/31/section/6/2A",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-6-2A",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/6/2A"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 1",
+          "path": "uksi/2009/1941/schedule/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 179(2)(b)",
+          "path": "uksi/2009/1941/schedule/1/paragraph/179/2/b",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1-paragraph-179-2-b",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1/paragraph/179/2/b"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/6/2A",
+      "affecting_path": null,
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "art. 10",
+          "path": "uksi/2009/1941/article/10",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-10",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/10"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 1(2)",
+          "path": "uksi/2009/1941/article/1/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/1/2"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Date": "2009-10-01",
+            "Qualification": "wholly in force",
+            "Applied": "true"
+          },
+          "day": "2009-10-01",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    },
+    {
+      "type": "omitted",
+      "attributes": {
+        "URI": "http://www.legislation.gov.uk/id/effect/key-2397b0263d8178581f7c73261114a22f",
+        "EffectId": "key-2397b0263d8178581f7c73261114a22f",
+        "AppliedModified": "2014-06-11T16:29:51.474+01:00",
+        "AffectingEffectsExtent": "E+W+S+N.I.",
+        "AffectingProvisions": "Sch. 1 para. 179(3)",
+        "AffectedProvisions": "s. 9(2)",
+        "RequiresApplied": "true",
+        "AffectingClass": "UnitedKingdomStatutoryInstrument",
+        "AffectingYear": "2009",
+        "AffectedNumber": "31",
+        "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/1999/31",
+        "AffectedClass": "UnitedKingdomPublicGeneralAct",
+        "AffectingNumber": "1941",
+        "Type": "omitted",
+        "AffectingURI": "http://www.legislation.gov.uk/id/uksi/2009/1941",
+        "Modified": "2013-05-03T15:21:42.575+01:00",
+        "AffectedYear": "1999",
+        "Applied": "true"
+      },
+      "id": "key-2397b0263d8178581f7c73261114a22f",
+      "affected_act": "ukpga/1999/31",
+      "affecting_act": "uksi/2009/1941",
+      "affected_label": "s. 9(2)",
+      "affecting_label": "Sch. 1 para. 179(3)",
+      "affected_refs": [
+        {
+          "tag": "Section",
+          "text": "s. 9(2)",
+          "path": "ukpga/1999/31/section/9/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "section-9-2",
+            "URI": "http://www.legislation.gov.uk/id/ukpga/1999/31/section/9/2"
+          }
+        }
+      ],
+      "affecting_refs": [
+        {
+          "tag": "Section",
+          "text": "Sch. 1",
+          "path": "uksi/2009/1941/schedule/1",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1"
+          }
+        },
+        {
+          "tag": "Section",
+          "text": "para. 179(3)",
+          "path": "uksi/2009/1941/schedule/1/paragraph/179/3",
+          "up_to": "",
+          "attributes": {
+            "Ref": "schedule-1-paragraph-179-3",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/schedule/1/paragraph/179/3"
+          }
+        }
+      ],
+      "affected_path": "ukpga/1999/31/section/9/2",
+      "affecting_path": null,
+      "savings": [
+        {
+          "tag": "Section",
+          "text": "art. 10",
+          "path": "uksi/2009/1941/article/10",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-10",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/10"
+          }
+        }
+      ],
+      "commencement_authority_refs": [
+        {
+          "tag": "Section",
+          "text": "art. 1(2)",
+          "path": "uksi/2009/1941/article/1/2",
+          "up_to": "",
+          "attributes": {
+            "Ref": "article-1-2",
+            "URI": "http://www.legislation.gov.uk/id/uksi/2009/1941/article/1/2"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "attributes": {
+            "Date": "2009-10-01",
+            "Qualification": "wholly in force",
+            "Applied": "true"
+          },
+          "day": "2009-10-01",
+          "invalid_date": false,
+          "prospective": false,
+          "qualification": "whole",
+          "additional_scope": true,
+          "result": "datedQualifiedStage",
+          "commencing_refs": [],
+          "commencing_savings": []
+        }
+      ]
+    }
+  ],
+  "judgments": [
+    {
+      "file": "pcs2024uksc41.pdf",
+      "citation": "[2024] UKSC 41",
+      "date": "2024-11-20",
+      "printed_date": "20 November 2024",
+      "url": "https://supremecourt.uk/uploads/uksc_2023_0075_0076_0077_judgment_78b5359c30.pdf",
+      "sha256": "7547c5c3016aa08379e596dcb8e55aa4e302621331d108bc9ca70c44a484ab2f",
+      "pins": [
+        {
+          "location": "para 98",
+          "page": 33,
+          "phrase": "positive common intention"
+        },
+        {
+          "location": "para 112",
+          "page": 37,
+          "phrase": "James Cox when he started at the Home Office in 2002"
+        },
+        {
+          "location": "para 119",
+          "page": 40,
+          "phrase": "no basis for implying a term"
+        }
+      ]
+    },
+    {
+      "file": "spain2026uksc36.pdf",
+      "citation": "[2026] UKSC 36",
+      "date": "2026-10-28",
+      "printed_date": "28 October 2026",
+      "url": "https://supremecourt.uk/uploads/uksc_2025_0034_judgment_3d8636752f.pdf",
+      "sha256": "758a205fca90ab2aaecde7bc7f36cc37d9a3b43252f1e57c76f6b6484df709a5",
+      "pins": [
+        {
+          "location": "para 64",
+          "page": 18,
+          "phrase": "aligns with the approach spelt out in section 8(1)"
+        },
+        {
+          "location": "para 65",
+          "page": 18,
+          "phrase": "a third party entitled to enforce a contract containing an arbitration clause"
+        }
+      ]
+    }
+  ],
+  "effects_feed_sha256": "eb0f0f40725a36e1a3060b044346e33e22151c029f8c85a3deb6a42e1a107b5d",
+  "model_sha256": "af13befd815c6ed03a25a8c9c0dbdf5baf713a467fbb769c82c5ac3dca3e6361",
+  "script_sha256": "5d3b28acfc983adef5922de5537b86ca959468e65f8ecb0431b7f7b505b037fb",
+  "proof": {
+    "file": "ThirdPartyRightsCases.lean",
+    "sha256": "b5bad55fb974fe025580de57339c8951d492c4c8b81063a5d119ae9c875574d3"
+  }
+}

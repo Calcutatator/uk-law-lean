@@ -1,0 +1,88 @@
+{
+  "audit_day": "2026-12-11",
+  "records": 234,
+  "authority_identifiers": 211,
+  "authorities_with_original_capture": 211,
+  "findings": {
+    "date_from_original": 226,
+    "appointment_with_preserved_amendments": 1,
+    "ordinary_date_with_individual_exceptions": 2,
+    "immediately_before_scheduled_start": 1,
+    "making_day_corroborated_by_dated_annotation": 3,
+    "assent_and_claims_condition": 1
+  },
+  "dates": {
+    "sameNamedDay": 213,
+    "differentDay": 2,
+    "recordIsFirstDayAfterExpiry": 16,
+    "evidenceNeeded": 3
+  },
+  "input_sha256": {
+    "original-authorities.json": "84b6cb4855c7573b885e48d6940a09fc676faa04f7d26d795616576d8b23b07a",
+    "incoming-effects.jsonl.gz": "78adf2056dbe462224c28ffba57646ad6b9ba8fbae4e5aa07434fdd16143808b",
+    "registrations.jsonl.gz": "4401f952a9bb8aab02465955c8951ec477b05b0a3ec39cdc658ee46f027f7f88",
+    "registrations.jsonl": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+    "supplement.json": "623ab1b21abf0d84ebfa8f9caeaf48b62b373d64a65c7ca766be85a4177c0841",
+    "identity-originals.json": "96765e9b91900f588cfacb59c712b21a1ba960dcc1db03e913c83c546923c51e"
+  },
+  "model_sha256": "f98c1ebf0a76e19e663c70742545de81755ca9c24438bcd15cbbf43237431be5",
+  "ledger_sha256": "f6227237466868827bd4285191a7523de7166006caae151072a894ba492d5632",
+  "proofs": {
+    "Originals0001.lean": "6bcad28f24c76ca2b4c90ea53c7d23d345af4eb69ff81a084f0942d906a4da32",
+    "Originals0002.lean": "828ff05d8e50b76c89e7117d86dbbd2d3c403b4d3ca53449de3c1b96b45f05f3",
+    "Originals0003.lean": "7e09b635851d4e73a90513efff29a89d8edd5145a51eaad3f00bb025a67002f1",
+    "WrittenClockTimes.lean": "67c701e69bc11c64e523b96614b36d75f22f1e872c640342acbdca17c0925709",
+    "WrittenPeriods.lean": "14d0e2e812cc438936e71cffe268460a6af548c9555042ef4307e6cb0cd788d8",
+    "SubjectEvidence.lean": "666cef71d958bacb89e2622862f9030e0695c0b0e235cc106ac601abf88a88ad"
+  },
+  "subject_ledger_sha256": "40f6653df05fddf1d42770518a6ffc1313c2d99a14a9d28ffe031bfd48ad81ca",
+  "subject_evidence_model_sha256": "979670b8ed47fa3fbf6a859086f35b26fed700102e5db18f4e8e0b6d8dcac9c6",
+  "subject_evidence_generator_sha256": "a657bdc81813e3f93abe39321d6ebacd52a853f157820877774ec5f8e7e791de",
+  "reviewed_clause_ending_by_audit_day": {
+    "established": 174,
+    "unverified": 43,
+    "ruledOut": 12
+  },
+  "reported_subjects": 229,
+  "distinct_subject_authority_clauses": 232,
+  "evidence_classes": {
+    "qualified": 30,
+    "originalClause": 190,
+    "conflictingIdentity": 7,
+    "personSpecific": 2,
+    "namedDespiteFootnote": 1,
+    "differentSubject": 1,
+    "annotationOnly": 3
+  },
+  "identities": {
+    "shortened_table_title": 2,
+    "preamble_citation_conflict": 1,
+    "operative_title_transposition": 1,
+    "operative_title_missing_word": 1,
+    "feed_matches_footnote_but_not_operative_title": 1,
+    "operative_title_shortened": 1,
+    "title_singular_plural": 2
+  },
+  "address_reviews": {
+    "printed_schedule_points_to_different_article": 9,
+    "publisher_omitted_address": 1,
+    "subordinate_provision_in_section_xml": 4
+  },
+  "reader_sha256": "fc73551d456eff055f5e4dc393f0b48bd7603c52505a58be129ac23157c2d5d5",
+  "scopes_sha256": "1b288998406e83a9a9c3a4e7629b40e3a8cd5e0a860d6dec783e813a2591c4d9",
+  "xml_authorities": 118,
+  "printed_authorities": 93,
+  "identity_controls": 3,
+  "clock_times": 68,
+  "unresolved_clocks": 1,
+  "practice_readings": 3,
+  "derived_fixed_periods": 9,
+  "clock_model_sha256": "fb927ae3c1fabbc44fddd00372f62deefb2f988be937df92c5b2cf514b6a6774",
+  "period_model_sha256": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+  "ni_table_reader_sha256": "a3370339fd73524df7c2c11952e7dbe804d02a8bdbb4d867b5e6480314ffbc33",
+  "qualified_reader_sha256": "af491ff533b32383d3cc6e9621189fb00cc0bdf723ef295221990b4c8c5b08c3",
+  "print_reader_sha256": "b5c9729eb10d22065039deb05028dd9daa8210cd147c0f832d5b0f0341950f03",
+  "recall_model_sha256": "950147ecd774efb77ac5a367b68f0e06838157c81abe45024279b90b00ecfa3e",
+  "release_model_sha256": "e71d98221e58e6f9993035ae3f219092fadf5c80fb0be125b0ad7c7ee8dabc0e",
+  "release_sources_sha256": "6d8f7c36d91dbd73b1973fc8c2a794664c2918076adeace7143ed9ff12d800a1"
+}

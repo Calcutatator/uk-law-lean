@@ -1,0 +1,178 @@
+{
+  "as_of": "2026-12-11",
+  "act": "anaw/2013/2",
+  "section-2-5": {
+    "enacted": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/2/enacted/data.xml",
+      "sha256": "30862c22952c17749f5dabf50f9eeb92f0ac5789992d77a4af97f71544747c36",
+      "definition_position": 2,
+      "paragraph_b": "supplies food to another business;",
+      "node_id": null,
+      "parent_start": null
+    },
+    "enacted/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/2/enacted/welsh/data.xml",
+      "sha256": "1697ddd46f1f60b652b98f634b443faed1af2f1ea3eed2550e0fa805aec83f77",
+      "definition_position": 3,
+      "paragraph_b": "sy’n cyflenwi bwyd i fusnes arall.",
+      "node_id": null,
+      "parent_start": null
+    },
+    "2026-12-11": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/data.xml",
+      "sha256": "8bfa13ce80776e8e4f5bd0b1ef0f09fbfdf65c91d17be634d4a0655c149eb121",
+      "definition_position": 2,
+      "paragraph_b": "supplies food to another business;",
+      "node_id": null,
+      "parent_start": "2014-11-28"
+    },
+    "2026-12-11/welsh": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/welsh/data.xml",
+      "sha256": "78b96dd166af77cfbc35e495858cac0b88cff554db7f175c5a46097dda364d49",
+      "definition_position": 3,
+      "paragraph_b": "sy’n cyflenwi bwyd i fusnes arall.",
+      "node_id": null,
+      "parent_start": "2014-11-28"
+    }
+  },
+  "orders": {
+    "wsi/2013/2617": {
+      "later_changes_feed_entry_count": null,
+      "made": {
+        "url": "https://www.legislation.gov.uk/wsi/2013/2617/made/data.xml",
+        "sha256": "9af6fdb4bc5372a637a38692d91898516dcaa07c80c0285e54ff2cb2c5cfcba4",
+        "clauses": {
+          "article/3": [
+            "The appointed day for the following provisions of the Act coming in to force is 28 November 2013—"
+          ],
+          "article/3/b": [
+            "section 2, except for paragraph (b) of subsection (5);"
+          ]
+        }
+      },
+      "made/welsh": {
+        "url": "https://www.legislation.gov.uk/wsi/2013/2617/made/welsh/data.xml",
+        "sha256": "f5d6989537455c62225c04ec156dbd82e72205f48d12ebfd8d23f346c71ae663",
+        "clauses": {
+          "section/3": [
+            "Y diwrnod penodedig ar gyfer dod â darpariaethau canlynol y Ddeddf i rym yw 28 Tachwedd 2013."
+          ],
+          "section/3/b": [
+            "adran 2, ac eithrio paragraff (b) o is-adran (5);"
+          ]
+        }
+      }
+    },
+    "wsi/2014/3089": {
+      "later_changes_feed_entry_count": null,
+      "made": {
+        "url": "https://www.legislation.gov.uk/wsi/2014/3089/made/data.xml",
+        "sha256": "85694348bf2251a27b895c0b27a00b941522e626d8234ebf3f4dfc8f2f9985ca",
+        "clauses": {
+          "article/2": [
+            "The appointed day for the coming into force of section 2(5)(b) of the Food Hygiene Rating (Wales) Act 2013 is 28 November 2014."
+          ]
+        }
+      },
+      "made/welsh": {
+        "url": "https://www.legislation.gov.uk/wsi/2014/3089/made/welsh/data.xml",
+        "sha256": "4b405e7b957c1af708273c0938a5fd48d5d583cb14570f5d8e11bdb93ee5fe44",
+        "clauses": {
+          "section/2": [
+            "Y diwrnod penodedig i adran 2(5)(b) o Ddeddf Sgorio Hylendid Bwyd (Cymru) 2013 ddod i rym yw 28 Tachwedd 2014."
+          ]
+        }
+      }
+    }
+  },
+  "section_2_effects": [
+    {
+      "id": "key-c440dad1870400bc7f9939177a371bbf",
+      "affected_label": "s. 2",
+      "affecting_act": "anaw/2013/2",
+      "affecting_label": "s. 27(2)",
+      "comment": null,
+      "dates": [
+        [
+          "",
+          "whole"
+        ]
+      ]
+    },
+    {
+      "id": "key-b42cf350d228b666bf67bbe7eaf4cf92",
+      "affected_label": "s. 2(5)",
+      "affecting_act": "wsi/2014/3089",
+      "affecting_label": "art. 2",
+      "comment": "section 2(5)(b) [NOTE: paragraph (b) belongs to the definition of a “food business establishment” in s. 2(5)]",
+      "dates": [
+        [
+          "2014-11-28",
+          "remainder"
+        ]
+      ]
+    },
+    {
+      "id": "key-dec133690829f1a8b5b0c7b3a79b1526",
+      "affected_label": "s. 2(1)-(4)(6)",
+      "affecting_act": "wsi/2013/2617",
+      "affecting_label": "art. 3(b)",
+      "comment": null,
+      "dates": [
+        [
+          "2013-11-28",
+          "whole"
+        ]
+      ]
+    },
+    {
+      "id": "key-d4e8ee739beb1d016f5f297b280b226c",
+      "affected_label": "s. 2(5)",
+      "affecting_act": "wsi/2013/2617",
+      "affecting_label": "art. 3(b)",
+      "comment": "section 2, except for paragraph (b) of subsection (5) [NOTE: paragraph (b) belongs to the definition of a “food business establishment” in s. 2(5)]",
+      "dates": [
+        [
+          "2013-11-28",
+          "qualified"
+        ]
+      ]
+    }
+  ],
+  "bilingual_prints": {
+    "anaw/2013/2": {
+      "url": "https://www.legislation.gov.uk/anaw/2013/2/pdfs/anaw_20130002_mi.pdf",
+      "sha256": "b96c22184b32346d9c2e4e3969a043b23dfdbe677ef79f25518413af5764ced5",
+      "pdf_pages": [
+        9,
+        10
+      ]
+    },
+    "wsi/2013/2617": {
+      "url": "https://www.legislation.gov.uk/wsi/2013/2617/pdfs/wsi_20132617_mi.pdf",
+      "sha256": "905844e03e839cd1ab8f15747de8ec8878b9560e2e0a98db8f7f1f4576e21bdb",
+      "pdf_pages": [
+        2,
+        3
+      ]
+    },
+    "wsi/2014/3089": {
+      "url": "https://www.legislation.gov.uk/wsi/2014/3089/pdfs/wsi_20143089_mi.pdf",
+      "sha256": "c17fd2b06dd10c1dbb252b8133e780859a027aed58b7a160171c2f756637cb79",
+      "pdf_pages": [
+        3
+      ]
+    }
+  },
+  "xml_and_feed_hashes": {
+    "https://www.legislation.gov.uk/anaw/2013/2/enacted/data.xml": "30862c22952c17749f5dabf50f9eeb92f0ac5789992d77a4af97f71544747c36",
+    "https://www.legislation.gov.uk/anaw/2013/2/enacted/welsh/data.xml": "1697ddd46f1f60b652b98f634b443faed1af2f1ea3eed2550e0fa805aec83f77",
+    "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/data.xml": "8bfa13ce80776e8e4f5bd0b1ef0f09fbfdf65c91d17be634d4a0655c149eb121",
+    "https://www.legislation.gov.uk/anaw/2013/2/2026-12-11/welsh/data.xml": "78b96dd166af77cfbc35e495858cac0b88cff554db7f175c5a46097dda364d49",
+    "https://www.legislation.gov.uk/wsi/2013/2617/made/data.xml": "9af6fdb4bc5372a637a38692d91898516dcaa07c80c0285e54ff2cb2c5cfcba4",
+    "https://www.legislation.gov.uk/wsi/2013/2617/made/welsh/data.xml": "f5d6989537455c62225c04ec156dbd82e72205f48d12ebfd8d23f346c71ae663",
+    "https://www.legislation.gov.uk/wsi/2014/3089/made/data.xml": "85694348bf2251a27b895c0b27a00b941522e626d8234ebf3f4dfc8f2f9985ca",
+    "https://www.legislation.gov.uk/wsi/2014/3089/made/welsh/data.xml": "4b405e7b957c1af708273c0938a5fd48d5d583cb14570f5d8e11bdb93ee5fe44",
+    "https://www.legislation.gov.uk/changes/affected/anaw/2013/2/data.feed?results-count=100": "4355bb5efab6c7ea25e2435d03d4f526dc45cb52a17a0995a6394643b5a90302"
+  }
+}

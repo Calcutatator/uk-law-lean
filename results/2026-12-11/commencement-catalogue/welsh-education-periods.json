@@ -1,0 +1,421 @@
+{
+  "as_of": "2026-12-11",
+  "enacted_act": {
+    "url": "https://www.legislation.gov.uk/asc/2022/1/enacted/data.xml",
+    "sha256": "868356b680e518aa782d15ad6a08de68853e21ac18bb68d840733c503d545ae1"
+  },
+  "instruments": {
+    "wsi/2026/62": {
+      "url": "https://www.legislation.gov.uk/wsi/2026/62/made/data.xml",
+      "sha256": "da8f077049a966dddfb18faa3bdd98cc30d0bef5bce0721164a292fd11ab9246"
+    },
+    "wsi/2026/72": {
+      "url": "https://www.legislation.gov.uk/wsi/2026/72/made/data.xml",
+      "sha256": "646154e552444e733e750a7c7aa36bdbe8b39795e65ca14920e942c3066ec47c"
+    }
+  },
+  "periods": {
+    "monitoringLegacyFunding": {
+      "starts": "2026-04-01",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/4/2",
+      "ending_clause": "article/4/2",
+      "starting_wording": "The modification to the Act in paragraph (4)(a) applies during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "The modification to the Act in paragraph (4)(a) applies during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/4/4/a": "a funded by the Commission pursuant to its powers in section 65 (administration of funds by the Commission) of the 1992 Act;"
+      }
+    },
+    "qualityOfUnregisteredProviders": {
+      "starts": "2026-04-01",
+      "ending": "fullCommencement",
+      "trigger": "higherEducationActRepeal",
+      "trigger_provision": "schedule/4/paragraph/31",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/4/3",
+      "ending_clause": "article/4/3",
+      "starting_wording": "The modifications to the Act in paragraphs (4)(b) and (5) apply during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 31 of Schedule 4 to the Act.",
+      "ending_wording": "The modifications to the Act in paragraphs (4)(b) and (5) apply during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 31 of Schedule 4 to the Act.",
+      "modifications": {
+        "article/4/4/b": "b provided by, or on behalf of, a regulated institution that is not a registered provider.",
+        "article/4/5": "5 Sections 52(1)(b) and (c) (advice and assistance in respect of quality of tertiary education) and 53(b) and (c) have effect as if the references to tertiary education, or a particular course of tertiary education, do not include tertiary education, or a particular course of tertiary education, provided by, or on behalf of, a regulated institution that is not a registered provider."
+      }
+    },
+    "financialSupportDirections": {
+      "starts": "2026-04-01",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/5/1",
+      "ending_clause": "article/5/1",
+      "starting_wording": "Section 110 of the Act (financial support directions) comes into force on 1 April 2026 subject to the modifications in paragraphs (2) and (3) which apply during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "Section 110 of the Act (financial support directions) comes into force on 1 April 2026 subject to the modifications in paragraphs (2) and (3) which apply during the period beginning with 1 April 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/5/2": "2 Section 110(3) has effect as if after “104 or 105” there were inserted “of this Act or section 65 of the Further and Higher Education Act 1992”.",
+        "article/5/3": "3 Section 110(4)(b) has effect as if after “104 or 105(2)” there were inserted “of this Act or section 65 of the Further and Higher Education Act 1992”."
+      }
+    },
+    "regulatedInstitutionInformation": {
+      "starts": "2026-04-01",
+      "ending": "endOfDay",
+      "day": "2026-07-31",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/6/1",
+      "ending_clause": "article/6/1",
+      "starting_wording": "Section 131(2)(b)(ii), (iii), (iv) and (v) of the Act comes into force on 1 April 2026 subject to the modification in paragraph (2) which applies during the period beginning with 1 April 2026 and ending with 31 July 2026.",
+      "ending_wording": "Section 131(2)(b)(ii), (iii), (iv) and (v) of the Act comes into force on 1 April 2026 subject to the modification in paragraph (2) which applies during the period beginning with 1 April 2026 and ending with 31 July 2026.",
+      "modifications": {
+        "article/6/2": "2 Section 131(2)(b) of the Act, in so far as it relates to sub-paragraphs (ii), (iii), (iv) and (v), has effect as if the reference to “a registered provider” was a reference to “a regulated institution”."
+      }
+    },
+    "higherEducationAssessment": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "higherEducationActRepeal",
+      "trigger_provision": "schedule/4/paragraph/31",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/18/2",
+      "ending_clause": "article/18/2",
+      "starting_wording": "The modification in paragraph (3) applies during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 31 of Schedule 4 to the Act.",
+      "ending_wording": "The modification in paragraph (3) applies during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 31 of Schedule 4 to the Act.",
+      "modifications": {
+        "article/18/3": "3 Section 54(3) of the Act has effect as if the Commission’s power to assess, or make arrangements for the assessment of, the quality of higher education provided in Wales by any tertiary education provider does not include higher education provided in Wales by, or on behalf of, a regulated institution that is not a registered provider."
+      }
+    },
+    "careersApprovedPlan": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "higherEducationActRepeal",
+      "trigger_provision": "schedule/4/paragraph/31",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/19/2",
+      "ending_clause": "article/19/2/a",
+      "starting_wording": "The modifications in paragraph (3) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of—",
+      "ending_wording": "paragraph 31 of Schedule 4 to the Act in the case of paragraph (3)(a);",
+      "modifications": {
+        "article/19/3/a": "a to which an approved plan, within the meaning given in section 7 (approval of fee and access plan) of the Higher Education (Wales) Act 2015, relates, or"
+      }
+    },
+    "careersLegacyFunding": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/19/2",
+      "ending_clause": "article/19/2/b",
+      "starting_wording": "The modifications in paragraph (3) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of—",
+      "ending_wording": "paragraph 6(3)(c) of Schedule 4 to the Act in the case of paragraph (3)(b).",
+      "modifications": {
+        "article/19/3/b": "b which is receiving financial support under section 65 of the 1992 Act."
+      }
+    },
+    "definitionOfLegacyFundedUniversity": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/20/2",
+      "ending_clause": "article/20/2/a",
+      "starting_wording": "The modifications in paragraph (3) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of—",
+      "ending_wording": "paragraph 6(3)(c) of Schedule 4 to the Act in the case of paragraph (3)(a) and (c);",
+      "modifications": {
+        "article/20/3/a": "a in subsection (5)(b) the word “and” at the end were omitted;",
+        "article/20/3/c": "c after subsection (5)(d) as inserted by article 20(3)(b) of this Order there were inserted— e universities receiving financial support under section 65 of this Act, other than such universities falling within paragraph (a), ."
+      }
+    },
+    "definitionOfRegulatedUniversity": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "higherEducationActRepeal",
+      "trigger_provision": "schedule/4/paragraph/31",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/20/2",
+      "ending_clause": "article/20/2/b",
+      "starting_wording": "The modifications in paragraph (3) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of—",
+      "ending_wording": "paragraph 31 of Schedule 4 to the Act in the case of paragraph (3)(b).",
+      "modifications": {
+        "article/20/3/b": "b after subsection (5)(c) there were inserted— d universities that are regulated institutions, other than such universities falling within paragraph (a), and ;"
+      }
+    },
+    "childrensCommissionerReview": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/21/2",
+      "ending_clause": "article/21/2",
+      "starting_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/21/3": "3 Schedule 2A (persons subject to review by the Commissioner under section 72B) to the Care Standards Act 2000 has effect as if after paragraph 7 there were inserted— 7A Any university receiving financial support under section 65 of the Further and Higher Education Act 1992 (other than a university falling within another paragraph in this Schedule)."
+      }
+    },
+    "olderPeoplesCommissionerFunctions": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/21/2",
+      "ending_clause": "article/21/2",
+      "starting_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/21/4": "4 Schedule 2 (persons whose functions are subject to review under section 3) to the Commissioner for Older People (Wales) Act 2006 has effect as if after the entry for “Qualifications Wales” there were inserted— A university receiving financial support under section 65 of the Further and Higher Education Act 1992 (other than a university falling within another entry in this Schedule)."
+      }
+    },
+    "olderPeoplesCommissionerArrangements": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/21/2",
+      "ending_clause": "article/21/2",
+      "starting_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "The modifications in paragraphs (3) to (5) apply during the period beginning with 31 July 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/21/5": "5 Schedule 3 (persons whose arrangements are subject to review under section 5) to the Commissioner for Older People (Wales) Act 2006 has effect as if after the entry for “The governing body of a maintained school in Wales at which further education is provided” there were inserted— A university receiving financial support under section 65 of the Further and Higher Education Act 1992 (other than a university falling within another entry in this Schedule)."
+      }
+    },
+    "applicationAndAcceptanceInformation": {
+      "starts": "2026-08-01",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/62",
+      "opening_clause": "article/23/1",
+      "ending_clause": "article/23/1",
+      "starting_wording": "Paragraphs (2) and (3) apply during the period beginning with 1 August 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "ending_wording": "Paragraphs (2) and (3) apply during the period beginning with 1 August 2026 and ending immediately before the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Act.",
+      "modifications": {
+        "article/23/2": "2 Section 131(2)(b) of the Act has effect as if— a after sub-paragraph (vii), “or” were omitted; b after sub-paragraph (viii), the semi-colon were “, or”.",
+        "article/23/3": "3 Section 131(2)(b) of the Act has effect as if after sub-paragraph (viii) there were inserted— ix section 65 (administration of funds by the Commission) of the Further and Higher Education Act 1992; ."
+      }
+    },
+    "childrensCommissionerArrangements": {
+      "starts": "2026-07-31",
+      "ending": "fullCommencement",
+      "trigger": "section65Repeal",
+      "trigger_provision": "schedule/4/paragraph/6/3/c",
+      "item": "wsi/2026/72",
+      "opening_clause": "regulation/1/3",
+      "ending_clause": "regulation/3/2",
+      "starting_wording": "Regulation 3 comes into force on 31 July 2026.",
+      "ending_wording": "The modification set out in paragraph (3) applies until the coming into force in full of paragraph 6(3)(c) of Schedule 4 to the Tertiary Education and Research (Wales) Act 2022.",
+      "modifications": {
+        "regulation/3/3": "3 Schedule 2B to the Care Standards Act 2000 has effect as if after paragraph 8 there were inserted— 8A Any university receiving financial support under section 65 of the Further and Higher Education Act 1992 (other than one within paragraph 7 or 8)."
+      }
+    }
+  },
+  "full_commencement_evidence": {
+    "parent_feed": {
+      "path": "/changes/affected/asc/2022/1/data.feed",
+      "total_reported": 380,
+      "unique_entries": 380,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100",
+          "sha256": "ac95dd14e48e6985bf28c358904ccd2f3349ce7cfdd9db8a0dc50539477a2716",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:34.932502Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "a77cee35fe3b3619210b2ccf5669e7fa5514fec3670de7e9986c5d886e0119f1",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:39.919996Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "33e4bacee533c0fa87a9300116b77c6f368b4f906bd5da46390ceb5abf68f693",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-11T17:16:44.924051Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asc/2022/1/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "9851e45467aa32db0ea07993987eea95c328eb088a833c6d454dc621f441e6d7",
+          "start": 301,
+          "entries": 80,
+          "updated": "2026-12-11T17:16:49.931137Z",
+          "effect_entries": 80
+        }
+      ]
+    },
+    "exact_effects": {
+      "schedule/4/paragraph/6/3/c": [],
+      "schedule/4/paragraph/31": [
+        {
+          "type": "coming into force",
+          "instrument": "wsi/2026/62",
+          "clause": "art. 17",
+          "record": "http://www.legislation.gov.uk/id/effect/wsi-2026-62-48h2vhd6-128",
+          "timing": [
+            {
+              "Applied": "true",
+              "WelshApplied": "true",
+              "Date": "2026-07-31",
+              "Qualification": "for specified purposes"
+            }
+          ]
+        },
+        {
+          "type": "coming into force",
+          "instrument": "wsi/2024/806",
+          "clause": "art. 3(c)(iv)",
+          "record": "http://www.legislation.gov.uk/id/effect/wsi-2024-806-gp6m8wp5-50",
+          "timing": [
+            {
+              "Applied": "true",
+              "WelshApplied": "true",
+              "Date": "2024-08-01",
+              "Qualification": "for specified purposes"
+            }
+          ]
+        }
+      ]
+    },
+    "dated_trigger_provisions": {
+      "schedule/4/paragraph/6/3/c": {
+        "url": "https://www.legislation.gov.uk/asc/2022/1/schedule/4/paragraph/6/3/c/2026-12-11/data.xml",
+        "sha256": "ee56372b09bfcd669210139cc9b632cf04965010b7ba8dddb4e7173fb616f282",
+        "commencement_notes": [
+          "Sch. 4 para. 6 not in force at Royal Assent, see s. 148(2)"
+        ]
+      },
+      "schedule/4/paragraph/31": {
+        "url": "https://www.legislation.gov.uk/asc/2022/1/schedule/4/paragraph/31/2026-12-11/data.xml",
+        "sha256": "d092827f416dbf52a4f39232f402657047f571b900227f0078f9dbb13fcbf380",
+        "commencement_notes": [
+          "Sch. 4 para. 31 not in force at Royal Assent, see s. 148(2)",
+          "Sch. 4 para. 31 in force at 1.8.2024 for specified purposes by S.I. 2024/806, art. 3(c)(iv) (with arts. 28-42)",
+          "Sch. 4 para. 31 in force at 31.7.2026 for specified purposes by W.S.I. 2026/62, art. 17"
+        ]
+      }
+    },
+    "instrument_family": {
+      "catalogue": {
+        "url": "https://www.legislation.gov.uk/wsi/data.feed?title=Tertiary+Education+and+Research+%28Wales%29+Act+2022&results-count=100",
+        "sha256": "b409cd60ddb77c226fb24d9c4e256eaa63ad8c358e9fe4afb5740245ed360c0b"
+      },
+      "instruments": {
+        "wsi/2022/1318": {
+          "url": "https://www.legislation.gov.uk/wsi/2022/1318/made/data.xml",
+          "sha256": "f4e99e3be2dd5c80297b5fc308632511db3bd9da82d1e903dfd37540f55469cb",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 1) Order 2022 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 1) 2022",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order:"
+        },
+        "wsi/2023/919": {
+          "url": "https://www.legislation.gov.uk/wsi/2023/919/made/data.xml",
+          "sha256": "755a510761a8ee5c5c597874d90b0f007587a2bc9ff1152a6deef2d38caec3f6",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 2 and Transitory Provision) Order 2023 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 2 a Darpariaeth Ddarfodol) 2023",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order:"
+        },
+        "wsi/2023/1106": {
+          "url": "https://www.legislation.gov.uk/wsi/2023/1106/made/data.xml",
+          "sha256": "945437acb60d3801d50f6fcadc8be49c2a1f67cd14963f1b2574a87109e035d6",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 3) Order 2023 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 3) 2023",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3)(a) of the Tertiary Education and Research (Wales) Act 2022, make the following Order:"
+        },
+        "wsi/2024/806": {
+          "url": "https://www.legislation.gov.uk/wsi/2024/806/made/data.xml",
+          "sha256": "9c014f32fdcc231c299413fc87c0a61db1d703026982319432a4e507f10cedc5",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 4 and Transitory and Transitional Provisions) Order 2024 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 4 a Darpariaethau Darfodol a Throsiannol) 2024",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order."
+        },
+        "wsi/2025/432": {
+          "url": "https://www.legislation.gov.uk/wsi/2025/432/made/data.xml",
+          "sha256": "3f6d309af5f9b75f5b9d69125974d553f09628c5e5057d530cb026a1489c5a0d",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 5 and Transitory and Transitional Provisions) Order 2025 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 5 a Darpariaethau Darfodol a Throsiannol) 2025",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order."
+        },
+        "wsi/2025/966": {
+          "url": "https://www.legislation.gov.uk/wsi/2025/966/made/data.xml",
+          "sha256": "3c30aa01d8371626a418eeb9f7d12ef3f39b9a05b67fd46f690d99bae9984d29",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 6) Order 2025 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 6) 2025",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) of the Tertiary Education and Research (Wales) Act 2022, make the following Order."
+        },
+        "wsi/2026/62": {
+          "url": "https://www.legislation.gov.uk/wsi/2026/62/made/data.xml",
+          "sha256": "da8f077049a966dddfb18faa3bdd98cc30d0bef5bce0721164a292fd11ab9246",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 7, Transitory, Transitional and Savings Provisions) Order 2026 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 7, Darpariaethau Darfodol a Throsiannol a Darpariaethau Arbed) 2026",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order."
+        },
+        "wsi/2024/217": {
+          "url": "https://www.legislation.gov.uk/wsi/2024/217/made/data.xml",
+          "sha256": "1200ba4a4d15c9cc8792c827a7478cb7f5c6fd434ed4a3dafd2e77759ee6b41f",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Commencement No. 2 and Transitory Provision) (Amendment) Order 2024 / Gorchymyn Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Cychwyn Rhif 2 a Darpariaeth Ddarfodol) (Diwygio) 2024",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred by section 148(2) and (3) of the Tertiary Education and Research (Wales) Act 2022, make the following Order."
+        },
+        "wsi/2024/803": {
+          "url": "https://www.legislation.gov.uk/wsi/2024/803/made/data.xml",
+          "sha256": "97697b3e4a701dfc6463809e3714ed8e0e12d8ad7448e1bfa982871d8cc38205",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Consequential Amendments) Regulations 2024 / Rheoliadau Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Diwygiadau Canlyniadol) 2024",
+          "preamble": "The Welsh Ministers make these Regulations in exercise of the powers conferred on them by section 146 of the Tertiary Education and Research (Wales) Act 2022. In accordance with section 143(3) and (4)(e)(ii) of the Tertiary Education and Research (Wales) Act 2022, a draft of this instrument has been laid before, and approved by resolution of, Senedd Cymru."
+        },
+        "wsi/2024/1126": {
+          "url": "https://www.legislation.gov.uk/wsi/2024/1126/made/data.xml",
+          "sha256": "7c0ad48cb59106f3bbd0d307ad15b544f5a7e67a66687280de40d0cb0f30bb1f",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Designation of Providers) Regulations 2024 / Rheoliadau Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Dynodi Darparwyr) 2024",
+          "preamble": "The Welsh Ministers make the following Regulations in exercise of the powers conferred on them by section 83(4) of the Tertiary Education and Research (Wales) Act 2022. A draft of these Regulations was laid before, and approved by a resolution of, Senedd Cymru, in accordance with section 143(3) and (4)(b) of that Act."
+        },
+        "wsi/2025/435": {
+          "url": "https://www.legislation.gov.uk/wsi/2025/435/made/data.xml",
+          "sha256": "4853ab3c4022982246ca28604160c6518d614fbdafbe65c5c8bfb7a32d99e908",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Consequential Amendments) Regulations 2025 / Rheoliadau Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Diwygiadau Canlyniadol) 2025",
+          "preamble": "The Welsh Ministers make these Regulations in exercise of the power conferred on them by section 146(1)(a) and (2) of the Tertiary Education and Research (Wales) Act 2022. In accordance with section 143(3) and (4)(e)(ii) of the Tertiary Education and Research (Wales) Act 2022, a draft of this instrument has been laid before, and approved by resolution of, Senedd Cymru."
+        },
+        "wsi/2026/72": {
+          "url": "https://www.legislation.gov.uk/wsi/2026/72/made/data.xml",
+          "sha256": "646154e552444e733e750a7c7aa36bdbe8b39795e65ca14920e942c3066ec47c",
+          "title": "The Tertiary Education and Research (Wales) Act 2022 (Consequential Amendments and Transitory Provision) Regulations 2026 / Rheoliadau Deddf Addysg Drydyddol ac Ymchwil (Cymru) 2022 (Diwygiadau Canlyniadol a Darpariaeth Ddarfodol) 2026",
+          "preamble": "The Welsh Ministers, in exercise of the powers conferred on them by section 146 of the Tertiary Education and Research (Wales) Act 2022, make the following Regulations. In accordance with the Senedd approval procedure applied by section 143(3) and (4)(e)(ii) of the Tertiary Education and Research (Wales) Act 2022 a draft of this Welsh statutory instrument was laid before, and approved by resolution of, Senedd Cymru."
+        }
+      },
+      "dated_no_2_order": {
+        "url": "https://www.legislation.gov.uk/wsi/2023/919/2026-12-11/data.xml",
+        "sha256": "36df72970bfe29984595626a6bf95843b2d6eec91a613b478cb1f500f6fc8ead"
+      }
+    },
+    "incomplete_through": "2026-12-11",
+    "earlier_instrument": {
+      "url": "https://www.legislation.gov.uk/wsi/2024/806/made/data.xml",
+      "sha256": "9c014f32fdcc231c299413fc87c0a61db1d703026982319432a4e507f10cedc5"
+    },
+    "earlier_partial_appointment": {
+      "article/3": "The following provisions of the Act come into force on 1 August 2024 to the extent specified in relation to each such provision—",
+      "article/3/c/iv": "paragraph 31 to the extent it omits the following provisions of the 2015 Act—",
+      "article/3/c/iv/aa": "sections 25, 49, 50(5) to (7), 51 and 53,",
+      "article/3/c/iv/bb": "paragraphs 2, 5 and 7 to 26 in Part 1 of the Schedule, and",
+      "article/3/c/iv/cc": "Part 2 of the Schedule;"
+    },
+    "later_partial_appointment": "Paragraph 31 of Schedule 4 to the Act comes into force on 31 July 2026 to the extent it omits paragraph 4 of the Schedule (consequential and transitional provision etc) to the Higher Education (Wales) Act 2015.",
+    "dated_provisions_affected_by_future_repeal": {
+      "anaw/2015/1/section/7": {
+        "url": "https://www.legislation.gov.uk/anaw/2015/1/section/7/2026-12-11/data.xml",
+        "sha256": "298f1e747892c59affa8b551500fb488e7b1728e73627e72b3ea9b90c5d06d3b"
+      },
+      "ukpga/1992/13/section/65": {
+        "url": "https://www.legislation.gov.uk/ukpga/1992/13/section/65/2026-12-11/data.xml",
+        "sha256": "22c68fb1b58a904cf35336cc68ee40ca6e60238526d9192446168dc36974f442"
+      }
+    }
+  },
+  "lean_facts_sha256": "47f7977ba09b34e6d629dda08b06ea479606b7dab50d18380ab0813db6363026"
+}

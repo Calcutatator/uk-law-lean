@@ -1,0 +1,603 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/ssi/2026/261/made/data.xml",
+    "sha256": "c97d0f61e4b1c9027ada17447426df7247fba3d94b273c44d2c419b04199a8fd"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asp/2026/5/enacted/data.xml",
+    "sha256": "1c7a1645986190dd18314a5b12e7034da3b24a1afa84fa97696b53301d3bfca0"
+  },
+  "changes_to_order": {
+    "path": "/changes/affected/ssi/2026/261/data.feed",
+    "total_reported": 0,
+    "unique_entries": 0,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/261/data.feed?results-count=100",
+        "sha256": "e3e728f1dc2d77e205d3d2bbdcf779793f975e64c467deeaca39eb5c1423b61a",
+        "start": 1,
+        "entries": 0,
+        "updated": "2026-12-11T18:32:51.703241Z",
+        "effect_entries": 0
+      }
+    ]
+  },
+  "effects_feed": {
+    "path": "/changes/affected/asp/2026/5/data.feed",
+    "total_reported": 59,
+    "unique_entries": 59,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2026/5/data.feed?results-count=100",
+        "sha256": "ef53b00111886b27379f11e8d31673eb6ba4478081f507eed0cf5b49cf8e462f",
+        "start": 1,
+        "entries": 59,
+        "updated": "2026-12-11T18:32:36.6705Z",
+        "effect_entries": 59
+      }
+    ]
+  },
+  "reviewed_transitional_clauses": [],
+  "october_day": "2026-10-01",
+  "january_day": "2027-01-01",
+  "slices": [
+    {
+      "amending_clause": "section/12/3",
+      "excluded": "section/12J/5",
+      "inserted": "section/12J",
+      "effect": {
+        "url": "http://www.legislation.gov.uk/id/effect/ssi-2026-261-bxiy9ui6-9",
+        "scope": "except the insertion of section 12J(5) into the 2005 Act",
+        "page": "https://www.legislation.gov.uk/changes/affected/asp/2026/5/data.feed?results-count=100",
+        "sha256": "ef53b00111886b27379f11e8d31673eb6ba4478081f507eed0cf5b49cf8e462f"
+      },
+      "dated_old_act": {
+        "url": "https://www.legislation.gov.uk/asp/2005/6/section/12J/2026-12-11/data.xml",
+        "sha256": "bd982a64415a38e78e8248fc119f115a949f33fa0568f6a3bd9f01fb634fd9b7"
+      },
+      "annotation": "Ss. 12I, 12J and cross-heading inserted (1.10.2026 except for the insertion of s. 12J(5)) by Tertiary Education and Training (Funding and Governance) (Scotland) Act 2026 (asp 5), ss. 12(3), 39(2); S.S.I. 2026/261, reg. 2(1)(3), sch. Pt. 1",
+      "wording": "5 The Council must impose conditions on a payment made under subsection (2) that— a any person who is contracted by a training provider to deliver the learning or training must also be a training provider within the meaning of subsection (3), and b no training provider (whether the person receiving the payment or another person contracted to deliver the learning or training) is entitled to retain more than such percentage of the payment as the Council considers reasonable as a fee for managing the delivery of the learning or training."
+    },
+    {
+      "amending_clause": "section/20/2",
+      "excluded": "section/19B/1/b",
+      "inserted": "section/19B",
+      "effect": {
+        "url": "http://www.legislation.gov.uk/id/effect/ssi-2026-261-bxiy9ui6-14",
+        "scope": "except the insertion of section 19B(1)(b) into the 2005 Act",
+        "page": "https://www.legislation.gov.uk/changes/affected/asp/2026/5/data.feed?results-count=100",
+        "sha256": "ef53b00111886b27379f11e8d31673eb6ba4478081f507eed0cf5b49cf8e462f"
+      },
+      "dated_old_act": {
+        "url": "https://www.legislation.gov.uk/asp/2005/6/section/19B/2026-12-11/data.xml",
+        "sha256": "8b4d7cf144d00091bf64651e36aa7c15e48f308412689910e8dfb0ecdcce5a9f"
+      },
+      "annotation": "S. 19B inserted (1.10.2026 except for the insertion of s. 19B(1)(b)) by Tertiary Education and Training (Funding and Governance) (Scotland) Act 2026 (asp 5), ss. 20(2), 39(2); S.S.I. 2026/261, reg. 2(1)(3), sch. Pt. 1",
+      "wording": "b the performance of any persons involved in providing— i programmes of training for employment, ii Scottish apprenticeships, and iii work-based learning."
+    }
+  ],
+  "stages": [
+    {
+      "clause": "schedule/part/1/table/row/2",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 2"
+      ],
+      "included": [
+        "section/2"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 2",
+        "General duty of the Council to secure high-quality learning",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/3",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 3"
+      ],
+      "included": [
+        "section/3"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 3",
+        "General duty of the Scottish Ministers to support delivery",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/4",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 10"
+      ],
+      "included": [
+        "section/10"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 10",
+        "Funding for national training programmes",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/5",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 11"
+      ],
+      "included": [
+        "section/11"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of inserting sections 12E and 12F into the 2005 Act",
+          "holds": true,
+          "clauses": [
+            "regulation/2/3"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 11",
+        "Scottish apprenticeships",
+        "For the purpose of inserting sections 12E and 12F into the 2005 Act"
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/6",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 12"
+      ],
+      "included": [
+        "section/12"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "inserting section 12J(5) into the 2005 Act",
+          "holds": false,
+          "clauses": [
+            "regulation/2/3"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 12",
+        "Funding for Scottish apprenticeships and work-based learning",
+        "For all purposes with the exception of inserting section 12J(5) into the 2005 Act"
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/7",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 14"
+      ],
+      "included": [
+        "section/14"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 14",
+        "Information sharing",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/8",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 16"
+      ],
+      "included": [
+        "section/16"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 16",
+        "Notifications to the Council by post-16 education bodies",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/9",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 17"
+      ],
+      "included": [
+        "section/17"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 17",
+        "Recommendations to fundable bodies",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/10",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 18"
+      ],
+      "included": [
+        "section/18"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 18",
+        "Financial sustainability of post-16 education bodies",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/11",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 20"
+      ],
+      "included": [
+        "section/20"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "inserting section 19B(1)(b) into the 2005 Act",
+          "holds": false,
+          "clauses": [
+            "regulation/2/3"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 20",
+        "Reporting by the Council",
+        "For all purposes with the exception of inserting section 19B(1)(b) into the 2005 Act"
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/12",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 21"
+      ],
+      "included": [
+        "section/21"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 21",
+        "Duty to have regard to particular matters in exercise of functions",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/13",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 22"
+      ],
+      "included": [
+        "section/22"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 22",
+        "Consideration of skills needs and socio-economic issues",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/14",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 23"
+      ],
+      "included": [
+        "section/23"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 23",
+        "Consultation and collaboration with employers of apprentices and training providers",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/15",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 26"
+      ],
+      "included": [
+        "section/26"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 26",
+        "Appointment of members of the Council",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/16",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 28"
+      ],
+      "included": [
+        "section/28"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 28",
+        "Membership of the Council: number of members",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/17",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 30"
+      ],
+      "included": [
+        "section/30"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 30",
+        "Co-opted members of the Council",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/1/table/row/18",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-10-01",
+      "provision_citations": [
+        "Section 31"
+      ],
+      "included": [
+        "section/31"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "1 October 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "Where a purpose is specified in column 3 of the table in Part 1 of the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 31",
+        "Apprenticeship committee",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/part/2/table/row/2",
+      "date_clause": "regulation/2/2",
+      "expression": "namedDay",
+      "day": "2027-01-01",
+      "provision_citations": [
+        "Section 27"
+      ],
+      "included": [
+        "section/27"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/2": "1 January 2027 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 2 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table)."
+      },
+      "table_cells": [
+        "Section 27",
+        "Membership of the Council: interests of employers"
+      ]
+    },
+    {
+      "clause": "schedule/part/2/table/row/3",
+      "date_clause": "regulation/2/2",
+      "expression": "namedDay",
+      "day": "2027-01-01",
+      "provision_citations": [
+        "Section 29"
+      ],
+      "included": [
+        "section/29"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/2": "1 January 2027 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 2 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table)."
+      },
+      "table_cells": [
+        "Section 29",
+        "Skills and experience of members of the Council"
+      ]
+    }
+  ],
+  "lean_facts_sha256": "d85d8c853e85c859cdec593c88fa7837fcf5240e6c4ec9e5f4d01e32f0d93b9a"
+}

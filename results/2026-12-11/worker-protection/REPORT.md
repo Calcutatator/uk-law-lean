@@ -1,0 +1,38 @@
+# Worker status, whistleblowing and dismissal
+
+The [worked cases](../../../audit/WorkerCases.lean) check how different legal tests interact. The review uses legislation captured for 11 December 2026. The individual disclosure model accepts dates from 1 January 2026 through that snapshot. It leaves dates outside this range open.
+
+## Why the distinction matters
+
+A worker speaks up, a superior invents a performance problem and a decision-maker accepts it. The [example](../../../audit/WorkerCases.lean) supplies a protected disclosure as the hidden principal reason. On those facts, the model finds an automatically unfair dismissal under [section 103A](https://www.legislation.gov.uk/ukpga/1996/18/section/103A). The ordinary service threshold and ordinary compensatory cap do not apply. If the detriment in substance amounts to the employee’s dismissal, the section 47B route is excluded, even against a co-worker. A distinct earlier detriment is assessed separately. A worker outside a contract of employment cannot use the employee route on those facts. The model separately checks the counterfactual limit on compensation for termination of a worker’s contract and the discretionary maximum reduction for lack of good faith.
+
+## Court decisions
+
+| Judgment | Given | Paragraphs in the court PDF | Proposition or application checked |
+| --- | --- | --- | --- |
+| Autoclenz [2011] UKSC 41 | 2011-07-27 | [35](https://supremecourt.uk/uploads/uksc_2009_0198_judgment_519ca9b78e.pdf#page=15) | Consider bargaining power and actual agreement when assessing the terms. |
+| Bates van Winkelhof [2014] UKSC 32 | 2014-05-21 | [39](https://supremecourt.uk/uploads/uksc_2012_0229_judgment_2db159409d.pdf#page=14), [40](https://supremecourt.uk/uploads/uksc_2012_0229_judgment_2db159409d.pdf#page=14) | Test the statutory words. A member of the LLP could qualify without a separate test of subordination. |
+| Pimlico Plumbers [2018] UKSC 29 | 2018-06-13 | [34](https://supremecourt.uk/uploads/uksc_2017_0053_judgment_dc272b0648.pdf#page=15), [49](https://supremecourt.uk/uploads/uksc_2017_0053_judgment_dc272b0648.pdf#page=21) | A swap limited to other operatives was compatible with the personal duty found by the tribunal. |
+| Gilham [2019] UKSC 44 | 2019-10-16 | [44](https://supremecourt.uk/uploads/Gilham_Appellant_v_Ministry_of_Justice_Respondent_a1bae70aa1.pdf#page=15), [45](https://supremecourt.uk/uploads/Gilham_Appellant_v_Ministry_of_Justice_Respondent_a1bae70aa1.pdf#page=15) | Whistleblowing protection reaches judicial office. The express observation on the NI Order needs its own authority assessment. |
+| Jhuti [2019] UKSC 55 | 2019-11-27 | [62](https://supremecourt.uk/uploads/Royal_Mail_Group_Ltd_Respondent_v_Jhuti_Appellant_39b7785620.pdf#page=19) | An invented dismissal reason can hide the determining superior’s actual reason. |
+| Uber BV [2021] UKSC 5 | 2021-02-19 | [87](https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf#page=28), [119](https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf#page=38), [130](https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf#page=41), [136](https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf#page=42), [138](https://supremecourt.uk/uploads/uksc_2019_0029_judgment_19c9de2253.pdf#page=43) | Separate the contract from time at work. Availability on competing apps is a factual question. |
+| Independent Workers Union [2023] UKSC 43 | 2023-11-21 | [69](https://supremecourt.uk/uploads/uksc_2021_0155_judgment_500e9600af.pdf#page=29), [70](https://supremecourt.uk/uploads/uksc_2021_0155_judgment_500e9600af.pdf#page=29), [73](https://supremecourt.uk/uploads/uksc_2021_0155_judgment_500e9600af.pdf#page=31) | The riders’ actual substitution arrangements mattered for Article 11. Other statutes pose different questions. |
+| Rice and Treadwell [2026] UKSC 39 | 2026-12-02 | [103](https://supremecourt.uk/uploads/uksc_2026_0005_0008_judgment_57cbacc166.pdf#page=33), [104](https://supremecourt.uk/uploads/uksc_2026_0005_0008_judgment_57cbacc166.pdf#page=33), [111](https://supremecourt.uk/uploads/uksc_2026_0005_0008_judgment_57cbacc166.pdf#page=36), [112](https://supremecourt.uk/uploads/uksc_2026_0005_0008_judgment_57cbacc166.pdf#page=36) | A complaint substantively about an employee’s dismissal and consequential loss cannot bypass section 47B(2) by naming a co-worker. |
+
+The [authority model](../../../UKLaw/Judgments/Authority.lean) distinguishes judgment day from the events being decided. The examples supply a civil appeal in England and Wales, relevance and the absence of displacement on the point. They also test a case before the judgment and unresolved priority on the same day. The code treats the separate NI observation in *Gilham* as persuasive. It does not automatically transfer the GB dismissal holding in *Rice* to the NI Order.
+
+## Statutory checks
+
+- [Worker status](../../../UKLaw/Legislation/WorkerStatus.lean) applies the ordinary contract test and separately checks agency, home working, training, judicial office and specified police office cases. National minimum wage eligibility, working time and trade union definitions are separate. It does not use a contractual label as conclusive evidence or calculate minimum wage hours.
+- [Protected disclosures](../../../UKLaw/Legislation/ProtectedDisclosures.lean) checks grounds, public interest belief, the offence and privilege exclusions, routes to recipients, confidentiality terms, retaliation and dismissal. [Section 23](https://www.legislation.gov.uk/ukpga/2025/36/section/23/enacted) and [SI 2026/323 regulation 3](https://www.legislation.gov.uk/uksi/2026/323/regulation/3/made) add a sexual harassment ground on 6 April 2026 in Great Britain. The reader compares 5 and 6 April and the December edition. Earlier or Northern Irish disclosures may still meet other grounds. The [NI provisions](https://www.legislation.gov.uk/nisi/1996/1919/part/VA) have separate statutory references.
+- [Reporting](../../../UKLaw/Legislation/DisclosureReports.lean) tests the GB rules in [SI 2017/507](https://www.legislation.gov.uk/uksi/2017/507) after [SI 2022/1324](https://www.legislation.gov.uk/uksi/2022/1324/made). The period ending 31 March 2026 has a 30 September 2026 publication deadline. Unknown facts produce lower and upper counts. The example distinguishes the recipient’s assessment from the worker’s belief and checks the ban on identifying information.
+
+**Publication difference.** The text inserted by [article 8 of the 1998 Order](https://www.legislation.gov.uk/nisi/1998/1763/article/8/made) uses “regarded”. [Article 134A in the revised NI Order](https://www.legislation.gov.uk/nisi/1996/1919/article/134A/2026-12-11) uses “reguarded”. This is a difference between the checked editions and is excluded from the drafting error count.
+
+The [reader](../../../audit/worker_protection.py) verifies 29 XML captures and feed pages plus the eight PDFs, docket matches, dates and specified paragraph locations. [Lean checks](Checked.lean) compare the supplied dates to the definitions. The kernel checks the consequences of supplied facts. Whether testimony is reliable, conduct is reasonable, a term reflects reality, a court proposition applies or a later authority controls requires evidence and judgment. There is no inference of entitlement to damages or resolution of a real dispute.
+
+[Source hashes and paragraph locations](coverage.json) · [Capture manifest](../../../audit/worker_protection.json)
+
+~~~sh
+uv run --python 3.12 --with 'duckdb==1.4.4' python -m audit.worker_protection --expect results/2026-12-11/worker-protection --output .audit-cache/worker-replay
+~~~

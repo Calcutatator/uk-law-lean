@@ -1,0 +1,150 @@
+import UKLaw.Interpretation.ProvisionAssessment
+
+open Std.Time UKLaw.Interpretation.AppointedCommencement UKLaw.Interpretation.ProvisionAssessment
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def cases0 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/1/302/182"), (some "307/108/137/298/105"), (some ⟨2018, 1, 13, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/1/302/184"), (some "307/108/137/298/105"), (some ⟨2018, 1, 13, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/1/301/217/292/217"), (some "307/108/137/298/105"), (some ⟨2018, 1, 13, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/1/301/217/292/22"), (some "307/108/137/298/105"), (some ⟨2018, 1, 13, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/1/301/232/292/134"), (some "307/108/137/298/105"), (some ⟨2018, 1, 13, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/59/302/0"), (some "307/108/93/298/134/254"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/254", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/0"], []⟩, none, .whole⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/105"), (some "307/108/93/298/134/259"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/259", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 4, 3, by decide +kernel⟩], 1),
+  (⟨(some "306/107/59/302/134"), (some "307/108/93/298/134/261"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/261", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/134"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 4, 3, by decide +kernel⟩], 1),
+  (⟨(some "306/107/59/302/152"), (some "307/108/93/298/134/263"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/263", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/152"], []⟩, none, .whole⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/169"), (some "307/108/93/298/134/265"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/265", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/169"], []⟩, none, .whole⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/181"), (some "307/108/93/298/134/267"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/267", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/181"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 4, 3, by decide +kernel⟩], 1),
+  (⟨(some "306/107/59/302/197/0"), (some "307/108/93/298/105/254"), (some ⟨2018, 2, 12, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/105/254", ⟨2018, 2, 12, by decide +kernel⟩, ⟨["306/107/59/302/197/0"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1)
+]
+
+example : cases0.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases0.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases1 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/59/302/197/0"), (some "307/108/93/298/134/269"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/108/93/298/134/269", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/197"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/59/302/197/105"), (some "307/108/93/298/134/269"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/269", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/197"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/59/302/217"), (some "307/108/93/298/134/271"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/271", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/217"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 4, 3, by decide +kernel⟩], 1),
+  (⟨(some "306/107/59/302/232/0"), (some "307/108/93/298/105/259"), (some ⟨2018, 2, 12, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/105/259", ⟨2018, 2, 12, by decide +kernel⟩, ⟨["306/107/59/302/232/0", "306/107/59/302/232/105"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/232/105"), (some "307/108/93/298/105/259"), (some ⟨2018, 2, 12, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/105/259", ⟨2018, 2, 12, by decide +kernel⟩, ⟨["306/107/59/302/232/0", "306/107/59/302/232/105"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/232/0"), (some "307/108/93/298/134/273"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/273", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/232"], []⟩, none, .remainder⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/232/105"), (some "307/108/93/298/134/273"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/273", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/232"], []⟩, none, .remainder⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/232/134"), (some "307/108/93/298/134/273"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/134/273", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/232"], []⟩, none, .remainder⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/1"), (some "307/108/93/298/105/261"), (some ⟨2018, 2, 12, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/108/93/298/105/261", ⟨2018, 2, 12, by decide +kernel⟩, ⟨["306/107/59/302/1"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/59/302/1"), (some "307/108/93/298/134/278"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/108/93/298/134/278", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/1"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/59/302/22"), (some "307/108/93/298/134/280"), (some ⟨2018, 4, 3, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/93/298/134/280", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/22"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 4, 3, by decide +kernel⟩], 1),
+  (⟨(some "306/107/59/302/40"), (some "307/108/93/298/134/282"), (some ⟨2018, 4, 3, by decide +kernel⟩), none, .whole⟩, [⟨"307/108/93/298/134/282", ⟨2018, 4, 3, by decide +kernel⟩, ⟨["306/107/59/302/40"], []⟩, none, .whole⟩], .scopeUnresolved, [], 1)
+]
+
+example : cases1.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases1.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases2 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨none, (some "307/107/212/298/105/0/254"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .targetUnresolved, [], 1),
+  (⟨(some "306/107/70/302/0/134"), (some "307/107/212/298/105/105"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/0/217"), (some "307/107/212/298/105/105"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/105"), (some "307/107/212/298/105/0/259"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/134"), (some "307/107/212/298/105/0/259"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/152"), (some "307/107/212/298/105/0/259"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/169"), (some "307/107/212/298/105/0/259"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/181"), (some "307/107/212/298/105/0/259"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/70/302/197/152"), (some "307/107/212/298/105/0/261"), (some ⟨2017, 10, 1, by decide +kernel⟩), (some [.england, .wales, .scotland, .northernIreland]), .qualified⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/82/302/134"), (some "307/108/49/298/105/254"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/254", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/134"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/152"), (some "307/108/49/298/105/259"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/259", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/152"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/169"), (some "307/108/49/298/105/261"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/261", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1)
+]
+
+example : cases2.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases2.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases3 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/82/302/181"), (some "307/108/49/298/105/263"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/263", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/181"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/197"), (some "307/108/49/298/105/265"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/265", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/197"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/217"), (some "307/108/49/298/105/267"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/267", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/217"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/232"), (some "307/108/49/298/105/269"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/108/49/298/105/269", ⟨2018, 12, 1, by decide +kernel⟩, ⟨["306/107/82/302/232"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2018, 12, 1, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/22"), (some "307/108/49/298/105/271"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/82/301/105/292/105"), (some "307/108/49/298/105/271"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/82/301/105/292/134"), (some "307/108/49/298/105/271"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/82/301/105/292/152"), (some "307/108/49/298/105/271"), (some ⟨2018, 12, 1, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [], .authorityUnreviewed, [], 1),
+  (⟨(some "306/107/82/302/105"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/302/22"), (some "307/107/47/298/134/259"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/107/47/298/134/259", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/105/292/0", "306/107/82/302/22"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/82/301/0/292/0"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/301/0/292/105"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1)
+]
+
+example : cases3.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases3.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases4 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/82/301/0/292/134"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/301/0/292/152"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/301/0/292/169"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/301/0/292/181"), (some "307/107/47/298/134/254"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/254", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/0", "306/107/82/302/105"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2017, 12, 13, by decide +kernel⟩], 1),
+  (⟨(some "306/107/82/301/105/292/0"), (some "307/107/47/298/134/259"), (some ⟨2017, 12, 13, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/107/47/298/134/259", ⟨2017, 12, 13, by decide +kernel⟩, ⟨["306/107/82/301/105/292/0", "306/107/82/302/22"], []⟩, none, .qualified⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/90/302/147"), (some "307/109/75/298/105/254"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/254", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/147"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/150/0"), (some "307/109/75/298/105/259"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .qualified⟩, [⟨"307/109/75/298/105/259", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/150"], []⟩, none, .remainder⟩], .scopeUnresolved, [], 1),
+  (⟨(some "306/107/90/302/154/0"), (some "307/109/75/298/105/261"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/261", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/154"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/154/105"), (some "307/109/75/298/105/261"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/261", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/154"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/154/169"), (some "307/109/75/298/105/261"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/261", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/154"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/157/0"), (some "307/109/75/298/105/263"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/263", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/157"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/158/0"), (some "307/109/75/298/105/265"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/265", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/158"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1)
+]
+
+example : cases4.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases4.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases5 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/90/302/161"), (some "307/109/75/298/105/267"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/267", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/161"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/164"), (some "307/109/75/298/105/269"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/269", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/164"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/170/105"), (some "307/109/75/298/105/271"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/271", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/170"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/172/0"), (some "307/109/75/298/105/273"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/273", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/172"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/173/0"), (some "307/109/75/298/105/278"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/109/75/298/105/278", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/173"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/173/105"), (some "307/109/75/298/105/278"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/278", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/173"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/174"), (some "307/109/75/298/105/280"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/280", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/174"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/175/0"), (some "307/109/75/298/105/282"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/282", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/175"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/176"), (some "307/109/75/298/105/284"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/109/75/298/105/284", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/176"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/302/184"), (some "307/109/75/298/105/286"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/286", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/184"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/185"), (some "307/109/75/298/105/289"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/289", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/185"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/302/187"), (some "307/109/75/298/105/291"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/291", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/187"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1)
+]
+
+example : cases5.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases5.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases6 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/90/302/188"), (some "307/109/75/298/105/295"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/295", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/302/188"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/152/292/0"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/105"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/134"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/169"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/181"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/197"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/217"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/232"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/1"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/22"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/40"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1)
+]
+
+example : cases6.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases6.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel
+
+private def cases7 : List (RecordedStart × List StartAuthority × Agreement × List PlainDate × Nat) := [
+  (⟨(some "306/107/90/301/152/292/59"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/70"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/152/292/82"), (some "307/109/75/298/105/297"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .remainder⟩, [⟨"307/109/75/298/105/297", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/152"], []⟩, none, .remainder⟩], .remainderStartAgrees, [], 1),
+  (⟨(some "306/107/90/301/169/292/0"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/105"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/134"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/152"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/169"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/181"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/197"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/217"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1),
+  (⟨(some "306/107/90/301/169/292/232"), (some "307/109/75/298/105/300"), (some ⟨2019, 12, 2, by decide +kernel⟩), (some [.england, .wales]), .whole⟩, [⟨"307/109/75/298/105/300", ⟨2019, 12, 2, by decide +kernel⟩, ⟨["306/107/90/301/169"], []⟩, none, .whole⟩], .wholeStartAgrees, [⟨2019, 12, 2, by decide +kernel⟩], 1)
+]
+
+example : cases7.all (fun (r, a, expected, dates, _) => reconcileStart r a == expected && reviewedWholeDays r a == dates) = true ∧
+    (cases7.map (fun (_, _, _, _, n) => n)).sum = 12 := by decide +kernel

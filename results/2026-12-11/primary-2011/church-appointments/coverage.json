@@ -1,0 +1,1749 @@
+{
+  "as_of": "2026-12-11",
+  "readings": {
+    "ukci/2011/1": {
+      "parent": "ukcm/2011/2",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 6(2) of the Ecclesiastical Fees (Amendment) Measure 2011 , make the following Instrument:",
+      "assent": "2011-05-24",
+      "made": "2011-06-07",
+      "day": "2011-07-01",
+      "appointment": [
+        "The day appointed for the coming into force of the following provisions of the Ecclesiastical Fees (Amendment) Measure 2011 is 1st July 2011—",
+        "Part 1",
+        "Section 4",
+        "Section 5(2) and (3)",
+        "Section 6",
+        "Schedule 1",
+        "Schedule 2."
+      ],
+      "later_changes_verified": false
+    },
+    "ukci/2011/2": {
+      "parent": "ukcm/2011/1",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York may jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 34(2) of the Care of Cathedrals Measure 2011 , make the following Instrument:",
+      "assent": "2011-05-24",
+      "made": "2011-07-12",
+      "day": "2011-09-01",
+      "appointment": [
+        "The day appointed for the coming into force of the following provisions of the Care of Cathedrals Measure 2011 is 1st September 2011."
+      ],
+      "later_changes_verified": false
+    },
+    "ukci/2011/3": {
+      "parent": "ukcm/2011/2",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York shall jointly appoint, and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 6(2) of the Ecclesiastical Fees (Amendment) Measure 2011 , make the following Instrument:",
+      "assent": "2011-05-24",
+      "made": "2011-09-29",
+      "day": "2011-10-01",
+      "appointment": [
+        "The day appointed for the coming into force of those provisions of the Ecclesiastical Fees (Amendment) Measure 2011 which have not previously been brought into force is 1st October 2011."
+      ],
+      "later_changes_verified": false
+    },
+    "ukci/2012/1": {
+      "parent": "ukcm/2011/3",
+      "power": "This Measure shall come into force on such day as the Archbishops of Canterbury and York may jointly appoint and different days may be appointed for different provisions.",
+      "preamble": "The Archbishops of Canterbury and York, in exercise of the powers conferred by section 112(3) of the Mission and Pastoral Measure 2011 , make the following Instrument:",
+      "assent": "2011-05-24",
+      "made": "2012-05-02",
+      "day": "2012-07-01",
+      "appointment": [
+        "The day appointed for the coming into force of the Measure is 1st July 2012."
+      ],
+      "later_changes_verified": false
+    }
+  },
+  "groups": {
+    "ukci/2011/1": [
+      {
+        "id": "key-f078f99ddabbdc6d20761585b50048a0",
+        "target": "s. 1",
+        "day": "2011-07-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-89105236a4a56d3e2476c6e9edc94c4c",
+        "target": "s. 2",
+        "day": "2011-07-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-d4f1c614269ddd5485155743aff7509b",
+        "target": "s. 4",
+        "day": "2011-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-28df57161d485c3077b4983ec7e2c90c",
+        "target": "s. 5(2)(3)",
+        "day": "2011-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-41c282cd4fa9fdb39b1205436589f8e8",
+        "target": "s. 6",
+        "day": "2011-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e3a309ef9b80dcf0965e84f2984a4e47",
+        "target": "Sch. 1",
+        "day": "2011-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8a75f0eb35ae41c9916d0b52f9b5ad8e",
+        "target": "Sch. 2 para. 1",
+        "day": "2011-07-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-a60686d2cd8fe0e75040643888c513b4",
+        "target": "Sch. 2 para. 2",
+        "day": "2011-07-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-96f05f2248b1453ad1ba9d12c2ca5844",
+        "target": "Sch. 2 para. 3",
+        "day": "2011-07-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-ae1967a5886bf89890e42a37902de2f5",
+        "target": "Sch. 2 para. 4",
+        "day": "2011-07-01",
+        "additional_scope": true
+      }
+    ],
+    "ukci/2011/2": [
+      {
+        "id": "key-7a0cebef5490b3a933a35fb02021e4b0",
+        "target": "s. 1",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-138d718e7ca5d02c9e5d18816d9ea394",
+        "target": "s. 2",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-d3d31a40f98e99b7827564e5126d7adf",
+        "target": "s. 4",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-1d3bee1dddaf8b62cb92d135a289617b",
+        "target": "s. 5",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-750588dfaf0895702c6e8c7168636815",
+        "target": "s. 6",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-d9a0b1082338d9311037bf63b41c2d7f",
+        "target": "s. 7",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-951fc6fd30657dd70cfbf76276d00d22",
+        "target": "s. 8",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-01bff80695cf76fde0d5218ea3a347d2",
+        "target": "s. 9",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-e1a806c17403ee727ba9a59805d34432",
+        "target": "s. 10",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-afcefe3c6b02cfa715455aa2b0fb86df",
+        "target": "s. 11",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-839399a11a4e3206df7848db56a72bac",
+        "target": "s. 12",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-22fba14551573ce1ef547ea564c7a100",
+        "target": "s. 13",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8ef45a20391bde352bb791e0f4c3b221",
+        "target": "s. 14",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-a57495656e23d91e8e035800eaba43d5",
+        "target": "s. 15",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8d5415f934a994dcbd256c45da7821a5",
+        "target": "s. 16",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-971ab8e0c98b60ab9e344420c275e719",
+        "target": "s. 17",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-f8ec312cbd1d93059958c79d3047f840",
+        "target": "s. 18",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-81f6374616ac3889e59816aabe7f1731",
+        "target": "s. 19",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-15574ce4d5df18129ca9fc867ce7504f",
+        "target": "s. 20",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-c369f72ee48274f0d183e71dd659c23a",
+        "target": "s. 21",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-027b5c6dbef4208bc65e73bdea2a78df",
+        "target": "s. 22",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-2c47677903ae2bac63dd1a68ad38929c",
+        "target": "s. 23",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-4265784f0e06a7a1d1695dd5da5dedf6",
+        "target": "s. 24",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-77fd0590d57096b30efeafc646a67d13",
+        "target": "s. 25",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-9bd674f54ab8aef238e8516190086565",
+        "target": "s. 26",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-43216a7e007ddd95b32fe0156f7077f4",
+        "target": "s. 27",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-94d2e9bcd54a76842f2b2db0cb7d666c",
+        "target": "s. 28",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-1b88eff3cff9e1743acc46f325b48147",
+        "target": "s. 29",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-54997855c69a572b75b0270130f07405",
+        "target": "s. 30",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-0d88730d8871e6efd3ab0e56cf47d84f",
+        "target": "s. 31",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-bde93a802910956129d587f00205979b",
+        "target": "s. 32",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-e06a7047e820dd2da0651f1000ba8514",
+        "target": "s. 33",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-98843a36bb1eb37d5b6e6e7fee9880ed",
+        "target": "s. 34",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-7f13d9e3e2998fe78ed9f3b54cbfeca4",
+        "target": "Sch. 1 para. 1",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-57219974f9835c3cfe30415625ceddb4",
+        "target": "Sch. 1 para. 2",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-b67291e41226833e9824f1c531f4444d",
+        "target": "Sch. 1 para. 3",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-cd7ff522a0ede583ce410be16ad291cd",
+        "target": "Sch. 1 para. 4",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8e13ad7bb98132e7f51f95b41b452c38",
+        "target": "Sch. 1 para. 5",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-eb5a24b4aeb0e89e4cbde2175e2420f9",
+        "target": "Sch. 1 para. 6",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-0d524ee64a7b0b71e9c0b89ae2639b45",
+        "target": "Sch. 1 para. 7",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-27894a77f8f9b2377930ca7825c84930",
+        "target": "Sch. 1 para. 8",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-76d890236c76e330014ccc6cbd67a482",
+        "target": "Sch. 1 para. 9",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-c9354457bf74f6a6616898ccd4561ff8",
+        "target": "Sch. 1 para. 10",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-6e004ae7bddac9d7b62c2d7b58e877d0",
+        "target": "Sch. 1 para. 11",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-c8b8f91446e3f7a761f99b1e2d82ea58",
+        "target": "Sch. 1 para. 12",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-97df7289bb8b4668f99cc5e14e1018ee",
+        "target": "Sch. 1 para. 13",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-d02d7a161b7a6217ccbacc9da904a63c",
+        "target": "Sch. 1 para. 14",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8072eafd8aeb96cfe8b62ced4f4e4b2e",
+        "target": "Sch. 1 para. 15",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-c112de83b7168b14c46bbbaf3856d3c8",
+        "target": "Sch. 1 para. 16",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-1e2bf04522285f0c07935f5aeadbd039",
+        "target": "Sch. 1 para. 17",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-9e5269b0cfeb905335f1722cf0efc393",
+        "target": "Sch. 1 para. 18",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-4bcb02949c3841470eae16edfab04e31",
+        "target": "Sch. 1 para. 19",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-809ffcc584903ebaf6f19ac572331006",
+        "target": "Sch. 1 para. 20",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8d1ffacc0824ecec5c11ca56d6dee034",
+        "target": "Sch. 1 para. 21",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-7c73f41fbbcecc967c4aba3160168b61",
+        "target": "Sch. 1 para. 22",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-c21e9195cc69f788e0fbf988dd9ad3af",
+        "target": "Sch. 2 para. 1",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-d4a86b8dac4479515f89d44c6f8e0130",
+        "target": "Sch. 2 para. 2",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-39ae9470f2503a2f7fb4404f8116021e",
+        "target": "Sch. 2 para. 3",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-8b0877091e762b0527971bc59dbf9c1a",
+        "target": "Sch. 2 para. 4",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-47469817ba550fd505e00fb5167e87dc",
+        "target": "Sch. 2 para. 5",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-190a3b3be9ff62408be060a6fb0a52e9",
+        "target": "Sch. 2 para. 6",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-f25e891705d3404e9ea48e2521fd5221",
+        "target": "Sch. 2 para. 7",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-10f4624879867b5ddbf01e5f21bfcbc2",
+        "target": "Sch. 2 para. 8",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-7c43ded56ae3f39c7f99b83562c702fd",
+        "target": "Sch. 2 para. 9",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-e5fdf93444105d56d29975952b755d93",
+        "target": "Sch. 2 para. 10",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-1b8305c55ed2fc40832442b410d0f252",
+        "target": "Sch. 2 para. 11",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-67aeb5b1aa6df4ea758ee54cb6e3f5e7",
+        "target": "Sch. 2 para. 12",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-34db0859d10341005a2f0977f8140ee4",
+        "target": "Sch. 2 para. 13",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-68dd8c1c2be4fc175b2ba65e62e1c006",
+        "target": "Sch. 2 para. 14",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-3ef09854eae159a80dbe6213d3120182",
+        "target": "Sch. 2 para. 15",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-5b18ea9bb4c1e4e328ecaf348198aad2",
+        "target": "Sch. 2 para. 16",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-94861b079fe3dd708fdc27f231e2d59f",
+        "target": "Sch. 3",
+        "day": "2011-09-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-73118d30c09eb6316c0a975e1e8da13c",
+        "target": "s. 3",
+        "day": "2011-09-01",
+        "additional_scope": true
+      }
+    ],
+    "ukci/2011/3": [
+      {
+        "id": "key-6189972b9f10973a52909190b86662c2",
+        "target": "s. 3",
+        "day": "2011-10-01",
+        "additional_scope": true
+      },
+      {
+        "id": "key-44cc8e02a42f167095122292d532b1ff",
+        "target": "s. 5(1)",
+        "day": "2011-10-01",
+        "additional_scope": true
+      }
+    ],
+    "ukci/2012/1": [
+      {
+        "id": "key-ffa3c35aa6671097ee2bf6079f73fb8a",
+        "target": "s. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-44b924bece3995ac63b4bf304dbeebfb",
+        "target": "s. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bcd7cf53977391f2df87310087945677",
+        "target": "s. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b159d181c26b11c665bc34fefc31d51b",
+        "target": "s. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-26b945d354571b8166a42f9fd4793d42",
+        "target": "s. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f33d4bb180c6c6d76e15935aff0217a3",
+        "target": "s. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c98853ac2cbb1bdaf4c13909a18f07e2",
+        "target": "s. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-28f02c2d8a1555df1d60e7325fed46aa",
+        "target": "s. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-eccdad1faae106d1da4021a7c91be3dd",
+        "target": "s. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-48b441467d8d5b6bafb8ee1c7757562c",
+        "target": "s. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7595d9731e3cd9c0f6b8deb4aa26c67f",
+        "target": "s. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-006dd7c717d0956984ce7058ca01c97d",
+        "target": "s. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8ed86edab4e419e598930f415644492d",
+        "target": "s. 13",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-23f07c76970e83cfaa377ad3444bf738",
+        "target": "s. 14",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-0555c5970de12fd01a13df18df504f2b",
+        "target": "s. 15",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1fb6c0238bbcebbb02e2028a5c2855b0",
+        "target": "s. 16",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b855ce035b19743a1019b4cdfe9b6606",
+        "target": "s. 17",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8670c28138307fb2928192b8a1be5f10",
+        "target": "s. 18",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-649d3bc107fbf3eda9538036a6b1b47d",
+        "target": "s. 19",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-3e6555d3b1614bb2386298792446d49a",
+        "target": "s. 20",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-12949610dde00cadcbdc1a2116e068ed",
+        "target": "s. 21",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-abbc9b004f1a73614b068217e2bf4249",
+        "target": "s. 22",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e470825e1600832e94e8190055dbc161",
+        "target": "s. 23",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a897c689dbc099d9182fedb6df41ec32",
+        "target": "s. 24",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bb3214bb9db49509e3d66b3bba4049bd",
+        "target": "s. 25",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4bf4fec126b455786be6a3a258461dc2",
+        "target": "s. 26",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b429874265a50db9f3705a5a907f15d8",
+        "target": "s. 27",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-0e4be4e35c1abd9106b703ee654fcb4c",
+        "target": "s. 28",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-6203e8ddb50b056b555416864c868a96",
+        "target": "s. 29",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-81186d2be9ac3671ce163cd3ddf93d63",
+        "target": "s. 30",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-30f0c7b1fa9d38ad3f8a6339fedb6056",
+        "target": "s. 31",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-6c5b8a31f4328dfc7136aa42902a5ac9",
+        "target": "s. 32",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-07fe90273f624220eef685f0f6ef3f14",
+        "target": "s. 33",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-38df3551d1c4b89c8aef2e9ad7d09c3b",
+        "target": "s. 34",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4459868ac3e74b2a23add8e312b65a53",
+        "target": "s. 35",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e7277cd1b15a14395f290083feb7decd",
+        "target": "s. 36",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1076e348daa219314541c7f4be2ce64b",
+        "target": "s. 37",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-82e630161dfb32785346cd2988e9f4fe",
+        "target": "s. 38",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-355746e74c4a4d37e4a43e2e0576021f",
+        "target": "s. 39",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-2f337e9730ba1660f3e51e6424773d3c",
+        "target": "s. 40",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8500e429b43826acead2bbd1cb8ed22d",
+        "target": "s. 41",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-df952a10778d1a2012c0fa36209e8bdf",
+        "target": "s. 42",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f42dd1e597faa6a46edbc617ec48c04c",
+        "target": "s. 43",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-686a9bf79c76b2a0f1b661465957465c",
+        "target": "s. 44",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-426b0709b6003faa270c18233a34b2dd",
+        "target": "s. 45",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f89b08242bbbec7d6a33c6421ca99c1f",
+        "target": "s. 46",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-86882c26358ea0193c57db90842f85c4",
+        "target": "s. 47",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-2ab85baf6d6bd027caf30287255783b0",
+        "target": "s. 48",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-43fc58e0cacf1016a44cd79dafb8aad6",
+        "target": "s. 49",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bd3350b075c5157cfc8076b1fea0d1e8",
+        "target": "s. 50",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e86deb2257c5d4bc5403ab26cf6d8322",
+        "target": "s. 51",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8e0bf307cccbf5d820c1c6bdf670d86e",
+        "target": "s. 52",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8548fcdc36a653b76faf78b77bb5b1d3",
+        "target": "s. 53",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-da7d8c8951ef696645f957d53dc3813a",
+        "target": "s. 54",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-eaad712b7746b700100e15f7ec54a690",
+        "target": "s. 55",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e89d8a4733cc9010ae3aa16f27543650",
+        "target": "s. 56",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c1c6ba3a8f55c682ef0091da5cec944e",
+        "target": "s. 57",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-dd654113c3c016f12e29a4596593fc73",
+        "target": "s. 58",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-511b2ba83809ae234080a278d1eae884",
+        "target": "s. 59",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-5d3463f78865af3cbeeca53a374ac19f",
+        "target": "s. 60",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-68e980f635d002f9f44c9a11d27ba47b",
+        "target": "s. 61",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-40dd4321fcb7bdd97640e29540e3bf23",
+        "target": "s. 62",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4ddae90dd181ee8f779aaf78a3825391",
+        "target": "s. 63",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-05975d0b7a46418c2ecc23f1399c4f11",
+        "target": "s. 64",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-226ab2eeec8ed9856bfedade3f310d39",
+        "target": "s. 65",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a0c7eaa52ad8a034e66edc92a146f0fd",
+        "target": "s. 66",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-841b047c79f66726608618a0c144121f",
+        "target": "s. 67",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b2872b15ee3c337e4af73f578c2adab8",
+        "target": "s. 68",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-68a33f067549000a8f3a72d42b541575",
+        "target": "s. 69",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-353adc250a90f235bfb10991857667fa",
+        "target": "s. 70",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-ea8ffd69184f87130ae1818a7927b165",
+        "target": "s. 71",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-84f72e934bf4b53385f2c4fbfe63f3ba",
+        "target": "s. 72",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-520e0afd3192d3c2b317b842df75cc42",
+        "target": "s. 73",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c1e312e409159a4c2c4b120a0aa056aa",
+        "target": "s. 74",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-63a8d149aec29a9d41b99b9ea375a1a6",
+        "target": "s. 75",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-6cff65cca594ed5f379b56f6d1c23b40",
+        "target": "s. 76",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a4c98a3d9a88bbf1af03fa6a0eafdeed",
+        "target": "s. 77",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-6b47c0d69ff59ae18ce29e55b89e144e",
+        "target": "s. 78",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bcdf8dc3cb816c4ed635f25f1fa387ba",
+        "target": "s. 79",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8792a9894849f7e1187d25a39b6747fe",
+        "target": "s. 80",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-fe8a21d37b09161b9cdfe132560027be",
+        "target": "s. 81",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1b6ca0e5edae538741d0a2dccb63bc70",
+        "target": "s. 82",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-375777033a77c70d5fd0da461aed6d16",
+        "target": "s. 83",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d4aa51a6153721a88aaf91b684d82646",
+        "target": "s. 84",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-693e1deb511618c28f8718f6f14610c7",
+        "target": "s. 85",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-41e57a8f262944389781463b9f9ebfa0",
+        "target": "s. 86",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-caf19b0aeed017ca8b0df720b4250979",
+        "target": "s. 87",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-fbc9b69d87c045c79e591f5583ce411d",
+        "target": "s. 88",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b131a87210a1a3af331620870ad45957",
+        "target": "s. 89",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-50cb9f3014e5e63f37f8c67d73673c0b",
+        "target": "s. 90",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1f1410d5307431547043da4b4d2a5af9",
+        "target": "s. 91",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-27d593d9df9b33948f3191922b49f11a",
+        "target": "s. 92",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4314b3cdf3c4a7db65b4b7124f948ea7",
+        "target": "s. 93",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d1c2b277062a33f9ed7f435815f59f4d",
+        "target": "s. 94",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7ce1307244dc1f3095b6737a6d22be48",
+        "target": "s. 95",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-dfbdfbab074cf64a8b2f301fa8a0eb64",
+        "target": "s. 96",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bb5db87b1481ad6b46753453100a0f3c",
+        "target": "s. 97",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e716f42acb07a968e95a42ce22bcf966",
+        "target": "s. 98",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1aa94de33093f371b918310eed3bbde4",
+        "target": "s. 99",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e99a0dbc409b66b4c7a176fc49bc8b40",
+        "target": "s. 100",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d8854d4b8450f3e7e3ef20dc6821aae0",
+        "target": "s. 101",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-66156adda93d9c8bc832d3d02045d664",
+        "target": "s. 102",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-277654dd967f7d7799fa5e2d30a6d5b8",
+        "target": "s. 103",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-5c1c2b765df2fb09b28c74d4cd76226a",
+        "target": "s. 104",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8794a819f3badf7b00cfc39b1bd0224b",
+        "target": "s. 105",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-40297af674e2b4fa338b0e2cf2204c91",
+        "target": "s. 106",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-5bdf81bb6cab4994fc13b333109d4b39",
+        "target": "s. 107",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1655a5faa319e5ccd040051ddc23e7c7",
+        "target": "s. 108",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-213cafbf43501a278b6e925dd3d5b769",
+        "target": "s. 109",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d77ca398f6d4f43f69358612ed9b0791",
+        "target": "s. 110",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-ec8f5a30d10e6b34120f5e55e767f68e",
+        "target": "s. 111",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-de873eaec88308dcf3e6b3f9afc9b5be",
+        "target": "s. 112",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-20a7192f4896ad9e012174311cb93af8",
+        "target": "Sch. 1 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-aacf264103de0ddf2a312bfac5df6458",
+        "target": "Sch. 1 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d0d7814f9ffd932155f30d7ad70a3b4a",
+        "target": "Sch. 1 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-91976dbc7dfae429671a6fcdb0bef5d0",
+        "target": "Sch. 1 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-264bfa5738f0ede33841a260ae8a51ae",
+        "target": "Sch. 1 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-001a396bb0aa2ab9c357ffeb4c8adcb9",
+        "target": "Sch. 1 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-81dd11953e7157714616d56cdaf920f8",
+        "target": "Sch. 1 para. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1e6535265133992b58168fb9df145d6e",
+        "target": "Sch. 1 para. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-6f0c1d37d9f4966171778400a194160d",
+        "target": "Sch. 1 para. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-544ab95def492e1eaa3b46d836b2ccc6",
+        "target": "Sch. 1 para. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4dcf09ab712eff4adef28291109f6347",
+        "target": "Sch. 1 para. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-ef18f68a7e1dd1d7eb39042723478c68",
+        "target": "Sch. 1 para. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-9c43899dc6f5ff33377c6a36245cec5f",
+        "target": "Sch. 2 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-67f88047d23d8b7750127d8715a140b9",
+        "target": "Sch. 2 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1ca3a74c6b795ce26d7da8d4e394e8aa",
+        "target": "Sch. 2 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-2658c0dc7ac5a131c66f4dfe86b35aba",
+        "target": "Sch. 2 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-91eb3943990156f39c523390bc787d6f",
+        "target": "Sch. 2 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a590d0dcfe95d563de9ce39513c8db24",
+        "target": "Sch. 2 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4b263c25342eb5b25e5e69df047f2122",
+        "target": "Sch. 2 para. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f3dc2d9e05520b8fe557236f8e6b640d",
+        "target": "Sch. 2 para. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a9809141042a1f40892d9645876b4245",
+        "target": "Sch. 2 para. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e62e03a6bff878107d8b590281fef0aa",
+        "target": "Sch. 2 para. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7d17c0c4bda3dd9d374ebd87c835093c",
+        "target": "Sch. 2 para. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-99d7d0018a0fe017a4bef9d98dc87309",
+        "target": "Sch. 2 para. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-153f7336825161d61f61e2d6484d6af5",
+        "target": "Sch. 2 para. 13",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-2942bfd1f53a2b82ba44b25bb8d67817",
+        "target": "Sch. 3 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7925f8d085c84605f26bc332696a1cb2",
+        "target": "Sch. 3 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4942a1915c072c9d1e6233fd8c51710a",
+        "target": "Sch. 3 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-9d7d4a14505b677b3cc6f6b0eea0d0d7",
+        "target": "Sch. 3 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-04b8e6c72d48ecd41f5604d569ee4bdd",
+        "target": "Sch. 3 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1e9b9d896e831e0a9e977a0703a5dd1e",
+        "target": "Sch. 3 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e3b320ca70849bfca8b8b247fb2d1498",
+        "target": "Sch. 3 para. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e57ca8ddc055207cde90821c49939165",
+        "target": "Sch. 3 para. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-5d2cb49847ed6ddecc145023367de191",
+        "target": "Sch. 3 para. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c919ca7558ab8cf0f1b068ea17f1776c",
+        "target": "Sch. 3 para. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-afb5c486dce6c1475a0085a4885db0c2",
+        "target": "Sch. 3 para. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e6cd90cde0b0bb58811f7ef6e29b584b",
+        "target": "Sch. 3 para. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-5f68953a594c3bbab1329e204bbd9e7e",
+        "target": "Sch. 3 para. 13",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-fb3d238f567a85dd8182bb95adfb640f",
+        "target": "Sch. 3 para. 14",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bb063e1e6d8922a17fe02bdca216c287",
+        "target": "Sch. 4 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c00d160c7fbaf6c3e0b7d2751d2f8334",
+        "target": "Sch. 4 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d6b11c9634827be79c16ec3a53226348",
+        "target": "Sch. 4 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-241e3f1fd6b23a0cb99ab6ba76c257c1",
+        "target": "Sch. 4 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7475615f649a5f5fd8f3e32e479d10f8",
+        "target": "Sch. 4 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-29e9a06d20672f137643cd0daa8aaab6",
+        "target": "Sch. 4 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e3975a62b36d74a8c73c5ded87b6df81",
+        "target": "Sch. 4 para. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-0c482a6e08a57217c1dfb707fdc6438c",
+        "target": "Sch. 4 para. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-50d83417f69ca75568d27229b380fb51",
+        "target": "Sch. 4 para. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4880ee658cd250474cac3220547941b2",
+        "target": "Sch. 4 para. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-b4124967702019883ea47a57fa8ee4a9",
+        "target": "Sch. 4 para. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c896b9d5e94615ed6717804bf07f9a3c",
+        "target": "Sch. 4 para. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-0f0fe20d1816e3c573b22971441e2c4c",
+        "target": "Sch. 4 para. 13",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-8e939d063f6393d58c8c4d794c54fb9a",
+        "target": "Sch. 4 para. 14",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-2deb98619a2001e1e78a178c796e20fd",
+        "target": "Sch. 4 para. 15",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d1dc9af5fdc24da00c16385f40f4267a",
+        "target": "Sch. 5 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4b5f0d9c0861361de257a39867c4b170",
+        "target": "Sch. 5 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-431f59359f2c8c64253fb1f69785581d",
+        "target": "Sch. 5 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-021360cf596eb8f5b39551f7397cd918",
+        "target": "Sch. 6 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d52b272800729ffd895236dfa25a345d",
+        "target": "Sch. 6 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c296774034ff317d0f0ba7046f96a3ed",
+        "target": "Sch. 6 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-e3aa3c99b1225854599152451b1e65f4",
+        "target": "Sch. 6 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-797655c2057b9b648004b240bc85847d",
+        "target": "Sch. 6 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-495b9db8032697feac4ca4827e474d43",
+        "target": "Sch. 6 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f86b49646ca7398d3ac07c7eae6f4661",
+        "target": "Sch. 6 para. 7",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-d94f780f7b335750310e129705ac03a9",
+        "target": "Sch. 6 para. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-f3732100c52f839f9182c2e75e25cbe7",
+        "target": "Sch. 6 para. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-1346dc6d83b363b026e31ce274d9cfd3",
+        "target": "Sch. 6 para. 10",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-ad1f0a6f247996e4529625657da9607f",
+        "target": "Sch. 6 para. 11",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-bc0b1fd3fd3d5851126ad70c9c9bfb5d",
+        "target": "Sch. 6 para. 12",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-c5d7f17ac86b2d52fa30afdb3523b4b7",
+        "target": "Sch. 7 para. 1",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-cc990c0f12513d26d2af6a54f9e7e7c6",
+        "target": "Sch. 7 para. 2",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7597aebac39d3fb4364a69bdb7113077",
+        "target": "Sch. 7 para. 3",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-ff52b1ba15f8b7e83a9a48760496cfb1",
+        "target": "Sch. 7 para. 4",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-4f79907d35476555f2de67a659e30443",
+        "target": "Sch. 7 para. 5",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-7b1e3b8189fbb4d787c5ba96037f8e2d",
+        "target": "Sch. 7 para. 6",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a832fe32b35d85bf6df10efda7091af6",
+        "target": "Sch. 8",
+        "day": "2012-07-01",
+        "additional_scope": false
+      },
+      {
+        "id": "key-a2fe6deda3f88c8ebb043466ba920b32",
+        "target": "Sch. 9",
+        "day": "2012-07-01",
+        "additional_scope": false
+      }
+    ]
+  },
+  "counts": {
+    "ukci/2011/1": 10,
+    "ukci/2011/2": 73,
+    "ukci/2011/3": 2,
+    "ukci/2012/1": 189
+  },
+  "no_list": 73,
+  "changes_verified": 0,
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/1/data.feed?results-count=100": "15514920577241b93cf31ce2a706812a21481363c084bfb7e477b910e7367b0c",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/1/data.feed?results-count=100&sort=modified&page=2": "189a3ea7f0c448bddc3dce0160a2d3a4f4a238940f4b6549b459cac90c6cdc53",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/2/data.feed?results-count=100": "012b75738a4556281b1b89aef6e358c9847c1fdd64875205b9f0273d0245bf25",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/3/data.feed?results-count=100": "7c3f54f259a538577ada240f51f5d6c8aea5ab25731a064fa606d660fbc7e8a3",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/3/data.feed?results-count=100&sort=modified&page=2": "d9064147638d2fcf49ccb3a5b2380e22875d731d1550e61d60ad396e13c150fa",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/3/data.feed?results-count=100&sort=modified&page=3": "63bb508b55f4195acf912f619d51c9e547d5f0af83692dc613775e2a69dc31c2",
+    "https://www.legislation.gov.uk/changes/affected/ukcm/2011/3/data.feed?results-count=100&sort=modified&page=4": "b471d1e4124657603722acd6440222a8cbb775e1c12ea37bfc0054c26b334baa",
+    "https://www.legislation.gov.uk/ukci/2011/1/made/data.xml": "41f1ffcc868478c716ad7086d88ccebdd9362718866a8982825bf65c35f7841c",
+    "https://www.legislation.gov.uk/ukci/2011/2/made/data.xml": "382806db52c1429abfac9b7c7037231392b555ee58a86e347f67e490548831ae",
+    "https://www.legislation.gov.uk/ukci/2011/3/made/data.xml": "092a4a0d41173189cc52028605dedf6195c3ae214a0107c9a58c4c7eedd477f9",
+    "https://www.legislation.gov.uk/ukci/2012/1/made/data.xml": "bff75eea98ffd53f9ec6767c0b0cab43da81d03d076bfd086db7ee315892ad49",
+    "https://www.legislation.gov.uk/ukcm/2011/1/enacted/data.xml": "edd7a0356b9ace03414af162991e58e4743c365713a0a239f25e7dec261bd2ea",
+    "https://www.legislation.gov.uk/ukcm/2011/2/enacted/data.xml": "465f152e2bec07b76b75fe0be135071aa78c0bd3d319b398bd05ab132f0e5120",
+    "https://www.legislation.gov.uk/ukcm/2011/3/enacted/data.xml": "6f837151aaeeac73d901efc84f3a7524e4fef4334a660ed2aef5b19a5f9b33c8"
+  },
+  "proof_sha256": "0ad52a9119a42973ee165b4f702f883950d2c30488da17013856bbb29c4afb5b",
+  "capture_sha256": "547e969ca1d73b7eccef5cdf97ea366702a069551ee7a97d7caf19494be92dc7",
+  "dependencies": {
+    "results/2026-12-11/primary-2011/primary-sources.json": "5f7f33a96591f80985820a038af3042c40af6a41ad82aa2673d7829a501796dd",
+    "results/2026-12-11/primary-2011/published-effects/coverage.json": "35c67cb5edadad77838db5b17960d409c69df5b2177a023eb42d9314a35f4ce3",
+    "audit/church_2011.py": "cf9c46f0de1e0eb34c757e5f3231573cd8ad89b46bf6c9a593207d46aa7a5171",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  }
+}

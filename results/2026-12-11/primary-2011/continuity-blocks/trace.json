@@ -1,0 +1,202 @@
+{
+  "path": "nia/2011/15/section/4/3",
+  "comparison": {
+    "act": "nia/2011/15",
+    "path": "nia/2011/15/section/4/3",
+    "uri": "http://www.legislation.gov.uk/id/nia/2011/15/section/4/3",
+    "direct_sha256": "b8fd03208c350795c03bacf920ba823f61261bd11e3a29bfc06bf7a27376a915",
+    "territories": [
+      "northernIreland"
+    ],
+    "status": "different",
+    "issues": [],
+    "diagnostic": "otherCharacters",
+    "literal_equal": false,
+    "original": {
+      "issues": [],
+      "id": "section-4-3",
+      "tag": "{http://www.legislation.gov.uk/namespaces/legislation}P2",
+      "structured_sha256": "5ba0525a0eac6d0dd977d95cfc6e2c33466bd8785b98feb22bb1ba55f1cce7a7",
+      "literal_sha256": "8bc006b81a3cae89caf01411acd497032a6ede4d2869c8ef31e2e8076a10de20",
+      "text_runs_sha256": "279093c3ee0956bf14cbf1e36d5e789f79d3205e4c21a67b7630a19a3f834277",
+      "runs": 21,
+      "events": 101,
+      "indentation_runs": 24,
+      "amendments": 1,
+      "cells": 15,
+      "dash_cells": 0,
+      "inline_amendments": 0,
+      "labels": 1,
+      "list_items": 0
+    },
+    "dated": {
+      "issues": [],
+      "id": "section-4-3",
+      "tag": "{http://www.legislation.gov.uk/namespaces/legislation}P2",
+      "structured_sha256": "7a57a3e6bee6f3bfce3359dd2eaaa2ae69873b39ddff7305a9526de8d01d55e1",
+      "literal_sha256": "7a57a3e6bee6f3bfce3359dd2eaaa2ae69873b39ddff7305a9526de8d01d55e1",
+      "text_runs_sha256": "a43b42139ee2fc50634d15a599813a30014bef314820234b4ee8e207522ed2ff",
+      "runs": 21,
+      "events": 107,
+      "indentation_runs": 0,
+      "amendments": 1,
+      "cells": 15,
+      "dash_cells": 0,
+      "inline_amendments": 0,
+      "labels": 1,
+      "list_items": 0
+    }
+  },
+  "direct": [
+    "Before Schedule 1 insert—"
+  ],
+  "original": {
+    "url": "https://www.legislation.gov.uk/nia/2011/15/enacted/data.xml",
+    "sha256": "bb72168f7ae25a205acb389c5b5af4e09e62d11370e17162f9737c2d8eeb721e",
+    "table_groups": [
+      "thead",
+      "tfoot",
+      "tbody"
+    ],
+    "cell_tags": [
+      [
+        "th",
+        "th"
+      ],
+      [
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ]
+    ],
+    "rows": [
+      [
+        "Common name",
+        "Scientific name"
+      ],
+      [
+        "NOTE: The first column of this Schedule, which gives the common name or names, is included by way of guidance only; in the event of any dispute or proceedings, only the second column is to be taken into account."
+      ],
+      [
+        "Eagle, Golden",
+        "Aquila chrysaetos"
+      ],
+      [
+        "Eagle, White-tailed",
+        "Haliaetus albicilla"
+      ],
+      [
+        "Osprey",
+        "Pandion haliaetus"
+      ],
+      [
+        "Owl, Barn",
+        "Tyto alba"
+      ],
+      [
+        "Peregrine",
+        "Falco peregrinus"
+      ],
+      [
+        "Kite, Red",
+        "Milvus milvus"
+      ]
+    ]
+  },
+  "dated": {
+    "url": "https://www.legislation.gov.uk/nia/2011/15/2026-12-11/data.xml",
+    "sha256": "850a7301abe6285ec682e8c4a9ca2be3b643db7620286a6a83d7c8caf249fa6d",
+    "table_groups": [
+      "tfoot",
+      "tbody"
+    ],
+    "cell_tags": [
+      [
+        "td"
+      ],
+      [
+        "th",
+        "th"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ],
+      [
+        "td",
+        "td"
+      ]
+    ],
+    "rows": [
+      [
+        "NOTE: The first column of this Schedule, which gives the common name or names, is included by way of guidance only; in the event of any dispute or proceedings, only the second column is to be taken into account."
+      ],
+      [
+        "Common name",
+        "Scientific name"
+      ],
+      [
+        "Eagle, Golden",
+        "Aquila chrysaetos"
+      ],
+      [
+        "Eagle, White-tailed",
+        "Haliaetus albicilla"
+      ],
+      [
+        "Osprey",
+        "Pandion haliaetus"
+      ],
+      [
+        "Owl, Barn",
+        "Tyto alba"
+      ],
+      [
+        "Peregrine",
+        "Falco peregrinus"
+      ],
+      [
+        "Kite, Red",
+        "Milvus milvus"
+      ]
+    ]
+  }
+}

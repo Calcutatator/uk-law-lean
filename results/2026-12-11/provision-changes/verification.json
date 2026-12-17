@@ -1,0 +1,528 @@
+{
+  "as_of": "2026-12-11",
+  "official": {
+    "feeds": [
+      {
+        "path": "/changes/affected/ukpga/2025/10/data.feed",
+        "total_reported": 90,
+        "unique_entries": 90,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/nisi/2003/431/data.feed",
+        "total_reported": 151,
+        "unique_entries": 151,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/ukpga/2024/22/data.feed",
+        "total_reported": 486,
+        "unique_entries": 486,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/asc/2023/3/data.feed",
+        "total_reported": 1080,
+        "unique_entries": 1080,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/asp/2003/13/data.feed",
+        "total_reported": 1042,
+        "unique_entries": 1042,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/ssi/2005/161/data.feed",
+        "total_reported": 433,
+        "unique_entries": 433,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/uksi/2026/1128/data.feed",
+        "total_reported": 101,
+        "unique_entries": 101,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/wsi/2024/860/data.feed",
+        "total_reported": 510,
+        "unique_entries": 510,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/uksi/2026/96/data.feed",
+        "total_reported": 42,
+        "unique_entries": 42,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/uksi/2025/137/data.feed",
+        "total_reported": 19,
+        "unique_entries": 19,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/ukpga/1983/2/section/37/data.feed",
+        "total_reported": null,
+        "unique_entries": 0,
+        "complete": false,
+        "error": "HTTPError: HTTP Error 404: Not Found"
+      },
+      {
+        "path": "/changes/affected/uksi/2024/597/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2024/457/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2024/1177/data.feed",
+        "total_reported": 13,
+        "unique_entries": 13,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2024/1180/data.feed",
+        "total_reported": 12,
+        "unique_entries": 12,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2025/129/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2021/1219/data.feed",
+        "total_reported": 12,
+        "unique_entries": 12,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2022/823/data.feed",
+        "total_reported": 12,
+        "unique_entries": 12,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2024/435/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2023/285/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2024/543/data.feed",
+        "total_reported": 9,
+        "unique_entries": 9,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/ukpga/2023/30/data.feed",
+        "total_reported": 993,
+        "unique_entries": 993,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/ukpga/1989/44/data.feed",
+        "total_reported": 395,
+        "unique_entries": 395,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/ukpga/2025/8/data.feed",
+        "total_reported": 1342,
+        "unique_entries": 1342,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affected/uksi/2026/96/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "error": ""
+      },
+      {
+        "path": "/changes/affecting/uksi/2026/142/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "error": ""
+      }
+    ],
+    "pages": 99,
+    "effect_occurrences": 6774,
+    "effect_type_counts": {
+      "": 2,
+      "Commencement Order": 58,
+      "Sch. 16 para. 10 renumbered as Sch. 16 para. 10(1)": 1,
+      "Sch. 16 para. 5 renumbered as Sch. 16 para. 5(1)": 2,
+      "Sch. 16A para. 2 renumbered as Sch. 16A para. 2(1)": 2,
+      "added": 9,
+      "added (1.1.1999)": 1,
+      "added (1.1.2002)": 2,
+      "amended": 1,
+      "amended (1.1.1999)": 7,
+      "amended (1.1.2002)": 2,
+      "amended (27.1.1995)": 1,
+      "amendment to earlier affecting provision 2020 c. 15, s. 1": 1,
+      "amendment to earlier affecting provision 2020 c. 15, s. 1A": 1,
+      "amendment to earlier affecting provision 2022 c. 40, s. 16": 1,
+      "amendment to earlier affecting provision 2022 c. 40, s. 7(1)(a)": 1,
+      "amendment to earlier affecting provision 2023 c. 2, s. 1": 2,
+      "amendment to earlier affecting provision 2024 c. 3, Sch. 1 para. 21(4)": 1,
+      "amendment to earlier commencing SSI 2005/161 art. 3": 2,
+      "amendment to earlier commencing provision S.I. 2024/1177, art. 1(3)(b)": 1,
+      "applied": 23,
+      "applied (with modifications)": 26,
+      "applied (with modifications) (temp.)": 1,
+      "applied (with modifications) by S.I. 1992/3138, reg. 4A, Sch. 3 para. 1 (as inserted)": 1,
+      "applied by 1967 c. 88, s. 14A (as inserted)": 1,
+      "applied by 1967 c. 88, s. 9(A1) (as inserted)": 1,
+      "applied by 1992 c. 12, Sch. D1 para. 1(6)(c) (as inserted)": 1,
+      "applied by 1992 c. 12, s. 151KA(7) (as inserted)": 1,
+      "applied by 1992 c. 42, s. 17A(3) (as substituted)": 1,
+      "applied by 1992 c. 42, s. 17A(4) (as substituted)": 1,
+      "applied by 1992 c. 42, s. 17A(5) (as substituted)": 1,
+      "applied by 1993 c. 28, s. 32(1) (as substituted)": 1,
+      "applied by 1993 c. 28, s. 56(1)(b) (as substituted)": 1,
+      "applied by 2003 c. 1, s. 41M(10)(c) (as inserted)": 1,
+      "applied by 2005 c. 5, s. 845A (as inserted)": 1,
+      "applied by 2007 c. 3, s. 809L(9B) (with s. 809L(9C)) (as inserted)": 1,
+      "applied by S.I. 1999/1736, art. 11(1) (as amended)": 1,
+      "applied by SSI 2005/467 reg. 13A(4) (as inserted)": 3,
+      "applied by SSI 2005/467 reg. 33(2) (as inserted)": 1,
+      "applied by SSI 2008/356 reg. 20(2) (as inserted)": 1,
+      "applied by SSI 2008/356 reg. 8A(4) (as inserted)": 3,
+      "applied in part": 2,
+      "coming into force": 3520,
+      "excluded": 33,
+      "excluded (temp.)": 1,
+      "excluded by 2007 c. 3, s. 735AC (as inserted)": 1,
+      "excluded by SSI 2005/467 reg. 14(4) (as inserted)": 1,
+      "excluded by SSI 2005/467 reg. 15(3) (as inserted)": 1,
+      "excluded by SSI 2008/356 reg. 9(4) (as inserted)": 1,
+      "expiry of earlier affecting provision 2020 asp10, sch. 1 para. 15(2)": 1,
+      "inserted": 541,
+      "modified": 33,
+      "modified (temp.)": 8,
+      "modified by S.I. 2016/56, Sch. 4 para. 1(3) (as substituted)": 1,
+      "modified by S.I. 2016/56, Sch. 5 para. 1 (as substituted)": 1,
+      "omitted": 266,
+      "power extended": 1,
+      "power to delegate functions conferred": 10,
+      "punctuation mark inserted": 1,
+      "referred to": 1,
+      "reg. 2 renumbered as reg. 2(1)": 1,
+      "repealed": 100,
+      "repealed (1.1.2002)": 1,
+      "repealed in part (1.1.2002)": 1,
+      "restricted": 4,
+      "revoked": 20,
+      "s. 1179DT renumbered as s. 1179DT(1)": 1,
+      "s. 1179FL renumbered as s. 1179FL(1)": 1,
+      "s. 151Y renumbered as s. 151Y(1)": 1,
+      "s. 165(2)(a)(b) become s. 165(2)(a)(i)(ii)": 1,
+      "s. 19 renumbered as s. 19(1)": 1,
+      "s. 246 renumbered as s. 246(1)": 1,
+      "s. 272 renumbered as s. 272(1)": 1,
+      "s. 30 renumbered as s. 30(1)": 1,
+      "s. 515 renumbered as s. 515(1)": 1,
+      "saved (6.5.1999)": 1,
+      "substituted": 189,
+      "substituted (1.1.1999)": 2,
+      "substituted Sch. 13 para. 161 (except for the table which now becomes part of new para. 161B)": 1,
+      "substituted for Sch. 1 para. 1-9": 1,
+      "substituted for Sch. 14 para. 3(3)": 1,
+      "substituted for Sch. 16 para. 2(1)(b)": 1,
+      "substituted for Sch. 16 para. 3(1)": 1,
+      "substituted for Sch. 16 para. 3(7)(8)": 1,
+      "substituted for Sch. 5A para. 4(2)(b)": 1,
+      "substituted for art. 15(2)(e)": 1,
+      "substituted for reg. 2(2)(a)-(d)": 1,
+      "substituted for s. 1(2A)": 1,
+      "substituted for s. 10(1)(f)": 1,
+      "substituted for s. 13(5)": 1,
+      "substituted for s. 131(2)": 1,
+      "substituted for s. 168(9)": 2,
+      "substituted for s. 17(2)(f)": 1,
+      "substituted for s. 176D(11)": 2,
+      "substituted for s. 176G(4)": 1,
+      "substituted for s. 180(8)(b)(ii)": 1,
+      "substituted for s. 195(8)": 2,
+      "substituted for s. 198": 2,
+      "substituted for s. 211(1)": 1,
+      "substituted for s. 225(6)": 1,
+      "substituted for s. 23(1)": 1,
+      "substituted for s. 25(1)": 1,
+      "substituted for s. 27(1)-(3)": 1,
+      "substituted for s. 272(1)(a)-(d)": 1,
+      "substituted for s. 272(2)(a)-(d)": 1,
+      "substituted for s. 28(1)(c)": 1,
+      "substituted for s. 292(3)(a)(iii)": 1,
+      "substituted for s. 293(3)(a)(iii)": 1,
+      "substituted for s. 3-5": 1,
+      "substituted for s. 35(2)(iii)": 1,
+      "substituted for s. 41(2)(3)": 1,
+      "substituted for s. 643E(2)(a)(b)": 1,
+      "substituted for s. 646(2)(a)(b)": 1,
+      "substituted for s. 690": 1,
+      "substituted for s. 721(3B)(3BA)": 1,
+      "substituted for s. 728(1A)(1B)": 1,
+      "substituted for s. 8(1)(2)": 1,
+      "substituted for s. 8(8)": 1,
+      "substituted for s. 8(l)": 1,
+      "substituted for s. 809EZA(2A)(d)(e)": 1,
+      "substituted for s. 809VO(4)": 1,
+      "substituted for ss. 87I-87M": 1,
+      "substituted for words": 6,
+      "substituted for words in s. 214(2)": 1,
+      "sum confirmed": 1,
+      "sum substituted": 56,
+      "suspended": 8,
+      "text amended": 2,
+      "transfer of functions": 11,
+      "word inserted": 60,
+      "word omitted": 99,
+      "word repealed": 13,
+      "word substituted": 305,
+      "words added": 2,
+      "words amended": 2,
+      "words in s. 1179AA(7) renumbered as s. 1179AA(7)(a)": 1,
+      "words in s. 161(a) renumbered as s. 161(a)(i)": 1,
+      "words in s. 164(2)(b) renumbered as s. 164(2)(b)(i)": 1,
+      "words in s. 166(1)(d) renumbered as s. 166(1)(d)(i)": 1,
+      "words in s. 167(2)(a) renumbered as s. 167(2)(a)(i)": 1,
+      "words in s. 167(3)(d) renumbered as s. 167(3)(d)(i)": 1,
+      "words in s. 167(4)(b) renumbered as s. 167(4)(b)(i)": 1,
+      "words in s. 167(5)(a) renumbered as s. 167(5)(a)(i)": 1,
+      "words in s. 171(1)(a) renumbered as s. 171(1)(a)(i)": 1,
+      "words in s. 183(5) renumbered as s. 183(5)(a)": 2,
+      "words in s. 190 renumbered as s. 190(1)": 1,
+      "words in s. 192(2)(c) renumbered as s. 192(2)(c)(i)": 1,
+      "words in s. 1K(6) renumbered as s. 1K(6)(a)": 1,
+      "words in s. 289(1) renumbered as s. 289(1)(a)": 1,
+      "words in s. 95(a) renumbered as s. 95(a)(i)": 1,
+      "words inserted": 348,
+      "words inserted (temp.)": 1,
+      "words omitted": 140,
+      "words renumbered as Sch. 16 para. 2(11)(a)": 1,
+      "words renumbered as s. 273(1)": 1,
+      "words renumbered as s. 289(1)(b)(i)": 1,
+      "words renumbered as s. 290(1)(c)(i)": 1,
+      "words renumbered as s. 309(1)(a)": 1,
+      "words renumbered as s. 309A(1)(a)": 1,
+      "words reordered": 1,
+      "words repealed": 17,
+      "words substituted": 705,
+      "words substituted (temp.)": 2,
+      "words substituted for s. 1179DJ(2)(a)(b)": 1,
+      "words substituted for s. 1179FC(2)(a)(b)": 1
+    },
+    "unique_record_variants": 1700,
+    "distinct_reported_ids": 1700,
+    "ids_with_multiple_variants": 0,
+    "records_without_id": 0
+  },
+  "bulk_inventory": {
+    "raw_rows_by_type": {
+      "omitted": 87124,
+      "repealed": 39028,
+      "revoked": 75380,
+      "substituted": 92467
+    },
+    "target_grades": {
+      "ancestor_of_label_path": 46851,
+      "different_label_path": 855,
+      "exact_label_path": 113524,
+      "exact_whole_item": 42311,
+      "non_atomic_or_unrecognised_label": 44942,
+      "unlinked_or_other_owner": 45516
+    },
+    "distinct_exact_target_addresses": 104408,
+    "reference_rows_to_exact_addresses": 79625,
+    "exact_addresses_named_in_reference_rows": 18403,
+    "raw_rows_matching_official_labels": 885,
+    "unique_edges_matching_official_labels": 538
+  },
+  "official_results": {
+    "conflictingDates": 9,
+    "datedQualifiedChange": 343,
+    "datedWholeChange": 57,
+    "futureChange": 2,
+    "prospectiveChange": 16,
+    "unresolvedTarget": 121,
+    "wordingChange": 1152
+  },
+  "official_kinds": {
+    "removal": 367,
+    "replacement": 181,
+    "wording": 1152
+  },
+  "official_target_address_evidence": {
+    "explicitWholeItem": 7,
+    "linkedProvision": 1280,
+    "linkedProvisionWithAncestors": 199,
+    "unresolved": 214
+  },
+  "edition_comparisons": {
+    "2025-03-20": {
+      "incomparable": 12,
+      "omissionShown": 9,
+      "textChanged": 3
+    },
+    "2026-12-11": {
+      "incomparable": 12,
+      "omissionShown": 9,
+      "textChanged": 3
+    }
+  },
+  "ledger_hashes": {
+    "official-changes.jsonl.gz": "8851508c0c585ca2604f45c60d21b343834208ed911e87452c3caf423c56ae40",
+    "edition-comparisons.jsonl.gz": "3313e7951b38d9124baa4da1a406b56f27eb200dcf727143398801c57d9fa539"
+  },
+  "source_hashes": {
+    "results/2026-12-11/provision-commencement/effects-sources.json": "727d23c263e8566307655d19248bd4bcc3d6045e1e86b56d5757dc7759341485",
+    "results/2026-12-11/electoral-commencement/source-receipts.json": "991660914895c5e88395fab70ccab06f002bdc4728e6aa30efa86bd18dececb3",
+    "results/2026-12-11/provision-changes/effects-sources.json": "e26976cf00d4297697404d6fea11609b1d934a90c6737eed393ba070bad565e9",
+    "results/2026-12-11/provision-changes/edition-sources.json": "28cb638a2e5e008fc873ccdc8ff6fb66f396442f1457b06c5902a43b02b603ae",
+    "UKLaw/Interpretation/ProvisionChanges.lean": "69b743acc6b89141cc7f1e820b059cbdaae52a2400f8e196c4183ebaf91aceca",
+    "UKLaw/Interpretation/ProvisionCommencement.lean": "23a3b9f67bc9b1bdfc99dd41035c6b01aaf069548570025cceb0ddcc4ab50bf0",
+    "UKLaw/Core.lean": "79f42d3dbbf74cc8963515044a973dbeeacd8d30629391748bc464948541642c",
+    "audit/provision_changes.py": "138c02f30979287ae12e42974b276701c3732e59e182cd9428179a2fbdfbccd3",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/clml.py": "cd8c5f4902055258fd8690cabbb5b35fdaff90d845cd9f7b426fe6361a4aab13"
+  },
+  "lean_batches": [
+    {
+      "file": "Effects0000.lean",
+      "records": 96,
+      "sha256": "ffa791c8aa6e91be079680fe19eabd8d182a9753ad59007174175f260b0cf0eb"
+    },
+    {
+      "file": "Effects0001.lean",
+      "records": 96,
+      "sha256": "d0019fb93d53fb4ffb5d37be3101baa7fb8a2fbae7fe5fc372b2a193d08c7718"
+    },
+    {
+      "file": "Effects0002.lean",
+      "records": 96,
+      "sha256": "9302e63417a2b39a7cced2306bfe3dc84cf86066832d7077981717869ef2ca91"
+    },
+    {
+      "file": "Effects0003.lean",
+      "records": 96,
+      "sha256": "4cbc09647895adf491cd12cf8b8aac70bbad22a551917477337d31d6297a10c6"
+    },
+    {
+      "file": "Effects0004.lean",
+      "records": 96,
+      "sha256": "c1294e30398f79bd42c672e092dcbd21fec4c257a55e811c7ada669a0a62c83d"
+    },
+    {
+      "file": "Effects0005.lean",
+      "records": 96,
+      "sha256": "4e540d084bc8cc9416ac82b1f11cb4462c90ba6fe505d83e5b04ca6265815476"
+    },
+    {
+      "file": "Effects0006.lean",
+      "records": 96,
+      "sha256": "a0b8e0baebdb17ee657a9c050d6b30fa4b705bdba5ac2d5beeaffcb79e510cab"
+    },
+    {
+      "file": "Effects0007.lean",
+      "records": 96,
+      "sha256": "ecb64acba0d8ddceaf40541094585ae53f83282088ac4ece9a008eaf3268a705"
+    },
+    {
+      "file": "Effects0008.lean",
+      "records": 96,
+      "sha256": "d71abd8e51a3800e3ab24c8209b0a645e47186dba2d455eeee0b32ecbbfe287d"
+    },
+    {
+      "file": "Effects0009.lean",
+      "records": 96,
+      "sha256": "c921b3be1c04378b2d2b6b31ca3932214e0e9f4e3632b39e2d692dcefdaac315"
+    },
+    {
+      "file": "Effects0010.lean",
+      "records": 96,
+      "sha256": "87177ba03bad19e5b163184a7c37419273b961c059e5eb9fc8b236301a240e1b"
+    },
+    {
+      "file": "Effects0011.lean",
+      "records": 96,
+      "sha256": "7cf8c195e06da2bf8c8c49e829a5592eb27e2a4dd27f78f1f37034c3c0fa87db"
+    },
+    {
+      "file": "Effects0012.lean",
+      "records": 96,
+      "sha256": "08283287f8a69338786140e9d8e24c3b79c2151330df13b5f3e530d0fa9e54ab"
+    },
+    {
+      "file": "Effects0013.lean",
+      "records": 96,
+      "sha256": "a2900dac8873ed9547441049ba3437865da061ee4b0e56b8907b1fbd3ae4eb45"
+    },
+    {
+      "file": "Effects0014.lean",
+      "records": 96,
+      "sha256": "9081e63933531ee980da6f3cae2c5627ab9c5d8943a6416cba9cc457af7431ca"
+    },
+    {
+      "file": "Effects0015.lean",
+      "records": 96,
+      "sha256": "070644af551e108f7b29e624a6d1bdbcb6022741e7db062d352b38224857f3da"
+    },
+    {
+      "file": "Effects0016.lean",
+      "records": 96,
+      "sha256": "a0035daea21dfee94a9fe6163648d5f514cfdeb6cd1361d9f46a5ae0be4e5627"
+    },
+    {
+      "file": "Effects0017.lean",
+      "records": 68,
+      "sha256": "ea3d734407f2354549756cea3b4ca910c9fba74eb4c604325015e15dd4b05ba0"
+    },
+    {
+      "file": "Editions0000.lean",
+      "records": 48,
+      "sha256": "93c6f6634b6e51986a08cf423ae5ba444215caca6c242678afb648bc698cf79c"
+    }
+  ]
+}

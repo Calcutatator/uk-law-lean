@@ -1,0 +1,121 @@
+{
+  "path": "ukpga/2010/28/schedule/2/paragraph/32",
+  "territories": [
+    "england",
+    "northernIreland",
+    "scotland",
+    "wales"
+  ],
+  "direct_blocks": [
+    "After section 425 insert—"
+  ],
+  "comparison": {
+    "act": "ukpga/2010/28",
+    "path": "ukpga/2010/28/schedule/2/paragraph/32",
+    "uri": "http://www.legislation.gov.uk/id/ukpga/2010/28/schedule/2/paragraph/32",
+    "territories": [
+      "england",
+      "northernIreland",
+      "scotland",
+      "wales"
+    ],
+    "direct_sha256": "afa5534d983cc0f6bd42a314ed98cdc9989daf6abc39412ec94e8f9980bfe0b7",
+    "status": "different",
+    "issues": [],
+    "diagnostic": "otherCharacters",
+    "literal_equal": false,
+    "original": {
+      "issues": [],
+      "id": "schedule-2-paragraph-32",
+      "tag": "{http://www.legislation.gov.uk/namespaces/legislation}P1",
+      "structured_sha256": "6997ce0099ddea2ce28eedd9d1432525929f0e98196cbd992c241ca2b0a3eabc",
+      "literal_sha256": "6dbaebf1ff9e3a2398b6bba076d7da65e05e3c058df5a698b488373a0fd39584",
+      "text_runs_sha256": "0d33562ac3727d01b8aa3afa42c6da70533b3f65f0a4b3d674d6f5fdcec9a1a4",
+      "runs": 50,
+      "events": 244,
+      "indentation_runs": 143,
+      "amendments": 1,
+      "cells": 0,
+      "dash_cells": 0,
+      "inline_amendments": 0,
+      "labels": 19,
+      "list_items": 4
+    },
+    "dated": {
+      "issues": [],
+      "id": "schedule-2-paragraph-32",
+      "tag": "{http://www.legislation.gov.uk/namespaces/legislation}P1",
+      "structured_sha256": "b82e2a27e8c77d87db922bbad4e13088cec7cd0603cfabd86d98d3731bb04c50",
+      "literal_sha256": "b82e2a27e8c77d87db922bbad4e13088cec7cd0603cfabd86d98d3731bb04c50",
+      "text_runs_sha256": "9401e84f2e11724c11fb096c28586284f928115aa3a86ffd18f06c4d4c1f4fef",
+      "runs": 46,
+      "events": 216,
+      "indentation_runs": 0,
+      "amendments": 1,
+      "cells": 0,
+      "dash_cells": 0,
+      "inline_amendments": 0,
+      "labels": 16,
+      "list_items": 4
+    }
+  },
+  "original": {
+    "url": "https://www.legislation.gov.uk/ukpga/2010/28/enacted/data.xml",
+    "sha256": "604f6cd4d692774d3f2961f05b0fa4e4e7a9f81acb48bf79d41621eaf67bcb6f",
+    "inserted_sections": [
+      "425A",
+      "425B"
+    ],
+    "texts": [
+      "After section 425 insert—",
+      "This section has effect for the purposes of the provisions of this Act which apply this section.",
+      "“Consumers” means persons who—",
+      "use, have used or may use any of the services within subsection (3); or",
+      "have relevant rights or interests in relation to any of those services.",
+      "The services within this subsection are services provided by—",
+      "authorised persons in carrying on regulated activities;",
+      "authorised persons who are investment firms, or credit institutions, in providing relevant ancillary services; or",
+      "persons acting as appointed representatives.",
+      "A person (“P”) has a “relevant right or interest” in relation to any services within subsection (3) if P has a right or interest—",
+      "which is derived from, or is otherwise attributable to, the use of the services by others; or",
+      "which may be adversely affected by the use of the services by persons acting on P’s behalf or in a fiduciary capacity in relation to P.",
+      "If a person is providing a service within subsection (3) as a trustee, the persons who are, have been or may be beneficiaries of the trust are to be treated as persons who use, have used or may use the service.",
+      "A person who deals with another person (“A”) in the course of A providing a service within subsection (3) is to be treated as using the service.",
+      "In this section—",
+      "“credit institution” means—",
+      "a credit institution authorised under the banking consolidation directive; or",
+      "an institution which would satisfy the requirements for authorisation as a credit institution under that directive if it had its registered office (or if does not have one, its head office) in an EEA State;",
+      "“relevant ancillary service” means any service of a kind mentioned in Section B of Annex I to the markets in financial instruments directive the provision of which does not involve the carrying on of a regulated activity.",
+      "This section has effect for the purposes of the provisions of this Act which apply this section.",
+      "“Consumers” means persons who, in relation to regulated activities carried on otherwise than by authorised persons, would be consumers as defined by section 425A if the activities were carried on by authorised persons."
+    ]
+  },
+  "dated": {
+    "url": "https://www.legislation.gov.uk/ukpga/2010/28/2026-12-11/data.xml",
+    "sha256": "61db9434d22426c858d539b21e29fa7866e1f65d1214506f8066a2038231c5b8",
+    "inserted_sections": [
+      "425A"
+    ],
+    "texts": [
+      "After section 425 insert—",
+      "This section has effect for the purposes of the provisions of this Act which apply this section.",
+      "“Consumers” means persons who—",
+      "use, have used or may use any of the services within subsection (3); or",
+      "have relevant rights or interests in relation to any of those services.",
+      "The services within this subsection are services provided by—",
+      "authorised persons in carrying on regulated activities;",
+      "authorised persons who are investment firms, or credit institutions, in providing relevant ancillary services; or",
+      "persons acting as appointed representatives.",
+      "A person (“P”) has a  “relevant right or interest” in relation to any services within subsection (3) if P has a right or interest—",
+      "which is derived from, or is otherwise attributable to, the use of the services by others; or",
+      "which may be adversely affected by the use of the services by persons acting on P's behalf or in a fiduciary capacity in relation to P.",
+      "If a person is providing a service within subsection (3) as a trustee, the persons who are, have been or may be beneficiaries of the trust are to be treated as persons who use, have used or may use the service.",
+      "A person who deals with another person (“A”) in the course of A providing a service within subsection (3) is to be treated as using the service.",
+      "In this section—",
+      "“credit institution” means—",
+      "a credit institution authorised under the banking consolidation directive; or",
+      "an institution which would satisfy the requirements for authorisation as a credit institution under that directive if it had its registered office (or if does not have one, its head office) in an EEA State;",
+      "“relevant ancillary service” means any service of a kind mentioned in Section B of Annex I to the markets in financial instruments directive the provision of which does not involve the carrying on of a regulated activity."
+    ]
+  }
+}

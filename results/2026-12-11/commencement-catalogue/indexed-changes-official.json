@@ -1,0 +1,761 @@
+{
+  "indexed_changes_sha256": "745df6546e7da51241c583cb2da04f44c08950f6f7c390c18798c8ae148dfa63",
+  "orders": [
+    {
+      "item": "ssi/2026/113",
+      "feed": {
+        "path": "/changes/affected/ssi/2026/113/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/113/data.feed?results-count=100",
+            "sha256": "d72d1491b289e96e04bd872bb3d7c790488993d7b2de53235447488263f1d4ea",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-11T16:45:59.529396Z",
+            "effect_entries": 1
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/ssi/2026/113/2026-12-11/data.xml",
+        "sha256": "d74ca7ba97a40a7a35cf43fa25ad503104f7e7b91b5e2326d27ae4a21390e659"
+      },
+      "official_effects": [
+        {
+          "provision": "Regulations",
+          "effect": "revoked",
+          "amendment": "ssi/2026/125",
+          "amending_clause": "reg. 4",
+          "id": "key-65139f9a8bd6c9fdf26dade0c89cca96",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-04-30",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/1158",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/1158/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/1158/data.feed?results-count=100",
+            "sha256": "6626504207e8182963b54c2688c2f1b65f67e431dd6d653bbdc2dd1e64ab697d",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:34:27.096047Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/1158/2026-12-11/data.xml",
+        "sha256": "bfc591830293f0511e9b5fdd891ddbfefc54a10a487d68f0580c265a013d759b"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 3(2)(a)-(c)",
+          "effect": "substituted for reg. 3(2)(a)(b)",
+          "amendment": "uksi/2026/1230",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-ac55f6636849318a3949adb63c288493",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-11-23",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/169",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/169/data.feed",
+        "total_reported": 15,
+        "unique_entries": 15,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/169/data.feed?results-count=100",
+            "sha256": "998ce0896f73266379b2b5d3e055706b23c4af3e85f92de8df44f6f3704814c2",
+            "start": 1,
+            "entries": 15,
+            "updated": "2026-12-11T16:50:59.495591Z",
+            "effect_entries": 15
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/169/2026-12-11/data.xml",
+        "sha256": "ad6324d3c371a1b2c866962f490314b96226d0cd201ee61a5c307f56f6df5698"
+      },
+      "official_effects": [
+        {
+          "provision": "Sch. 1 para. 8",
+          "effect": "inserted",
+          "amendment": "uksi/2026/333",
+          "amending_clause": "reg. 2",
+          "id": "key-654c01a5bd4be623315857b4b2c68ad5",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-03-24",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/284",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/284/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/284/data.feed?results-count=100",
+            "sha256": "31702c76a34710b5e1b28671556ca7446910b6c852b60f0f982bf15bfafd6fd3",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:51:04.488458Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/284/2026-12-11/data.xml",
+        "sha256": "65e86a36f7ea2169a40eccb4d9d21e373cd72a7ed0c01f39f4a06099cd85d716"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 3(3)(b)(i)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1040",
+          "amending_clause": "reg. 2",
+          "id": "key-909367616a78bb94690c5df67b9aeb50",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 3(3)(b)(ii)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1040",
+          "amending_clause": "reg. 2",
+          "id": "key-7e9195dd406c3aed48f1c52aa7fc4e7a",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 4(3)(b)(i)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1040",
+          "amending_clause": "reg. 2",
+          "id": "key-6cb9709c9f58718bcfb251c5759a90a9",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 4(3)(b)(ii)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1040",
+          "amending_clause": "reg. 2",
+          "id": "key-06ff19dabf44f8c412d38f4a0b49ba45",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 4,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/3",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/3/data.feed",
+        "total_reported": 32,
+        "unique_entries": 32,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/3/data.feed?results-count=100",
+            "sha256": "95975721bb08740e83a2025a5468020a5162e5ee731ce69dc2cf3625bf566552",
+            "start": 1,
+            "entries": 32,
+            "updated": "2026-12-11T16:51:54.583784Z",
+            "effect_entries": 32
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/3/2026-12-11/data.xml",
+        "sha256": "15ab45f285cdce89aa2906e83b500dd916a05d8bb1e2ec14a80c726f5c338053"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 2(10)(c)",
+          "effect": "omitted",
+          "amendment": "uksi/2026/323",
+          "amending_clause": "reg. 9(2)",
+          "id": "key-278d7d31574c02f243a1324e42ff2163",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-03-16",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 2(13)(b)",
+          "effect": "word substituted",
+          "amendment": "uksi/2026/323",
+          "amending_clause": "reg. 9(3)(a)",
+          "id": "key-9f029f7803acdce92a152bd2bfbf6fb6",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-03-16",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 2(13)(b)",
+          "effect": "words omitted",
+          "amendment": "uksi/2026/323",
+          "amending_clause": "reg. 9(3)(b)",
+          "id": "key-4e8a3ed81f6865aac0a87d282f806b39",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-03-16",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 3,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/323",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/323/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/323/data.feed?results-count=100",
+            "sha256": "c6b111d40c1cc24a79953702020ab3d4ff4ab462863fbe3ea057021d32dd5132",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-11T16:52:14.87864Z",
+            "effect_entries": 10
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/323/2026-12-11/data.xml",
+        "sha256": "8d6ff6f8f954c31617cd2978f7ea2f6eaecbf6ae995c4c91953400e7574f7dd3"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 7(2)",
+          "effect": "word substituted",
+          "amendment": "uksi/2026/954",
+          "amending_clause": "reg. 5",
+          "id": "key-4a7e8f3802c5780a26fdd5ead11fab0b",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-02",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/46",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/46/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/46/data.feed?results-count=100",
+            "sha256": "dc39de5425ad8986773364bf3660d6b2edf5677ac3660427470c281788fc0bb6",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-11T16:52:47.974154Z",
+            "effect_entries": 5
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/46/2026-12-11/data.xml",
+        "sha256": "5731c60d83098da0fea05520775a886273617cc8ece4d6d94798aa9e8dadbc74"
+      },
+      "official_effects": [],
+      "matched_staged_records": 0,
+      "unmatched_staged_records": [
+        {
+          "provision": "reg. 2",
+          "provision_url": "http://www.legislation.gov.uk/id/uksi/2026/46/regulation/2",
+          "effect": "words revoked",
+          "amendment": "ssi/2026/276",
+          "amending_clause": "Sch. 2 para. 2(1)(a)",
+          "amending_clause_url": "http://www.legislation.gov.uk/id/ssi/2026/276/schedule/2"
+        },
+        {
+          "provision": "reg. 13(4)(b)",
+          "provision_url": null,
+          "effect": "revoked",
+          "amendment": "ssi/2026/276",
+          "amending_clause": "Sch. 2 para. 2(1)(b)",
+          "amending_clause_url": "http://www.legislation.gov.uk/id/ssi/2026/276/schedule/2"
+        }
+      ],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/609",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/609/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/609/data.feed?results-count=100",
+            "sha256": "55181d386780619dd64a2c648dbb0260e03079102b5dca5958e915f0d1ea0769",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-11T16:47:04.160769Z",
+            "effect_entries": 6
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/609/2026-12-11/data.xml",
+        "sha256": "c791f117c413e8a1c119b3211f0381930e58f75c44050e2f40a4227fd8a58eaa"
+      },
+      "official_effects": [
+        {
+          "provision": "Regulations",
+          "effect": "revoked",
+          "amendment": "uksi/2026/953",
+          "amending_clause": "reg. 7",
+          "id": "key-84779a0fe18b80f3f4684c92def4df21",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-01",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/682",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/682/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/682/data.feed?results-count=100",
+            "sha256": "e8f4ef0ff31e30559e048f2e590135d55c7eab534a961ae546f4a1c8c1b61f1f",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:53:09.86469Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/682/2026-12-11/data.xml",
+        "sha256": "3fd9cf6350f0c1593b80932909223f8f96c18e6341f1375ae383a5a93ffd0cfe"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 5(3)(b)(ii)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1010",
+          "amending_clause": "reg. 3(a)",
+          "id": "key-e121c36017e2dd3afd7197a845627cc3",
+          "applied": "false",
+          "recorded_dates": [
+            {
+              "Applied": "false",
+              "Date": "2026-12-01",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 5(4)(c)",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/1010",
+          "amending_clause": "reg. 3(b)",
+          "id": "key-272ec5545226926b064661ba971ba40b",
+          "applied": "false",
+          "recorded_dates": [
+            {
+              "Applied": "false",
+              "Date": "2026-12-01",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 2,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/772",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/772/data.feed",
+        "total_reported": 7,
+        "unique_entries": 7,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/772/data.feed?results-count=100",
+            "sha256": "ebd3feb4e13e2077dfe81d14151354b82358c543e329ce977050877a182b2d65",
+            "start": 1,
+            "entries": 7,
+            "updated": "2026-12-11T16:54:14.7564Z",
+            "effect_entries": 7
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/772/2026-12-11/data.xml",
+        "sha256": "485e0efa0ff0d2b66001fd670829d97569f444093bc49b7d87760f608f5b2b2d"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 3 heading",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/948",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-cce341db86b75961b2bd739100833ff0",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-01",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 3",
+          "effect": "words substituted",
+          "amendment": "uksi/2026/948",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-88f868208c028f98a5c4f3be01e7a737",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-09-01",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 2,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/803",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/803/data.feed",
+        "total_reported": 7,
+        "unique_entries": 7,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/803/data.feed?results-count=100",
+            "sha256": "e7794c4ca1bfde622bb6c5a5f9bb88753767b708d7618ca7cb78ba638685bae0",
+            "start": 1,
+            "entries": 7,
+            "updated": "2026-12-11T16:54:40.674047Z",
+            "effect_entries": 7
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/803/2026-12-11/data.xml",
+        "sha256": "663df7c4e58ed9db97d38baf3ed51f62fd15a148d6f1d4bf974f8f28884c7f88"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 5(e)",
+          "effect": "words inserted",
+          "amendment": "uksi/2026/941",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-2c818e3c765defac08d009004b95573b",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-08-28",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 1,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "uksi/2026/960",
+      "feed": {
+        "path": "/changes/affected/uksi/2026/960/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/960/data.feed?results-count=100",
+            "sha256": "47406436a349a7de09d45dbe58fafce8b8fd205f36bff5ea56116e364b531ad5",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-11T16:35:27.206186Z",
+            "effect_entries": 8
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/960/2026-12-11/data.xml",
+        "sha256": "20341f0069dc7d738ddc5319407fd2c828b9d8e4afdfe54c823d69374fad8192"
+      },
+      "official_effects": [
+        {
+          "provision": "reg. 4(f)",
+          "effect": "omitted",
+          "amendment": "uksi/2026/1111",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-69168866b384fa80d13efc2729305aa1",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-10-21",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "reg. 4(i)",
+          "effect": "omitted",
+          "amendment": "uksi/2026/1111",
+          "amending_clause": "reg. 2(2)",
+          "id": "key-3e39f1dc96f179731553de662131a0d1",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "Applied": "true",
+              "Date": "2026-10-21",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 2,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    },
+    {
+      "item": "wsi/2026/80",
+      "feed": {
+        "path": "/changes/affected/wsi/2026/80/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/80/data.feed?results-count=100",
+            "sha256": "bf4ceb74214aca111a93c9dbb8c019b75a914f2fc8a5863506dc0a1ded914514",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-11T16:48:04.226633Z",
+            "effect_entries": 4
+          }
+        ]
+      },
+      "edition": {
+        "url": "https://www.legislation.gov.uk/wsi/2026/80/2026-12-11/data.xml",
+        "sha256": "f93a3c40937d7d1dc4b5310d04a22b1a856ed85e3db63a1c97a3c5cd79937817"
+      },
+      "official_effects": [
+        {
+          "provision": "art. 2 heading",
+          "effect": "words omitted",
+          "amendment": "wsi/2026/117",
+          "amending_clause": "art. 2(a)",
+          "id": "key-ade07552387cf2bb446c7a7099ca2495",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "WelshApplied": "true",
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        },
+        {
+          "provision": "art. 2",
+          "effect": "words substituted",
+          "amendment": "wsi/2026/117",
+          "amending_clause": "art. 2(b)",
+          "id": "key-63c74ce20209b44d2c11d615b26d9172",
+          "applied": "true",
+          "recorded_dates": [
+            {
+              "WelshApplied": "true",
+              "Applied": "true",
+              "Date": "2026-09-17",
+              "Qualification": "wholly in force"
+            }
+          ]
+        }
+      ],
+      "matched_staged_records": 2,
+      "unmatched_staged_records": [],
+      "additional_official_effects": []
+    }
+  ],
+  "wrong_instrument_records": 2,
+  "wrong_instrument_evidence": [
+    {
+      "staged_target": "uksi/2026/46",
+      "cited_target": "ssi/2026/46",
+      "records": [
+        {
+          "provision": "reg. 2",
+          "provision_url": "http://www.legislation.gov.uk/id/uksi/2026/46/regulation/2",
+          "effect": "words revoked",
+          "amendment": "ssi/2026/276",
+          "amending_clause": "Sch. 2 para. 2(1)(a)",
+          "amending_clause_url": "http://www.legislation.gov.uk/id/ssi/2026/276/schedule/2"
+        },
+        {
+          "provision": "reg. 13(4)(b)",
+          "provision_url": null,
+          "effect": "revoked",
+          "amendment": "ssi/2026/276",
+          "amending_clause": "Sch. 2 para. 2(1)(b)",
+          "amending_clause_url": "http://www.legislation.gov.uk/id/ssi/2026/276/schedule/2"
+        }
+      ],
+      "operative_clause": "ssi/2026/276/schedule/2/paragraph/2/1",
+      "wording": "1 In the Police Service of Scotland (Vetting) Regulations 2026— a regulation 2 (interpretation) the definition for “the Special Constables Regulations”, b regulation 13(4)(c) (conduct or performance proceedings), and c regulation 15(4)(b) (preliminary assessment),",
+      "url": "https://www.legislation.gov.uk/ssi/2026/276/made/data.xml",
+      "sha256": "93feb634b467a931e6f88ccaca164c9ae70881fbfbcd94c60e0a1479ab207812"
+    }
+  ],
+  "complete_feeds": 13,
+  "dated_editions": 13,
+  "matched_staged_records": 21,
+  "additional_official_effects": 0
+}

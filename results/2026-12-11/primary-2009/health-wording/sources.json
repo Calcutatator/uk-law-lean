@@ -1,0 +1,446 @@
+{
+  "as_of": "2026-12-11",
+  "editions": {
+    "ukpga/2009/21 en": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/21/enacted/data.xml",
+      "sha256": "9e0e1839278e705b22b4ab19450114d96745e334ec0fea9937846fa3305ee127"
+    },
+    "uksi/2010/30 en": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/30/made/data.xml",
+      "sha256": "bd4328360e6cd3b97e268ca3d3605bd0f1a9f5d15f2b6befdd4cc9e2afb0dde2"
+    },
+    "wsi/2010/930 en": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/930/made/data.xml",
+      "sha256": "32fe547ef96ec22d2d019a5ab9db93bce54974a3f55f64a88d48eff71556b1ad"
+    },
+    "wsi/2010/930 cy": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/930/made/welsh/data.xml",
+      "sha256": "7fb59c20765aaabf31a4c0a26660ba6c3d1801e9e059cd23b4a7469cedf19241"
+    },
+    "uksi/2012/1902 en": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1902/made/data.xml",
+      "sha256": "bcf8dc3995539f28822f07cec7690d654f24375a22d78526eb752959e6f6bd50"
+    },
+    "wsi/2012/1288 en": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/1288/made/data.xml",
+      "sha256": "5e24bf6ca7edaa671e0074353a0ef9cea057dfa145aead076560eb904769e49f"
+    },
+    "wsi/2012/1288 cy": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/1288/made/welsh/data.xml",
+      "sha256": "f0d804fbdb3deb0c14a02b21af98029f8a33ab2f406ae23d483faf1ecaf0a6dc"
+    }
+  },
+  "dated": {
+    "url": "https://www.legislation.gov.uk/ukpga/2009/21/2026-12-11/data.xml",
+    "sha256": "dc3960131f86a48f167a59b859492d76ef92c8e628aed6508404ea33fca6069c"
+  },
+  "prints": {
+    "ukpga/2009/21": {
+      "url": "https://www.legislation.gov.uk/ukpga/2009/21/pdfs/ukpga_20090021_en.pdf",
+      "sha256": "01076ab8da421f8c56a4383f1c48a91703f35dafca5fc19ddf58a5c9dc3602cc",
+      "bytes": 631389,
+      "metadata_bytes": null
+    },
+    "uksi/2010/30": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/30/pdfs/uksi_20100030_en.pdf",
+      "sha256": "8b4113dd1a8e96def52810df17a911619ad7cfc67ccc892275349bb524f972c0",
+      "bytes": 45333,
+      "metadata_bytes": null
+    },
+    "wsi/2010/930": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/930/pdfs/wsi_20100930_mi.pdf",
+      "sha256": "24c1cbf4569faae33e13baad3995d4037283499f364735f9c2aabab976d9ce6c",
+      "bytes": 45317,
+      "metadata_bytes": "45317"
+    },
+    "uksi/2012/1902": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1902/pdfs/uksi_20121902_en.pdf",
+      "sha256": "be07aabb7cb33c5049b841228214b77ef08a9484bfdfddd220d13ef4135574cb",
+      "bytes": 47830,
+      "metadata_bytes": "48188"
+    },
+    "wsi/2012/1288": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/1288/pdfs/wsi_20121288_mi.pdf",
+      "sha256": "642ced33fc51c0a02371d403701ab3ffe11fadae6a77d65bd085dc9e5c328675",
+      "bytes": 57572,
+      "metadata_bytes": "57937"
+    }
+  },
+  "controls": {
+    "wsi/2010/930": {
+      "resources": {
+        "url": "https://www.legislation.gov.uk/wsi/2010/930/resources",
+        "sha256": "eb867685cfb9f6f4bce1a5ed52361f00884c0c3edb18f0bde5171dc2b75ec236"
+      },
+      "listed_correction_slips": 0,
+      "incoming_effects": {
+        "path": "/changes/affected/wsi/2010/930/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2010/930/data.feed?results-count=100",
+            "sha256": "601c2d695f7ed877c36007b69bea7ee200114cb61fbf1eb64cc52b2b84dff6ee",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:35:43.96089Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "uksi/2012/1902": {
+      "resources": {
+        "url": "https://www.legislation.gov.uk/uksi/2012/1902/resources",
+        "sha256": "78041ff9e8bfdd5e8895cfa8056e12c6e2e3b558b58bb0ca47e20ce1a4a1951b"
+      },
+      "listed_correction_slips": 0,
+      "incoming_effects": {
+        "path": "/changes/affected/uksi/2012/1902/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/uksi/2012/1902/data.feed?results-count=100",
+            "sha256": "18033d8b5775a869fa130a998cd1716e5de5ed131c4e685309902805a93c0fab",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:38:43.972104Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "wsi/2012/1288": {
+      "resources": {
+        "url": "https://www.legislation.gov.uk/wsi/2012/1288/resources",
+        "sha256": "014bd4872e59976a88d665234ec54cb4c2bd8d13b5578a13e270dcd1e7029aa7"
+      },
+      "listed_correction_slips": 0,
+      "incoming_effects": {
+        "path": "/changes/affected/wsi/2012/1288/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/wsi/2012/1288/data.feed?results-count=100",
+            "sha256": "c54cde41840eb708089b479b5c197418339eca58248291f19b4227f6c7c2bca2",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T21:36:13.517602Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  },
+  "matches": [
+    {
+      "item": "ukpga/2009/21",
+      "language": "en",
+      "xml_id": "section-40-2-a",
+      "phrase": "section 19 and Schedule 3, so far as they relate to amendments of the National Health Service (Wales) Act 2006",
+      "label": "(a) ",
+      "pdf_page": 41,
+      "printed_page": 38,
+      "column": "full"
+    },
+    {
+      "item": "ukpga/2009/21",
+      "language": "en",
+      "xml_id": "schedule-3-paragraph-18-1-b",
+      "phrase": "functions exercisable by the Welsh Ministers under the National Health Service (Wales) Act 2006",
+      "label": "(b) ",
+      "pdf_page": 55,
+      "printed_page": 52,
+      "column": "full"
+    },
+    {
+      "item": "ukpga/2009/21",
+      "language": "en",
+      "xml_id": "schedule-3-paragraph-19",
+      "phrase": "The amendments made by this Schedule apply in relation to a person appointed at any time",
+      "label": "19 ",
+      "pdf_page": 55,
+      "printed_page": 52,
+      "column": "full"
+    },
+    {
+      "item": "uksi/2010/30",
+      "language": "en",
+      "xml_id": "article-2-e",
+      "phrase": "paragraphs 18 and 19 of Schedule 3 except in so far as they relate to amendments of the National Health Service (Wales) Act 2006",
+      "label": "(e) ",
+      "pdf_page": 2,
+      "printed_page": 2,
+      "column": "full"
+    },
+    {
+      "item": "wsi/2010/930",
+      "language": "en",
+      "xml_id": "article-2-b",
+      "phrase": "paragraphs 18 and 19 of Schedule 3 except in so far as they relate to amendments of the National Health Service (Wales) Act 2006",
+      "label": "(b) ",
+      "pdf_page": 2,
+      "printed_page": 2,
+      "column": "right"
+    },
+    {
+      "item": "wsi/2010/930",
+      "language": "cy",
+      "xml_id": "article-2-b",
+      "phrase": "paragraffau 18 ac 19 o Atodlen 3 ac eithrio i'r graddau y maent yn ymwneud â diwygiadau i Ddeddf y Gwasanaeth Iechyd Gwladol (Cymru) 2006",
+      "label": "(b) ",
+      "pdf_page": 2,
+      "printed_page": 2,
+      "column": "left"
+    },
+    {
+      "item": "uksi/2012/1902",
+      "language": "en",
+      "xml_id": "article-2-e",
+      "phrase": "section 38 (repeals and revocations), in so far at is relates to the repeals mentioned in paragraph (f)",
+      "label": "(e) ",
+      "pdf_page": 1,
+      "printed_page": null,
+      "column": "full"
+    },
+    {
+      "item": "uksi/2012/1902",
+      "language": "en",
+      "xml_id": "article-2-f",
+      "phrase": "the entries in Schedule 6 (repeals and revocations) that relate to the National Health Service Act 2006",
+      "label": "(f) ",
+      "pdf_page": 1,
+      "printed_page": null,
+      "column": "full"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "en",
+      "xml_id": "article-1-3",
+      "phrase": "the shop which used neither for the serving of customers",
+      "label": "",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "column": "right"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "cy",
+      "xml_id": "article-1-3",
+      "phrase": "siop nad yw'n cael ei defnyddio ar gyfer gwasanaethu cwsmeriaid",
+      "label": "",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "column": "left"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "en",
+      "xml_id": "article-2-1",
+      "phrase": "1 June 2012",
+      "label": "2.—(1) ",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "column": "right"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "cy",
+      "xml_id": "article-2-1",
+      "phrase": "1 Mehefin 2012",
+      "label": "2.—(1) ",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "column": "left"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "en",
+      "xml_id": "article-2-2",
+      "phrase": "3 December 2012",
+      "label": "(2) ",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "column": "right"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "cy",
+      "xml_id": "article-2-2",
+      "phrase": "3 Rhagfyr 2012",
+      "label": "(2) ",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "column": "left"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "en",
+      "xml_id": "article-2-3",
+      "phrase": "6 April 2015",
+      "label": "(3) ",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "column": "right"
+    },
+    {
+      "item": "wsi/2012/1288",
+      "language": "cy",
+      "xml_id": "article-2-3",
+      "phrase": "6 Ebrill 2015",
+      "label": "(3) ",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "column": "left"
+    }
+  ],
+  "context": {
+    "wsi/2010/930 en": {
+      "preamble": "The Welsh Ministers make the following Order in exercise of the powers conferred by section 40(2)(a) of the Health Act 2009 . In accordance with section 40(13) of that Act the Welsh Ministers have consulted the Secretary of State.",
+      "article_2_date": "1 April 2010"
+    },
+    "wsi/2010/930 cy": {
+      "preamble": "Mae Gweinidogion Cymru yn gwneud y Gorchymyn a ganlyn drwy arfer y pwerau a roddwyd gan adran 40(2)(a) o Ddeddf Iechyd 2009 . Yn unol ag adran 40(13) o'r Ddeddf honno mae Gweinidogion Cymru wedi ymgynghori â'r Ysgrifennydd Gwladol.",
+      "article_2_date": "1 Ebrill 2010"
+    },
+    "uksi/2010/30 en": {
+      "preamble": "The Secretary of State for Health makes the following Order in exercise of the powers conferred by sections 40(1) and (4) of the Health Act 2009 . In accordance with sections 40(9) to (12) of that Act, the Secretary of State has consulted the Welsh Ministers, the Scottish Ministers and the Department of Health, Social Services and Public Safety in Northern Ireland.",
+      "article_2_date": "19th January 2010"
+    },
+    "uksi/2012/1902 en": {
+      "preamble": "The Secretary of State for Health makes the following Order in exercise of the powers conferred by section 40(1) of the Health Act 2009 .",
+      "article_2_date": "1st September 2012"
+    },
+    "enabling_sections": {
+      "section-40-1": "1 Subject to the following provisions, this Act comes into force on such day as the Secretary of State may by order made by statutory instrument appoint.",
+      "section-40-2": "2 Subject to subsections (5) to (7) , the following come into force on such day as the Welsh Ministers may by order made by statutory instrument appoint— a section 19 and Schedule 3, so far as they relate to amendments of the National Health Service (Wales) Act 2006 (c. 42) ; b sections 20 to 24 and Schedule 4, so far as they relate to Wales; c sections 30 to 32.",
+      "section-40-13": "13 The Welsh Ministers must not make an order under subsection (2)(a) unless they first consult the Secretary of State.",
+      "section-19": "19 Schedule 3 (which amends enactments to provide for powers of suspension in relation to chairs, vice-chairs and other members of NHS bodies and other bodies concerned with health) has effect.",
+      "section-38": "38 Schedule 6 (repeals and revocations) has effect."
+    },
+    "article_2": {
+      "uksi/2010/30 en": "2 19th January 2010 is the day appointed for the coming into force of the following provisions of the Act— a sections 1 to 7 ( NHS Constitution); b sections 11 to 13 (direct payments for health care) and Schedule 1 (direct payments: minor and consequential amendments); c section 15(1) (de-authorisation of NHS foundation trusts) for the purposes only of the Independent Regulator of NHS Foundation Trusts consulting on and publishing guidance in accordance with section 52C of the National Health Service Act 2006 ; d paragraphs 1 to 13 of Schedule 3 (NHS and other health appointments: suspension); e paragraphs 18 and 19 of Schedule 3 except in so far as they relate to amendments of the National Health Service (Wales) Act 2006 ; f section 19 in so far as it relates to the paragraphs of Schedule 3 as referred to in paragraphs (d) and (e); g section 33 (private patient income of mental health foundation trusts); and h section 36 (disclosure of information by Her Majesty’s Revenue and Customs).",
+      "wsi/2010/930 en": "2 1 April 2010 is the day appointed for the coming into force of the following provisions of the Act— a paragraphs 14 to 17 of Schedule 3 ( NHS and other health appointments: suspension); b paragraphs 18 and 19 of Schedule 3 except in so far as they relate to amendments of the National Health Service (Wales) Act 2006; and c section 19 in so far as it relates to the paragraphs of Schedule 3 referred to in paragraphs (a) and (b).",
+      "wsi/2010/930 cy": "2 1 Ebrill 2010 yw'r diwrnod penodedig i ddarpariaethau canlynol y Ddeddf ddod i rym— a paragraffau 14 i 17 o Atodlen 3 (penodiadau'r GIG a phenodiadau iechyd eraill: atal dros dro); b paragraffau 18 ac 19 o Atodlen 3 ac eithrio i'r graddau y maent yn ymwneud â diwygiadau i Ddeddf y Gwasanaeth Iechyd Gwladol (Cymru) 2006; ac c adran 19 i'r graddau y mae'n ymwneud â'r paragraffau yn Atodlen 3 y cyfeirir atynt ym mharagraffau (a) a (b).",
+      "uksi/2012/1902 en": "2 1st September 2012 is the day appointed for the coming into force of the following provisions of the Health Act 2009— a section 26 (new arrangements for entry into a pharmaceutical list); b section 27 (pharmaceutical lists: minor amendment); c section 28 (breach of terms of arrangements: notices and penalties); d section 29 ( LPS schemes: powers of Primary Care Trusts and Strategic Health Authorities); e section 38 (repeals and revocations), in so far at is relates to the repeals mentioned in paragraph (f); and f the entries in Schedule 6 (repeals and revocations) that relate to the National Health Service Act 2006 , in so far as not already in force."
+    },
+    "dated_annotations": [
+      "Sch. 3 para. 18 in force at 19.1.2010 for specified purposes by S.I. 2010/30 , art. 2(e)",
+      "Sch. 3 para. 19 in force at 19.1.2010 for specified purposes by S.I. 2010/30 , art. 2(e)",
+      "Sch. 3 para. 18 in force at 1.4.2010 for specified purposes by S.I. 2010/930 , art. 2(b)",
+      "Sch. 3 para. 19 in force at 1.4.2010 for specified purposes by S.I. 2010/930 , art. 2(b)",
+      "S. 38 in force at 1.9.2012 for specified purposes by S.I. 2012/1902 , art. 2(e)",
+      "Sch. 6 in force at 1.9.2012 for specified purposes by S.I. 2012/1902 , art. 2(f)"
+    ]
+  },
+  "article_numbering": {
+    "references": [
+      {
+        "id": "key-e514f32b61cdf4f5a2ca68aad2817f39",
+        "affected": "s. 20",
+        "cited": "wsi/2012/1288/article/3/a",
+        "label": "art. 3(a)",
+        "printed_address": "wsi/2012/1288/article/2/3/a",
+        "xml": {
+          "en": "a section 20 (prohibition of advertising: exclusion for specialist tobacconists) to the extent that it is not already in force;",
+          "cy": "a adran 20 (gwaharddiad ar hysbysebu: eithrio gwerthwyr tybaco arbenigol) i'r graddau nad yw eisoes mewn grym;"
+        }
+      },
+      {
+        "id": "key-8c35d91cb2f24d69e9b20db123e16af7",
+        "affected": "s. 21",
+        "cited": "wsi/2012/1288/article/3/b",
+        "label": "art. 3(b)",
+        "printed_address": "wsi/2012/1288/article/2/3/b",
+        "xml": {
+          "en": "b section 21 (prohibition of tobacco displays etc.) in so far as it inserts sections 7A, 7B and 7C of the Tobacco Advertising and Promotion Act 2002, to the extent that it is not already in force;",
+          "cy": "b adran 21 (gwaharddiad ar arddangosiadau tybaco etc.) i'r graddau y mae'n mewnosod adrannau 7A, 7B a 7C o Ddeddf Hysbysebu a Hyrwyddo Tybaco 2002, ac i'r graddau nad yw eisoes mewn grym;"
+        }
+      },
+      {
+        "id": "key-606bd66128e35b75b990996a4a7ac638",
+        "affected": "s. 24",
+        "cited": "wsi/2012/1288/article/3/c",
+        "label": "art. 3(c)",
+        "printed_address": "wsi/2012/1288/article/2/3/c",
+        "xml": {
+          "en": "c the following paragraphs of Schedule 4, and section 24 so far as it relates to those paragraphs— i paragraph 2 to the extent that it is not already in force; ii paragraph 3; and iii paragraph 4(2) and (5) and paragraph 4(1) so far as it relates to those sub-paragraphs.",
+          "cy": "c y paragraffau canlynol o Atodlen 4, ac adran 24 i'r graddau y mae'n ymwneud â'r paragraffau hynny— i paragraff 2 i'r graddau nad yw eisoes mewn grym; ii paragraff 3; a iii paragraff 4(2) a (5) a pharagraff 4(1) i'r graddau y mae'n ymwneud â'r is-baragraffau hynny."
+        }
+      },
+      {
+        "id": "key-bc994d4c791111427edece2686d2f5d2",
+        "affected": "Sch. 4 para. 2",
+        "cited": "wsi/2012/1288/article/3/c/i",
+        "label": "art. 3(c)(i)",
+        "printed_address": "wsi/2012/1288/article/2/3/c/i",
+        "xml": {
+          "en": "i paragraph 2 to the extent that it is not already in force;",
+          "cy": "i paragraff 2 i'r graddau nad yw eisoes mewn grym;"
+        }
+      },
+      {
+        "id": "key-205c6182a3a8f6e66a1ee60969faea33",
+        "affected": "Sch. 4 para. 3",
+        "cited": "wsi/2012/1288/article/3/c/ii",
+        "label": "art. 3(c)(ii)",
+        "printed_address": "wsi/2012/1288/article/2/3/c/ii",
+        "xml": {
+          "en": "ii paragraph 3; and",
+          "cy": "ii paragraff 3; a"
+        }
+      },
+      {
+        "id": "key-5e40825c1d0844421e655066ee2c8427",
+        "affected": "Sch. 4 para. 4(1)",
+        "cited": "wsi/2012/1288/article/3/c/iii",
+        "label": "art. 3(c)(iii)",
+        "printed_address": "wsi/2012/1288/article/2/3/c/iii",
+        "xml": {
+          "en": "iii paragraph 4(2) and (5) and paragraph 4(1) so far as it relates to those sub-paragraphs.",
+          "cy": "iii paragraff 4(2) a (5) a pharagraff 4(1) i'r graddau y mae'n ymwneud â'r is-baragraffau hynny."
+        }
+      },
+      {
+        "id": "key-d819db20cf24d016915d6c61269ffdfe",
+        "affected": "Sch. 4 para. 4(2)(5)",
+        "cited": "wsi/2012/1288/article/3/c/iii",
+        "label": "art. 3(c)(iii)",
+        "printed_address": "wsi/2012/1288/article/2/3/c/iii",
+        "xml": {
+          "en": "iii paragraph 4(2) and (5) and paragraph 4(1) so far as it relates to those sub-paragraphs.",
+          "cy": "iii paragraff 4(2) a (5) a pharagraff 4(1) i'r graddau y mae'n ymwneud â'r is-baragraffau hynny."
+        }
+      }
+    ],
+    "dated_notes": [
+      "S. 20 in force at 6.4.2015 for W. in so far as not already in force by S.I. 2012/1288 , art. 3(a)",
+      "S. 21 in force at 6.4.2015 for specified purposes for W. by S.I. 2012/1288 , art. 3(b)",
+      "S. 24 in force at 6.4.2015 for specified purposes for W. by S.I. 2012/1288 , art. 3(c)",
+      "Sch. 4 para. 2 in force at 6.4.2015 for W. in so far as not already in force by S.I. 2012/1288 , art. 3(c)(i)",
+      "Sch. 4 para. 3 in force at 6.4.2015 for W. by S.I. 2012/1288 , art. 3(c)(ii)",
+      "Sch. 4 para. 4(2) (5) in force at 6.4.2015 for W. by S.I. 2012/1288 , art. 3(c)(iii)",
+      "Sch. 4 para. 4(1) in force at 6.4.2015 for specified purposes for W. by S.I. 2012/1288 , art. 3(c)(iii)"
+    ]
+  },
+  "inputs": {
+    "results/2026-12-11/primary-2009/effects/coverage.json": "92c3b8c38b750e9b94244a17dc8b7df0142eb2ca704f0354fc477191995df282",
+    "results/2026-12-11/primary-2009/editions/dated-sources.json": "e1bb0ad7a7ed5d71102feaa39e37d1960646a3ce73a63d883bbc40a0f077db48",
+    "audit/health_wording_2009.py": "3433a6cfac9c83de9328880cc75acbf8acc0c1964a347911dd73e0381bdebdbd"
+  },
+  "legal_effect_decided": false
+}

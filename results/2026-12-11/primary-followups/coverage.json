@@ -1,0 +1,3204 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "before": {
+    "registrations": 1097,
+    "addresses": 687110,
+    "territory_rows": 2748440,
+    "whole_started": 549307,
+    "started_by": 131900,
+    "future": 5388,
+    "outside_extent": 901141,
+    "unresolved": 1160704,
+    "proof_files": 5240
+  },
+  "totals": {
+    "registrations": 1097,
+    "addresses": 687110,
+    "territory_rows": 2748440,
+    "whole_started": 587022,
+    "started_by": 134826,
+    "future": 5388,
+    "outside_extent": 905810,
+    "unresolved": 1115394,
+    "proof_files": 5240
+  },
+  "classifications": {
+    "outsidePublishedExtent": 905810,
+    "fullyStartedBy": 134826,
+    "wholeStarted": 587022,
+    "noWholeAuthorityLocated": 1031231,
+    "extentUnresolved": 84163,
+    "conflictingWholeDates": 0,
+    "remainderScheduled": 1513,
+    "wholeStartScheduled": 3875
+  },
+  "by_act": {
+    "ukpga/2010/4": {
+      "initial": 34224,
+      "wholeStarted": 4292,
+      "fullyStartedBy": 0,
+      "outsidePublishedExtent": 0,
+      "remaining": 29932
+    },
+    "ukpga/2010/8": {
+      "initial": 26720,
+      "wholeStarted": 8028,
+      "fullyStartedBy": 0,
+      "outsidePublishedExtent": 0,
+      "remaining": 18692
+    },
+    "ukpga/2015/15": {
+      "initial": 9766,
+      "wholeStarted": 4519,
+      "fullyStartedBy": 2926,
+      "outsidePublishedExtent": 161,
+      "remaining": 2160
+    },
+    "ukpga/2017/32": {
+      "initial": 20580,
+      "wholeStarted": 9332,
+      "fullyStartedBy": 0,
+      "outsidePublishedExtent": 0,
+      "remaining": 11248
+    },
+    "ukpga/2020/7": {
+      "initial": 17749,
+      "wholeStarted": 11544,
+      "fullyStartedBy": 0,
+      "outsidePublishedExtent": 4508,
+      "remaining": 1697
+    }
+  },
+  "annual": {
+    "2010": {
+      "registrations": 91,
+      "addresses": 71949,
+      "territory_rows": 287796,
+      "unresolved": 66872,
+      "whole_started": 134160,
+      "started_by": 13704,
+      "outside_extent": 73060,
+      "future": 0
+    },
+    "2011": {
+      "registrations": 80,
+      "addresses": 58176,
+      "territory_rows": 232704,
+      "unresolved": 18719,
+      "whole_started": 79692,
+      "started_by": 29202,
+      "outside_extent": 105091,
+      "future": 0
+    },
+    "2012": {
+      "registrations": 44,
+      "addresses": 36927,
+      "territory_rows": 147708,
+      "unresolved": 25428,
+      "whole_started": 46975,
+      "started_by": 28629,
+      "outside_extent": 46676,
+      "future": 0
+    },
+    "2013": {
+      "registrations": 73,
+      "addresses": 44901,
+      "territory_rows": 179604,
+      "unresolved": 85197,
+      "whole_started": 27783,
+      "started_by": 15521,
+      "outside_extent": 51103,
+      "future": 0
+    },
+    "2014": {
+      "registrations": 72,
+      "addresses": 55663,
+      "territory_rows": 222652,
+      "unresolved": 120155,
+      "whole_started": 13141,
+      "started_by": 1646,
+      "outside_extent": 87710,
+      "future": 0
+    },
+    "2015": {
+      "registrations": 69,
+      "addresses": 39592,
+      "territory_rows": 158368,
+      "unresolved": 77413,
+      "whole_started": 24326,
+      "started_by": 3017,
+      "outside_extent": 53612,
+      "future": 0
+    },
+    "2016": {
+      "registrations": 87,
+      "addresses": 60558,
+      "territory_rows": 242232,
+      "unresolved": 104982,
+      "whole_started": 23603,
+      "started_by": 7526,
+      "outside_extent": 106121,
+      "future": 0
+    },
+    "2017": {
+      "registrations": 48,
+      "addresses": 33832,
+      "territory_rows": 135328,
+      "unresolved": 76294,
+      "whole_started": 24484,
+      "started_by": 2862,
+      "outside_extent": 31688,
+      "future": 0
+    },
+    "2018": {
+      "registrations": 66,
+      "addresses": 32516,
+      "territory_rows": 130064,
+      "unresolved": 81965,
+      "whole_started": 17931,
+      "started_by": 177,
+      "outside_extent": 29991,
+      "future": 0
+    },
+    "2019": {
+      "registrations": 53,
+      "addresses": 17441,
+      "territory_rows": 69764,
+      "unresolved": 32643,
+      "whole_started": 9174,
+      "started_by": 519,
+      "outside_extent": 27428,
+      "future": 0
+    },
+    "2020": {
+      "registrations": 61,
+      "addresses": 44054,
+      "territory_rows": 176216,
+      "unresolved": 69369,
+      "whole_started": 42196,
+      "started_by": 655,
+      "outside_extent": 63996,
+      "future": 0
+    },
+    "2021": {
+      "registrations": 70,
+      "addresses": 34563,
+      "territory_rows": 138252,
+      "unresolved": 61099,
+      "whole_started": 29877,
+      "started_by": 1139,
+      "outside_extent": 46137,
+      "future": 0
+    },
+    "2022": {
+      "registrations": 93,
+      "addresses": 40162,
+      "territory_rows": 160648,
+      "unresolved": 72174,
+      "whole_started": 29260,
+      "started_by": 7464,
+      "outside_extent": 51696,
+      "future": 54
+    },
+    "2023": {
+      "registrations": 69,
+      "addresses": 53568,
+      "territory_rows": 214272,
+      "unresolved": 117209,
+      "whole_started": 55652,
+      "started_by": 7757,
+      "outside_extent": 33654,
+      "future": 0
+    },
+    "2024": {
+      "registrations": 53,
+      "addresses": 27094,
+      "territory_rows": 108376,
+      "unresolved": 55062,
+      "whole_started": 10938,
+      "started_by": 3677,
+      "outside_extent": 37085,
+      "future": 1614
+    },
+    "2025": {
+      "registrations": 68,
+      "addresses": 36114,
+      "territory_rows": 144456,
+      "unresolved": 50813,
+      "whole_started": 17830,
+      "started_by": 11331,
+      "outside_extent": 60762,
+      "future": 3720
+    }
+  },
+  "resolved": 45310,
+  "unresolved_by_registration": {
+    "asp/2010/1": {
+      "noWholeAuthorityLocated": 863
+    },
+    "asp/2010/10": {
+      "noWholeAuthorityLocated": 30
+    },
+    "asp/2010/11": {
+      "noWholeAuthorityLocated": 290,
+      "extentUnresolved": 28
+    },
+    "asp/2010/13": {
+      "noWholeAuthorityLocated": 1600,
+      "extentUnresolved": 12
+    },
+    "asp/2010/14": {
+      "noWholeAuthorityLocated": 2
+    },
+    "asp/2010/16": {
+      "noWholeAuthorityLocated": 379
+    },
+    "asp/2010/17": {
+      "noWholeAuthorityLocated": 198,
+      "extentUnresolved": 20
+    },
+    "asp/2010/18": {
+      "noWholeAuthorityLocated": 10,
+      "extentUnresolved": 20
+    },
+    "asp/2010/2": {
+      "noWholeAuthorityLocated": 228
+    },
+    "asp/2010/3": {
+      "noWholeAuthorityLocated": 214
+    },
+    "asp/2010/5": {
+      "noWholeAuthorityLocated": 362,
+      "extentUnresolved": 4
+    },
+    "asp/2010/8": {
+      "noWholeAuthorityLocated": 239
+    },
+    "asp/2010/9": {
+      "noWholeAuthorityLocated": 16
+    },
+    "mwa/2010/1": {
+      "noWholeAuthorityLocated": 937,
+      "extentUnresolved": 4
+    },
+    "mwa/2010/2": {
+      "noWholeAuthorityLocated": 166
+    },
+    "mwa/2010/3": {
+      "noWholeAuthorityLocated": 276
+    },
+    "mwa/2010/4": {
+      "extentUnresolved": 4
+    },
+    "mwa/2010/5": {
+      "noWholeAuthorityLocated": 67
+    },
+    "mwa/2010/7": {
+      "noWholeAuthorityLocated": 375
+    },
+    "mwa/2010/8": {
+      "noWholeAuthorityLocated": 136
+    },
+    "nia/2010/10": {
+      "noWholeAuthorityLocated": 41
+    },
+    "nia/2010/13": {
+      "noWholeAuthorityLocated": 114,
+      "extentUnresolved": 256
+    },
+    "nia/2010/14": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2010/16": {
+      "noWholeAuthorityLocated": 2
+    },
+    "nia/2010/2": {
+      "noWholeAuthorityLocated": 86,
+      "extentUnresolved": 4
+    },
+    "nia/2010/3": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2010/7": {
+      "noWholeAuthorityLocated": 3
+    },
+    "ukcm/2010/1": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukcm/2010/2": {
+      "noWholeAuthorityLocated": 22
+    },
+    "ukcm/2010/3": {
+      "noWholeAuthorityLocated": 9
+    },
+    "ukla/2010/1": {
+      "extentUnresolved": 52
+    },
+    "ukla/2010/2": {
+      "extentUnresolved": 296
+    },
+    "ukla/2010/3": {
+      "extentUnresolved": 296
+    },
+    "ukla/2010/4": {
+      "extentUnresolved": 108
+    },
+    "ukla/2010/5": {
+      "extentUnresolved": 240
+    },
+    "ukpga/2010/10": {
+      "noWholeAuthorityLocated": 259
+    },
+    "ukpga/2010/13": {
+      "noWholeAuthorityLocated": 1004,
+      "extentUnresolved": 12
+    },
+    "ukpga/2010/15": {
+      "noWholeAuthorityLocated": 4511,
+      "extentUnresolved": 44
+    },
+    "ukpga/2010/17": {
+      "noWholeAuthorityLocated": 909,
+      "extentUnresolved": 4
+    },
+    "ukpga/2010/18": {
+      "noWholeAuthorityLocated": 32
+    },
+    "ukpga/2010/19": {
+      "noWholeAuthorityLocated": 1
+    },
+    "ukpga/2010/2": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2010/23": {
+      "noWholeAuthorityLocated": 34
+    },
+    "ukpga/2010/24": {
+      "noWholeAuthorityLocated": 92
+    },
+    "ukpga/2010/25": {
+      "noWholeAuthorityLocated": 84,
+      "extentUnresolved": 8
+    },
+    "ukpga/2010/26": {
+      "noWholeAuthorityLocated": 400,
+      "extentUnresolved": 44
+    },
+    "ukpga/2010/27": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2010/28": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2010/29": {
+      "noWholeAuthorityLocated": 652
+    },
+    "ukpga/2010/32": {
+      "noWholeAuthorityLocated": 678
+    },
+    "ukpga/2010/33": {
+      "noWholeAuthorityLocated": 716,
+      "extentUnresolved": 8
+    },
+    "ukpga/2010/36": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/38": {
+      "noWholeAuthorityLocated": 84
+    },
+    "ukpga/2010/4": {
+      "noWholeAuthorityLocated": 29920,
+      "extentUnresolved": 12
+    },
+    "ukpga/2010/40": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/7": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/8": {
+      "noWholeAuthorityLocated": 18692
+    },
+    "ukpga/2010/9": {
+      "noWholeAuthorityLocated": 208
+    },
+    "asp/2011/1": {
+      "noWholeAuthorityLocated": 241,
+      "extentUnresolved": 36
+    },
+    "asp/2011/2": {
+      "noWholeAuthorityLocated": 23
+    },
+    "asp/2011/3": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/4": {
+      "extentUnresolved": 36
+    },
+    "asp/2011/5": {
+      "noWholeAuthorityLocated": 9
+    },
+    "asp/2011/6": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/8": {
+      "noWholeAuthorityLocated": 90
+    },
+    "asp/2011/9": {
+      "noWholeAuthorityLocated": 62,
+      "extentUnresolved": 344
+    },
+    "asp/2011/10": {
+      "noWholeAuthorityLocated": 184
+    },
+    "asp/2011/11": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/14": {
+      "noWholeAuthorityLocated": 167
+    },
+    "asp/2011/15": {
+      "noWholeAuthorityLocated": 1
+    },
+    "mwa/2011/1": {
+      "noWholeAuthorityLocated": 42,
+      "extentUnresolved": 36
+    },
+    "mwa/2011/2": {
+      "noWholeAuthorityLocated": 334,
+      "extentUnresolved": 168
+    },
+    "mwa/2011/3": {
+      "noWholeAuthorityLocated": 98,
+      "extentUnresolved": 344
+    },
+    "mwa/2011/4": {
+      "noWholeAuthorityLocated": 658,
+      "extentUnresolved": 24
+    },
+    "mwa/2011/5": {
+      "noWholeAuthorityLocated": 401
+    },
+    "mwa/2011/7": {
+      "noWholeAuthorityLocated": 336,
+      "extentUnresolved": 12
+    },
+    "nia/2011/3": {
+      "noWholeAuthorityLocated": 4
+    },
+    "nia/2011/5": {
+      "noWholeAuthorityLocated": 41
+    },
+    "nia/2011/6": {
+      "noWholeAuthorityLocated": 38
+    },
+    "nia/2011/7": {
+      "noWholeAuthorityLocated": 8
+    },
+    "nia/2011/10": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2011/11": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/13": {
+      "noWholeAuthorityLocated": 19
+    },
+    "nia/2011/15": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/16": {
+      "noWholeAuthorityLocated": 27
+    },
+    "nia/2011/17": {
+      "noWholeAuthorityLocated": 31
+    },
+    "nia/2011/18": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2011/19": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2011/20": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2011/21": {
+      "noWholeAuthorityLocated": 2
+    },
+    "nia/2011/22": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/24": {
+      "noWholeAuthorityLocated": 233,
+      "extentUnresolved": 56
+    },
+    "nia/2011/25": {
+      "noWholeAuthorityLocated": 465
+    },
+    "nia/2011/27": {
+      "noWholeAuthorityLocated": 56
+    },
+    "nia/2011/28": {
+      "noWholeAuthorityLocated": 13
+    },
+    "ukcm/2011/1": {
+      "noWholeAuthorityLocated": 381
+    },
+    "ukcm/2011/2": {
+      "noWholeAuthorityLocated": 41,
+      "extentUnresolved": 32
+    },
+    "ukcm/2011/3": {
+      "noWholeAuthorityLocated": 1404,
+      "extentUnresolved": 36
+    },
+    "ukpga/2011/1": {
+      "noWholeAuthorityLocated": 112,
+      "extentUnresolved": 192
+    },
+    "ukpga/2011/2": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2011/4": {
+      "noWholeAuthorityLocated": 776,
+      "extentUnresolved": 56
+    },
+    "ukpga/2011/5": {
+      "noWholeAuthorityLocated": 124,
+      "extentUnresolved": 8
+    },
+    "ukpga/2011/11": {
+      "noWholeAuthorityLocated": 3800,
+      "extentUnresolved": 232
+    },
+    "ukpga/2011/13": {
+      "noWholeAuthorityLocated": 1138
+    },
+    "ukpga/2011/16": {
+      "noWholeAuthorityLocated": 309,
+      "extentUnresolved": 16
+    },
+    "ukpga/2011/18": {
+      "noWholeAuthorityLocated": 52
+    },
+    "ukpga/2011/19": {
+      "noWholeAuthorityLocated": 172,
+      "extentUnresolved": 116
+    },
+    "ukpga/2011/20": {
+      "noWholeAuthorityLocated": 2831
+    },
+    "ukpga/2011/21": {
+      "noWholeAuthorityLocated": 30
+    },
+    "ukpga/2011/23": {
+      "noWholeAuthorityLocated": 568
+    },
+    "ukpga/2011/24": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2011/25": {
+      "noWholeAuthorityLocated": 1533,
+      "extentUnresolved": 8
+    },
+    "anaw/2012/2": {
+      "noWholeAuthorityLocated": 267,
+      "extentUnresolved": 20
+    },
+    "asp/2012/1": {
+      "extentUnresolved": 16
+    },
+    "asp/2012/5": {
+      "noWholeAuthorityLocated": 282,
+      "extentUnresolved": 44
+    },
+    "asp/2012/8": {
+      "noWholeAuthorityLocated": 315,
+      "extentUnresolved": 40
+    },
+    "asp/2012/9": {
+      "noWholeAuthorityLocated": 886
+    },
+    "nia/2012/3": {
+      "noWholeAuthorityLocated": 39,
+      "extentUnresolved": 124
+    },
+    "ukcm/2012/1": {
+      "noWholeAuthorityLocated": 5
+    },
+    "ukla/2012/1": {
+      "extentUnresolved": 108
+    },
+    "ukla/2012/2": {
+      "extentUnresolved": 776
+    },
+    "ukpga/2012/3": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2012/5": {
+      "noWholeAuthorityLocated": 4642,
+      "extentUnresolved": 44
+    },
+    "ukpga/2012/7": {
+      "noWholeAuthorityLocated": 1897,
+      "extentUnresolved": 1160
+    },
+    "ukpga/2012/9": {
+      "noWholeAuthorityLocated": 2099,
+      "extentUnresolved": 44
+    },
+    "ukpga/2012/10": {
+      "noWholeAuthorityLocated": 1385,
+      "extentUnresolved": 1808
+    },
+    "ukpga/2012/11": {
+      "noWholeAuthorityLocated": 888,
+      "extentUnresolved": 128
+    },
+    "ukpga/2012/14": {
+      "noWholeAuthorityLocated": 7204,
+      "extentUnresolved": 504
+    },
+    "ukpga/2012/17": {
+      "noWholeAuthorityLocated": 6,
+      "extentUnresolved": 4
+    },
+    "ukpga/2012/19": {
+      "noWholeAuthorityLocated": 48,
+      "extentUnresolved": 72
+    },
+    "ukpga/2012/20": {
+      "noWholeAuthorityLocated": 3
+    },
+    "ukpga/2012/21": {
+      "noWholeAuthorityLocated": 456
+    },
+    "ukpga/2012/23": {
+      "noWholeAuthorityLocated": 96
+    },
+    "anaw/2013/1": {
+      "noWholeAuthorityLocated": 2965,
+      "extentUnresolved": 256
+    },
+    "anaw/2013/2": {
+      "noWholeAuthorityLocated": 241
+    },
+    "anaw/2013/3": {
+      "noWholeAuthorityLocated": 1752,
+      "extentUnresolved": 32
+    },
+    "anaw/2013/4": {
+      "noWholeAuthorityLocated": 1212,
+      "extentUnresolved": 124
+    },
+    "anaw/2013/5": {
+      "noWholeAuthorityLocated": 216
+    },
+    "anaw/2013/6": {
+      "noWholeAuthorityLocated": 2534
+    },
+    "anaw/2013/7": {
+      "noWholeAuthorityLocated": 158
+    },
+    "asp/2013/1": {
+      "noWholeAuthorityLocated": 169,
+      "extentUnresolved": 44
+    },
+    "asp/2013/3": {
+      "noWholeAuthorityLocated": 52
+    },
+    "asp/2013/4": {
+      "extentUnresolved": 36
+    },
+    "asp/2013/5": {
+      "noWholeAuthorityLocated": 619,
+      "extentUnresolved": 16
+    },
+    "asp/2013/11": {
+      "noWholeAuthorityLocated": 550,
+      "extentUnresolved": 76
+    },
+    "asp/2013/13": {
+      "noWholeAuthorityLocated": 1,
+      "extentUnresolved": 384
+    },
+    "asp/2013/14": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2013/3": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2013/4": {
+      "extentUnresolved": 132
+    },
+    "nia/2013/7": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 68
+    },
+    "nia/2013/8": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2013/9": {
+      "extentUnresolved": 64
+    },
+    "nia/2013/10": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukcm/2013/1": {
+      "noWholeAuthorityLocated": 11
+    },
+    "ukcm/2013/2": {
+      "noWholeAuthorityLocated": 87
+    },
+    "ukla/2013/1": {
+      "extentUnresolved": 364
+    },
+    "ukla/2013/2": {
+      "extentUnresolved": 328
+    },
+    "ukla/2013/3": {
+      "extentUnresolved": 340
+    },
+    "ukla/2013/4": {
+      "extentUnresolved": 428
+    },
+    "ukla/2013/5": {
+      "extentUnresolved": 768
+    },
+    "ukla/2013/6": {
+      "extentUnresolved": 376
+    },
+    "ukla/2013/7": {
+      "extentUnresolved": 136
+    },
+    "ukpga/2013/3": {
+      "noWholeAuthorityLocated": 5,
+      "extentUnresolved": 84
+    },
+    "ukpga/2013/5": {
+      "extentUnresolved": 220
+    },
+    "ukpga/2013/6": {
+      "noWholeAuthorityLocated": 1111,
+      "extentUnresolved": 20
+    },
+    "ukpga/2013/7": {
+      "noWholeAuthorityLocated": 144,
+      "extentUnresolved": 52
+    },
+    "ukpga/2013/8": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2013/9": {
+      "extentUnresolved": 32
+    },
+    "ukpga/2013/10": {
+      "noWholeAuthorityLocated": 28
+    },
+    "ukpga/2013/13": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2013/15": {
+      "noWholeAuthorityLocated": 920
+    },
+    "ukpga/2013/16": {
+      "noWholeAuthorityLocated": 83
+    },
+    "ukpga/2013/17": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2013/18": {
+      "extentUnresolved": 68
+    },
+    "ukpga/2013/22": {
+      "noWholeAuthorityLocated": 6441,
+      "extentUnresolved": 756
+    },
+    "ukpga/2013/23": {
+      "noWholeAuthorityLocated": 56
+    },
+    "ukpga/2013/24": {
+      "noWholeAuthorityLocated": 11768,
+      "extentUnresolved": 384
+    },
+    "ukpga/2013/25": {
+      "noWholeAuthorityLocated": 2956,
+      "extentUnresolved": 20
+    },
+    "ukpga/2013/26": {
+      "noWholeAuthorityLocated": 19,
+      "extentUnresolved": 28
+    },
+    "ukpga/2013/27": {
+      "noWholeAuthorityLocated": 267,
+      "extentUnresolved": 16
+    },
+    "ukpga/2013/29": {
+      "noWholeAuthorityLocated": 25688,
+      "extentUnresolved": 292
+    },
+    "ukpga/2013/30": {
+      "noWholeAuthorityLocated": 1016,
+      "extentUnresolved": 140
+    },
+    "ukpga/2013/32": {
+      "noWholeAuthorityLocated": 8455,
+      "extentUnresolved": 228
+    },
+    "ukpga/2013/33": {
+      "noWholeAuthorityLocated": 8938,
+      "extentUnresolved": 100
+    },
+    "anaw/2014/1": {
+      "noWholeAuthorityLocated": 44
+    },
+    "anaw/2014/4": {
+      "noWholeAuthorityLocated": 6464,
+      "extentUnresolved": 120
+    },
+    "anaw/2014/5": {
+      "noWholeAuthorityLocated": 1172,
+      "extentUnresolved": 8
+    },
+    "anaw/2014/6": {
+      "noWholeAuthorityLocated": 302
+    },
+    "anaw/2014/7": {
+      "noWholeAuthorityLocated": 3286
+    },
+    "asp/2014/1": {
+      "noWholeAuthorityLocated": 449,
+      "extentUnresolved": 24
+    },
+    "asp/2014/2": {
+      "noWholeAuthorityLocated": 439,
+      "extentUnresolved": 168
+    },
+    "asp/2014/3": {
+      "noWholeAuthorityLocated": 1285,
+      "extentUnresolved": 108
+    },
+    "asp/2014/4": {
+      "noWholeAuthorityLocated": 10
+    },
+    "asp/2014/5": {
+      "noWholeAuthorityLocated": 432
+    },
+    "asp/2014/6": {
+      "extentUnresolved": 36
+    },
+    "asp/2014/8": {
+      "noWholeAuthorityLocated": 659,
+      "extentUnresolved": 1476
+    },
+    "asp/2014/9": {
+      "noWholeAuthorityLocated": 730
+    },
+    "asp/2014/10": {
+      "noWholeAuthorityLocated": 1332,
+      "extentUnresolved": 72
+    },
+    "asp/2014/11": {
+      "noWholeAuthorityLocated": 103,
+      "extentUnresolved": 964
+    },
+    "asp/2014/12": {
+      "noWholeAuthorityLocated": 375,
+      "extentUnresolved": 16
+    },
+    "asp/2014/13": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2014/14": {
+      "noWholeAuthorityLocated": 937
+    },
+    "asp/2014/16": {
+      "noWholeAuthorityLocated": 2391,
+      "extentUnresolved": 2068
+    },
+    "asp/2014/17": {
+      "noWholeAuthorityLocated": 13
+    },
+    "asp/2014/18": {
+      "noWholeAuthorityLocated": 1784
+    },
+    "asp/2014/19": {
+      "noWholeAuthorityLocated": 711
+    },
+    "nia/2014/1": {
+      "noWholeAuthorityLocated": 7
+    },
+    "nia/2014/2": {
+      "noWholeAuthorityLocated": 637,
+      "extentUnresolved": 24
+    },
+    "nia/2014/3": {
+      "noWholeAuthorityLocated": 11,
+      "extentUnresolved": 132
+    },
+    "nia/2014/4": {
+      "noWholeAuthorityLocated": 412
+    },
+    "nia/2014/5": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 12
+    },
+    "nia/2014/6": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2014/7": {
+      "noWholeAuthorityLocated": 57
+    },
+    "nia/2014/8": {
+      "noWholeAuthorityLocated": 1692
+    },
+    "nia/2014/9": {
+      "noWholeAuthorityLocated": 377
+    },
+    "nia/2014/10": {
+      "noWholeAuthorityLocated": 10,
+      "extentUnresolved": 64
+    },
+    "nia/2014/11": {
+      "noWholeAuthorityLocated": 222
+    },
+    "nia/2014/12": {
+      "noWholeAuthorityLocated": 422
+    },
+    "ukcm/2014/1": {
+      "noWholeAuthorityLocated": 162,
+      "extentUnresolved": 172
+    },
+    "ukcm/2014/2": {
+      "noWholeAuthorityLocated": 13
+    },
+    "ukla/2014/1": {
+      "extentUnresolved": 132
+    },
+    "ukla/2014/2": {
+      "extentUnresolved": 132
+    },
+    "ukpga/2014/1": {
+      "noWholeAuthorityLocated": 156
+    },
+    "ukpga/2014/2": {
+      "noWholeAuthorityLocated": 5300,
+      "extentUnresolved": 16
+    },
+    "ukpga/2014/3": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "ukpga/2014/4": {
+      "noWholeAuthorityLocated": 1000
+    },
+    "ukpga/2014/5": {
+      "noWholeAuthorityLocated": 412
+    },
+    "ukpga/2014/6": {
+      "noWholeAuthorityLocated": 5417,
+      "extentUnresolved": 460
+    },
+    "ukpga/2014/7": {
+      "noWholeAuthorityLocated": 664
+    },
+    "ukpga/2014/8": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/9": {
+      "noWholeAuthorityLocated": 40
+    },
+    "ukpga/2014/10": {
+      "noWholeAuthorityLocated": 10
+    },
+    "ukpga/2014/11": {
+      "noWholeAuthorityLocated": 56,
+      "extentUnresolved": 472
+    },
+    "ukpga/2014/12": {
+      "noWholeAuthorityLocated": 5206,
+      "extentUnresolved": 756
+    },
+    "ukpga/2014/13": {
+      "noWholeAuthorityLocated": 721,
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/14": {
+      "noWholeAuthorityLocated": 6464
+    },
+    "ukpga/2014/16": {
+      "noWholeAuthorityLocated": 202
+    },
+    "ukpga/2014/17": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2014/18": {
+      "noWholeAuthorityLocated": 788
+    },
+    "ukpga/2014/19": {
+      "noWholeAuthorityLocated": 3886,
+      "extentUnresolved": 888
+    },
+    "ukpga/2014/20": {
+      "noWholeAuthorityLocated": 2012,
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/21": {
+      "noWholeAuthorityLocated": 4128
+    },
+    "ukpga/2014/22": {
+      "noWholeAuthorityLocated": 6550,
+      "extentUnresolved": 36
+    },
+    "ukpga/2014/23": {
+      "noWholeAuthorityLocated": 5398,
+      "extentUnresolved": 1612
+    },
+    "ukpga/2014/24": {
+      "noWholeAuthorityLocated": 264,
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/25": {
+      "noWholeAuthorityLocated": 228,
+      "extentUnresolved": 32
+    },
+    "ukpga/2014/26": {
+      "noWholeAuthorityLocated": 25988,
+      "extentUnresolved": 752
+    },
+    "ukpga/2014/27": {
+      "noWholeAuthorityLocated": 32,
+      "extentUnresolved": 320
+    },
+    "ukpga/2014/28": {
+      "noWholeAuthorityLocated": 3516
+    },
+    "ukpga/2014/29": {
+      "noWholeAuthorityLocated": 1108,
+      "extentUnresolved": 468
+    },
+    "ukpga/2014/30": {
+      "noWholeAuthorityLocated": 1900
+    },
+    "anaw/2015/1": {
+      "noWholeAuthorityLocated": 1120,
+      "extentUnresolved": 400
+    },
+    "anaw/2015/2": {
+      "noWholeAuthorityLocated": 1290,
+      "extentUnresolved": 8
+    },
+    "anaw/2015/3": {
+      "noWholeAuthorityLocated": 82
+    },
+    "anaw/2015/4": {
+      "noWholeAuthorityLocated": 974,
+      "extentUnresolved": 132
+    },
+    "anaw/2015/5": {
+      "noWholeAuthorityLocated": 1550
+    },
+    "anaw/2015/6": {
+      "noWholeAuthorityLocated": 90,
+      "extentUnresolved": 1512
+    },
+    "asp/2015/1": {
+      "noWholeAuthorityLocated": 589
+    },
+    "asp/2015/2": {
+      "extentUnresolved": 36
+    },
+    "asp/2015/4": {
+      "noWholeAuthorityLocated": 50
+    },
+    "asp/2015/5": {
+      "noWholeAuthorityLocated": 81
+    },
+    "asp/2015/6": {
+      "noWholeAuthorityLocated": 1654
+    },
+    "asp/2015/7": {
+      "noWholeAuthorityLocated": 3
+    },
+    "asp/2015/8": {
+      "noWholeAuthorityLocated": 8
+    },
+    "asp/2015/9": {
+      "noWholeAuthorityLocated": 393
+    },
+    "asp/2015/10": {
+      "noWholeAuthorityLocated": 741
+    },
+    "asp/2015/12": {
+      "noWholeAuthorityLocated": 647
+    },
+    "nia/2015/1": {
+      "noWholeAuthorityLocated": 324
+    },
+    "nia/2015/2": {
+      "noWholeAuthorityLocated": 848
+    },
+    "nia/2015/4": {
+      "noWholeAuthorityLocated": 14,
+      "extentUnresolved": 152
+    },
+    "nia/2015/5": {
+      "noWholeAuthorityLocated": 1358,
+      "extentUnresolved": 404
+    },
+    "nia/2015/6": {
+      "noWholeAuthorityLocated": 3,
+      "extentUnresolved": 16
+    },
+    "nia/2015/7": {
+      "noWholeAuthorityLocated": 12,
+      "extentUnresolved": 80
+    },
+    "nia/2015/8": {
+      "noWholeAuthorityLocated": 1328
+    },
+    "nia/2015/9": {
+      "noWholeAuthorityLocated": 1137,
+      "extentUnresolved": 76
+    },
+    "ukcm/2015/1": {
+      "noWholeAuthorityLocated": 19,
+      "extentUnresolved": 116
+    },
+    "ukcm/2015/2": {
+      "noWholeAuthorityLocated": 26
+    },
+    "ukcm/2015/3": {
+      "noWholeAuthorityLocated": 2,
+      "extentUnresolved": 24
+    },
+    "ukpga/2015/1": {
+      "noWholeAuthorityLocated": 324
+    },
+    "ukpga/2015/2": {
+      "noWholeAuthorityLocated": 4366,
+      "extentUnresolved": 1104
+    },
+    "ukpga/2015/3": {
+      "noWholeAuthorityLocated": 8
+    },
+    "ukpga/2015/4": {
+      "noWholeAuthorityLocated": 1084
+    },
+    "ukpga/2015/5": {
+      "noWholeAuthorityLocated": 1120
+    },
+    "ukpga/2015/6": {
+      "noWholeAuthorityLocated": 3929,
+      "extentUnresolved": 60
+    },
+    "ukpga/2015/7": {
+      "noWholeAuthorityLocated": 2623,
+      "extentUnresolved": 232
+    },
+    "ukpga/2015/8": {
+      "noWholeAuthorityLocated": 1695,
+      "extentUnresolved": 1440
+    },
+    "ukpga/2015/9": {
+      "noWholeAuthorityLocated": 1645,
+      "extentUnresolved": 192
+    },
+    "ukpga/2015/10": {
+      "noWholeAuthorityLocated": 200
+    },
+    "ukpga/2015/11": {
+      "noWholeAuthorityLocated": 6588,
+      "extentUnresolved": 2328
+    },
+    "ukpga/2015/13": {
+      "noWholeAuthorityLocated": 156
+    },
+    "ukpga/2015/15": {
+      "noWholeAuthorityLocated": 2160
+    },
+    "ukpga/2015/16": {
+      "noWholeAuthorityLocated": 6
+    },
+    "ukpga/2015/17": {
+      "noWholeAuthorityLocated": 316
+    },
+    "ukpga/2015/18": {
+      "noWholeAuthorityLocated": 52
+    },
+    "ukpga/2015/19": {
+      "noWholeAuthorityLocated": 452
+    },
+    "ukpga/2015/20": {
+      "noWholeAuthorityLocated": 5218,
+      "extentUnresolved": 84
+    },
+    "ukpga/2015/21": {
+      "noWholeAuthorityLocated": 452,
+      "extentUnresolved": 12
+    },
+    "ukpga/2015/24": {
+      "noWholeAuthorityLocated": 112
+    },
+    "ukpga/2015/25": {
+      "noWholeAuthorityLocated": 4260,
+      "extentUnresolved": 8
+    },
+    "ukpga/2015/26": {
+      "noWholeAuthorityLocated": 5869,
+      "extentUnresolved": 680
+    },
+    "ukpga/2015/28": {
+      "noWholeAuthorityLocated": 215
+    },
+    "ukpga/2015/30": {
+      "noWholeAuthorityLocated": 1518,
+      "extentUnresolved": 264
+    },
+    "ukpga/2015/31": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2015/33": {
+      "noWholeAuthorityLocated": 5870,
+      "extentUnresolved": 32
+    },
+    "ukpga/2015/36": {
+      "noWholeAuthorityLocated": 3172
+    },
+    "ukpga/2015/37": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "anaw/2016/1": {
+      "noWholeAuthorityLocated": 6608,
+      "extentUnresolved": 184
+    },
+    "anaw/2016/2": {
+      "noWholeAuthorityLocated": 4250,
+      "extentUnresolved": 100
+    },
+    "anaw/2016/3": {
+      "noWholeAuthorityLocated": 1372
+    },
+    "anaw/2016/4": {
+      "noWholeAuthorityLocated": 88,
+      "extentUnresolved": 1140
+    },
+    "anaw/2016/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "anaw/2016/6": {
+      "noWholeAuthorityLocated": 4114,
+      "extentUnresolved": 128
+    },
+    "asp/2016/1": {
+      "noWholeAuthorityLocated": 1081,
+      "extentUnresolved": 188
+    },
+    "asp/2016/2": {
+      "noWholeAuthorityLocated": 431,
+      "extentUnresolved": 8
+    },
+    "asp/2016/3": {
+      "noWholeAuthorityLocated": 91
+    },
+    "asp/2016/4": {
+      "noWholeAuthorityLocated": 22
+    },
+    "asp/2016/5": {
+      "noWholeAuthorityLocated": 32
+    },
+    "asp/2016/7": {
+      "noWholeAuthorityLocated": 223
+    },
+    "asp/2016/8": {
+      "noWholeAuthorityLocated": 394
+    },
+    "asp/2016/9": {
+      "noWholeAuthorityLocated": 408
+    },
+    "asp/2016/10": {
+      "noWholeAuthorityLocated": 569
+    },
+    "asp/2016/11": {
+      "noWholeAuthorityLocated": 22
+    },
+    "asp/2016/12": {
+      "extentUnresolved": 36
+    },
+    "asp/2016/13": {
+      "extentUnresolved": 8
+    },
+    "asp/2016/14": {
+      "noWholeAuthorityLocated": 282,
+      "extentUnresolved": 64
+    },
+    "asp/2016/15": {
+      "noWholeAuthorityLocated": 141
+    },
+    "asp/2016/16": {
+      "noWholeAuthorityLocated": 530
+    },
+    "asp/2016/17": {
+      "noWholeAuthorityLocated": 216
+    },
+    "asp/2016/18": {
+      "noWholeAuthorityLocated": 1347
+    },
+    "asp/2016/19": {
+      "noWholeAuthorityLocated": 1500,
+      "extentUnresolved": 296
+    },
+    "asp/2016/20": {
+      "noWholeAuthorityLocated": 1255
+    },
+    "asp/2016/21": {
+      "noWholeAuthorityLocated": 4264,
+      "extentUnresolved": 188
+    },
+    "asp/2016/22": {
+      "noWholeAuthorityLocated": 506
+    },
+    "nia/2016/1": {
+      "noWholeAuthorityLocated": 185,
+      "extentUnresolved": 1140
+    },
+    "nia/2016/2": {
+      "noWholeAuthorityLocated": 158,
+      "extentUnresolved": 28
+    },
+    "nia/2016/3": {
+      "noWholeAuthorityLocated": 229
+    },
+    "nia/2016/4": {
+      "noWholeAuthorityLocated": 734,
+      "extentUnresolved": 8
+    },
+    "nia/2016/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "nia/2016/6": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2016/7": {
+      "noWholeAuthorityLocated": 164
+    },
+    "nia/2016/8": {
+      "noWholeAuthorityLocated": 212
+    },
+    "nia/2016/9": {
+      "noWholeAuthorityLocated": 13,
+      "extentUnresolved": 144
+    },
+    "nia/2016/10": {
+      "noWholeAuthorityLocated": 59
+    },
+    "nia/2016/11": {
+      "noWholeAuthorityLocated": 234
+    },
+    "nia/2016/12": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2016/13": {
+      "noWholeAuthorityLocated": 316
+    },
+    "nia/2016/14": {
+      "noWholeAuthorityLocated": 686
+    },
+    "nia/2016/15": {
+      "noWholeAuthorityLocated": 47
+    },
+    "nia/2016/16": {
+      "noWholeAuthorityLocated": 196
+    },
+    "nia/2016/17": {
+      "noWholeAuthorityLocated": 68
+    },
+    "nia/2016/18": {
+      "noWholeAuthorityLocated": 4590
+    },
+    "nia/2016/19": {
+      "noWholeAuthorityLocated": 30
+    },
+    "nia/2016/21": {
+      "noWholeAuthorityLocated": 1010
+    },
+    "nia/2016/22": {
+      "noWholeAuthorityLocated": 1499
+    },
+    "nia/2016/23": {
+      "extentUnresolved": 8
+    },
+    "nia/2016/25": {
+      "noWholeAuthorityLocated": 53
+    },
+    "nia/2016/26": {
+      "noWholeAuthorityLocated": 127,
+      "extentUnresolved": 156
+    },
+    "nia/2016/27": {
+      "noWholeAuthorityLocated": 15
+    },
+    "nia/2016/29": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2016/30": {
+      "extentUnresolved": 80
+    },
+    "ukcm/2016/1": {
+      "noWholeAuthorityLocated": 102,
+      "extentUnresolved": 24
+    },
+    "ukla/2016/1": {
+      "extentUnresolved": 196
+    },
+    "ukla/2016/2": {
+      "extentUnresolved": 80
+    },
+    "ukpga/2016/1": {
+      "noWholeAuthorityLocated": 672
+    },
+    "ukpga/2016/2": {
+      "noWholeAuthorityLocated": 4096,
+      "extentUnresolved": 52
+    },
+    "ukpga/2016/3": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2016/4": {
+      "noWholeAuthorityLocated": 100
+    },
+    "ukpga/2016/5": {
+      "noWholeAuthorityLocated": 2
+    },
+    "ukpga/2016/6": {
+      "noWholeAuthorityLocated": 28,
+      "extentUnresolved": 12
+    },
+    "ukpga/2016/7": {
+      "noWholeAuthorityLocated": 1244,
+      "extentUnresolved": 44
+    },
+    "ukpga/2016/8": {
+      "noWholeAuthorityLocated": 316,
+      "extentUnresolved": 4
+    },
+    "ukpga/2016/9": {
+      "noWholeAuthorityLocated": 74
+    },
+    "ukpga/2016/10": {
+      "noWholeAuthorityLocated": 162,
+      "extentUnresolved": 96
+    },
+    "ukpga/2016/11": {
+      "noWholeAuthorityLocated": 3344,
+      "extentUnresolved": 20
+    },
+    "ukpga/2016/12": {
+      "noWholeAuthorityLocated": 1440,
+      "extentUnresolved": 104
+    },
+    "ukpga/2016/13": {
+      "noWholeAuthorityLocated": 348,
+      "extentUnresolved": 36
+    },
+    "ukpga/2016/14": {
+      "noWholeAuthorityLocated": 1764,
+      "extentUnresolved": 24
+    },
+    "ukpga/2016/15": {
+      "noWholeAuthorityLocated": 509,
+      "extentUnresolved": 140
+    },
+    "ukpga/2016/16": {
+      "noWholeAuthorityLocated": 135
+    },
+    "ukpga/2016/19": {
+      "noWholeAuthorityLocated": 2780,
+      "extentUnresolved": 1460
+    },
+    "ukpga/2016/20": {
+      "noWholeAuthorityLocated": 1852
+    },
+    "ukpga/2016/21": {
+      "noWholeAuthorityLocated": 708,
+      "extentUnresolved": 8
+    },
+    "ukpga/2016/22": {
+      "noWholeAuthorityLocated": 3142,
+      "extentUnresolved": 312
+    },
+    "ukpga/2016/23": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2016/24": {
+      "noWholeAuthorityLocated": 19512,
+      "extentUnresolved": 284
+    },
+    "ukpga/2016/25": {
+      "noWholeAuthorityLocated": 14780,
+      "extentUnresolved": 200
+    },
+    "anaw/2017/1": {
+      "noWholeAuthorityLocated": 8102,
+      "extentUnresolved": 64
+    },
+    "anaw/2017/2": {
+      "noWholeAuthorityLocated": 1654
+    },
+    "anaw/2017/3": {
+      "noWholeAuthorityLocated": 2082
+    },
+    "anaw/2017/4": {
+      "noWholeAuthorityLocated": 4,
+      "extentUnresolved": 24
+    },
+    "asp/2017/1": {
+      "extentUnresolved": 36
+    },
+    "asp/2017/2": {
+      "noWholeAuthorityLocated": 270
+    },
+    "asp/2017/4": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2017/5": {
+      "noWholeAuthorityLocated": 99
+    },
+    "asp/2017/6": {
+      "noWholeAuthorityLocated": 231,
+      "extentUnresolved": 4
+    },
+    "asp/2017/7": {
+      "noWholeAuthorityLocated": 15
+    },
+    "ukla/2017/1": {
+      "extentUnresolved": 556
+    },
+    "ukla/2017/2": {
+      "extentUnresolved": 280
+    },
+    "ukpga/2017/1": {
+      "noWholeAuthorityLocated": 176
+    },
+    "ukpga/2017/2": {
+      "noWholeAuthorityLocated": 2072
+    },
+    "ukpga/2017/3": {
+      "noWholeAuthorityLocated": 6153,
+      "extentUnresolved": 500
+    },
+    "ukpga/2017/4": {
+      "noWholeAuthorityLocated": 3248,
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/6": {
+      "noWholeAuthorityLocated": 2860,
+      "extentUnresolved": 1676
+    },
+    "ukpga/2017/7": {
+      "noWholeAuthorityLocated": 11004,
+      "extentUnresolved": 296
+    },
+    "ukpga/2017/8": {
+      "noWholeAuthorityLocated": 304
+    },
+    "ukpga/2017/9": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2017/10": {
+      "noWholeAuthorityLocated": 5416
+    },
+    "ukpga/2017/12": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2017/14": {
+      "noWholeAuthorityLocated": 192,
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/15": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2017/16": {
+      "noWholeAuthorityLocated": 320
+    },
+    "ukpga/2017/17": {
+      "noWholeAuthorityLocated": 2175
+    },
+    "ukpga/2017/18": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2017/19": {
+      "noWholeAuthorityLocated": 56,
+      "extentUnresolved": 112
+    },
+    "ukpga/2017/20": {
+      "noWholeAuthorityLocated": 502
+    },
+    "ukpga/2017/21": {
+      "noWholeAuthorityLocated": 472,
+      "extentUnresolved": 12
+    },
+    "ukpga/2017/22": {
+      "noWholeAuthorityLocated": 1917
+    },
+    "ukpga/2017/23": {
+      "noWholeAuthorityLocated": 312
+    },
+    "ukpga/2017/24": {
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/27": {
+      "noWholeAuthorityLocated": 548
+    },
+    "ukpga/2017/28": {
+      "noWholeAuthorityLocated": 54
+    },
+    "ukpga/2017/29": {
+      "noWholeAuthorityLocated": 4470,
+      "extentUnresolved": 88
+    },
+    "ukpga/2017/30": {
+      "noWholeAuthorityLocated": 4531,
+      "extentUnresolved": 1444
+    },
+    "ukpga/2017/31": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2017/32": {
+      "noWholeAuthorityLocated": 9912,
+      "extentUnresolved": 1336
+    },
+    "ukpga/2017/33": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2017/34": {
+      "noWholeAuthorityLocated": 40,
+      "extentUnresolved": 108
+    },
+    "ukpga/2017/35": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 40
+    },
+    "anaw/2018/1": {
+      "extentUnresolved": 192
+    },
+    "anaw/2018/2": {
+      "noWholeAuthorityLocated": 2626,
+      "extentUnresolved": 52
+    },
+    "anaw/2018/3": {
+      "extentUnresolved": 1292
+    },
+    "anaw/2018/4": {
+      "noWholeAuthorityLocated": 42
+    },
+    "anaw/2018/5": {
+      "noWholeAuthorityLocated": 18
+    },
+    "asp/2018/1": {
+      "noWholeAuthorityLocated": 10
+    },
+    "asp/2018/4": {
+      "noWholeAuthorityLocated": 77
+    },
+    "asp/2018/5": {
+      "noWholeAuthorityLocated": 238
+    },
+    "asp/2018/6": {
+      "extentUnresolved": 36
+    },
+    "asp/2018/8": {
+      "noWholeAuthorityLocated": 699
+    },
+    "asp/2018/9": {
+      "noWholeAuthorityLocated": 1668,
+      "extentUnresolved": 344
+    },
+    "asp/2018/10": {
+      "noWholeAuthorityLocated": 64
+    },
+    "asp/2018/12": {
+      "noWholeAuthorityLocated": 155
+    },
+    "asp/2018/13": {
+      "noWholeAuthorityLocated": 38
+    },
+    "asp/2018/15": {
+      "noWholeAuthorityLocated": 61
+    },
+    "ukcm/2018/1": {
+      "noWholeAuthorityLocated": 2
+    },
+    "ukcm/2018/2": {
+      "noWholeAuthorityLocated": 23,
+      "extentUnresolved": 128
+    },
+    "ukcm/2018/3": {
+      "noWholeAuthorityLocated": 1470,
+      "extentUnresolved": 44
+    },
+    "ukcm/2018/4": {
+      "noWholeAuthorityLocated": 28,
+      "extentUnresolved": 12
+    },
+    "ukcm/2018/5": {
+      "extentUnresolved": 48
+    },
+    "ukcm/2018/7": {
+      "noWholeAuthorityLocated": 39
+    },
+    "ukcm/2018/8": {
+      "noWholeAuthorityLocated": 708
+    },
+    "ukcm/2018/9": {
+      "noWholeAuthorityLocated": 763,
+      "extentUnresolved": 76
+    },
+    "ukla/2018/1": {
+      "extentUnresolved": 656
+    },
+    "ukla/2018/2": {
+      "extentUnresolved": 1076
+    },
+    "ukla/2018/3": {
+      "extentUnresolved": 84
+    },
+    "ukpga/2018/1": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 224
+    },
+    "ukpga/2018/3": {
+      "noWholeAuthorityLocated": 4484,
+      "extentUnresolved": 68
+    },
+    "ukpga/2018/4": {
+      "noWholeAuthorityLocated": 212
+    },
+    "ukpga/2018/5": {
+      "noWholeAuthorityLocated": 5327
+    },
+    "ukpga/2018/6": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2018/7": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 64
+    },
+    "ukpga/2018/8": {
+      "noWholeAuthorityLocated": 52,
+      "extentUnresolved": 140
+    },
+    "ukpga/2018/9": {
+      "noWholeAuthorityLocated": 84
+    },
+    "ukpga/2018/10": {
+      "noWholeAuthorityLocated": 739
+    },
+    "ukpga/2018/11": {
+      "noWholeAuthorityLocated": 8
+    },
+    "ukpga/2018/12": {
+      "noWholeAuthorityLocated": 25690,
+      "extentUnresolved": 1548
+    },
+    "ukpga/2018/13": {
+      "noWholeAuthorityLocated": 1064,
+      "extentUnresolved": 432
+    },
+    "ukpga/2018/14": {
+      "noWholeAuthorityLocated": 390,
+      "extentUnresolved": 32
+    },
+    "ukpga/2018/15": {
+      "noWholeAuthorityLocated": 144
+    },
+    "ukpga/2018/16": {
+      "noWholeAuthorityLocated": 7280,
+      "extentUnresolved": 1448
+    },
+    "ukpga/2018/17": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2018/18": {
+      "noWholeAuthorityLocated": 332
+    },
+    "ukpga/2018/19": {
+      "noWholeAuthorityLocated": 971
+    },
+    "ukpga/2018/20": {
+      "noWholeAuthorityLocated": 40,
+      "extentUnresolved": 100
+    },
+    "ukpga/2018/21": {
+      "noWholeAuthorityLocated": 57,
+      "extentUnresolved": 44
+    },
+    "ukpga/2018/22": {
+      "noWholeAuthorityLocated": 14592,
+      "extentUnresolved": 124
+    },
+    "ukpga/2018/23": {
+      "extentUnresolved": 92
+    },
+    "ukpga/2018/24": {
+      "noWholeAuthorityLocated": 464
+    },
+    "ukpga/2018/25": {
+      "noWholeAuthorityLocated": 30
+    },
+    "ukpga/2018/26": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2018/27": {
+      "noWholeAuthorityLocated": 116
+    },
+    "ukpga/2018/28": {
+      "noWholeAuthorityLocated": 44,
+      "extentUnresolved": 228
+    },
+    "ukpga/2018/29": {
+      "noWholeAuthorityLocated": 260
+    },
+    "ukpga/2018/30": {
+      "noWholeAuthorityLocated": 1556
+    },
+    "ukpga/2018/32": {
+      "noWholeAuthorityLocated": 78
+    },
+    "ukpga/2018/33": {
+      "noWholeAuthorityLocated": 336
+    },
+    "anaw/2019/1": {
+      "noWholeAuthorityLocated": 138
+    },
+    "anaw/2019/2": {
+      "noWholeAuthorityLocated": 208,
+      "extentUnresolved": 76
+    },
+    "anaw/2019/3": {
+      "noWholeAuthorityLocated": 44
+    },
+    "anaw/2019/4": {
+      "noWholeAuthorityLocated": 902,
+      "extentUnresolved": 60
+    },
+    "asp/2019/1": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2019/2": {
+      "noWholeAuthorityLocated": 337
+    },
+    "asp/2019/3": {
+      "extentUnresolved": 36
+    },
+    "asp/2019/4": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2019/5": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2019/6": {
+      "noWholeAuthorityLocated": 235
+    },
+    "asp/2019/7": {
+      "noWholeAuthorityLocated": 953,
+      "extentUnresolved": 88
+    },
+    "asp/2019/8": {
+      "noWholeAuthorityLocated": 64
+    },
+    "asp/2019/9": {
+      "noWholeAuthorityLocated": 246
+    },
+    "asp/2019/10": {
+      "noWholeAuthorityLocated": 259,
+      "extentUnresolved": 8
+    },
+    "asp/2019/11": {
+      "noWholeAuthorityLocated": 149
+    },
+    "asp/2019/12": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2019/13": {
+      "noWholeAuthorityLocated": 647
+    },
+    "asp/2019/14": {
+      "noWholeAuthorityLocated": 478
+    },
+    "asp/2019/16": {
+      "noWholeAuthorityLocated": 1
+    },
+    "asp/2019/17": {
+      "noWholeAuthorityLocated": 862
+    },
+    "ukcm/2019/1": {
+      "noWholeAuthorityLocated": 99
+    },
+    "ukpga/2019/1": {
+      "noWholeAuthorityLocated": 12664,
+      "extentUnresolved": 428
+    },
+    "ukpga/2019/3": {
+      "noWholeAuthorityLocated": 4984,
+      "extentUnresolved": 76
+    },
+    "ukpga/2019/4": {
+      "noWholeAuthorityLocated": 292,
+      "extentUnresolved": 48
+    },
+    "ukpga/2019/5": {
+      "noWholeAuthorityLocated": 1060
+    },
+    "ukpga/2019/6": {
+      "noWholeAuthorityLocated": 220
+    },
+    "ukpga/2019/7": {
+      "noWholeAuthorityLocated": 30
+    },
+    "ukpga/2019/8": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2019/9": {
+      "noWholeAuthorityLocated": 310
+    },
+    "ukpga/2019/11": {
+      "noWholeAuthorityLocated": 13,
+      "extentUnresolved": 132
+    },
+    "ukpga/2019/13": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2019/14": {
+      "noWholeAuthorityLocated": 364,
+      "extentUnresolved": 48
+    },
+    "ukpga/2019/16": {
+      "noWholeAuthorityLocated": 12,
+      "extentUnresolved": 44
+    },
+    "ukpga/2019/17": {
+      "noWholeAuthorityLocated": 1865,
+      "extentUnresolved": 212
+    },
+    "ukpga/2019/18": {
+      "noWholeAuthorityLocated": 144
+    },
+    "ukpga/2019/19": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2019/21": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2019/22": {
+      "extentUnresolved": 200
+    },
+    "ukpga/2019/23": {
+      "noWholeAuthorityLocated": 68
+    },
+    "ukpga/2019/26": {
+      "noWholeAuthorityLocated": 24,
+      "extentUnresolved": 128
+    },
+    "ukpga/2019/27": {
+      "noWholeAuthorityLocated": 2356
+    },
+    "ukpga/2019/29": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "ukpga/2019/30": {
+      "noWholeAuthorityLocated": 36,
+      "extentUnresolved": 100
+    },
+    "ukpga/2019/31": {
+      "noWholeAuthorityLocated": 420
+    },
+    "anaw/2020/1": {
+      "noWholeAuthorityLocated": 432,
+      "extentUnresolved": 80
+    },
+    "anaw/2020/3": {
+      "noWholeAuthorityLocated": 48
+    },
+    "asc/2020/1": {
+      "noWholeAuthorityLocated": 200
+    },
+    "asp/2020/1": {
+      "noWholeAuthorityLocated": 37,
+      "extentUnresolved": 944
+    },
+    "asp/2020/2": {
+      "noWholeAuthorityLocated": 8
+    },
+    "asp/2020/4": {
+      "noWholeAuthorityLocated": 296
+    },
+    "asp/2020/5": {
+      "extentUnresolved": 36
+    },
+    "asp/2020/6": {
+      "noWholeAuthorityLocated": 17
+    },
+    "asp/2020/7": {
+      "noWholeAuthorityLocated": 202,
+      "extentUnresolved": 3060
+    },
+    "asp/2020/8": {
+      "noWholeAuthorityLocated": 405
+    },
+    "asp/2020/9": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2020/10": {
+      "extentUnresolved": 1204
+    },
+    "asp/2020/12": {
+      "noWholeAuthorityLocated": 145
+    },
+    "asp/2020/13": {
+      "noWholeAuthorityLocated": 1756,
+      "extentUnresolved": 24
+    },
+    "asp/2020/14": {
+      "noWholeAuthorityLocated": 2
+    },
+    "asp/2020/15": {
+      "noWholeAuthorityLocated": 259
+    },
+    "asp/2020/16": {
+      "noWholeAuthorityLocated": 149
+    },
+    "asp/2020/17": {
+      "noWholeAuthorityLocated": 46,
+      "extentUnresolved": 52
+    },
+    "asp/2020/18": {
+      "noWholeAuthorityLocated": 4
+    },
+    "nia/2020/1": {
+      "extentUnresolved": 180
+    },
+    "nia/2020/2": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2020/3": {
+      "extentUnresolved": 80
+    },
+    "nia/2020/4": {
+      "extentUnresolved": 28
+    },
+    "nia/2020/5": {
+      "extentUnresolved": 280
+    },
+    "nia/2020/6": {
+      "noWholeAuthorityLocated": 45
+    },
+    "ukcm/2020/1": {
+      "noWholeAuthorityLocated": 131
+    },
+    "ukcm/2020/2": {
+      "noWholeAuthorityLocated": 11
+    },
+    "ukcm/2020/3": {
+      "noWholeAuthorityLocated": 38,
+      "extentUnresolved": 12
+    },
+    "ukpga/2020/1": {
+      "noWholeAuthorityLocated": 3796,
+      "extentUnresolved": 24
+    },
+    "ukpga/2020/2": {
+      "noWholeAuthorityLocated": 780,
+      "extentUnresolved": 32
+    },
+    "ukpga/2020/3": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2020/4": {
+      "noWholeAuthorityLocated": 140
+    },
+    "ukpga/2020/6": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2020/7": {
+      "noWholeAuthorityLocated": 646,
+      "extentUnresolved": 1051
+    },
+    "ukpga/2020/9": {
+      "noWholeAuthorityLocated": 595,
+      "extentUnresolved": 2272
+    },
+    "ukpga/2020/10": {
+      "noWholeAuthorityLocated": 1704
+    },
+    "ukpga/2020/11": {
+      "noWholeAuthorityLocated": 1140
+    },
+    "ukpga/2020/12": {
+      "noWholeAuthorityLocated": 4663,
+      "extentUnresolved": 1004
+    },
+    "ukpga/2020/13": {
+      "noWholeAuthorityLocated": 232
+    },
+    "ukpga/2020/14": {
+      "noWholeAuthorityLocated": 11016,
+      "extentUnresolved": 96
+    },
+    "ukpga/2020/15": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2020/16": {
+      "noWholeAuthorityLocated": 186,
+      "extentUnresolved": 68
+    },
+    "ukpga/2020/17": {
+      "noWholeAuthorityLocated": 5237,
+      "extentUnresolved": 780
+    },
+    "ukpga/2020/18": {
+      "noWholeAuthorityLocated": 292
+    },
+    "ukpga/2020/20": {
+      "noWholeAuthorityLocated": 188,
+      "extentUnresolved": 44
+    },
+    "ukpga/2020/21": {
+      "noWholeAuthorityLocated": 3438,
+      "extentUnresolved": 1172
+    },
+    "ukpga/2020/22": {
+      "noWholeAuthorityLocated": 8178
+    },
+    "ukpga/2020/24": {
+      "noWholeAuthorityLocated": 428,
+      "extentUnresolved": 12
+    },
+    "ukpga/2020/25": {
+      "noWholeAuthorityLocated": 412
+    },
+    "ukpga/2020/26": {
+      "noWholeAuthorityLocated": 1060,
+      "extentUnresolved": 20
+    },
+    "ukpga/2020/27": {
+      "noWholeAuthorityLocated": 3836
+    },
+    "ukpga/2020/28": {
+      "extentUnresolved": 240
+    },
+    "ukpga/2020/29": {
+      "noWholeAuthorityLocated": 4165
+    },
+    "asc/2021/1": {
+      "noWholeAuthorityLocated": 5352,
+      "extentUnresolved": 376
+    },
+    "asc/2021/2": {
+      "noWholeAuthorityLocated": 38,
+      "extentUnresolved": 644
+    },
+    "asc/2021/3": {
+      "noWholeAuthorityLocated": 458
+    },
+    "asc/2021/4": {
+      "noWholeAuthorityLocated": 1706
+    },
+    "asp/2021/3": {
+      "noWholeAuthorityLocated": 268
+    },
+    "asp/2021/4": {
+      "noWholeAuthorityLocated": 731
+    },
+    "asp/2021/5": {
+      "noWholeAuthorityLocated": 89
+    },
+    "asp/2021/6": {
+      "noWholeAuthorityLocated": 62
+    },
+    "asp/2021/8": {
+      "extentUnresolved": 36
+    },
+    "asp/2021/9": {
+      "noWholeAuthorityLocated": 1198,
+      "extentUnresolved": 8
+    },
+    "asp/2021/10": {
+      "noWholeAuthorityLocated": 401
+    },
+    "asp/2021/12": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2021/14": {
+      "noWholeAuthorityLocated": 291
+    },
+    "asp/2021/15": {
+      "noWholeAuthorityLocated": 1028
+    },
+    "asp/2021/16": {
+      "noWholeAuthorityLocated": 315
+    },
+    "asp/2021/17": {
+      "noWholeAuthorityLocated": 184,
+      "extentUnresolved": 32
+    },
+    "asp/2021/18": {
+      "noWholeAuthorityLocated": 45
+    },
+    "asp/2021/19": {
+      "noWholeAuthorityLocated": 127
+    },
+    "asp/2021/20": {
+      "noWholeAuthorityLocated": 3
+    },
+    "nia/2021/2": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2021/3": {
+      "extentUnresolved": 556
+    },
+    "nia/2021/5": {
+      "extentUnresolved": 108
+    },
+    "nia/2021/6": {
+      "noWholeAuthorityLocated": 712
+    },
+    "nia/2021/7": {
+      "noWholeAuthorityLocated": 341
+    },
+    "ukcm/2021/1": {
+      "noWholeAuthorityLocated": 408,
+      "extentUnresolved": 8
+    },
+    "ukcm/2021/2": {
+      "noWholeAuthorityLocated": 719
+    },
+    "ukpga/2021/1": {
+      "noWholeAuthorityLocated": 5197,
+      "extentUnresolved": 24
+    },
+    "ukpga/2021/2": {
+      "noWholeAuthorityLocated": 104,
+      "extentUnresolved": 104
+    },
+    "ukpga/2021/3": {
+      "noWholeAuthorityLocated": 2620
+    },
+    "ukpga/2021/4": {
+      "noWholeAuthorityLocated": 436
+    },
+    "ukpga/2021/7": {
+      "noWholeAuthorityLocated": 192
+    },
+    "ukpga/2021/8": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2021/10": {
+      "noWholeAuthorityLocated": 140
+    },
+    "ukpga/2021/11": {
+      "noWholeAuthorityLocated": 3058,
+      "extentUnresolved": 8
+    },
+    "ukpga/2021/12": {
+      "noWholeAuthorityLocated": 1348,
+      "extentUnresolved": 64
+    },
+    "ukpga/2021/13": {
+      "extentUnresolved": 68
+    },
+    "ukpga/2021/14": {
+      "noWholeAuthorityLocated": 244
+    },
+    "ukpga/2021/17": {
+      "noWholeAuthorityLocated": 1990,
+      "extentUnresolved": 212
+    },
+    "ukpga/2021/18": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2021/22": {
+      "noWholeAuthorityLocated": 2476
+    },
+    "ukpga/2021/23": {
+      "noWholeAuthorityLocated": 636
+    },
+    "ukpga/2021/25": {
+      "noWholeAuthorityLocated": 3388
+    },
+    "ukpga/2021/26": {
+      "noWholeAuthorityLocated": 17176,
+      "extentUnresolved": 64
+    },
+    "ukpga/2021/28": {
+      "extentUnresolved": 332
+    },
+    "ukpga/2021/30": {
+      "noWholeAuthorityLocated": 2380,
+      "extentUnresolved": 44
+    },
+    "ukpga/2021/31": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2021/34": {
+      "noWholeAuthorityLocated": 176
+    },
+    "ukpga/2021/35": {
+      "noWholeAuthorityLocated": 2006,
+      "extentUnresolved": 8
+    },
+    "asc/2022/1": {
+      "noWholeAuthorityLocated": 1522
+    },
+    "asp/2022/4": {
+      "noWholeAuthorityLocated": 4,
+      "extentUnresolved": 52
+    },
+    "asp/2022/5": {
+      "noWholeAuthorityLocated": 302
+    },
+    "asp/2022/6": {
+      "noWholeAuthorityLocated": 1
+    },
+    "asp/2022/8": {
+      "noWholeAuthorityLocated": 844,
+      "extentUnresolved": 220
+    },
+    "asp/2022/9": {
+      "noWholeAuthorityLocated": 723
+    },
+    "asp/2022/10": {
+      "extentUnresolved": 804
+    },
+    "nia/2022/1": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2022/3": {
+      "noWholeAuthorityLocated": 1201
+    },
+    "nia/2022/4": {
+      "noWholeAuthorityLocated": 83
+    },
+    "nia/2022/5": {
+      "noWholeAuthorityLocated": 91,
+      "extentUnresolved": 4
+    },
+    "nia/2022/6": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 60
+    },
+    "nia/2022/11": {
+      "noWholeAuthorityLocated": 47
+    },
+    "nia/2022/13": {
+      "noWholeAuthorityLocated": 10
+    },
+    "nia/2022/14": {
+      "noWholeAuthorityLocated": 87
+    },
+    "nia/2022/17": {
+      "noWholeAuthorityLocated": 140
+    },
+    "nia/2022/18": {
+      "noWholeAuthorityLocated": 1902
+    },
+    "nia/2022/19": {
+      "noWholeAuthorityLocated": 221
+    },
+    "nia/2022/20": {
+      "noWholeAuthorityLocated": 145
+    },
+    "nia/2022/23": {
+      "noWholeAuthorityLocated": 16
+    },
+    "nia/2022/25": {
+      "noWholeAuthorityLocated": 43
+    },
+    "nia/2022/27": {
+      "noWholeAuthorityLocated": 25
+    },
+    "ukla/2022/2": {
+      "noWholeAuthorityLocated": 440
+    },
+    "ukpga/2022/1": {
+      "noWholeAuthorityLocated": 596
+    },
+    "ukpga/2022/3": {
+      "noWholeAuthorityLocated": 13264,
+      "extentUnresolved": 16
+    },
+    "ukpga/2022/4": {
+      "noWholeAuthorityLocated": 1024
+    },
+    "ukpga/2022/5": {
+      "noWholeAuthorityLocated": 1932
+    },
+    "ukpga/2022/6": {
+      "noWholeAuthorityLocated": 666
+    },
+    "ukpga/2022/7": {
+      "noWholeAuthorityLocated": 7348
+    },
+    "ukpga/2022/8": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2022/9": {
+      "noWholeAuthorityLocated": 556,
+      "extentUnresolved": 8
+    },
+    "ukpga/2022/10": {
+      "noWholeAuthorityLocated": 4256,
+      "extentUnresolved": 248
+    },
+    "ukpga/2022/11": {
+      "extentUnresolved": 20
+    },
+    "ukpga/2022/12": {
+      "noWholeAuthorityLocated": 1369
+    },
+    "ukpga/2022/14": {
+      "noWholeAuthorityLocated": 124
+    },
+    "ukpga/2022/15": {
+      "noWholeAuthorityLocated": 132
+    },
+    "ukpga/2022/16": {
+      "noWholeAuthorityLocated": 140
+    },
+    "ukpga/2022/18": {
+      "noWholeAuthorityLocated": 118
+    },
+    "ukpga/2022/19": {
+      "noWholeAuthorityLocated": 6
+    },
+    "ukpga/2022/20": {
+      "noWholeAuthorityLocated": 252
+    },
+    "ukpga/2022/21": {
+      "noWholeAuthorityLocated": 375,
+      "extentUnresolved": 48
+    },
+    "ukpga/2022/23": {
+      "noWholeAuthorityLocated": 3804
+    },
+    "ukpga/2022/26": {
+      "noWholeAuthorityLocated": 174
+    },
+    "ukpga/2022/30": {
+      "noWholeAuthorityLocated": 3591,
+      "extentUnresolved": 56
+    },
+    "ukpga/2022/31": {
+      "noWholeAuthorityLocated": 5418
+    },
+    "ukpga/2022/32": {
+      "noWholeAuthorityLocated": 4830,
+      "extentUnresolved": 16
+    },
+    "ukpga/2022/33": {
+      "noWholeAuthorityLocated": 170
+    },
+    "ukpga/2022/34": {
+      "noWholeAuthorityLocated": 180
+    },
+    "ukpga/2022/35": {
+      "noWholeAuthorityLocated": 2868
+    },
+    "ukpga/2022/36": {
+      "noWholeAuthorityLocated": 3356,
+      "extentUnresolved": 8
+    },
+    "ukpga/2022/37": {
+      "noWholeAuthorityLocated": 736,
+      "extentUnresolved": 24
+    },
+    "ukpga/2022/39": {
+      "noWholeAuthorityLocated": 244
+    },
+    "ukpga/2022/40": {
+      "noWholeAuthorityLocated": 1432,
+      "extentUnresolved": 136
+    },
+    "ukpga/2022/41": {
+      "noWholeAuthorityLocated": 92
+    },
+    "ukpga/2022/43": {
+      "noWholeAuthorityLocated": 352
+    },
+    "ukpga/2022/44": {
+      "noWholeAuthorityLocated": 2211
+    },
+    "ukpga/2022/45": {
+      "noWholeAuthorityLocated": 41
+    },
+    "ukpga/2022/46": {
+      "noWholeAuthorityLocated": 296
+    },
+    "ukpga/2022/48": {
+      "noWholeAuthorityLocated": 379,
+      "extentUnresolved": 20
+    },
+    "asc/2023/1": {
+      "noWholeAuthorityLocated": 88,
+      "extentUnresolved": 12
+    },
+    "asc/2023/2": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asc/2023/3": {
+      "noWholeAuthorityLocated": 2068,
+      "extentUnresolved": 8
+    },
+    "asc/2023/4": {
+      "noWholeAuthorityLocated": 866
+    },
+    "asp/2023/1": {
+      "noWholeAuthorityLocated": 527
+    },
+    "asp/2023/2": {
+      "extentUnresolved": 36
+    },
+    "asp/2023/3": {
+      "noWholeAuthorityLocated": 1352
+    },
+    "asp/2023/4": {
+      "noWholeAuthorityLocated": 53
+    },
+    "asp/2023/5": {
+      "noWholeAuthorityLocated": 281
+    },
+    "asp/2023/6": {
+      "noWholeAuthorityLocated": 373
+    },
+    "nia/2023/1": {
+      "noWholeAuthorityLocated": 61
+    },
+    "ukpga/2023/1": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/2": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2023/3": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2023/6": {
+      "noWholeAuthorityLocated": 1192
+    },
+    "ukpga/2023/8": {
+      "noWholeAuthorityLocated": 1504,
+      "extentUnresolved": 36
+    },
+    "ukpga/2023/9": {
+      "noWholeAuthorityLocated": 76,
+      "extentUnresolved": 448
+    },
+    "ukpga/2023/13": {
+      "noWholeAuthorityLocated": 90
+    },
+    "ukpga/2023/14": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2023/15": {
+      "noWholeAuthorityLocated": 386
+    },
+    "ukpga/2023/16": {
+      "noWholeAuthorityLocated": 182
+    },
+    "ukpga/2023/18": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2023/20": {
+      "noWholeAuthorityLocated": 528
+    },
+    "ukpga/2023/22": {
+      "noWholeAuthorityLocated": 388
+    },
+    "ukpga/2023/24": {
+      "noWholeAuthorityLocated": 128
+    },
+    "ukpga/2023/28": {
+      "noWholeAuthorityLocated": 984,
+      "extentUnresolved": 8
+    },
+    "ukpga/2023/29": {
+      "noWholeAuthorityLocated": 13449,
+      "extentUnresolved": 8
+    },
+    "ukpga/2023/30": {
+      "noWholeAuthorityLocated": 28096,
+      "extentUnresolved": 696
+    },
+    "ukpga/2023/32": {
+      "noWholeAuthorityLocated": 10092
+    },
+    "ukpga/2023/35": {
+      "noWholeAuthorityLocated": 21
+    },
+    "ukpga/2023/36": {
+      "noWholeAuthorityLocated": 966
+    },
+    "ukpga/2023/37": {
+      "noWholeAuthorityLocated": 588,
+      "extentUnresolved": 3348
+    },
+    "ukpga/2023/39": {
+      "noWholeAuthorityLocated": 51,
+      "extentUnresolved": 88
+    },
+    "ukpga/2023/40": {
+      "noWholeAuthorityLocated": 74
+    },
+    "ukpga/2023/41": {
+      "noWholeAuthorityLocated": 5126
+    },
+    "ukpga/2023/42": {
+      "noWholeAuthorityLocated": 126
+    },
+    "ukpga/2023/43": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/44": {
+      "noWholeAuthorityLocated": 32
+    },
+    "ukpga/2023/46": {
+      "noWholeAuthorityLocated": 81,
+      "extentUnresolved": 156
+    },
+    "ukpga/2023/48": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2023/50": {
+      "noWholeAuthorityLocated": 9452,
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/52": {
+      "noWholeAuthorityLocated": 16669,
+      "extentUnresolved": 24
+    },
+    "ukpga/2023/53": {
+      "noWholeAuthorityLocated": 458,
+      "extentUnresolved": 124
+    },
+    "ukpga/2023/54": {
+      "noWholeAuthorityLocated": 1742
+    },
+    "ukpga/2023/55": {
+      "noWholeAuthorityLocated": 9556,
+      "extentUnresolved": 252
+    },
+    "ukpga/2023/56": {
+      "noWholeAuthorityLocated": 3347,
+      "extentUnresolved": 304
+    },
+    "ukpga/2023/57": {
+      "noWholeAuthorityLocated": 268,
+      "extentUnresolved": 36
+    },
+    "asc/2024/3": {
+      "noWholeAuthorityLocated": 1700
+    },
+    "asc/2024/4": {
+      "noWholeAuthorityLocated": 364
+    },
+    "asc/2024/5": {
+      "noWholeAuthorityLocated": 676
+    },
+    "asc/2024/6": {
+      "noWholeAuthorityLocated": 748,
+      "extentUnresolved": 4
+    },
+    "asp/2024/1": {
+      "noWholeAuthorityLocated": 157
+    },
+    "asp/2024/2": {
+      "noWholeAuthorityLocated": 357
+    },
+    "asp/2024/3": {
+      "extentUnresolved": 36
+    },
+    "asp/2024/4": {
+      "noWholeAuthorityLocated": 446
+    },
+    "asp/2024/5": {
+      "noWholeAuthorityLocated": 298
+    },
+    "asp/2024/7": {
+      "noWholeAuthorityLocated": 384
+    },
+    "asp/2024/8": {
+      "noWholeAuthorityLocated": 166
+    },
+    "asp/2024/9": {
+      "noWholeAuthorityLocated": 93
+    },
+    "asp/2024/10": {
+      "noWholeAuthorityLocated": 136
+    },
+    "asp/2024/11": {
+      "noWholeAuthorityLocated": 623
+    },
+    "asp/2024/13": {
+      "noWholeAuthorityLocated": 76,
+      "extentUnresolved": 28
+    },
+    "asp/2024/14": {
+      "noWholeAuthorityLocated": 150
+    },
+    "nia/2024/1": {
+      "extentUnresolved": 8
+    },
+    "nia/2024/4": {
+      "extentUnresolved": 16
+    },
+    "ukcm/2024/1": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukla/2024/1": {
+      "extentUnresolved": 328
+    },
+    "ukpga/2024/3": {
+      "noWholeAuthorityLocated": 10424
+    },
+    "ukpga/2024/6": {
+      "noWholeAuthorityLocated": 24
+    },
+    "ukpga/2024/8": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2024/9": {
+      "noWholeAuthorityLocated": 28
+    },
+    "ukpga/2024/10": {
+      "noWholeAuthorityLocated": 4184
+    },
+    "ukpga/2024/11": {
+      "noWholeAuthorityLocated": 237
+    },
+    "ukpga/2024/12": {
+      "noWholeAuthorityLocated": 1040,
+      "extentUnresolved": 8
+    },
+    "ukpga/2024/13": {
+      "noWholeAuthorityLocated": 23076
+    },
+    "ukpga/2024/15": {
+      "noWholeAuthorityLocated": 1676
+    },
+    "ukpga/2024/16": {
+      "noWholeAuthorityLocated": 175
+    },
+    "ukpga/2024/21": {
+      "noWholeAuthorityLocated": 1912
+    },
+    "ukpga/2024/22": {
+      "noWholeAuthorityLocated": 5224
+    },
+    "ukpga/2024/24": {
+      "noWholeAuthorityLocated": 20
+    },
+    "asc/2025/1": {
+      "noWholeAuthorityLocated": 556
+    },
+    "asc/2025/2": {
+      "noWholeAuthorityLocated": 882
+    },
+    "asc/2025/3": {
+      "noWholeAuthorityLocated": 14
+    },
+    "asc/2025/5": {
+      "noWholeAuthorityLocated": 1110
+    },
+    "asp/2025/1": {
+      "noWholeAuthorityLocated": 69
+    },
+    "asp/2025/2": {
+      "noWholeAuthorityLocated": 192
+    },
+    "asp/2025/3": {
+      "noWholeAuthorityLocated": 683
+    },
+    "asp/2025/5": {
+      "noWholeAuthorityLocated": 53
+    },
+    "asp/2025/7": {
+      "extentUnresolved": 36
+    },
+    "asp/2025/8": {
+      "noWholeAuthorityLocated": 1829
+    },
+    "asp/2025/9": {
+      "noWholeAuthorityLocated": 315
+    },
+    "asp/2025/10": {
+      "noWholeAuthorityLocated": 371
+    },
+    "asp/2025/11": {
+      "noWholeAuthorityLocated": 21
+    },
+    "asp/2025/12": {
+      "noWholeAuthorityLocated": 1097
+    },
+    "asp/2025/13": {
+      "noWholeAuthorityLocated": 251
+    },
+    "asp/2025/14": {
+      "noWholeAuthorityLocated": 516
+    },
+    "asp/2025/15": {
+      "noWholeAuthorityLocated": 1513
+    },
+    "nia/2025/1": {
+      "extentUnresolved": 8
+    },
+    "nia/2025/2": {
+      "noWholeAuthorityLocated": 9
+    },
+    "nia/2025/3": {
+      "noWholeAuthorityLocated": 17
+    },
+    "nia/2025/4": {
+      "extentUnresolved": 16
+    },
+    "ukcm/2025/1": {
+      "noWholeAuthorityLocated": 45
+    },
+    "ukcm/2025/4": {
+      "noWholeAuthorityLocated": 390
+    },
+    "ukla/2025/1": {
+      "extentUnresolved": 328
+    },
+    "ukla/2025/2": {
+      "extentUnresolved": 848
+    },
+    "ukpga/2025/4": {
+      "noWholeAuthorityLocated": 252
+    },
+    "ukpga/2025/5": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2025/8": {
+      "noWholeAuthorityLocated": 10880,
+      "extentUnresolved": 84
+    },
+    "ukpga/2025/10": {
+      "noWholeAuthorityLocated": 3007
+    },
+    "ukpga/2025/11": {
+      "noWholeAuthorityLocated": 76
+    },
+    "ukpga/2025/12": {
+      "noWholeAuthorityLocated": 88
+    },
+    "ukpga/2025/15": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2025/18": {
+      "noWholeAuthorityLocated": 2139
+    },
+    "ukpga/2025/20": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2025/21": {
+      "noWholeAuthorityLocated": 3670
+    },
+    "ukpga/2025/22": {
+      "noWholeAuthorityLocated": 672
+    },
+    "ukpga/2025/23": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2025/24": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2025/26": {
+      "noWholeAuthorityLocated": 3590
+    },
+    "ukpga/2025/27": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2025/28": {
+      "noWholeAuthorityLocated": 583
+    },
+    "ukpga/2025/30": {
+      "noWholeAuthorityLocated": 556
+    },
+    "ukpga/2025/31": {
+      "noWholeAuthorityLocated": 1396
+    },
+    "ukpga/2025/33": {
+      "noWholeAuthorityLocated": 2244
+    },
+    "ukpga/2025/34": {
+      "noWholeAuthorityLocated": 2138
+    },
+    "ukpga/2025/36": {
+      "noWholeAuthorityLocated": 8123,
+      "extentUnresolved": 8
+    }
+  },
+  "groups": [
+    {
+      "act": "ukpga/2010/4",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2017-11-16"
+      ],
+      "pairs": 4292
+    },
+    {
+      "act": "ukpga/2010/8",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2017-11-16"
+      ],
+      "pairs": 8028
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "extentUnresolved",
+      "after": [
+        "fullyStartedBy",
+        "2015-10-01"
+      ],
+      "pairs": 40
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "fullyStartedBy",
+        "2015-05-27"
+      ],
+      "pairs": 83
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "fullyStartedBy",
+        "2015-10-01"
+      ],
+      "pairs": 2196
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "fullyStartedBy",
+        "2015-11-23"
+      ],
+      "pairs": 83
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "fullyStartedBy",
+        "2016-10-01"
+      ],
+      "pairs": 524
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "outsidePublishedExtent"
+      ],
+      "pairs": 161
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2015-03-26"
+      ],
+      "pairs": 230
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2015-09-01"
+      ],
+      "pairs": 6
+    },
+    {
+      "act": "ukpga/2015/15",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2015-10-01"
+      ],
+      "pairs": 4283
+    },
+    {
+      "act": "ukpga/2017/32",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2017-11-16"
+      ],
+      "pairs": 9332
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "outsidePublishedExtent"
+      ],
+      "pairs": 4472
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-03-25"
+      ],
+      "pairs": 7166
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-03-26"
+      ],
+      "pairs": 184
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-03-27"
+      ],
+      "pairs": 26
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-03-31"
+      ],
+      "pairs": 54
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-04-01"
+      ],
+      "pairs": 50
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-04-02"
+      ],
+      "pairs": 100
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "extentUnresolved",
+      "after": [
+        "wholeStarted",
+        "2020-04-05"
+      ],
+      "pairs": 33
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "outsidePublishedExtent"
+      ],
+      "pairs": 36
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2020-03-25"
+      ],
+      "pairs": 3690
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2020-03-26"
+      ],
+      "pairs": 123
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2020-03-31"
+      ],
+      "pairs": 51
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2020-04-01"
+      ],
+      "pairs": 45
+    },
+    {
+      "act": "ukpga/2020/7",
+      "before": "noWholeAuthorityLocated",
+      "after": [
+        "wholeStarted",
+        "2020-04-02"
+      ],
+      "pairs": 22
+    }
+  ],
+  "sources": {
+    "results/2026-12-11/primary-series-2010/coverage.json": "e305ce5faff579aeb599bfeb7efe83cb94b3ad58daa09512743a4af83800b2ea",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+    "results/2026-12-11/primary-2017/tax-insertions/Checked.lean": "07acd569912053ed6abd3258a45c0e3c06adb3c44547c37fc7b6445198cdc148",
+    "results/2026-12-11/primary-2017/tax-insertions/REPORT.md": "6657bdf70fded43aba63468542dcb095b4a61541476d3312f16feda02a52fc9a",
+    "results/2026-12-11/primary-2017/tax-insertions/coverage.json": "aa8ec17a9883bb08097228d7b10347e6f0a6a03ef026192d45b7fdd0b7addf53",
+    "results/2026-12-11/primary-2017/tax-insertions/resolutions.jsonl.gz": "5a4bfa5151955d9a60ab39b722ae0812491f4f7bbf46a7a8e62b3cbe2b3aa5f3",
+    "results/2026-12-11/primary-2015/consumer-followup/Checked.lean": "3e3f0700f3524eb5ca85e8835286dc90fea8179dee25f2f2c5070f7d2bb3a02a",
+    "results/2026-12-11/primary-2015/consumer-followup/REPORT.md": "b8cb6a9e16ebde546f4ed8abf8225b0d8884c356e9f6bf846f1e1565d684e1ea",
+    "results/2026-12-11/primary-2015/consumer-followup/resolutions.jsonl.gz": "cac4d793ec0f82ff4a293eb0ab95484c0181e5ab7bc52161df3e42d123e414d1",
+    "results/2026-12-11/primary-2015/consumer-followup/retained.jsonl.gz": "496659d9b0404a70f230debc15d38b1c12212abc45a59230f4020532fe0d6f43",
+    "results/2026-12-11/primary-2015/consumer-followup/sources.json": "26bafd7693562e5f0f624e03767d8c0e7f8db49300705bf3edfd29e11c54df24",
+    "results/2026-12-11/primary-2020/coronavirus-followup/Checked.lean": "3cd3619697437abef5a1a619bee9e6ce6dee914111f512c10d0076ecabd926b5",
+    "results/2026-12-11/primary-2020/coronavirus-followup/REPORT.md": "7c9ff63c9ab8ee0c84bcb49c2182ccf831b9f8bc213ae44d33f83b357fcfdd16",
+    "results/2026-12-11/primary-2020/coronavirus-followup/coverage.json": "168e7e43cfeec66e10b016fa694f50556bf4513c254e37828cbf9f853f9b33b8",
+    "results/2026-12-11/primary-2020/coronavirus-followup/resolutions.jsonl.gz": "cff14b6b7659c1b230f42b5aa4d704ccb526fb0c51dcdfa6d0e2e1573cdfee92",
+    "results/2026-12-11/primary-2020/coronavirus-followup/sources.json": "a854153b6cb19f035978964ca8be92722ca1b69435169efc0571d9b299d92bcb"
+  },
+  "outputs": {
+    "Checked.lean": "5168f5e84f63bf133abc3720905ee47ae71aec76fdd773b5f7ebf84a1cd38181",
+    "REPORT.md": "96c857c2cda93975c3797153978d4aff8b12a1c77edaf7a8f7c8761bbe9591ae",
+    "resolutions.jsonl.gz": "5ef5cdbe9df04632c4b7a432bdae7b9db9e347b2fd706f30dcd63f25a790d835"
+  }
+}

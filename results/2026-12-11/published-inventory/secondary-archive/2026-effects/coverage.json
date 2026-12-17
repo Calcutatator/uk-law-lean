@@ -1,0 +1,164 @@
+{
+  "audit_day": "2026-12-11",
+  "registrations": 2019,
+  "effect_rows": 4588,
+  "effect_pages": 11,
+  "effect_occurrences_in_feeds": 4588,
+  "overlapping_effect_occurrences": 0,
+  "effect_identities_with_different_captures": 0,
+  "completed_series": [
+    "nisr",
+    "ssi",
+    "uksi",
+    "wsi"
+  ],
+  "series_without_completed_feed": [
+    "ukmo"
+  ],
+  "registrations_with_completed_search": 2017,
+  "registrations_with_no_incoming_record": 1579,
+  "unlisted_effect_targets": [
+    "ssi/2026/3369"
+  ],
+  "with_effects": 438,
+  "incoming_types": {
+    "Sch. 15 para. 81(6)(a) renumbered as Sch. 15 para. 81(7)": 1,
+    "Sch. 15 para. 81(6)(b) renumbered as Sch. 15 para. 81(8)": 1,
+    "Sch. 15 para. 81(6)(c) renumbered as Sch. 15 para. 81(9)": 1,
+    "Sch. 15 para. 81(6)(d) renumbered as Sch. 15 para. 81(10)": 1,
+    "Sch. 15 para. 81(6)(e) renumbered as Sch. 15 para. 81(11)": 1,
+    "Sch. 15 para. 81(6)(f) renumbered as Sch. 15 para. 81(12)": 1,
+    "applied": 2,
+    "applied in part (with modifications) by S.I. 2023/35, Sch. 2 para. 2 (as substituted)": 1,
+    "bracket inserted": 2,
+    "bracket omitted": 1,
+    "ceased to have effect": 2,
+    "ceases to have effect": 152,
+    "cesaes to have effect": 2,
+    "coming into force": 4037,
+    "comma inserted": 1,
+    "excluded": 1,
+    "excluded by S.I. 2015/1969, reg. 13(4) (as amended)": 1,
+    "excluded by S.S.I. 2026/69, reg. 4A(5)-(7) (as inserted)": 1,
+    "expired": 1,
+    "extended (British territories) (with modifications)": 1,
+    "inserted": 30,
+    "modified": 1,
+    "modified by S.I. 2015/1969, reg. 5(10) (as amended)": 1,
+    "omitted": 11,
+    "revoked": 80,
+    "space inserted": 1,
+    "substituted": 24,
+    "substituted for art. 20": 1,
+    "substituted for reg. 16(1)": 1,
+    "substituted for reg. 3(2)(a)(b)": 1,
+    "substituted for reg. 4(2)(b)": 1,
+    "substituted for reg. 8": 1,
+    "substituted for reg. 8A(4)": 1,
+    "substituted for sch. 1": 1,
+    "superseded": 1,
+    "word and semicolon substituted for full stop": 1,
+    "word inserted": 5,
+    "word omitted": 7,
+    "word substituted": 35,
+    "word substituted for semi-colon": 1,
+    "words in reg. 5(8) renumbered as reg. 5(8)(a)": 1,
+    "words inserted": 44,
+    "words omitted": 15,
+    "words renumbered": 1,
+    "words renumbered as art. 2(1)": 1,
+    "words revoked": 1,
+    "words substituted": 109
+  },
+  "removal_readings": {
+    "targetNeedsReview": 3,
+    "wholeRemovalRecordedByDay": 9,
+    "provisionRemoval": 23,
+    "wholeRecordNeedsReview": 162,
+    "futureOrProspectiveRecord": 49
+  },
+  "items_with_whole_removal_recorded": 9,
+  "original_dates": {
+    "candidate_instruments": 282,
+    "bulk_text_records": 0,
+    "instruments_with_any_day": 108,
+    "instruments_with_official_made_day": 108,
+    "instruments_with_only_ocr_day_evidence": 0,
+    "instruments_with_verified_making_day": 281,
+    "clauses": 124,
+    "clauses_with_clock_time": 0,
+    "clauses_with_cessation_day": 0,
+    "states": {
+      "no_supported_self_commencement_statement": 158,
+      "one_calendar_day": 108,
+      "wording_without_resolved_calendar_day": 16
+    },
+    "expression_types": {
+      "daysAfterMaking": 12,
+      "namedDay": 96,
+      "unresolved": 16
+    },
+    "issues": {
+      "unresolvedWording": 16
+    }
+  },
+  "original_xml_instruments": 282,
+  "whole_original_cessation_days": 0,
+  "bulk_start_evidence": {
+    "wording_without_resolved_calendar_day": 252,
+    "one_calendar_day": 848,
+    "no_supported_self_commencement_statement": 688,
+    "calendar_day_with_other_evidence_to_review": 4
+  },
+  "source_sha256": {
+    "official_effects_capture": "1f9796dbe1fb43fade23f088c49564df16c5ef83d46d7c302e52e4629f77a387",
+    "bulk_date_readings": "d76afe2994778f497983db8e50374ffaaa787c82fba7c5ab1eaba495035f3e74",
+    "registrations": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+    "recovered_originals": "044186d7fa71e97499a1613c68eaa85b974d73d15653db0ef45d6994d7c5409f",
+    "reviewed_originals": "e79d9e9aa5c53695b60388468e70dbcc52955b3fbb16de67bb9107abd053b7a2",
+    "additional_originals": "b2143d480932342049f16fb550fa50f8c7b06b0c061906f84a2f42e92f4990ec"
+  },
+  "model_sha256": "6559349ccb478458bb68e51660207ad86ed99aed4bb9d0ed3d656f067c87e363",
+  "proofs": {
+    "Items0001.lean": "d10a4153169ff827d3da260b68485bef5d119c9e89a025513b7c7ea67b9b94b2",
+    "Items0002.lean": "583d7869322f67b96e210aa60699f4829e0333e97a10dfc21603fab2a8c6475b",
+    "Items0003.lean": "b9f00884833752a6dfe47285d93ce9dced5e4f5efb9d3bdedfe814c5d4a37c2c",
+    "Items0004.lean": "ad61d191f4ce6f9da84479b283686234c8142af7ab5abb695c3ac6e4c0689abc",
+    "Items0005.lean": "230ff750455a25330375d1996d573180846f4289ae1389e90d11b7bfe4d9aca7",
+    "Items0006.lean": "cbdf0c6b6e9d91e2281dcdb9d9ededec41560b4852bb33f0c66574df78a6a7a1",
+    "Items0007.lean": "edc557ff128df1665de89df43a2fc7f6962264d12c23ebaca6ee32794ff71438",
+    "Items0008.lean": "1f5609232fe392a041025f19b2cefd9a904bd966dcc4efcf8e3df966af7c6371",
+    "Items0009.lean": "911498f76302fddd59f1724784de7c1d0f49f4c694003bd48a958b238d41c6e3",
+    "Items0010.lean": "6bc465e4f374f4ae456b13a924bc4c8f92b3d037ba3ac98f40cb4cd22eaa805d",
+    "Items0011.lean": "7cfdd09cb878c727fcb4c6e21191d2074aceda6bd8b1872bf7f74326fbf51102",
+    "Items0012.lean": "c3f7d8bd97b7d47a63586e2f9799cd37a9ee29fd426260817851cf917c8ca2fa",
+    "Items0013.lean": "7c2bfa67735dc33de1e8dba0fea9a0d0128963aa5558bca13bc57cc24b817105",
+    "Items0014.lean": "e27ef29d1db8f6a3f935977d9df661e8010594c1189c7d77b6255546acbecd19",
+    "Items0015.lean": "dc32d003aa2f044164e2ae7101122ab90f1f85e27eeabf2d8a245733f7670ee8",
+    "Items0016.lean": "70d04f2d1469592d8fab87be5baa55c436b2eb023d65951be33cf0c02237e9f4",
+    "Items0017.lean": "20e835762fa90ee915287ab4a00387b2454c760eab8d210fdc67cd14f8169756",
+    "Items0018.lean": "a759772f7ad82be986a6bc5a7d3e5a5385be25fcde8b6c51e90bb70f66038717",
+    "Items0019.lean": "0b4e82dc134cd402a93cbe1d06fae234572a6627f9b588129370a5ca6a2e327d",
+    "Items0020.lean": "241c04e8801a8b20ff666cf3fd8774b8f89824fbcf631315144fbdf0e66b309f",
+    "Items0021.lean": "3f22c286d8d4558d19dc90389f6b53783c492c471a8db94e3ac7262cae3a7985",
+    "Items0022.lean": "0057e2b3ea84c77cbe93ef57e25a618e2179b74ecfeb12e7a70d0921757c6bda",
+    "Removals0001.lean": "1178d31a76a135282f12f3a53b6502bc3be55cb6d74a2efa7bb309eb5127d547",
+    "Removals0002.lean": "838c621a800ba9206ee96950fa7976859b828a7abd53a23b959778b09832c5d9"
+  },
+  "original_date_proofs": [
+    {
+      "file": "Dates0000.lean",
+      "sha256": "0f3efa6ff712811fd2597818b00a6d822715d8a5262d627f9c5b01209546e72a",
+      "checks": 107,
+      "first_index": 0,
+      "last_index": 106,
+      "clause_readings": 124
+    }
+  ],
+  "ledger_sha256": {
+    "incoming-effects.jsonl.gz": "0e6ee3b12d5f6ab82836d45506730f3fc118974da06cc36417aa6eabd90d6ea2",
+    "instruments.jsonl.gz": "4caa02496e6392cd492f9d44d7f9f41cf531067854c05240bf25e720e823154c",
+    "original-date-proof-inputs.jsonl.gz": "cf08fd3a204fef9e2a694cdad08b9595eedd055f4521c2e6ad19e1a42bfe7bc4",
+    "original-date-readings.jsonl.gz": "d239bf4b9a4202ace8d6a1b9f6deebfe5ec7bb491c0d11a1fa1a2ac56ec26de4"
+  }
+}

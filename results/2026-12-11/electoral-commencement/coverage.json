@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-12-11",
+  "counts": {
+    "bulk_candidate_items": 672,
+    "bulk_candidate_rows": 787,
+    "bulk_items_with_supported_event_clauses": 506,
+    "bulk_supported_event_clause_recordings": 631,
+    "bulk_text_issues": {
+      "no_supported_election_commencement": 277,
+      "mismatched_title": 4
+    },
+    "official_whole_made_items": 70,
+    "official_event_orders": 59,
+    "official_event_clauses": 91,
+    "official_total_appointment_clauses_in_event_orders": 148,
+    "official_articles_in_event_orders": 268,
+    "official_paragraphs_checked_in_split_articles": 4,
+    "official_purpose_readings_for_event_orders": {
+      "day": 640,
+      "needs_ordinary_day": 13,
+      "needs_purpose": 160,
+      "needs_subdivision": 3
+    },
+    "official_event_orders_with_open_wording": 0,
+    "official_other_orders_with_open_wording": 0,
+    "commencement_year_changes_checked": 9,
+    "election_schedule_year_changes_outside_model": 3,
+    "revoked_before_start_effects": 42,
+    "revised_text_crosschecks": 4,
+    "revised_text_crosschecks_matching": 4
+  },
+  "checks": {
+    "amendments": {
+      "checks_referenced": 70,
+      "distinct_checks": 14
+    },
+    "bulk": {
+      "checks_referenced": 1262,
+      "distinct_checks": 63
+    },
+    "calendar": {
+      "checks_referenced": 11,
+      "distinct_checks": 11
+    },
+    "official": {
+      "checks_referenced": 1086,
+      "distinct_checks": 1005
+    }
+  },
+  "kernel_batches": {
+    "amendments-000.lean": "1272579f0aa6d406b633cda04b652e532199c315d1431f9bd93ac579360ddc69",
+    "bulk-000.lean": "9dec4e1f01f34ce26f1a5a7c4f7bc6155f53c45332bd36732270c75f0e21cfc4",
+    "calendar-000.lean": "e9177c28c4da267a72a312617c4bd4c9fef7dd148a5ada689025700bcde1822d",
+    "official-000.lean": "bf6fa2a494b59cc3b597bd7f7fef8dc8c56a7f489549aeac0b6513551940c9f2",
+    "official-001.lean": "8b4b350543734667c85dc748a4cbf869bc88fd12e0637974733f7ababc05a40a",
+    "official-002.lean": "6356a41a1f9949e423d92178debd48bcaa3d28034516963083fc474dba8097bf",
+    "official-003.lean": "b927f93d34c1ac1f733fb3b4ab0ccf35ac9002fbe9eb4e7f19dc6ca0e8b5f16e",
+    "official-004.lean": "71d7077e90f583d6a5fecab319654fe18735741503295adbeae7e8606b244057",
+    "official-005.lean": "738a82a598462489d15c6fcff17e8cfe91a08e4624e043f31ba01b904719a335",
+    "official-006.lean": "6c5380722b8b7913fdef280b809032f5c76dc7a6cb3ef1f84ee64247ab67782d",
+    "official-007.lean": "0b95299be16c339b2197f3f65c6c4f4a8f8d1989e2aa0605cdd0baf419262be8",
+    "official-008.lean": "1f0b0841ed14b7d0384b12375b1c06064d8bc952c53b9d4b7ff0011eea078fda",
+    "official-009.lean": "2db6cd12832da5ef07e74bce540c8f9e7eb2b3f2d1c81680aae99d83cf0d3b9e",
+    "official-010.lean": "ec63d795938df576f9f149f2897da973a668904c666d6c35812a677da15b5ad6",
+    "official-011.lean": "1722959ba773d16febe97f153a8ba3c3cbf1bd8be35cd107289ce93ee949df87",
+    "official-012.lean": "eb214c1d2456d7fc1b35086a9919f41e80f740ccb460a5912d249f6016523a99",
+    "official-013.lean": "5d000919e655a3d00ba0b97328d889b9e25a919c98061c7e4f017bf8a1365abb",
+    "official-014.lean": "2973d067458c0936bdf1b1aad38f7c62fc061ba4b337dd24ff81d7f7f68dc0bc"
+  },
+  "scope_is_complete": false,
+  "current_force_classified": false,
+  "rules": {
+    "UKLaw/Core.lean": "79f42d3dbbf74cc8963515044a973dbeeacd8d30629391748bc464948541642c",
+    "UKLaw/Interpretation/EventCommencement.lean": "d8e5f0692d38eb90bcf3261c9f7d74ad1d4a56dba1af0e4691ad1857b7284b8b",
+    "UKLaw/Interpretation/InstrumentDates.lean": "98871849bfafbb39414aa70f77e8f848f93efb771aa2440afed71bad27d6224d",
+    "audit/event_commencement.py": "8a3da164fdfbff366f50949fcec982e2282c96b4b5bb2835bcb267265ef8c741",
+    "audit/electoral_commencement.py": "1f7c4dfcc4f18f02b99f31896ce368b70516831a74f8a6edd1ed392ce3083436",
+    "audit/instrument_dates.py": "a51a4230ec23c27288e52de06ba0b29c0823f37ef77e86a38ac34c3a620c7140",
+    "audit/clml.py": "cd8c5f4902055258fd8690cabbb5b35fdaff90d845cd9f7b426fe6361a4aab13"
+  },
+  "inputs": {
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=0/data_0.parquet": "5c4e84b693b35097d111896cab48f29961285fb2bf95eefe240c130a020f985d",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=1/data_0.parquet": "9d8443d69c28343830df0e87abccfe42481c1910e20f504d53d88981c7806773",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=10/data_0.parquet": "a0a500af9176821ba3700e558f9d0d8f64af876aae5fb4bb5f28b4617de518d1",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=11/data_0.parquet": "3fbc79bc3a869c75e0fc04187041c7bd75c87fcb1a7c18ac1edb9308baa8d5ec",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=12/data_0.parquet": "858cddbec048b32e748c41d81116c317eec1ebb0f31949a3da00f22dd2fc4d7a",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=13/data_0.parquet": "d5db001e9d981c166e9cc90826d2f4401bd022482f4afb1b44ba6329157825ec",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=14/data_0.parquet": "c0d41bdb6cf2fe2fe3c8acce47c034fa8f30b73953a88be2766bfcf91e597b9f",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=15/data_0.parquet": "3b0a9210478b1d99ce1655549c055f5eda9b837c71dd8eec14acf9fe05533304",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=16/data_0.parquet": "34b566a2366491eaad3a7a2af0b1d22ab55445aa30b4052c96b5e539ad57c523",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=17/data_0.parquet": "e63bd004a16a99de1d30449c4e27a0e8535faf3de37c8e5a80f590a6a47724ee",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=18/data_0.parquet": "153c2758181b221b5a996e64f5ff77002b993785db4fae71eaf6c3e5a5203877",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=19/data_0.parquet": "771c7fed79b8cb52f865e58769150aa3b8482ef1c469dfc43bf4622ce61e6ffd",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=2/data_0.parquet": "2870d219ace72583766e4265d4ed92de4f048264492211dbac49afe66ff9b778",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=20/data_0.parquet": "65d370034148da59d3a753b946e14c3ee52e3ed1257b7f3d63aae43cc6b54136",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=21/data_0.parquet": "6620ff37b7991b485a7a488c77dc2c0f22645f8d4031cc1173b6da0d173fb762",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=22/data_0.parquet": "c79dc88f98d8c98357ae970dc63e1fe000bf2df65d39de522cb751aa48da447f",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=23/data_0.parquet": "ca7dc767b7dca09e82cab801e1ac06c966ec29739f785a25f2f94a3224f0b4c2",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=24/data_0.parquet": "3f2aa5410ff8f768cf18e49fe62595ca82b403935bfeddc7bd018af2d81815fc",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=25/data_0.parquet": "2c9cbcc210e45879d9019672b691ac2992e24d73c0db0b257bae3985a3213b88",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=26/data_0.parquet": "41d93d29204f6dc12bc5fdbdea90e5ce0dda154fefbfa0c86828ee33752934b6",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=27/data_0.parquet": "bd4125524099972fb3d13364f8b00875b3f7b9bfad8cdf644f9bbb9ef08a9a99",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=28/data_0.parquet": "1812c2c0e57e2b1ef383360b43dbbf21629a6aecf3bd7ce2bc4066f799b6bf71",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=29/data_0.parquet": "838f34d06a1df2b33fd006f1bd263d8f075f2d21d980353476411843de9e1915",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=3/data_0.parquet": "2c03f1fa920e84086817d0ab8ecb3f69cb5529576c2f0daad38a59030c228453",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=30/data_0.parquet": "74243e3d93d5290244c1d1d831796eb7cd08c99db9212624d6a1559a0628a345",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=31/data_0.parquet": "12243e9985d8e8e7605828bb12d72d6db324db2118908fbc042cc6ec2ab668e4",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=32/data_0.parquet": "e11aaefc8c372d80b282b69dc3fdc7ffd4fa59a057bc56e5ed70496984ee6a55",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=33/data_0.parquet": "e7ac6cdbb83d7dac082078395ad69b144036dbfab9a2b43b17942a1cbedb9957",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=34/data_0.parquet": "4d67aa0eb41e9e8f79dc31da239f451feea9d5070287f0ab9b300a83a837fb79",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=35/data_0.parquet": "31987c38d3c13a701f270182156e5a7acef40d88565d7ac92ffd7daf21ae03d4",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=36/data_0.parquet": "0f147bfcb4e037e67cbd78b564ec7c07c361de30f736ba55d8f1ca4db5756542",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=37/data_0.parquet": "69295be31bf14ea8100cb2071e66415ba302e58b0762adc7d4c30bf0083c1d6e",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=38/data_0.parquet": "876bd3e86d7d01588a468c2b3041af84a454c876ec5ec0e69b162deb5876fbfa",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=39/data_0.parquet": "3db20a81feb9098537e9fc533aa74bea81a5303fd6fbc1c78a1fd46a50256058",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=4/data_0.parquet": "ac32dbe8db14a0cab71a9e7435ec68b29faaeda28ab959da2bfdaead01dedaa6",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=5/data_0.parquet": "2bccd43145b19b42528708b815dd43e5b66d14e0c90d88361f7b1c7ff559cbc7",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=6/data_0.parquet": "86eb622acbf69adfe9022a9804ada6305d77bd3c3a5cffac274561390b11dbdc",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=7/data_0.parquet": "8d1e1ac08f558c7762405ac9dcdd42aa254168a369697c1184aeab44d53efe88",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=8/data_0.parquet": "00d0655bd4dcf7f10dbf011bcc1c4058edf341f4c48e4c8142ed61b9b717e8c3",
+    ".audit-cache/uk-verification-2026-12-11/shards/shard=9/data_0.parquet": "f85cd3640cc32a00473e156ce7135b9abaa0976bd01b6299d7960c3a70578ecc",
+    ".audit-cache/uk-verification-2026-12-11/corpus.duckdb": "d6c31062dd84e0e85b899f4c43851b20e3de46dbc09a2c6310aecb799bf90252"
+  },
+  "outputs": {
+    "source-receipts.json": "991660914895c5e88395fab70ccab06f002bdc4728e6aa30efa86bd18dececb3",
+    "bulk-candidates.jsonl.gz": "7f0f847ae144f3d25675de3dbd68ac4a68ff6470039fbb670e8d9300e26a9785",
+    "official-readings.json": "1283ffe1cd342b3275cf0b6941d843bf38ea7a7257db1404291f0a99c642b4f9"
+  }
+}

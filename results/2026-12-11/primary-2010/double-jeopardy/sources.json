@@ -1,0 +1,640 @@
+{
+  "owner": "asp/2010/13",
+  "address": "asp/2010/13/section/145/2/c",
+  "as_of": "2026-12-11",
+  "territory": "S",
+  "finding": "revisedEditionNumberingError",
+  "original": [
+    [
+      "i",
+      "2",
+      "3"
+    ],
+    [
+      "ii",
+      "3",
+      "4"
+    ]
+  ],
+  "insertion": [
+    "iii",
+    "3A",
+    "4A"
+  ],
+  "expected": [
+    [
+      "i",
+      "2",
+      "3"
+    ],
+    [
+      "ii",
+      "3",
+      "4"
+    ],
+    [
+      "iii",
+      "3A",
+      "4A"
+    ]
+  ],
+  "shown": [
+    [
+      "i",
+      "2",
+      "3"
+    ],
+    [
+      "ii",
+      "3",
+      "4"
+    ],
+    [
+      "ii",
+      "3A",
+      "4A"
+    ]
+  ],
+  "versions": {
+    "2011-06-06": {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-06-06/data.xml",
+      "sha256": "bdf9463f7d77944506cf62493f7bed1dd88f4bbcfe890881d7fa566aad27601a",
+      "limbs": [
+        [
+          "i",
+          "2",
+          "3"
+        ],
+        [
+          "ii",
+          "3",
+          "4"
+        ]
+      ],
+      "version_start": "2011-06-06"
+    },
+    "2011-11-27": {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-11-27/data.xml",
+      "sha256": "165f68d253eedec31c7fbbaf8606bf33c56d750bf1bb65fd9fa17df612fe180c",
+      "limbs": [
+        [
+          "i",
+          "2",
+          "3"
+        ],
+        [
+          "ii",
+          "3",
+          "4"
+        ]
+      ],
+      "version_start": "2011-06-06"
+    },
+    "2011-11-28": {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-11-28/data.xml",
+      "sha256": "74200604a1da941ec0308da52129a776b179112771790f0d55919783d3e9c8bf",
+      "limbs": [
+        [
+          "i",
+          "2",
+          "3"
+        ],
+        [
+          "ii",
+          "3",
+          "4"
+        ],
+        [
+          "ii",
+          "3A",
+          "4A"
+        ]
+      ],
+      "version_start": "2011-11-28"
+    },
+    "2026-12-11": {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/2026-12-11/data.xml",
+      "sha256": "2fa8eb406da5cee360128d8d9607ffa1c2787786bfb7145bc34ec5dcc3afdfe0",
+      "limbs": [
+        [
+          "i",
+          "2",
+          "3"
+        ],
+        [
+          "ii",
+          "3",
+          "4"
+        ],
+        [
+          "ii",
+          "3A",
+          "4A"
+        ]
+      ],
+      "version_start": "2011-11-28"
+    }
+  },
+  "commentary": "S. 145(2)(c)(iii) and word inserted (28.11.2011) by Double Jeopardy (Scotland) Act 2011 (asp 16) , s. 17(3) , Sch. para. 22(a)(ii) ; S.S.I. 2011/365 , art. 3",
+  "change_id": "key-42dae4b094586ec83f85840ad3ed8d43",
+  "inserted_address": "http://www.legislation.gov.uk/id/asp/2010/13/section/145/2/c/iin1",
+  "prints": {
+    "asp/2010/13": {
+      "url": "https://www.legislation.gov.uk/asp/2010/13/pdfs/asp_20100013_en.pdf",
+      "sha256": "555d9b3be1415ca11aad55315dc26c95655792fcd457fbdff33aa7995d617639",
+      "printed_page": 165,
+      "pdf_page": 174,
+      "limbs": [
+        [
+          "i",
+          "2",
+          "3"
+        ],
+        [
+          "ii",
+          "3",
+          "4"
+        ]
+      ],
+      "resources": "https://www.legislation.gov.uk/asp/2010/13/resources",
+      "resources_sha256": "71cee40d74900cfb2db44c33bf61ac0232a2774949b1a4b5eac2bfe037ff20b8",
+      "listed_correction_slips": 0
+    },
+    "asp/2011/16": {
+      "url": "https://www.legislation.gov.uk/asp/2011/16/pdfs/asp_20110016_en.pdf",
+      "sha256": "8f96e41d582fde9506f62296de205b05163dffb9f63c610de4cb39fbaaf60707",
+      "printed_page": 20,
+      "pdf_page": 21,
+      "limbs": [
+        [
+          "iii",
+          "3A",
+          "4A"
+        ]
+      ],
+      "resources": "https://www.legislation.gov.uk/asp/2011/16/resources",
+      "resources_sha256": "be680c3a5f744cad0d917cc180ba2c78350a19b7ef9ba205317af993554162a5",
+      "listed_correction_slips": 0
+    }
+  },
+  "authorities": {
+    "asp/2010/13": {
+      "section/201/2/b": "different provision for different purposes or different areas.",
+      "section/206/1": "The provisions of this Act, other than this section and sections 201, 202, 204 and 205, come into force in accordance with provision made by order by the Scottish Ministers."
+    },
+    "asp/2011/16": {
+      "section/13/2": "After section 140 (review of ruling under section 139) insert—",
+      "section/15/1": "The Scottish Ministers may by order made by statutory instrument make such provision as they consider necessary or expedient for transitional, transitory or saving purposes in connection with the coming into force of section 13 or paragraphs 17 to 34 of the schedule.",
+      "section/16": "The schedule, which makes amendments of enactments consequential on the provisions of this Act, has effect.",
+      "section/17/3": "This Act, except this section, comes into force on such day as the Scottish Ministers may, by order made by statutory instrument, appoint.",
+      "schedule/paragraph/17": "Part 6 of the Criminal Justice and Licensing (Scotland) Act 2010 (asp 13) is amended as follows.",
+      "schedule/paragraph/22": "In section 145 (application for section 145 order: determination)—",
+      "schedule/paragraph/22/a": "in subsection (2)(c)—",
+      "schedule/paragraph/22/a/i": "omit “or” immediately following sub-paragraph (i), and",
+      "schedule/paragraph/22/a/ii": "after sub-paragraph (ii) insert"
+    }
+  },
+  "duties": {
+    "section/140A": "In sections 140B to 140F— “ 2011 Act ” means the Double Jeopardy (Scotland) Act 2011 (asp 16), “ 2011 Act proceedings ” means— an application under section 2(2), section 3(3)(b) or section 4(3)(b) of the 2011 Act to set aside a person's acquittal and grant authority for a new prosecution, an application under subsection (3) of section 11 of that Act to charge a person as mentioned in subsection (2) of that section, an application under subsection (3) of section 12 of that Act to charge, and prosecute anew, a person as mentioned in subsection (2) of that section, “ respondent ” means the person to whom the 2011 Act proceedings relate.",
+    "section/140B/4": "The prosecutor need not disclose under subsection (2)(b) anything that the prosecutor has already disclosed to the respondent.",
+    "section/140C/3": "The prosecutor need not disclose under subsection (2) anything that the prosecutor has already disclosed to the respondent.",
+    "section/140D/4": "The prosecutor need not disclose under subsection (3)(b) anything that the prosecutor has already disclosed to the respondent.",
+    "section/141/1": "This section applies where the conditions in subsection (2), (3) or (3A) are met.",
+    "section/141/3A/a": "by virtue of section 140B(2)(b), 140C(2) or 140D(3)(b) the prosecutor is required to disclose an item of information to a respondent,",
+    "section/141/3A/b": "the information is not likely to form part of the evidence to be led or relied on by the prosecutor in the proceedings, and",
+    "section/141/3A/c": "the prosecutor considers that subsection (4) applies.",
+    "section/141/4": "This subsection applies if disclosure of the item of information would be likely to cause a real risk of substantial harm or damage to the public interest.",
+    "section/141/5": "The prosecutor must apply to the court for an order under section 145 (a “section 145 order”).",
+    "section/142/8": "In this section and sections 143 to 145— “accused” includes— where subsection (5) of section 141 applies by virtue of the conditions in subsection (3) of that section being met, the appellant or other person to whom the prosecutor is required to disclose the item of information, and where subsection (5) of section 141 applies by virtue of the conditions in subsection (3A) of that section being met, the respondent, “ appellant ” has the meaning given by section 132. “respondent” has the meaning given by section 140A.",
+    "section/143/11": "In this section and sections 144 and 145, references to the accused's receiving a fair trial include—",
+    "section/143/11/b": "where subsection (5) of section 141 applies by virtue of the conditions in subsection (3A) of that section being met, references to the respondent receiving a fair hearing in the 2011 Act proceedings.",
+    "section/145/1/a": "the prosecutor applies for a section 145 order, and",
+    "section/145/1/b": "any application for a non-notification order or an exclusion order has been determined by the court.",
+    "section/145/2": "The court must—",
+    "section/145/2/a": "consider the item of information to which the application for a section 145 order relates,",
+    "section/145/2/b": "give the prosecutor and (if the court has not made an exclusion order) the accused the opportunity to be heard, and",
+    "section/145/2/d": "if the court determines that the conditions in subsection (3), (4) or, as the case may be, (4A) apply, determine whether subsection (5) applies.",
+    "section/145/4A/a": "that by virtue of section 140B(2)(b), 140C(2) or 140D(3)(b) the prosecutor is required to disclose an item of information to a respondent,",
+    "section/145/4A/b": "the information is not likely to form part of the evidence to be led or relied on by the prosecutor in the proceedings,",
+    "section/145/4A/c": "that if the item of information were to be disclosed there would be a real risk of substantial harm or damage to the public interest,",
+    "section/145/4A/d": "that withholding the item of information is not inconsistent with the respondent's receiving a fair hearing in the 2011 Act proceedings to which the item relates, and",
+    "section/145/4A/e": "that the public interest would be protected only if a section 145 order were to be made.",
+    "section/145/5": "This subsection applies if the court considers that the item of information could be disclosed or partly disclosed in such a way that—",
+    "section/145/5/a": "the condition in paragraph (c) of subsection (3), paragraph (c) of subsection (4) or, as the case may be, paragraph (c) of subsection (4A) would not be met, and",
+    "section/145/5/b": "the disclosure (or partial disclosure) would be consistent with the accused's receiving a fair trial.",
+    "section/145/6": "If the court considers that subsection (3), (4) or, as the case may be, (4A) (but not subsection (5)) applies, it may make a section 145 order preventing disclosure of the information.",
+    "section/145/7": "If the court considers that subsection (5) applies, it may make a section 145 order requiring the information to be disclosed or partly disclosed to the accused in the manner specified in the order.",
+    "section/145/8": "For the purposes of subsection (5) the ways in which the item of information might be disclosed or partly disclosed include in particular—"
+  },
+  "orders": {
+    "ssi/2011/178": {
+      "made": "2011-03-07",
+      "url": "https://www.legislation.gov.uk/ssi/2011/178/made/data.xml",
+      "sha256": "4b3a0d031240bf01cc55598bb37358059117fad23be8df7db02f0255383cffac",
+      "terms": {
+        "article-1-2": "2 In this Order— “the Act” means the Criminal Justice and Licensing (Scotland) Act 2010; “the 1982 Act” means the Civic Government (Scotland) Act 1982; “the 1995 Act” means the Criminal Procedure (Scotland) Act 1995; “the 2003 Act” means the Sexual Offences Act 2003; “the 2005 Act” means the Licensing (Scotland) Act 2005; “earlier proceedings” means— the proceedings to which the appellate proceedings relate; and in respect of which the first appearance of the accused or, as the case may be, the recording of a plea of not guilty against an accused charged on summary complaint is on or after 6th June 2011; “the first appearance of the accused” means where in a prosecution under solemn procedure— an accused appears for the first time on petition; or an accused appears for the first time on indictment (not having appeared on petition in relation to the same matter).",
+        "article-2": "2 1 The provisions of the Act specified in column1 of the Schedule (the subject matter of which is specified in column2 of the Schedule) come into force on the corresponding date specified in column3 of the Schedule. 2 Those provisions come into force for all purposes, unless otherwise specified in articles 3 to 10 or column 4 of the Schedule.",
+        "article-3": "3 Sections 141 to 149 of the Act are commenced for all purposes in respect of— a criminal proceedings in which— i the first appearance of the accused; or ii the recording of a plea of not guilty against an accused charged on summary complaint; is on or after 6thJune 2011; b appellate proceedings arising out of such criminal proceedings."
+      },
+      "preamble": "The Scottish Ministers make the following Order in exercise of the powers conferred by sections201(1) and (2) and 206(1) of the Criminal Justice and Licensing (Scotland) Act 2010.",
+      "day": "2011-06-06",
+      "schedule": [
+        [
+          "Section 141",
+          "Application for section 145 order",
+          "6th June 2011",
+          ""
+        ],
+        [
+          "Section 145",
+          "Application for section 145 order: determination",
+          "6th June 2011",
+          ""
+        ]
+      ],
+      "scope": "subjectToArticle3"
+    },
+    "ssi/2011/365": {
+      "made": "2011-10-25",
+      "url": "https://www.legislation.gov.uk/ssi/2011/365/made/data.xml",
+      "sha256": "81c1e848d466b7066a4392641b82d64ad789af5a0b802e30623d37e7bf40d2c4",
+      "terms": {
+        "article-1": "1 This Order may be cited as the Double Jeopardy (Scotland) Act 2011 (Commencement and Transitional Provisions) Order 2011 and comes into force on 28th November 2011.",
+        "article-2-1": "1 In this Order— “the 2011 Act” means the Double Jeopardy (Scotland) Act 2011; “the 2010 Act” means the Criminal Justice and Licensing (Scotland) Act 2010; “the first appearance of the respondent”, in relation to first proceedings, means— where the proceedings were under solemn procedure— the respondent’s first appearance on petition; or the respondent’s first appearance on indictment (the respondent not having appeared on petition in relation to the same matter); where the proceedings were under summary procedure, the recording of a plea of not guilty; “the original offence” has the meanings respectively given, in relation to 2011 Act proceedings, by sections 2(1), 3(1), 4(1) or 11(1)(a) of that Act; and in relation to section 12 of the 2011 Act, means the offence of which the respondent has been acquitted or convicted of on indictment or complaint.",
+        "article-3": "3 The provisions of the 2011 Act, in so far as not already in force, come into force on 28thNovember 2011.",
+        "article-4": "4 1 This article applies where, in relation to 2011 Act proceedings, the first appearance of the respondent in the first proceedings was before 6th June 2011. 2 Sections 140B to 140F of the 2010 Act have effect, for the purposes of determining whether information falls within section 140B(3), as if the provisions of Part 6 of the 2010 Act mentioned in section 140B(3)(a) to (c) had applied to the first proceedings.",
+        "article-5": "5 1 This article applies where, in relation to 2011 Act proceedings, the respondent was convicted or acquitted of the original offence before 28th November 2011. 2 Sections 140B(4), 140C(3) and 140D(4) of the 2010 Act apply subject to the modification that the prosecutor need not disclose information already disclosed only where to do so would be consistent with the respondent receiving a fair hearing."
+      },
+      "preamble": "The Scottish Ministers make the following Order in exercise of the powers conferred by sections15(1) and 17(3) of the Double Jeopardy (Scotland) Act 2011 and all other powers enabling them to do so.",
+      "day": "2011-11-28",
+      "scope": "remainder"
+    }
+  },
+  "feeds": {
+    "asp/2010/13": {
+      "path": "/changes/affected/asp/2010/13/data.feed",
+      "total_reported": 519,
+      "unique_entries": 519,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100",
+          "sha256": "4ab63cd8e3e6046ad567f0ddefb82a3995196b2a507aa841260bf1e8ecca2b0d",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T19:00:00.364025Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "c8aea431b45da6a7532e5b329b271d72c15209ca204276e88636ab4fd617f33c",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T19:00:04.724937Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "35617fd34196825a41435ac442a58ffa13025482f0e7ff19292c6ca58a15be13",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-12T19:00:09.761432Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "e55100ec27db40d3694ed66df2d54b7ec33f42f5900e4f54eb5fe63b55eada9b",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-12T19:00:14.748953Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "955b8f42de958dd6cc901f40b1662d18769e15f3dbc137f2e1a4bc7ff60d6a27",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-12T19:00:19.757515Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "a8ddf6d98382cd39381f6932c4a157039c1e989cf812b65e7d815d20b3e9449c",
+          "start": 501,
+          "entries": 19,
+          "updated": "2026-12-12T19:00:24.75937Z",
+          "effect_entries": 19
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "asp/2011/16": {
+      "path": "/changes/affected/asp/2011/16/data.feed",
+      "total_reported": 54,
+      "unique_entries": 54,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/asp/2011/16/data.feed?results-count=100",
+          "sha256": "ef36cceedfec1b0f109c766e7a3fcd5b0ece12f2d9ccff6d9be8d03c536fdc11",
+          "start": 1,
+          "entries": 54,
+          "updated": "2026-12-12T17:17:21.437593Z",
+          "effect_entries": 54
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "ssi/2011/178": {
+      "path": "/changes/affected/ssi/2011/178/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2011/178/data.feed?results-count=100",
+          "sha256": "6bba313b26814d7ba3d181de44173ded241e3b293b3de2d6867d1de63075fccc",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T19:11:54.128748Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "ssi/2011/365": {
+      "path": "/changes/affected/ssi/2011/365/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2011/365/data.feed?results-count=100",
+          "sha256": "e064459f173031ffc24c942e3db152f40dcc745ac42b8a4a9108ea8d34bde8d3",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T18:13:41.579076Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "selected_effects": {
+    "asp/2010/13": {
+      "unapplied_elsewhere": [
+        "s. 117(1)",
+        "s. 117(1)(c) and word",
+        "s. 117(2)",
+        "s. 117(2)",
+        "s. 117(2)",
+        "s. 118(2)",
+        "s. 121(1)",
+        "s. 121(1)(ba)",
+        "s. 121(2)",
+        "s. 121(2)(b)",
+        "s. 122(1)",
+        "s. 122(2)",
+        "s. 123(3)",
+        "s. 123(3)"
+      ],
+      "selected": [
+        {
+          "id": "key-01fedf7562d85e2be4b320e108670d94",
+          "affected_label": "s. 140A-140F and cross-heading",
+          "affecting_label": "s. 13(2)",
+          "affecting_act": "asp/2011/16",
+          "type": "inserted"
+        },
+        {
+          "id": "key-74c4d46a835f4337e5e8adfbb238ae15",
+          "affected_label": "s. 141",
+          "affecting_label": "art. 2 Sch.",
+          "affecting_act": "ssi/2011/178",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-d41ca0e61df04aafa8943618c6931e26",
+          "affected_label": "s. 141(1)",
+          "affecting_label": "Sch. para. 19(a)",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        },
+        {
+          "id": "key-35ab602d4c8e6452ed22941b7f8ec5d8",
+          "affected_label": "s. 141(3A)",
+          "affecting_label": "Sch. para. 19(b)",
+          "affecting_act": "asp/2011/16",
+          "type": "inserted"
+        },
+        {
+          "id": "key-27d3aa4ca51ae96a853365a47cbe9902",
+          "affected_label": "s. 142",
+          "affecting_label": "art. 2 Sch.",
+          "affecting_act": "ssi/2011/178",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-b51f636060b833d37abc00d3d760d244",
+          "affected_label": "s. 142(2)",
+          "affecting_label": "Sch. para. 20(a)",
+          "affecting_act": "asp/2011/16",
+          "type": "words inserted"
+        },
+        {
+          "id": "key-8d15318178e916ce8ce5440a608e334b",
+          "affected_label": "s. 142(8)",
+          "affecting_label": "Sch. para. 20(b)",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        },
+        {
+          "id": "key-8af073328f5497259364fef102fca578",
+          "affected_label": "s. 143",
+          "affecting_label": "art. 2 Sch.",
+          "affecting_act": "ssi/2011/178",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-deb27018f8c13f7d4b71a3aec4afdc39",
+          "affected_label": "s. 143(11)",
+          "affecting_label": "Sch. para. 21",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        },
+        {
+          "id": "key-e12f962148fb4f1540e33c47c6912754",
+          "affected_label": "s. 144",
+          "affecting_label": "art. 2 Sch.",
+          "affecting_act": "ssi/2011/178",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-298cb5145152bb6f02bfd61bd523949a",
+          "affected_label": "s. 145",
+          "affecting_label": "art. 2 Sch.",
+          "affecting_act": "ssi/2011/178",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-42a47669c289eecbc698795d4718e62b",
+          "affected_label": "s. 145(2)(c)",
+          "affecting_label": "Sch. para. 22(a)(i)",
+          "affecting_act": "asp/2011/16",
+          "type": "word omitted"
+        },
+        {
+          "id": "key-42dae4b094586ec83f85840ad3ed8d43",
+          "affected_label": "s. 145(2)(c)(iii) and word",
+          "affecting_label": "Sch. para. 22(a)(ii)",
+          "affecting_act": "asp/2011/16",
+          "type": "inserted"
+        },
+        {
+          "id": "key-8e415078bb0133f3e6cd214d8aac09ca",
+          "affected_label": "s. 145(2)(d)",
+          "affecting_label": "Sch. para. 22(b)",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        },
+        {
+          "id": "key-a71eebc8cd81e4b14fb41732bd96db95",
+          "affected_label": "s. 145(4A)",
+          "affecting_label": "Sch. para. 22(c)",
+          "affecting_act": "asp/2011/16",
+          "type": "inserted"
+        },
+        {
+          "id": "key-218a168d366f8cfea4397e8753ef98d1",
+          "affected_label": "s. 145(5)(a)",
+          "affecting_label": "Sch. para. 22(d)",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        },
+        {
+          "id": "key-fa9268c9b28bc0dad0e49f78b82daf39",
+          "affected_label": "s. 145(6)",
+          "affecting_label": "Sch. para. 22(e)",
+          "affecting_act": "asp/2011/16",
+          "type": "words substituted"
+        }
+      ]
+    },
+    "asp/2011/16": {
+      "unapplied_elsewhere": [
+        "s. 4(1)",
+        "s. 4(3)(b)(ii)",
+        "s. 9(2)(za)",
+        "s. 9(2)"
+      ],
+      "selected": [
+        {
+          "id": "key-f45fbead2caa7f16f24064d95c9a5430",
+          "affected_label": "s. 13",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-46d1d3218861cd9c3849e912eee0b838",
+          "affected_label": "s. 16",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-3c081f680afd871b46440605bda65e34",
+          "affected_label": "sch. para. 17",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-045a3d23b9120d6e345264604d6a933a",
+          "affected_label": "sch. para. 18",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-6a1366a0f3e913415f6b035a6f97224f",
+          "affected_label": "sch. para. 19",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-1085b0a788d3b38f0788cece6567cbe4",
+          "affected_label": "sch. para. 20",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-684026d8f8ff2a5e937654ee098f18fe",
+          "affected_label": "sch. para. 21",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        },
+        {
+          "id": "key-f29392c5613b55afd21c7231880cfaf3",
+          "affected_label": "sch. para. 22",
+          "affecting_label": "art. 3",
+          "affecting_act": "ssi/2011/365",
+          "type": "coming into force"
+        }
+      ]
+    }
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/asp/2010/13/2026-12-11/data.xml": "2fa8eb406da5cee360128d8d9607ffa1c2787786bfb7145bc34ec5dcc3afdfe0",
+    "https://www.legislation.gov.uk/asp/2010/13/enacted/data.xml": "6694f61f19c7169273568fb717d8b483be198930c5a8e13e03fda4727655a016",
+    "https://www.legislation.gov.uk/asp/2010/13/pdfs/asp_20100013_en.pdf": "555d9b3be1415ca11aad55315dc26c95655792fcd457fbdff33aa7995d617639",
+    "https://www.legislation.gov.uk/asp/2010/13/resources": "71cee40d74900cfb2db44c33bf61ac0232a2774949b1a4b5eac2bfe037ff20b8",
+    "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-06-06/data.xml": "bdf9463f7d77944506cf62493f7bed1dd88f4bbcfe890881d7fa566aad27601a",
+    "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-11-27/data.xml": "165f68d253eedec31c7fbbaf8606bf33c56d750bf1bb65fd9fa17df612fe180c",
+    "https://www.legislation.gov.uk/asp/2010/13/section/145/2011-11-28/data.xml": "74200604a1da941ec0308da52129a776b179112771790f0d55919783d3e9c8bf",
+    "https://www.legislation.gov.uk/asp/2011/16/2026-12-11/data.xml": "7c94882ff809a3b8edaa0d88b96cdc7e904d1ab82f920dca70af10efdb5e6660",
+    "https://www.legislation.gov.uk/asp/2011/16/enacted/data.xml": "8f4441281f7a4ede7265f35bf3367b4d080d2c9035ed390c875a28b5a5fb7f42",
+    "https://www.legislation.gov.uk/asp/2011/16/pdfs/asp_20110016_en.pdf": "8f96e41d582fde9506f62296de205b05163dffb9f63c610de4cb39fbaaf60707",
+    "https://www.legislation.gov.uk/asp/2011/16/resources": "be680c3a5f744cad0d917cc180ba2c78350a19b7ef9ba205317af993554162a5",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100": "4ab63cd8e3e6046ad567f0ddefb82a3995196b2a507aa841260bf1e8ecca2b0d",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=2": "c8aea431b45da6a7532e5b329b271d72c15209ca204276e88636ab4fd617f33c",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=3": "35617fd34196825a41435ac442a58ffa13025482f0e7ff19292c6ca58a15be13",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=4": "e55100ec27db40d3694ed66df2d54b7ec33f42f5900e4f54eb5fe63b55eada9b",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=5": "955b8f42de958dd6cc901f40b1662d18769e15f3dbc137f2e1a4bc7ff60d6a27",
+    "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=6": "a8ddf6d98382cd39381f6932c4a157039c1e989cf812b65e7d815d20b3e9449c",
+    "https://www.legislation.gov.uk/changes/affected/asp/2011/16/data.feed?results-count=100": "ef36cceedfec1b0f109c766e7a3fcd5b0ece12f2d9ccff6d9be8d03c536fdc11",
+    "https://www.legislation.gov.uk/changes/affected/ssi/2011/178/data.feed?results-count=100": "6bba313b26814d7ba3d181de44173ded241e3b293b3de2d6867d1de63075fccc",
+    "https://www.legislation.gov.uk/changes/affected/ssi/2011/365/data.feed?results-count=100": "e064459f173031ffc24c942e3db152f40dcc745ac42b8a4a9108ea8d34bde8d3",
+    "https://www.legislation.gov.uk/ssi/2011/178/made/data.xml": "4b3a0d031240bf01cc55598bb37358059117fad23be8df7db02f0255383cffac",
+    "https://www.legislation.gov.uk/ssi/2011/365/made/data.xml": "81c1e848d466b7066a4392641b82d64ad789af5a0b802e30623d37e7bf40d2c4"
+  },
+  "dependencies": {
+    "UKLaw/Legislation/DoubleJeopardy2010.lean": "81684980fc6f7bc2a96ded9897e5f71f6e1ee40567af0e8748547f3a68dfd9e7",
+    "audit/double_jeopardy_2010.py": "874fdbc7f44c64943f3dbf063bd1ce938f74f57fc9d441d0b3166a930c6156b5",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/local_act_prints.py": "6449b032c9a85798efbbd0e57d443de08955c51cac0afb31c81bb64372bbe4dd",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297"
+  },
+  "proof_sha256": "21241dbffd044716994c4e918beea193ffba8fb95b7c59377f8d1a9bb55ab73e",
+  "report_sha256": "56731df285d4a64042ae1fe1540fa30664e56c79ffdc32c05d6351b1bd2457b1"
+}

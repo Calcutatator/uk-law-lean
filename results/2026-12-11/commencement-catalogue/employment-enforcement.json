@@ -1,0 +1,403 @@
+{
+  "as_of": "2026-12-11",
+  "parent": {
+    "url": "https://www.legislation.gov.uk/ukpga/2025/36/enacted/data.xml",
+    "sha256": "fb64f0f0b0696f7acdc3f39cf314487827d579f22a5b83e8b6411f4c3cbf196f"
+  },
+  "instruments": {
+    "uksi/2026/3": {
+      "capture": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/3/2026-12-11/data.xml",
+        "sha256": "15ab45f285cdce89aa2906e83b500dd916a05d8bb1e2ec14a80c726f5c338053"
+      },
+      "reviewed_flags": [
+        "regulation/2/34/a"
+      ],
+      "appointments": [
+        {
+          "clause": "regulation/2/34/a",
+          "date_clause": "regulation/2/1",
+          "expression": "dayAfterMaking",
+          "day": "2026-01-06",
+          "provision_citations": [
+            "section 151(1)"
+          ],
+          "included": [
+            "section/151/1"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "the query concerns one of the eleven listed definitions",
+              "holds": true,
+              "clauses": [
+                "regulation/2/34/a",
+                "regulation/2/34/a/i",
+                "regulation/2/34/a/ii",
+                "regulation/2/34/a/iii",
+                "regulation/2/34/a/iv",
+                "regulation/2/34/a/v",
+                "regulation/2/34/a/vi",
+                "regulation/2/34/a/vii",
+                "regulation/2/34/a/viii",
+                "regulation/2/34/a/ix",
+                "regulation/2/34/a/x",
+                "regulation/2/34/a/xi"
+              ]
+            }
+          ],
+          "territories": null,
+          "remainder": false,
+          "other_source_clauses": [],
+          "wording": {
+            "regulation/2/1": "The provisions of the 2025 Act specified in the following paragraphs come into force on the day after the day on which these Regulations are made.",
+            "regulation/2/34": "In section 151 (interpretation: general)—",
+            "regulation/2/34/a": "the following definitions in subsection (1)—",
+            "regulation/2/34/a/i": "“employee”,",
+            "regulation/2/34/a/ii": "“employer”;",
+            "regulation/2/34/a/iii": "“enactment”;",
+            "regulation/2/34/a/iv": "“enforcement function”;",
+            "regulation/2/34/a/v": "“enforcement officer”;",
+            "regulation/2/34/a/vi": "“the relevant day”;",
+            "regulation/2/34/a/vii": "“relevant labour market legislation”;",
+            "regulation/2/34/a/viii": "“statutory pay provision”;",
+            "regulation/2/34/a/ix": "“trade union”;",
+            "regulation/2/34/a/x": "“underpaid individual”;",
+            "regulation/2/34/a/xi": "“worker”;"
+          }
+        }
+      ]
+    },
+    "uksi/2026/323": {
+      "capture": {
+        "url": "https://www.legislation.gov.uk/uksi/2026/323/2026-12-11/data.xml",
+        "sha256": "8d6ff6f8f954c31617cd2978f7ea2f6eaecbf6ae995c4c91953400e7574f7dd3"
+      },
+      "reviewed_flags": [
+        "regulation/4/51"
+      ],
+      "appointments": [
+        {
+          "clause": "regulation/4/51",
+          "date_clause": "regulation/4/1",
+          "expression": "namedDay",
+          "day": "2026-04-07",
+          "provision_citations": [
+            "section 151"
+          ],
+          "included": [
+            "section/151"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "subject to the transitional provisions in regulation 7",
+              "holds": true,
+              "clauses": [
+                "regulation/4/1",
+                "regulation/7/1"
+              ]
+            },
+            {
+              "fact": "the query concerns the definition of “labour market offence”",
+              "holds": false,
+              "clauses": [
+                "regulation/4/51"
+              ]
+            }
+          ],
+          "territories": null,
+          "remainder": true,
+          "other_source_clauses": [],
+          "wording": {
+            "regulation/4/1": "The provisions of Part 5 of the 2025 Act (enforcement of labour market legislation) specified in the following paragraphs of this regulation come into force on 7th April 2026, subject to the transitional provisions in regulation 7.",
+            "regulation/4/2": "In this regulation— “specified labour market legislation” means the labour market legislation listed in paragraphs 1, 2, 13 to 20, 22 to 30, 33 and 34 of Part 1 of Schedule 7 to the 2025 Act.",
+            "regulation/4/51": "Section 151 (interpretation: general), in so far as not already in force, except that the definition of “labour market offence” is to be commenced only in so far as it relates to the specified labour market legislation.",
+            "regulation/7/1": "This regulation applies before section 6(1) of the 2025 Act comes fully into force.",
+            "regulation/7/2/a": "section 151(2)(e) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted—",
+            "regulation/7/2/b": "section 151(5)(d) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted—"
+          }
+        },
+        {
+          "clause": "regulation/4/51/labour-market-offence",
+          "date_clause": "regulation/4/1",
+          "expression": "namedDay",
+          "day": "2026-04-07",
+          "provision_citations": [
+            "section 151(1)"
+          ],
+          "included": [
+            "section/151/1"
+          ],
+          "excluded": [],
+          "requirements": [
+            {
+              "fact": "subject to the transitional provisions in regulation 7",
+              "holds": true,
+              "clauses": [
+                "regulation/4/1",
+                "regulation/7/1"
+              ]
+            },
+            {
+              "fact": "the query concerns the definition of “labour market offence”",
+              "holds": true,
+              "clauses": [
+                "regulation/4/51"
+              ]
+            },
+            {
+              "fact": "the query relates to the specified labour market legislation",
+              "holds": true,
+              "clauses": [
+                "regulation/4/2",
+                "regulation/4/51"
+              ]
+            }
+          ],
+          "territories": null,
+          "remainder": true,
+          "other_source_clauses": [],
+          "wording": {
+            "regulation/4/1": "The provisions of Part 5 of the 2025 Act (enforcement of labour market legislation) specified in the following paragraphs of this regulation come into force on 7th April 2026, subject to the transitional provisions in regulation 7.",
+            "regulation/4/2": "In this regulation— “specified labour market legislation” means the labour market legislation listed in paragraphs 1, 2, 13 to 20, 22 to 30, 33 and 34 of Part 1 of Schedule 7 to the 2025 Act.",
+            "regulation/4/51": "Section 151 (interpretation: general), in so far as not already in force, except that the definition of “labour market offence” is to be commenced only in so far as it relates to the specified labour market legislation.",
+            "regulation/7/1": "This regulation applies before section 6(1) of the 2025 Act comes fully into force.",
+            "regulation/7/2/a": "section 151(2)(e) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted—",
+            "regulation/7/2/b": "section 151(5)(d) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted—"
+          }
+        }
+      ]
+    }
+  },
+  "january_definitions": [
+    "employee",
+    "employer",
+    "enactment",
+    "enforcement function",
+    "enforcement officer",
+    "the relevant day",
+    "relevant labour market legislation",
+    "statutory pay provision",
+    "trade union",
+    "underpaid individual",
+    "worker"
+  ],
+  "section_151_definitions": [
+    "the Advisory Board",
+    "ancillary offence",
+    "business",
+    "employee",
+    "employer",
+    "employers’ association",
+    "enactment",
+    "enforcement function",
+    "enforcement officer",
+    "GCHQ",
+    "intelligence service",
+    "labour market offence",
+    "the liable party",
+    "LME order",
+    "LME undertaking",
+    "non-compliance with relevant labour market legislation",
+    "notice of underpayment",
+    "premises",
+    "the relevant day",
+    "relevant labour market legislation",
+    "respondent",
+    "statutory pay provision",
+    "subject",
+    "subordinate legislation",
+    "trade union",
+    "underpaid individual",
+    "worker"
+  ],
+  "specified_legislation": [
+    "schedule/7/paragraph/1",
+    "schedule/7/paragraph/2",
+    "schedule/7/paragraph/13",
+    "schedule/7/paragraph/14",
+    "schedule/7/paragraph/15",
+    "schedule/7/paragraph/16",
+    "schedule/7/paragraph/17",
+    "schedule/7/paragraph/18",
+    "schedule/7/paragraph/19",
+    "schedule/7/paragraph/20",
+    "schedule/7/paragraph/22",
+    "schedule/7/paragraph/23",
+    "schedule/7/paragraph/24",
+    "schedule/7/paragraph/25",
+    "schedule/7/paragraph/26",
+    "schedule/7/paragraph/27",
+    "schedule/7/paragraph/28",
+    "schedule/7/paragraph/29",
+    "schedule/7/paragraph/30",
+    "schedule/7/paragraph/33",
+    "schedule/7/paragraph/34"
+  ],
+  "scope_wording": {
+    "regulation/4/1": "The provisions of Part 5 of the 2025 Act (enforcement of labour market legislation) specified in the following paragraphs of this regulation come into force on 7th April 2026, subject to the transitional provisions in regulation 7.",
+    "regulation/4/2": "In this regulation— “specified labour market legislation” means the labour market legislation listed in paragraphs 1, 2, 13 to 20, 22 to 30, 33 and 34 of Part 1 of Schedule 7 to the 2025 Act.",
+    "regulation/4/52": "In Part 1 of Schedule 7 (legislation subject to enforcement under Part 5), paragraphs 1, 2, 13 to 20, 22 to 30, 33 and 34."
+  },
+  "transitions": {
+    "regulation/7": "71This regulation applies before section 6(1) of the 2025 Act comes fully into force.2Where this regulation applies—asection 151(2)(e) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted— iian employer in relation to a zero hours arrangement within the meaning of Part 2A of that Act, as that Part has effect before or would have effect after section 6(1) comes fully into force (see section 27B(4) and section 27BZ2(1) of that Act),;bsection 151(5)(d) of the 2025 Act is to be read as if for paragraph (ii) (but not the “or” after it) there were substituted— iiworks under a zero hours arrangement within the meaning of Part 2A of that Act, as that Part has effect before or would have effect after section 6(1) comes fully into force (see section 27B(4) and section 27BZ2(1) of that Act),.",
+    "regulation/8": "8 1 This regulation applies during the period from 7th April 2026 until the coming into force of any regulations made under section 26CA of the 2002 Act (enforcement officers appointed under the Employment Rights Act 2025). 2 Despite the amendments made by paragraph 74 of Schedule 10 to the 2025 Act, where this regulation applies— a any regulations under section 26D of the 2002 Act (labour abuse prevention officers) are to continue in force with the following modifications— i references to “the Authority” and to “the Chief Executive” are to be read as references to “the Secretary of State”; ii references to “labour abuse prevention officer” or to “LAPO” are to be read as references to an “enforcement officer appointed under section 90 of the Employment Rights Act 2025”; iii regulation 4 (application: general) of the Gangmasters and Labour Abuse Authority (Complaints and Misconduct) Regulations 2017 is to be read as follows— These Regulations apply in relation to enforcement officers appointed under section 90 of the Employment Rights Act 2025 acting in the exercise of functions conferred on them by virtue of section 114B of the Police and Criminal Evidence Act 1984, and confer functions on the Director General accordingly. ; b section 10(3) of the 2002 Act (general functions of Director General of Independent Office for Police Conduct) is to be read as including a reference to any regulations under section 26D of the 2002 Act, including as they continue in force in accordance with this regulation. 3 Where this regulation applies, the amendments made by paragraph 74 of Schedule 10 to the 2025 Act and the modifications made by paragraph (2) do not affect anything which, immediately before 7th April 2026, is in the process of being done by, or in relation to, a labour abuse prevention officer under any regulations under section 26D of the 2002 Act and any such thing which is in the process of being done may be continued, on and after that date, by, or in relation to, that officer. 4 Where this regulation applies, the amendments made by paragraph 74 of Schedule 10 to the 2025 Act and the modifications made by paragraph (2) do not affect anything (including legal proceedings) which, immediately before 7th April 2026, is in the process of being done by, or in relation to, the Chief Executive under any regulations under section 26D of the 2002 Act and any such thing may be continued, on and after that date, by, or in relation to, the Secretary of State. 5 In this regulation— a “the 2002 Act” means the Police Reform Act 2002; b the following terms have the same meaning as in the Gangmasters and Labour Abuse Authority (Complaints and Misconduct) Regulations 2017, as those Regulations had effect before 7th April 2026— i “the Authority”; ii “the Chief Executive”; iii “labour abuse prevention officer” or “LAPO”."
+  },
+  "transition_correction": {
+    "url": "https://www.legislation.gov.uk/uksi/2026/954/made/data.xml",
+    "sha256": "0e54829b2e6ba4e3de2a317eb7951124630a4c354207c37fef022b8b357d328f",
+    "effect": {
+      "target": "reg. 7(2)",
+      "type": "word substituted",
+      "day": "2026-09-02",
+      "effect_id": "key-4a7e8f3802c5780a26fdd5ead11fab0b",
+      "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/323/data.feed?results-count=100",
+      "sha256": "c6b111d40c1cc24a79953702020ab3d4ff4ab462863fbe3ea057021d32dd5132"
+    },
+    "instruction": "In regulation 7(2) of the Employment Rights Act 2025 (Commencement No. 2 and Transitional and Savings Provisions) (Amendment) Regulations 2026, in the opening words, for “paragraph” substitute “regulation”.",
+    "named_title": "Employment Rights Act 2025 (Commencement No. 2 and Transitional and Savings Provisions) (Amendment) Regulations 2026",
+    "actual_title": "Employment Rights Act 2025 (Commencement No. 2 and Transitional and Saving Provisions) (Amendment) Regulations 2026",
+    "citation_target": "uksi/2026/323",
+    "footnote": "S.I. 2026/323 (C. 27)."
+  },
+  "dated_zero_hours": {
+    "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/6/2026-12-11/data.xml",
+    "sha256": "1f340b31b80bbc0dca5ad89a0bdbdb4e7c95017a36044723737912c080de2a3b"
+  },
+  "dated_definitions": {
+    "url": "https://www.legislation.gov.uk/ukpga/2025/36/section/151/2026-12-11/data.xml",
+    "sha256": "2e16a7e5965986af62614df22f871417b965762bd0e3fd0cd4783d4b9a85636b"
+  },
+  "dated_police_reform_power": {
+    "url": "https://www.legislation.gov.uk/ukpga/2002/30/section/26CA/2026-12-11/data.xml",
+    "sha256": "bd753687bf033ae83fb2a8564bedb8e0d4aec4b57afe7dce854c28b006d54d34"
+  },
+  "effects": {
+    "feed": {
+      "path": "/changes/affected/ukpga/2025/36/data.feed",
+      "total_reported": 965,
+      "unique_entries": 965,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100",
+          "sha256": "63f7ac24dabcc9547f0ba49813415dd47ac41b6f3c1cbef89b8e941ed2f6f84a",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:27.168445Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "395ac5ad2bf935ee7e3ad2dcd18b81a391898352b7a94840fe07cbee6f39e17c",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:32.488729Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "090d9408b3610b2e051a3c2372d8d042dc16c0350f2ba1d859793b5de90a1560",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:37.210174Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "84e291935d3376fbef2b2790a271847ea5a67d3c7d307e04b40572d15c98cfda",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:42.536247Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "8236a01685826973631f3b917956d4f0e99c52109097b4cfc2228a68de0479af",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:47.195733Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "34f93fe0917198cf16e3d36655855313c9e162588455ba169af6dcb6904fe6e9",
+          "start": 501,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:52.208515Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=7",
+          "sha256": "a8ff1609b6b252443515634fac89a3a567e9eb70a54b7f2da74169388f3b73dd",
+          "start": 601,
+          "entries": 100,
+          "updated": "2026-12-11T17:37:57.201892Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=8",
+          "sha256": "13d4f6514e8cc6ffacc943d7c86bba6d1d72ebd706faa4f5426bcabf914532ce",
+          "start": 701,
+          "entries": 100,
+          "updated": "2026-12-11T17:38:02.214225Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=9",
+          "sha256": "67be7c3b9fca5f652a393b36bd60be8f267b33dea0286697cc1a95bcf1d9aaa5",
+          "start": 801,
+          "entries": 100,
+          "updated": "2026-12-11T17:38:07.219669Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2025/36/data.feed?results-count=100&sort=modified&page=10",
+          "sha256": "406f6aa6ff841472d24a7bd34c9ca4bab5b796b909b51959dfbf66c099ce6167",
+          "start": 901,
+          "entries": 65,
+          "updated": "2026-12-11T17:38:12.216578Z",
+          "effect_entries": 65
+        }
+      ]
+    },
+    "records": [
+      {
+        "target": "s. 6(1)",
+        "instrument": "uksi/2026/3",
+        "clause": "reg. 2(2)(f)",
+        "day": "2026-01-06",
+        "qualification": "for specified purposes",
+        "record": "http://www.legislation.gov.uk/id/effect/key-402b9d936eec6db3fbe7fad44d44f7b3"
+      },
+      {
+        "target": "s. 151(1)",
+        "instrument": "uksi/2026/3",
+        "clause": "reg. 2(34)(a)",
+        "day": "2026-01-06",
+        "qualification": "for specified purposes",
+        "record": "http://www.legislation.gov.uk/id/effect/key-f3c0d660c29a70f3bbd4a35ec4a3150d"
+      },
+      {
+        "target": "s. 151(2)(5)",
+        "instrument": "uksi/2026/3",
+        "clause": "reg. 2(34)(b)",
+        "day": "2026-01-06",
+        "qualification": "wholly in force",
+        "record": "http://www.legislation.gov.uk/id/effect/key-65a3a7f32ef60ab85aa828670905381e"
+      },
+      {
+        "target": "s. 151(1)(3)(4)",
+        "instrument": "uksi/2026/323",
+        "clause": "reg. 4(1)(2)(51)",
+        "day": "2026-04-07",
+        "qualification": "for specified purposes",
+        "record": "http://www.legislation.gov.uk/id/effect/uksi-2026-323-4s8gp9o6-109"
+      }
+    ]
+  },
+  "lean_facts_sha256": "4a9e2bb776eac866d6749f8e00bc16ab4302bbdf2fcf8fa095dff3225ef06c89"
+}

@@ -1,0 +1,370 @@
+{
+  "year": 2011,
+  "as_of": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "measures": {
+    "mwa/2011/1": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/1/enacted/data.xml",
+        "sha256": "f4143fc52662ee763a38aea26ae23fbe0f30438c51dd44ea1faf3f74b36ee5df"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/1/enacted/welsh/data.xml",
+        "sha256": "5cbfba95ceea715fd2a146ffc3e02d23401c0d3f471dcc2490765371ff660c2c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/data.xml",
+        "sha256": "dc7d0fe40cf5c3d5c280ecaeee852d55f1fb0ed59a0b25e7333a894244771641"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/1/2026-12-11/welsh/data.xml",
+        "sha256": "32b2528558fc6432994571b84f8f4f42c0b227003dd8c79dfd9816a7e8c71d9a"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/1/data.feed",
+        "total_reported": 660,
+        "unique_entries": 660,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100",
+            "sha256": "d5bb0f92956a560890d55d03cc4d0a645c1c5c2c883a1e254114730d5c437807",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T17:04:49.256566Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "1ca915026bd1b260ccef3e6badd50a93a2af4d9b44d879547689d17715f6642b",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T17:04:59.266822Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "d36f05829776b07f768765fa9facbe677249f95e1f57cbadee6205c4ca7a6e02",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T17:05:09.278354Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "bbc6030f51f5ead798e10daa7d27e17c3a01fa5652840739adc15cbd6c9d83c9",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T17:05:19.3354Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "8bcb685931aaab68fc6f9f971104124989e150ec9b78f2259bf52acc371ffa2f",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T17:05:29.310154Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "b8dfc42e5fa8b2423c4617675a34727657c3ab13da34060f82d69ffd43969623",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T17:05:39.313586Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/1/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "9b2681a489cdcbda84bea3c97fb512f56092998fe0a5febdb3aae863386c9632",
+            "start": 601,
+            "entries": 60,
+            "updated": "2026-12-12T17:05:49.319055Z",
+            "effect_entries": 60
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/2": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/2/enacted/data.xml",
+        "sha256": "b856cbe6b8a9db91f66d1e98373fc0bd72445f65e3ddc62981d4242219ba91e7"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/2/enacted/welsh/data.xml",
+        "sha256": "b2809cd1fb690e6e7274d38014d15183d68a189461e5452b213b494d4e1ce4c6"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/data.xml",
+        "sha256": "ba39ae4d2650cfc3b606338a548dab67295eec0a944789a11c85b08083661e2f"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/2/2026-12-11/welsh/data.xml",
+        "sha256": "b40402ed07c713616462307de84ad404821ceb5985dd0a829c85c1e465a4f22e"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/2/data.feed",
+        "total_reported": 17,
+        "unique_entries": 17,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/2/data.feed?results-count=100",
+            "sha256": "be510050e5c1776b9e10e64f8747af01e1ee5e322fd2ffe1586966cacd21e4ed",
+            "start": 1,
+            "entries": 17,
+            "updated": "2026-12-12T17:06:55.70952Z",
+            "effect_entries": 17
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/3": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/enacted/data.xml",
+        "sha256": "f52f973cc76231cee49eb9835f7dcd66836846d71bcc5c244bab8d1af443edd9"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/enacted/welsh/data.xml",
+        "sha256": "bfa00a105f9d23e57ccffcede70526bf162d5306e1af42cd88869b01293318e7"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/data.xml",
+        "sha256": "825290b2213d782abd4fc09fee6eef11c62dfadd1e1330566fdbf6f0a090b37b"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/welsh/data.xml",
+        "sha256": "d042af3f3b0203d082f45ff2644ee5298b2dd9d15915fd84458dd34737670deb"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/3/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/3/data.feed?results-count=100",
+            "sha256": "0cbf8f84556991cdf13e3476a2e6161ad4c34a822810dc8b6cf4461c09f70c64",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T17:07:45.524604Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/4": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/4/enacted/data.xml",
+        "sha256": "91464c62e4f6f25a9fcdf956703e0c63cc43370f298c56f0f0899a6b7ca07e96"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/4/enacted/welsh/data.xml",
+        "sha256": "77c712011402874cecadb34391259cde13c95132aba7c5c783738e4fd10ab53c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/data.xml",
+        "sha256": "65549c0544f2dc010f1755dd4ea5a70089d7a6e5033df28e88f4bea8fe96f347"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/4/2026-12-11/welsh/data.xml",
+        "sha256": "e8e9706d40dff31a1290c46e455d9827d38620bd2f3018ccaf454d83b4da8845"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/4/data.feed",
+        "total_reported": 522,
+        "unique_entries": 522,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100",
+            "sha256": "f7e65ee37f84f7980e359a1208c735f376a4b7215742c635eb3f15ef0c7c94a9",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T17:08:35.595445Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "f7611a76a9ddda5621b48fea673104dc02b80c76fe8c2930893c711923c65047",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T17:08:45.623655Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "0b300f566b5138face2ab388058682993469443499cc769e9e3f5c22385609fd",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T17:08:55.615678Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "5080885bdb8bfaf527bad73aac3b9ea890d63281c62abe9f5361fe4523beb068",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T17:09:05.630182Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "eafd09bd4cf684714147faa522586b6999f217e9caf9410cde2f8c8b1199f10f",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T17:09:15.636484Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/4/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "af62ed155e5c576149f10716f74e5366cb10de6b4e85018f5e78cd34b33834bb",
+            "start": 501,
+            "entries": 22,
+            "updated": "2026-12-12T17:09:30.655102Z",
+            "effect_entries": 22
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/5": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/5/enacted/data.xml",
+        "sha256": "ebcfb4b8a4779bc7da2bb4d6066cae43efcc92798398824fd540d585eec57134"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/5/enacted/welsh/data.xml",
+        "sha256": "f810d0b44de790212e73fa360b7cde3fcf6be587727ea53aeeb5437e7b3b739e"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/data.xml",
+        "sha256": "2027707f2336ecb8a6daf9efa591df456d4425060d06bed2750aa566f0b0c8b1"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/5/2026-12-11/welsh/data.xml",
+        "sha256": "b06a4bfa0c13c9e1b139efd7cbbe8708e7b5181fb1fc6d2de0c45480262d60fc"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/5/data.feed",
+        "total_reported": 230,
+        "unique_entries": 230,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100",
+            "sha256": "aee41e1f0a1ceaac648a3f86d1930b41a12d32d7e5637b2e293a92b379373b3b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T17:10:45.779015Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3fd9da38f5d979778f87e02fd1e231d0b63c473872391c91a00f8260e02b02e6",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T17:11:00.776801Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/5/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "1c647b800db86beb3899699ca063723aa97195c423d800364e8c84ae373cbafe",
+            "start": 201,
+            "entries": 30,
+            "updated": "2026-12-12T17:11:15.743492Z",
+            "effect_entries": 30
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/6": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/6/enacted/data.xml",
+        "sha256": "7f9f2792fee728804aafe883dad229f73037fce5f12ba17faf14f17b31531ee2"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/6/enacted/welsh/data.xml",
+        "sha256": "a223705f51424cb37663670bdbdb8e929cb1afbb06ebb3e284b988b11fea73c0"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/data.xml",
+        "sha256": "63b042afbeeb0f9d19d9199fbede6ac9d9aec30a5805379e75ef2c80e25731dd"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/6/2026-12-11/welsh/data.xml",
+        "sha256": "1d101bd1795587f23ad7d9f206077731ed64c793c41886bb69496932eb1d17fc"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/6/data.feed",
+        "total_reported": 18,
+        "unique_entries": 18,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/6/data.feed?results-count=100",
+            "sha256": "dceff5a9873eb0bc60e23c87f583c0fb1d628c38d7763b5f860f277c56240141",
+            "start": 1,
+            "entries": 18,
+            "updated": "2026-12-12T17:12:35.797603Z",
+            "effect_entries": 18
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2011/7": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/7/enacted/data.xml",
+        "sha256": "f791950b652cc8b9ff0dcdbfebe865c13317b43ae4970f9ce50d2677f22fbc1e"
+      },
+      "original_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/7/enacted/welsh/data.xml",
+        "sha256": "d092793cdd9d297abf76aef895b82308a82543eecd2f69109cdbdca84c36ec02"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/data.xml",
+        "sha256": "b6ac3fa551c5add13466fba9989f1c4ec50ada686caed12ee95022a310121a27"
+      },
+      "dated_cy": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/7/2026-12-11/welsh/data.xml",
+        "sha256": "88450df4b7f690a1abd95b7688ff200c90a58a0b453228dcbb7ac8ac841949e7"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2011/7/data.feed",
+        "total_reported": 71,
+        "unique_entries": 71,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/7/data.feed?results-count=100",
+            "sha256": "41e2d656a418934de66ae264200a37db19d9958bfcec77ca4df9d9cb60bdb9f5",
+            "start": 1,
+            "entries": 71,
+            "updated": "2026-12-12T17:14:00.85756Z",
+            "effect_entries": 71
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  }
+}

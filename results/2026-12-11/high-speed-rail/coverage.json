@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "resolved": 11508,
+  "aliases": 48,
+  "captures": {
+    "https://www.legislation.gov.uk/ukpga/2017/7/enacted/data.xml": "434847e2b44bf7b705245f918020ea477f719125eadb3bc904198bbd6c04a74a",
+    "https://www.legislation.gov.uk/ukpga/2017/7/2017-02-23/data.xml": "cbfc4c83896117196354e666535e853d6d1c3e66e6b5e3c0405929efca2939f3",
+    "https://www.legislation.gov.uk/ukpga/2017/7/2017-02-24/data.xml": "7e98b783371aa2c88dd541770cfd8c12385b554f97b996ca877ad41875d0774f",
+    "https://www.legislation.gov.uk/ukpga/2017/7/2021-02-11/data.xml": "0f44e7297ea6780ddc605bf25095a571d893c6e24f5ed33ee77283ab22fc457a",
+    "https://www.legislation.gov.uk/ukpga/2017/7/2026-12-11/data.xml": "0df995113c39f3b10588423f938d3a1fe529ba9ec8ab5ccfcd618a0e9ef3948c",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2017/7/data.feed?results-count=100": "7053c002f4ab7481be28e5cccda24091f34ba72a57f784fb6d1e778c24be0aa6",
+    "https://www.legislation.gov.uk/ukpga/2021/2/enacted/data.xml": "ae6e3e88266b8d5a59d75dac9938753cd17a29dfac56a8d1c129a595d30327f7",
+    "https://www.legislation.gov.uk/ukpga/2021/2/2021-02-11/data.xml": "b04e6ce7ca84f67cda1ac8f62c38ecadce5cb8f639ce227ed9c5931ed6915bf7",
+    "https://www.legislation.gov.uk/ukpga/2021/2/2026-12-11/data.xml": "58de1ab11019e7dab16b9504e832bc407aa315c2f1bba8584bab83bee6f3e126",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/2/data.feed?results-count=100": "c3e5cedb20cf78dd396ff49aa7f3501e509f0bc5dc0dd938cc58a6b29f6067e4",
+    "https://www.legislation.gov.uk/uksi/2017/209/made/data.xml": "e45c6c63d8cf695743cbed36ed0a1b9c480b3bd4edf6fd41406d871f7c479355",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2017/209/data.feed?results-count=100": "4eab51ce20a1044204d65e7952152082e012ad0b0becb698c715e161440e7ee4",
+    "https://www.legislation.gov.uk/ukpga/1965/56/2026-12-11/data.xml": "3a37d9cdb425fffb98473ca567c3c5920d7e65c4a823aca76725b860899d1c88",
+    "https://www.legislation.gov.uk/ukpga/2017/7/pdfs/ukpgaen_20170007_en.pdf": "5c037b73919e7ef5817e48d0dd88de3597b78a197e069af276dea74408f3b988"
+  },
+  "dependencies": {
+    "results/2026-12-11/territory-profiles/profiles.json.gz": "642eab92333125e925bb560db26ce5dcd913824034226fa102bf9b4456a3b523",
+    "audit/high_speed_rail.json": "9318262485543b0415a137b964d32a387324e31783098065f93833e839cbee2f",
+    "UKLaw/Legislation/HighSpeedRail.lean": "8a2947a5c6f060efdbf0f849e0aac3b0ac5b5e122991230aeac712a40dc26159",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "audit/high_speed_rail.py": "420f8f50eb1d69f3c3c20cbb69d00ecb74965efe9a6f7c53185de591624b2c43",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/tax_publications.py": "28b21932988f742f28f83ba748e97c9b687a3864bf2f34be498e637aa38d1aba",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176"
+  },
+  "groups": [
+    {
+      "act": "ukpga/2017/7",
+      "origin": "amendmentByCrewe",
+      "prior": "noWholeAuthorityLocated",
+      "day": "2021-02-11",
+      "pairs": 16
+    },
+    {
+      "act": "ukpga/2017/7",
+      "origin": "amendmentBySchedule14",
+      "prior": "noWholeAuthorityLocated",
+      "day": "2017-02-24",
+      "pairs": 100
+    },
+    {
+      "act": "ukpga/2017/7",
+      "origin": "atPassage .london",
+      "prior": "extentUnresolved",
+      "day": "2017-02-23",
+      "pairs": 296
+    },
+    {
+      "act": "ukpga/2017/7",
+      "origin": "atPassage .london",
+      "prior": "noWholeAuthorityLocated",
+      "day": "2017-02-23",
+      "pairs": 10792
+    },
+    {
+      "act": "ukpga/2017/7",
+      "origin": "section11OrSchedule14",
+      "prior": "noWholeAuthorityLocated",
+      "day": "2017-02-24",
+      "pairs": 96
+    },
+    {
+      "act": "ukpga/2021/2",
+      "origin": "atPassage .crewe",
+      "prior": "extentUnresolved",
+      "day": "2021-02-11",
+      "pairs": 104
+    },
+    {
+      "act": "ukpga/2021/2",
+      "origin": "atPassage .crewe",
+      "prior": "noWholeAuthorityLocated",
+      "day": "2021-02-11",
+      "pairs": 104
+    }
+  ],
+  "outputs": {
+    "Checked.lean": "9da0f25bcca75839c88fb0475d3e205bb374085b9b50fadce8ab4bae2bb38ce5",
+    "REPORT.md": "7f721bd5117289e40d43960fa630c2df0ac4675a584263b58662a406e428bc69",
+    "aliases.json": "12a7765e11faa386a68f7030094ee7e16c6dd4a0a6edb56b2e00551ed20458fe",
+    "resolutions.jsonl.gz": "730f604160a7c66dc2c8478a98c4f84397cbaa54dfec2576433a2bb3c29ee141"
+  }
+}

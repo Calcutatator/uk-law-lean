@@ -1,0 +1,7 @@
+# Northern Ireland chronological tables, 1980–1989
+
+Lean compared **3,361** Northern Ireland statutory rule registrations with the annual tables in 89 proof files. It matched **3,360** on year and rule number. The matching entries include 1,850 with a revocation annotation, 67 marked spent, and 21 marked expired. [Coverage and proof receipts](coverage.json) · [Registration ledger and table notes](registrations-with-table-notes.json)
+
+The unmatched catalogue entry is the Colouring Matter in Food (Amendment) Regulations (Northern Ireland) 1987. The original printed heading reads **1988 No. 471** and the catalogue uses that number. The same print records that the rule was made on **31 December 1987** and began on **15 February 1988**. The chronological table and the 1996 revoking instrument both cite it as **1987 No. 471**. The evidence confirms the numbering discrepancy in the source materials. [Original print, page 1](https://www.legislation.gov.uk/nisr/1988/471/pdfs/nisr_19880471_en.pdf#page=1) · [1987 chronological table](https://www.legislation.gov.uk/changes/chron-tables/ni/65) · [Review receipt](numbering-review.json)
+
+The 1996 instrument directs whole revocation in Schedule 6 and comes into operation on **22 April 1996**. Its transitional defence still tests whether the conduct could have been an offence under the former rules, for the specified pre-30 June 1996 circumstances. [Revoking instrument, regulations 1, 12 and 13 and Schedule 6](https://www.legislation.gov.uk/nisr/1996/49/made)

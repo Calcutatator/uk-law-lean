@@ -1,0 +1,71 @@
+import UKLaw.Interpretation.ProvisionAssessment
+
+open Std.Time UKLaw.Interpretation.AppointedCommencement UKLaw.Interpretation.ProvisionAssessment
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def cases : List (List PlainDate × EditionReading × Bool × ProvisionReading × Nat) := [
+  ([], .displayed, true, .noCorroboratedDate, 66908),
+  ([], .outsideExtent, true, .outsidePublishedExtent, 5386),
+  ([⟨2018, 1, 24, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 54),
+  ([⟨2018, 3, 24, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 36),
+  ([], .other, true, .noCorroboratedDate, 5695),
+  ([⟨2018, 1, 24, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 76),
+  ([], .prospective, true, .noCorroboratedDate, 493),
+  ([⟨2018, 1, 25, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 148),
+  ([], .outsideExtent, false, .outsidePublishedExtent, 24601),
+  ([⟨2018, 6, 7, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 712),
+  ([], .other, false, .noCorroboratedDate, 1595),
+  ([⟨2018, 8, 15, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 182),
+  ([], .displayed, false, .noCorroboratedDate, 12450),
+  ([⟨2018, 6, 14, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 14),
+  ([⟨2018, 8, 10, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 76),
+  ([⟨2018, 5, 28, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 149),
+  ([⟨2020, 10, 8, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 94),
+  ([⟨2019, 10, 14, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 54),
+  ([⟨2018, 12, 10, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 30),
+  ([⟨2019, 9, 11, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 38),
+  ([⟨2022, 1, 17, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 46),
+  ([⟨2020, 5, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 18),
+  ([], .prospective, false, .noCorroboratedDate, 325),
+  ([⟨2019, 1, 30, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 90),
+  ([⟨2018, 10, 4, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 140),
+  ([⟨2018, 10, 4, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 5),
+  ([⟨2018, 10, 4, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 1),
+  ([⟨2019, 3, 8, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 41),
+  ([⟨2018, 10, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 1137),
+  ([⟨2018, 7, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 32),
+  ([⟨2019, 2, 1, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 22),
+  ([⟨2019, 3, 1, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 38),
+  ([⟨2019, 3, 1, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 3),
+  ([⟨2019, 3, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 2),
+  ([⟨2019, 5, 1, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 10),
+  ([⟨2019, 5, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 2),
+  ([], .unavailable, false, .noCorroboratedDate, 1816),
+  ([⟨2018, 11, 26, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 1548),
+  ([⟨2018, 10, 6, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 239),
+  ([⟨2021, 4, 6, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 4),
+  ([⟨2019, 1, 1, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 108),
+  ([⟨2021, 7, 5, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 19),
+  ([⟨2022, 3, 15, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 1),
+  ([⟨2018, 10, 1, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 3),
+  ([⟨2018, 11, 22, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 3580),
+  ([⟨2021, 5, 27, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 4),
+  ([⟨2018, 11, 22, by decide +kernel⟩], .other, true, .laterEffectNeedsReview, 444),
+  ([⟨2020, 12, 15, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 40),
+  ([⟨2024, 4, 30, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 95),
+  ([⟨2024, 4, 30, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 43),
+  ([⟨2018, 10, 26, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 140),
+  ([⟨2021, 4, 21, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 689),
+  ([⟨2022, 5, 27, by decide +kernel⟩], .displayed, true, .laterEffectNeedsReview, 36),
+  ([⟨2019, 1, 1, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 176),
+  ([⟨2022, 3, 31, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 146),
+  ([⟨2019, 10, 28, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 2),
+  ([⟨2022, 8, 18, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 14),
+  ([⟨2022, 2, 24, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 60),
+  ([⟨2019, 4, 1, by decide +kernel⟩], .displayed, false, .dateAndWordingAgree, 154)
+]
+
+example : cases.all (fun (d, v, c, r, _) => compareWithEdition ⟨2026, 12, 11, by decide +kernel⟩ d v c == r) = true ∧
+    (cases.map (fun (_, _, _, _, n) => n)).sum = 130064 := by decide +kernel

@@ -1,0 +1,4237 @@
+{
+  "year": 2010,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "asp/2010/1": {
+      "title": "Arbitration (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/1/enacted/data.xml",
+        "sha256": "8aa8f461bee231d39da1c270ccf690e740b9e6cece9779315586a52a7478e44a"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/1/2026-12-11/data.xml",
+        "sha256": "9dff857f32637a8890ec80d107e0f080534ce95b46e7156b776e38d8f6419f0d"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/1/data.feed",
+        "total_reported": 151,
+        "unique_entries": 151,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/1/data.feed?results-count=100",
+            "sha256": "aff16991ae394043c5e3b321cccb14a3636dac637b1017b4925336c83675ae69",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:55:56.569548Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3667cb6c270cbae16ae96ed078f5c27b95cb902dac034e4e527dea4d7cee02ea",
+            "start": 101,
+            "entries": 51,
+            "updated": "2026-12-12T18:56:01.740543Z",
+            "effect_entries": 51
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/10": {
+      "title": "Interpretation and Legislative Reform (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/10/enacted/data.xml",
+        "sha256": "eabab7ec9050c0653748fae684076fb993f50387e157cc22909246dab0cc7f3c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/10/2026-12-11/data.xml",
+        "sha256": "d845d925de7ffdcb3b92eeeb3e239dbfab45cef35d5c2aa3dc8fe8993a88bd48"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/10/data.feed",
+        "total_reported": 193,
+        "unique_entries": 193,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/10/data.feed?results-count=100",
+            "sha256": "2c4e7d554e59e1ab868f3562833fcd0a59c79a089c3b294a4ab1e23dfcbc39b3",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:59:04.675155Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/10/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "9a42ae9f7bae9ed0e035eef9ff36399599fdd2c7209df41b99c060c6e3462805",
+            "start": 101,
+            "entries": 93,
+            "updated": "2026-12-12T18:59:15.023122Z",
+            "effect_entries": 93
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/11": {
+      "title": "Scottish Parliamentary Commissions and Commissioners etc. Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/11/enacted/data.xml",
+        "sha256": "9988b4019e8c73f5390e66efea0cde29d290d592ec31babb138922d44fc21c94"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/11/2026-12-11/data.xml",
+        "sha256": "6b3d463884c86fe45ca6678ce268351e76d0c2c0c550ee9e2a14eebc3d673e74"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/11/data.feed",
+        "total_reported": 117,
+        "unique_entries": 117,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/11/data.feed?results-count=100",
+            "sha256": "64c0ff03f37503d485f9e30bf43e5f6237885856f6aa05dc0b66f49642899bde",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:59:29.684632Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/11/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "6321d1fc20a7148fc2e869d4ab9ac30ad021a6ae80d586f28750167adaecd0a2",
+            "start": 101,
+            "entries": 17,
+            "updated": "2026-12-12T18:59:44.707048Z",
+            "effect_entries": 17
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/12": {
+      "title": "William Simpson's Home (Transfer of Property etc.) (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/12/enacted/data.xml",
+        "sha256": "0ce2b8dbdaacfe4190b38e3e2b1b78e58b0509457c89b83b2476e53b1a304ff4"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/12/2026-12-11/data.xml",
+        "sha256": "9c24d5790b9d2475db050abce30e2e5bbbd761b0e86f3612e7cd3e5c91da8bab"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/12/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/12/data.feed?results-count=100",
+            "sha256": "f1dcc8c1afe29a83c788085f2acca821e152b286186e647d11be3d1a25e4b00a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T18:59:54.814832Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/13": {
+      "title": "Criminal Justice and Licensing (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/13/enacted/data.xml",
+        "sha256": "6694f61f19c7169273568fb717d8b483be198930c5a8e13e03fda4727655a016"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/13/2026-12-11/data.xml",
+        "sha256": "2fa8eb406da5cee360128d8d9607ffa1c2787786bfb7145bc34ec5dcc3afdfe0"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/13/data.feed",
+        "total_reported": 519,
+        "unique_entries": 519,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100",
+            "sha256": "4ab63cd8e3e6046ad567f0ddefb82a3995196b2a507aa841260bf1e8ecca2b0d",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:00.364025Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c8aea431b45da6a7532e5b329b271d72c15209ca204276e88636ab4fd617f33c",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:04.724937Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "35617fd34196825a41435ac442a58ffa13025482f0e7ff19292c6ca58a15be13",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:09.761432Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "e55100ec27db40d3694ed66df2d54b7ec33f42f5900e4f54eb5fe63b55eada9b",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:14.748953Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "955b8f42de958dd6cc901f40b1662d18769e15f3dbc137f2e1a4bc7ff60d6a27",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:19.757515Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/13/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "a8ddf6d98382cd39381f6932c4a157039c1e989cf812b65e7d815d20b3e9449c",
+            "start": 501,
+            "entries": 19,
+            "updated": "2026-12-12T19:00:24.75937Z",
+            "effect_entries": 19
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/14": {
+      "title": "Crofting Reform (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/14/enacted/data.xml",
+        "sha256": "8faaca04492a8b79208fdb8e138c7e4bc690ea71bcfbc3c240e0b258c3fd6424"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/14/2026-12-11/data.xml",
+        "sha256": "38c315417345008c3c82013f9b5b77561696102daeb23d681b4e64ce221d288f"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/14/data.feed",
+        "total_reported": 272,
+        "unique_entries": 272,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/14/data.feed?results-count=100",
+            "sha256": "2e76332a640f069b233439cd3d75f7ddcc3d733e7bfd5ad0f0b5330f7546b961",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:29.772245Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/14/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c0de5ee8a954bf6bfb4e6b9ec63d613c90153d777ba7b5b03f0498d70b8a2aa4",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:34.768465Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/14/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "027ce1ff29a7765b234af05b36beb9099dd7dc9a281f44cb81f841322bc2042f",
+            "start": 201,
+            "entries": 72,
+            "updated": "2026-12-12T19:00:39.783105Z",
+            "effect_entries": 72
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/15": {
+      "title": "Criminal Procedure (Legal Assistance, Detention and Appeals) (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/15/enacted/data.xml",
+        "sha256": "6c6856b36292037ab3e8d53e35802857290af1e65e9e1bab5a0e5305524d60e4"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/15/2026-12-11/data.xml",
+        "sha256": "b0d9fa27fc8a8a7a81c2de791ca6ebe0eabb87f9d0ad61d200b0f5d770e7bcad"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/15/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/15/data.feed?results-count=100",
+            "sha256": "95e7603a52fae421b8c00db396308fce6dd94d4b67f4146335b8069d963799c9",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T19:00:44.794953Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/16": {
+      "title": "Legal Services (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/16/enacted/data.xml",
+        "sha256": "916eb2a5a8da19c5416821dafe2ec410f9f02d9d3247a253c88ccd9f9e9c8eb0"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/16/2026-12-11/data.xml",
+        "sha256": "0fd16c3ea3123a330cabf9cbef7907104f79daf8725cef35358cd06cb593fa47"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/16/data.feed",
+        "total_reported": 350,
+        "unique_entries": 350,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/16/data.feed?results-count=100",
+            "sha256": "b2c6d31bd5b1475dd8039c481dc156d6b90033b7d541ac55b66a9f0cdebb5af9",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:49.795071Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/16/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "73f815e6ea9205a2c775d8b0c29b84b7b782f1c152e9a938c919834724d9ba41",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:54.794411Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/16/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "4ce8a38925fea2dcbc1e186eb2f2a55fd93da4fc744c035c71568a479169788a",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:00:59.80039Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/16/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "15f7c1a90e246e0d8d77cc21efeb753036424772653337572dbdf219fa28d245",
+            "start": 301,
+            "entries": 50,
+            "updated": "2026-12-12T19:01:05.063234Z",
+            "effect_entries": 50
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/17": {
+      "title": "Housing (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/17/enacted/data.xml",
+        "sha256": "f8cd0af92490dacd23b271601639aef8ffaa151120e871a2deaf9c115cb06b68"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/17/2026-12-11/data.xml",
+        "sha256": "8aa6bcf9ede2aec71532e07d8d2cab373a9e84970ca5121f501e8acce933747e"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/17/data.feed",
+        "total_reported": 340,
+        "unique_entries": 340,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/17/data.feed?results-count=100",
+            "sha256": "d2eea8737698c44e3ab99c4f222c05fa41e35afbeb63d2b3b28678123f641293",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:01:09.815625Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/17/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "e09fac4241d147cb99863dd3d004aea72522feb86d70281c8e986d1f252bc06f",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:01:14.827973Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/17/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "5b57083b15bb07ac680fb5ae6831474d1b8839d127624704d475b6dc1a2680ba",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:01:19.824465Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/17/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "d98f494d82d87293670dd4cb5d16e0f45be477fa9fe87a09963e43df55a765fb",
+            "start": 301,
+            "entries": 40,
+            "updated": "2026-12-12T19:01:24.847256Z",
+            "effect_entries": 40
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/18": {
+      "title": "Alcohol etc. (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/18/enacted/data.xml",
+        "sha256": "f4c3e690f63eff4f3e3906e48b959d154f49d6ce6513951b0b0b66bfa8a3b495"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/18/2026-12-11/data.xml",
+        "sha256": "3d0d32a2905077f0bb4d7458c4e9747eb8aca126173b00b49950ebb0c625fb55"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/18/data.feed",
+        "total_reported": 20,
+        "unique_entries": 20,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/18/data.feed?results-count=100",
+            "sha256": "be5352a996afc8fb3f61e8965dfb19e8380263fc4309ec13541a1f351684d697",
+            "start": 1,
+            "entries": 20,
+            "updated": "2026-12-12T19:01:29.831763Z",
+            "effect_entries": 20
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/2": {
+      "title": "Schools (Consultation) (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/2/enacted/data.xml",
+        "sha256": "09cddb95d4725a1e39ea5d681067ede87c36923d70900cba9c4edc3434f18893"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/2/2026-12-11/data.xml",
+        "sha256": "408f1dccc44eff54a608f0a9e9730e30cacd9521f0655f991fc9e4f93b7b60a1"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/2/data.feed",
+        "total_reported": 127,
+        "unique_entries": 127,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/2/data.feed?results-count=100",
+            "sha256": "0ad1b6d2c45b194946adc31ddbadfeef80b185cc90c61b10e1210d743fe4eb6b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:06.499762Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "ad58acfb5efd561d7c13c7094817e4382618aca938d54de6a60090bf6a7462d0",
+            "start": 101,
+            "entries": 27,
+            "updated": "2026-12-12T18:56:11.591696Z",
+            "effect_entries": 27
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/3": {
+      "title": "Tobacco and Primary Medical Services (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/3/enacted/data.xml",
+        "sha256": "efb77a047d02696f2ae33181647ee8c8f4b8f37bb833e171bc9da13562f68511"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/3/2026-12-11/data.xml",
+        "sha256": "5bb0376545213ffdcd40ffa3374ae4a1f150d2e0af5ddc76dd481d632ec380bb"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/3/data.feed",
+        "total_reported": 312,
+        "unique_entries": 312,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/3/data.feed?results-count=100",
+            "sha256": "949c178fce5c6849a856d10f2cbf4e816d9b6b729e03ea328ebe23c5199bd9a3",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:16.697253Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/3/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "7cf02ec59485a41980ded7ee6a0f9728906233392a5bec6d1d83a696ef69fc6c",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:23.037889Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/3/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "fb768048e61d9fa581250c04da9b1283fbec70ea2c76005c2b494f32c90b8bbe",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:26.477907Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/3/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "04694e1dd2d54532cc94ac46fb26f05e70d68daf260cb616dfbaf958cf7954ba",
+            "start": 301,
+            "entries": 12,
+            "updated": "2026-12-12T18:56:31.357305Z",
+            "effect_entries": 12
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/4": {
+      "title": "Budget (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/4/enacted/data.xml",
+        "sha256": "b2e6c0643b76d3f51f7571e65a79efe0b06974be33e6d33abfd9e1db7e9e8a4c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/4/2026-12-11/data.xml",
+        "sha256": "70658906d31c2afa6fe0eb7f2b0c84dfd69e92b866ec96ba8859195804e2bd40"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/4/data.feed",
+        "total_reported": 85,
+        "unique_entries": 85,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/4/data.feed?results-count=100",
+            "sha256": "48af6d92a9e95e68d2477fd6db581c99f69293d40f9ccbb57e7f1d8fd63f1416",
+            "start": 1,
+            "entries": 85,
+            "updated": "2026-12-12T18:56:39.033076Z",
+            "effect_entries": 85
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/5": {
+      "title": "Marine (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/5/enacted/data.xml",
+        "sha256": "803a6932300e594023422e7aa36e87a406d9e8a121e22f105ff173cbb7f269ab"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/5/2026-12-11/data.xml",
+        "sha256": "6ebfc7db17958a9b63016977cdf5247d74e4c5f047860c352b1dd910322808e6"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/5/data.feed",
+        "total_reported": 290,
+        "unique_entries": 290,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/5/data.feed?results-count=100",
+            "sha256": "9908841d8a0aa108a016c3d3ddb911db42bfd7c217c93fb56788c2a4b2eb62c6",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:41.276268Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/5/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "1a937dbf04b559a720c7af37a4fd368cc202d22fea6cb193ef185df7d56b21c2",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T18:56:56.049711Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/5/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "709521063e103679093fef38014484f396c0798609862cd541662ef4f4330a07",
+            "start": 201,
+            "entries": 90,
+            "updated": "2026-12-12T18:57:02.025115Z",
+            "effect_entries": 90
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/6": {
+      "title": "Home Owner and Debtor Protection (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/6/enacted/data.xml",
+        "sha256": "285c1d89da48e8c8ca549dd30d421374c21dc2384f385859ebcf56253c86c336"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/6/2026-12-11/data.xml",
+        "sha256": "3b5df9451323dfac0c18442a6e6367707d3caf75843acf5c5836e154a0fe5a97"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/6/data.feed",
+        "total_reported": 19,
+        "unique_entries": 19,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/6/data.feed?results-count=100",
+            "sha256": "8c4a70ce2f37741b4989bb1808a062a75f9999b79c5d6c35383887f5466e49c9",
+            "start": 1,
+            "entries": 19,
+            "updated": "2026-12-12T18:57:14.370641Z",
+            "effect_entries": 19
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/7": {
+      "title": "Ure Elder Fund Transfer and Dissolution Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/7/enacted/data.xml",
+        "sha256": "13b8daf9f97bb380f8c1db3d73b42d9b2d37766ddb68650428af3387a4b6f146"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/7/2026-12-11/data.xml",
+        "sha256": "2ce6d978c5c388f9c59a8c520df4bfd5387513503a4a6a90eff0701007b6fbd7"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/7/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/7/data.feed?results-count=100",
+            "sha256": "a7547f15807cc32fd7ecdfe65e76308da0ff565f638f6e01b567506bbd8c2e32",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T18:57:24.317029Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/8": {
+      "title": "Public Services Reform (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/8/enacted/data.xml",
+        "sha256": "b740661af60a5c8d4fe2cbb01e24f3c2f038aa3b01fb193f6485f9adbc33aa70"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/8/2026-12-11/data.xml",
+        "sha256": "cdc81913b5d87de1429bce62c5e1bf3850697153c85f5822b9472950216d5d89"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/8/data.feed",
+        "total_reported": 825,
+        "unique_entries": 825,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100",
+            "sha256": "e4713b94ea7dc8ee296e03a1078f73aac5a637117a76659e4b98a0aeadfc11e3",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:57:37.236202Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "4a7673464c009ba9775fe281a1f2a64764ebd25138b57cd8cca2a3f5c7375317",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T18:57:45.216547Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "7a9417c5a3d851f5dd00c91806cb8aaeab06d824c73b1c4c9d554c6d62822ecf",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T18:57:55.058417Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "061aeb3f3272be6ff15ce509d9466c2b1948a60d079457b515cdff72674ee1fb",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T18:58:05.281831Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "c18167619ec19a07d67e0a1681d86da6e341d7326bcce5bc34a90c5a790fcd38",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T18:58:09.871108Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "9aaae4aec4420d82ed1b9f7f4a4ce278fdea34b41e79067dfb4f9d0fe5f7520d",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T18:58:15.28563Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "c643862dff23ee031dbf7bbd92f5167110b4b81a623037fc4a6987f2417bc2f0",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T18:58:20.250978Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "071796e5ba9ceeaacd5e768d4ab597f0048b57991dd8da63b1cbdf8dea96cb8f",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T18:58:30.390748Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/8/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "02ac46475607569465ecae219526c38f4ed024b1ec930cc68639981c3d5ec7a6",
+            "start": 801,
+            "entries": 25,
+            "updated": "2026-12-12T18:58:39.648781Z",
+            "effect_entries": 25
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "asp/2010/9": {
+      "title": "Control of Dogs (Scotland) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2010/9/enacted/data.xml",
+        "sha256": "ab590abd97857eab9d6341629803d36dbcdd5baa32b617044d216e2f512a92d5"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2010/9/2026-12-11/data.xml",
+        "sha256": "09dbd638b842fb9c3af2447defc993b68c9aaca5276e41ed993b7fa5c8492082"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2010/9/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2010/9/data.feed?results-count=100",
+            "sha256": "95ba04dbf32dee695711e315ca58f37c337ec26e5f6a698712075ef23f8df09a",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T18:58:49.657685Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/1": {
+      "title": "Children and Families (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/1/enacted/data.xml",
+        "sha256": "ee247765477772ae5b32cc965f810f0217be82157058e190f111766b6ccdb4c4"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/1/2026-12-11/data.xml",
+        "sha256": "7a9460306052b33cbf2b62cc1fb134dad40f0793644e88e068503dcb3e692270"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/1/data.feed",
+        "total_reported": 266,
+        "unique_entries": 266,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100",
+            "sha256": "f1b176fad5174df962fa83db1f6c3df6bd7a0317ae20a0be5ebc0881b17aaf54",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:26:33.31174Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c956afc5d4c32e333ff68d1c53f7821b6ede7100366dfecff230c12124b4b919",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T18:26:43.333678Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "c34ec011e29e27937dfd748befaf3b0842d25ab6877accf14aa9cc4e9529a8d0",
+            "start": 201,
+            "entries": 66,
+            "updated": "2026-12-12T18:26:48.334798Z",
+            "effect_entries": 66
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/2": {
+      "title": "Social Care Charges (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/2/enacted/data.xml",
+        "sha256": "52b8e3c5ae7a5f58b064ec39f0a4d724d34c602844dd145fb36fdad074f8facc"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/2/2026-12-11/data.xml",
+        "sha256": "567533de6ef1c5e78cab9d533d682f8d197233ca4e2ab2f83c902909f473fc42"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/2/data.feed",
+        "total_reported": 36,
+        "unique_entries": 36,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/2/data.feed?results-count=100",
+            "sha256": "4f73841efb7170bb1a764b987b5f97b786ac7d055646d1ed73b5ff130777f284",
+            "start": 1,
+            "entries": 36,
+            "updated": "2026-12-12T18:27:28.388416Z",
+            "effect_entries": 36
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/3": {
+      "title": "Red Meat Industry (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/3/enacted/data.xml",
+        "sha256": "b6ebb74eeec69bcd04a6d582af9207404e5f4a0a7301c8c431a34cfa778fd732"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/3/2026-12-11/data.xml",
+        "sha256": "3146ce2625400266bf82716d1d0abb721b26b592100f385b5c6e543647bc0436"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/3/data.feed",
+        "total_reported": 97,
+        "unique_entries": 97,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/3/data.feed?results-count=100",
+            "sha256": "6c942b11d48e5e8a5fa02d823e3460ad3d41e0120a41c2c4abb1fa6f2ae9c5c7",
+            "start": 1,
+            "entries": 97,
+            "updated": "2026-12-12T18:28:08.685616Z",
+            "effect_entries": 97
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/4": {
+      "title": "National Assembly for Wales (Remuneration) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/4/enacted/data.xml",
+        "sha256": "230d3bfb09c05cf81dd2c6e6dfd3f1247b6a274616b3963e5f518849a8cc2053"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/4/2026-12-11/data.xml",
+        "sha256": "55807d2ab04cfa7c84723d0e9b37e9bc1ca82c18be9565f7f78b4b4e238fa590"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/4/data.feed",
+        "total_reported": 68,
+        "unique_entries": 68,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/4/data.feed?results-count=100",
+            "sha256": "40dd6c774c117d937b4d555fbe638a93bb03cb078231c0e0f3184baa0f478fd0",
+            "start": 1,
+            "entries": 68,
+            "updated": "2026-12-12T18:29:08.566059Z",
+            "effect_entries": 68
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/5": {
+      "title": "Carers Strategies (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/5/enacted/data.xml",
+        "sha256": "13629003feb1621a309c839e7a22db6cc99ab468d9fe9e28405cc898dad26f38"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/5/2026-12-11/data.xml",
+        "sha256": "2c68a77d76a0b140bf9919564c54604a24b10beadadf12e8c42d7837cfad3388"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/5/data.feed",
+        "total_reported": 28,
+        "unique_entries": 28,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/5/data.feed?results-count=100",
+            "sha256": "993f5fc99f6c1590815c215a7bc1f9fd4191c16e9fd4d7f1e4b17870678cb951",
+            "start": 1,
+            "entries": 28,
+            "updated": "2026-12-12T18:29:58.655849Z",
+            "effect_entries": 28
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/6": {
+      "title": "Playing Fields (Community Involvement in Disposal Decisions) (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/6/enacted/data.xml",
+        "sha256": "e3a7a0b10346b4de6dffd453ef1e43228a4f25553b15c4b653e51c348fecbcef"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/6/2026-12-11/data.xml",
+        "sha256": "24d506c4c97048d5f23a925369626c689d64d547af064509f317c24ae6a52510"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/6/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/6/data.feed?results-count=100",
+            "sha256": "efb350cc238c694c621816b551b6616450d6ca0f2344cf7ce8bf84d83f523734",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-12T18:30:38.73049Z",
+            "effect_entries": 5
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/7": {
+      "title": "Mental Health (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/7/enacted/data.xml",
+        "sha256": "e5c06b5e4f23593afef88b979327672ce1f561c0746af3d029622b96b11e79e2"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/7/2026-12-11/data.xml",
+        "sha256": "874736f4e2009ae22b1bab25199da9a91c183c0b776fe1bbe7e97237ce74a9c1"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/7/data.feed",
+        "total_reported": 157,
+        "unique_entries": 157,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/7/data.feed?results-count=100",
+            "sha256": "020f2e26150f7549dbb78786b2082161c2bb3d1951bbb8dc280374e5267373f2",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T18:31:18.821094Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/7/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "1fc5c375fb878552a45ea3eb769927d8bd44760a6534a4313ea54fc0d094eb95",
+            "start": 101,
+            "entries": 57,
+            "updated": "2026-12-12T18:31:28.830109Z",
+            "effect_entries": 57
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "mwa/2010/8": {
+      "title": "Waste (Wales) Measure 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/8/enacted/data.xml",
+        "sha256": "039d5c802840044c6bce29eb527869c190ef81984bf67e2c46f63b18a9126594"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/mwa/2010/8/2026-12-11/data.xml",
+        "sha256": "fce0ce1110b93eadbe45243bf597a8967a1d3decc77a7a0f5d9719f514e80c72"
+      },
+      "effects": {
+        "path": "/changes/affected/mwa/2010/8/data.feed",
+        "total_reported": 59,
+        "unique_entries": 59,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2010/8/data.feed?results-count=100",
+            "sha256": "2a4c4578d1a476ae2f80d7edfb527088817e23560bb54acb5ef360c200a63965",
+            "start": 1,
+            "entries": 59,
+            "updated": "2026-12-12T18:32:04.061366Z",
+            "effect_entries": 59
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/1": {
+      "title": "Diseases of Animals Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/1/enacted/data.xml",
+        "sha256": "7d7f3eeb7ae05442dc165e2dfe03a11ff24c3c6f7a2f0578d340b912211d6a7b"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/1/2026-12-11/data.xml",
+        "sha256": "da7c8c55c3dbf088c4f545295eb55ff938e6e333b70a3e820d5812ec7730dd36"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/1/data.feed",
+        "total_reported": 26,
+        "unique_entries": 26,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/1/data.feed?results-count=100",
+            "sha256": "b5a3e91c2115b9c4e31ea9f492f53f177923406b497e6c508e654a7ef3ade61f",
+            "start": 1,
+            "entries": 26,
+            "updated": "2026-12-12T19:01:39.845381Z",
+            "effect_entries": 26
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/10": {
+      "title": "Forestry Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/10/enacted/data.xml",
+        "sha256": "fe8477c02f240035c944e8b41f593f330c1bbed71ef133b5014548e90e65cca0"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/10/2026-12-11/data.xml",
+        "sha256": "9b38bb8136f27b056ec6d5e312576892e896d94fcd10bed9561f96a3b5448e5b"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/10/data.feed",
+        "total_reported": 49,
+        "unique_entries": 49,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/10/data.feed?results-count=100",
+            "sha256": "e123e0dbcf64cdc567ca108c49921ca5ac4e8a5564b334593284d3f7e5fb0276",
+            "start": 1,
+            "entries": 49,
+            "updated": "2026-12-12T19:02:39.94776Z",
+            "effect_entries": 49
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/11": {
+      "title": "Budget (No. 3) Act (Northern Ireland) 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/11/enacted/data.xml",
+        "sha256": "74df79fee6949805598ccc667dd3d3793ff85d9274188205a2f4384766fec3f4"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/11/2026-12-11/data.xml",
+        "sha256": "86bfdac02146942a2d9f94df0e178d893274704cf1b2e39ee834064b609241ac"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/11/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/11/data.feed?results-count=100",
+            "sha256": "449d1701a37e78171350ecb3e4ff066e8988e1030bcd86c9b1687368c6ab3e25",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T18:38:48.33021Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/12": {
+      "title": "Employment Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/12/enacted/data.xml",
+        "sha256": "cd566b27b3441d51a1bb9ecaff2d4b503933efb840a8add2fa81493f71f46392"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/12/2026-12-11/data.xml",
+        "sha256": "65db78ce502e7b5ef325706454377a290c4b932804d3ac6b90452f411f5f8429"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/12/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/12/data.feed?results-count=100",
+            "sha256": "853ba29134604969d2240c79f4e3a5a91e5feea433c3613d93aed509257fdf1e",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:02:44.952331Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/13": {
+      "title": "Welfare Reform Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/13/enacted/data.xml",
+        "sha256": "885f4960b304ac47094e4e8ec3b3e659caad075919adbe0264ce14639ae4f8d4"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/13/2026-12-11/data.xml",
+        "sha256": "d096c9cc92bfab2af8f71914fa5ca8c211cec9570a94041bdca3125a4a6bcde9"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/13/data.feed",
+        "total_reported": 76,
+        "unique_entries": 76,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/13/data.feed?results-count=100",
+            "sha256": "23728d2449c1ec9e91184231e0b9e6fcf7d38f9657a295efb5426b7975eec1d4",
+            "start": 1,
+            "entries": 76,
+            "updated": "2026-12-12T19:02:54.958093Z",
+            "effect_entries": 76
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/14": {
+      "title": "Roads (Miscellaneous Provisions) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/14/enacted/data.xml",
+        "sha256": "7a405cfe1d0e7e677ea24d8c386eabc717563b744ed5f1c31d6d7a4d94551821"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/14/2026-12-11/data.xml",
+        "sha256": "8f919186efe122d42c4b3046b45593b3840ebe21a3edd08b75f781434fe8f930"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/14/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/14/data.feed?results-count=100",
+            "sha256": "9afe6beb24578258a0a55eeb61914668f5d2961e5ad286fe04603732b1117d2a",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-12T19:03:04.986956Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/15": {
+      "title": "Unsolicited Services (Trade and Business Directories) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/15/enacted/data.xml",
+        "sha256": "f5553073a2ba0d01c4511dbf2a217482a2f950fe33f610285f2ff10979c25404"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/15/2026-12-11/data.xml",
+        "sha256": "9abe6c3e9d91c1759d1304918e20429f73fb36c80cc5e127971875b16cd30970"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/15/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/15/data.feed?results-count=100",
+            "sha256": "01fbc1683f1d01e12df4c9c40d50712be4ed841a991c6e526c4900d5fb2b69df",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:03:09.99339Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/16": {
+      "title": "Debt Relief Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/16/enacted/data.xml",
+        "sha256": "a828f0995451c7c3bb5634cba689a3a46f24415644f96a2f20727dc82947b6d2"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/16/2026-12-11/data.xml",
+        "sha256": "0cc37f896c73235fa071eaa3f97da19451b085dcf8d6f8bfc2f2323b8a851762"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/16/data.feed",
+        "total_reported": 12,
+        "unique_entries": 12,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/16/data.feed?results-count=100",
+            "sha256": "f10995c1ddfcd54d4ad3f6628ed883529c749bbb016297434be11a3e9756ab5f",
+            "start": 1,
+            "entries": 12,
+            "updated": "2026-12-12T19:03:14.999188Z",
+            "effect_entries": 12
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/2": {
+      "title": "Goods Vehicles (Licensing of Operators) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/2/enacted/data.xml",
+        "sha256": "49a3580346be6fc9475f9d9d1dee9f73aa7d13d41dc3695cedce5d7c4baacddf"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/2/2026-12-11/data.xml",
+        "sha256": "720424d22572f35a965b70cb71e7ab4eede208c3f3d2928987c4491fa3b2c3c9"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/2/data.feed",
+        "total_reported": 343,
+        "unique_entries": 343,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/2/data.feed?results-count=100",
+            "sha256": "ccba272ab35b47198f2e5b6d33fb2f8bbf66ef6c0b6c988e4df4d6e3f8b4a659",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:01:49.862747Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3e4e8af1f992b7cf70afcbd14cda619f4aaab147c9e3c3cf73b43215ff5e77d4",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:01:59.887988Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/2/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "a7b15ff84c25179b0f878210bdd13902017b50b86f711617be11028c913642cf",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:02:04.984662Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/2/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "cb584071e9bcb82310886b71c49c913fb05a7969d4534e75ab774b5b5773f944",
+            "start": 301,
+            "entries": 43,
+            "updated": "2026-12-12T19:02:09.893104Z",
+            "effect_entries": 43
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/3": {
+      "title": "Department of Justice Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/3/enacted/data.xml",
+        "sha256": "b908a2eb397ebd68c033945a52d9c0414d983d3ddad22899fa7f130ab98e2829"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/3/2026-12-11/data.xml",
+        "sha256": "f8668682549239037ab38f59e6d38ab58e0ddf230b5a6ae32df2bd0792f9756f"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/3/data.feed",
+        "total_reported": 26,
+        "unique_entries": 26,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/3/data.feed?results-count=100",
+            "sha256": "0c92a9fcc5599f9790e33010d7fb72f397933c94bd8776dbbc11d6d1407b197a",
+            "start": 1,
+            "entries": 26,
+            "updated": "2026-12-12T19:02:14.910516Z",
+            "effect_entries": 26
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/4": {
+      "title": "Pensions Regulator Tribunal (Transfer of Functions) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/4/enacted/data.xml",
+        "sha256": "59a54f472532437fc815846f8e0642397ced2338eed45fc98bbdb66271a629dd"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/4/2026-12-11/data.xml",
+        "sha256": "db05f990fd1ac10644ead888e4354613e5689785b11935714a5916046d060fd8"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/4/data.feed",
+        "total_reported": 42,
+        "unique_entries": 42,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/4/data.feed?results-count=100",
+            "sha256": "5b1ecdd830cf6be43fcd7f0b81601c86bf878a061fb1c60e967b1d909dfd55c5",
+            "start": 1,
+            "entries": 42,
+            "updated": "2026-12-12T19:02:20.084239Z",
+            "effect_entries": 42
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/5": {
+      "title": "Water and Sewerage Services (Amendment) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/5/enacted/data.xml",
+        "sha256": "3871634f2d53ae4160164ddb0d4b58dec1e55ab0158ece6494c61d9956753d8f"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/5/2026-12-11/data.xml",
+        "sha256": "c9b92cb3dc9e08078881a20d54c80e7de8d4061279983bf40854a8e76c0f89d4"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/5/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/5/data.feed?results-count=100",
+            "sha256": "096dd920b0d6ccf940ab2b869a57c008043054acd3fdbe911b1409df330145e5",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:02:24.932338Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/6": {
+      "title": "Budget Act (Northern Ireland) 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/6/enacted/data.xml",
+        "sha256": "11da5ae9f24f0e7473b9c92fece270131a69f5dc129efef32ea173b65066a496"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/6/2026-12-11/data.xml",
+        "sha256": "8a7087b80d206dada502b0a60bca3dc161b34119e2ff6a9236494f3bea058056"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/6/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/6/data.feed?results-count=100",
+            "sha256": "4c72581ac3dc366e273837329e2ac39747efd5f3833b729197de3b3652506ccc",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T18:38:23.307292Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/7": {
+      "title": "Local Government (Miscellaneous Provisions) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/7/enacted/data.xml",
+        "sha256": "256b28372438d56c52137f9736788ce64aefa212e06bb330519d966e58836fb8"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/7/2026-12-11/data.xml",
+        "sha256": "04f534d3d9ef0861219efea7587a27212dd3df3fa724bc2afa7048138acb7aed"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/7/data.feed",
+        "total_reported": 49,
+        "unique_entries": 49,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/7/data.feed?results-count=100",
+            "sha256": "39a1d158253969b903ee3132f3695e4cea161f13e087fedc23acf34b4a7fc786",
+            "start": 1,
+            "entries": 49,
+            "updated": "2026-12-12T19:02:29.942182Z",
+            "effect_entries": 49
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/8": {
+      "title": "Budget (No. 2) Act (Northern Ireland) 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/8/enacted/data.xml",
+        "sha256": "715bfdfa1d3dcb64bb53e8fb732fa608714c2876425577dbecc3d6f1463edca6"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/8/2026-12-11/data.xml",
+        "sha256": "5cac21b3848f1fca3d42b873ef65f9a883157aa2753b3eb5e3d26f9b36e92621"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/8/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/8/data.feed?results-count=100",
+            "sha256": "970798995a7630f9d6f962dcf9f1e2cf3d8f703c32f4a34f8ea9526ea4eb0baf",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T18:38:33.315367Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "nia/2010/9": {
+      "title": "Housing (Amendment) Act (Northern Ireland) 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2010/9/enacted/data.xml",
+        "sha256": "40f3170529d73a3c5a9e21149a20b232143f53028b528c4e08aa39628301f206"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2010/9/2026-12-11/data.xml",
+        "sha256": "32fe2f0cdc76f501b55264469be2df8effcfa9bc9a4fcddda27200aa7967ad17"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2010/9/data.feed",
+        "total_reported": 20,
+        "unique_entries": 20,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2010/9/data.feed?results-count=100",
+            "sha256": "7ef0f4d558bf2d9924bbda210c937e374cc77796d5342f2aab5e1a13e6ff4aa6",
+            "start": 1,
+            "entries": 20,
+            "updated": "2026-12-12T19:02:34.942026Z",
+            "effect_entries": 20
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukcm/2010/1": {
+      "title": "Church of England (Miscellaneous Provisions) Measure 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/1/enacted/data.xml",
+        "sha256": "093b5851dca131987a1e3fe5e409f44a58bfa43a2c98f8dc2070be15b63c98a1"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/1/2026-12-11/data.xml",
+        "sha256": "4b62b3264b2be308bf2405fffa4319c1c70c50705365f85a8f977744f06afb93"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2010/1/data.feed",
+        "total_reported": 41,
+        "unique_entries": 41,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2010/1/data.feed?results-count=100",
+            "sha256": "69b711fe90afd86dfdce3b8cb7963bad343f0921afe0f4d032d2aeb983f3264c",
+            "start": 1,
+            "entries": 41,
+            "updated": "2026-12-12T18:50:07.403978Z",
+            "effect_entries": 41
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukcm/2010/2": {
+      "title": "Vacancies in Suffragan Sees and Other Ecclesiastical Offices Measure 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/2/enacted/data.xml",
+        "sha256": "f7f70a3c3bc7687e1e6054047b98468e555b2b12d2b6ac8dc582b3fe8594b518"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/2/2026-12-11/data.xml",
+        "sha256": "a455fcd37347a740378f7584db60828c63ad67a59fa8aae51cce0df9bdcb7132"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2010/2/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2010/2/data.feed?results-count=100",
+            "sha256": "e51068fd08af7a68ced517c6548d79dab9fd6a9bfa9a99fda0029511f1571829",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T18:50:25.354675Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukcm/2010/3": {
+      "title": "Crown Benefices (Parish Representatives) Measure 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/3/enacted/data.xml",
+        "sha256": "1c24962e1e6aa120d0c15eb614dd2c2214b91e1a99593f2a753de7fb7d34191b"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2010/3/2026-12-11/data.xml",
+        "sha256": "f2a0655fa13d5afb66d5cf0cc0998ecbf0b194449154363cb983e91865cb3c01"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2010/3/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2010/3/data.feed?results-count=100",
+            "sha256": "b82ce47717035ad1b92a6d395d8e7f0ee721e4955996791485de481ae215b1ba",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T18:50:45.349345Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukla/2010/1": {
+      "title": "Beverley Freemen Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/1/enacted/data.xml",
+        "sha256": "8d895dfc7bb404f08d8670b81c9010d64771e92d9f5748dcde9b55f51f5dab84"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/1/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2010/1/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2010/1/data.feed?results-count=100",
+            "sha256": "5188fa818e424d661c365433d26cff3cb8a1acfe58d7c1657fbb5bc7ce404b68",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:03:25.010909Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukla/2010/2": {
+      "title": "Bournemouth Borough Council Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/2/enacted/data.xml",
+        "sha256": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/2/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2010/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2010/2/data.feed?results-count=100",
+            "sha256": "fc61c59cc72d0d63736d9342611795cd15b6f0aa4d5632b8b1dc8507f317ec34",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T18:57:50.227161Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukla/2010/3": {
+      "title": "Manchester City Council Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/3/enacted/data.xml",
+        "sha256": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/3/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2010/3/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2010/3/data.feed?results-count=100",
+            "sha256": "22b0f791d7b20b0f982e7095aa0bff8d3f7c1b4d7350cdac217a8184243af907",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T18:57:59.931839Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukla/2010/4": {
+      "title": "Kent County Council (Filming on Highways) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/4/enacted/data.xml",
+        "sha256": "a424f3f04dcab5b9bb8ac77af9d3dc16b04ab8daf4cd060deb8e208fe672c443"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/4/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2010/4/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2010/4/data.feed?results-count=100",
+            "sha256": "6349d4ff519511a3b31ef1874d1c5903656ba5be5b215372487aebbca83c294b",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:03:35.039004Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukla/2010/5": {
+      "title": "Allhallows Staining Church Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/5/enacted/data.xml",
+        "sha256": "d315e7844f8c62a79492d6d72a990112e63a7ea439b54335b6e0858246947011"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/5/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2010/5/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2010/5/data.feed?results-count=100",
+            "sha256": "6f0d6145f87652f851d4923120dd458016a2132c1d786889d85cee9f594c1060",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:03:40.041482Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/1": {
+      "title": "Video Recordings Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/1/enacted/data.xml",
+        "sha256": "dd500ec1664f27196ff5747dc49b83fe3f5c5277f457f8f17019df5e2b49ebdd"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/1/2026-12-11/data.xml",
+        "sha256": "cae9f25a557a909e6e350fb4f834e377941744ff8aa0e8ff35ae897bc158bf58"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/1/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/1/data.feed?results-count=100",
+            "sha256": "1885c441268eec3aca927e7b7b1350cbbac5837c62a2d9a34d3995f9721c772b",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:03:46.48079Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/10": {
+      "title": "Third Parties (Rights against Insurers) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/10/enacted/data.xml",
+        "sha256": "1eaf44c700ce2a432475353a715c9feb3822822e0854329f1c4908ec7d8ee020"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/10/2026-12-11/data.xml",
+        "sha256": "2e52c045a6a5efac879709f3f30f5f6e5ad6103f54ffbb8321d9a793d6e3e445"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/10/data.feed",
+        "total_reported": 101,
+        "unique_entries": 101,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/10/data.feed?results-count=100",
+            "sha256": "d4319b5dfbb334898d145afc766287599369aaf23b68a66650d1660305a48863",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:11:44.117071Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/10/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "0a537923fec3f0122532f29b8d15e69b98b76cd1c25a442ba904d2460f61b16f",
+            "start": 101,
+            "entries": 1,
+            "updated": "2026-12-12T19:12:04.180946Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/11": {
+      "title": "Cluster Munitions (Prohibitions) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/11/enacted/data.xml",
+        "sha256": "fef936180f521d704537c0223d2cde13eb97616c25ca5d7bbd275503f922936a"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/11/2026-12-11/data.xml",
+        "sha256": "708e4846a2038ee36169b6ef8972e580e57eedda1260384f98e49f2ba7f95a7a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/11/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/11/data.feed?results-count=100",
+            "sha256": "769a0a93a09f4dcd9178f876d100eac0b2e9008aea7abba9ee26fa9d70725d6f",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:12:29.20682Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/12": {
+      "title": "Appropriation (No. 2) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/12/enacted/data.xml",
+        "sha256": "7cb2f545fb58f47982fb41ba47e79675c55f64debbdcfae3216467463a27cf43"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/12/2026-12-11/data.xml",
+        "sha256": "10b676b6a2c94ac0532218c2d64bebde9631c0e473b048f20bd1c95ed37ae504"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/12/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/12/data.feed?results-count=100",
+            "sha256": "e65c613c7a4b4c9598917f6b4e3f458d38f6b85c1b070ee67158e1d5cf6defcc",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:12:54.235569Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/13": {
+      "title": "Finance Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/13/enacted/data.xml",
+        "sha256": "1c391c5bd000aec4e582e6c93c6709f8103563256e7619afd5e5ee87261c9938"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/13/2026-12-11/data.xml",
+        "sha256": "a99ba726e35118515493587de1348a26c05402b0be077d645eaac24f255e42cb"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/13/data.feed",
+        "total_reported": 89,
+        "unique_entries": 89,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/13/data.feed?results-count=100",
+            "sha256": "d5db300d1f19fdb8d187ed0877ffc9870fd73b8564c18faa5980a22a114cf0e5",
+            "start": 1,
+            "entries": 89,
+            "updated": "2026-12-12T19:13:14.269736Z",
+            "effect_entries": 89
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/14": {
+      "title": "Anti-Slavery Day Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/14/enacted/data.xml",
+        "sha256": "f322833e143a0a3dac30f9d6f067ddd117874bdaceb887d2e483ca827c3e0223"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/14/2026-12-11/data.xml",
+        "sha256": "cb6afdabf02754f57bdd867f22158cd8eceddde3f13f300f4f85688f00cbe16c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/14/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/14/data.feed?results-count=100",
+            "sha256": "455f7acde58db8755256b7af2ad8c0da8817efe9d4348f67b84e6b3beea13570",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:13:44.313817Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/15": {
+      "title": "Equality Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/enacted/data.xml",
+        "sha256": "618b80a2166949cdb59ed85bfbf8f88f62b8b810253ff954c01a9f2865b170bc"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/2026-12-11/data.xml",
+        "sha256": "4289183b92f2ac98561a5dba093c12c90489a815e2eb400c94355fc51abad627"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/15/data.feed",
+        "total_reported": 1248,
+        "unique_entries": 1248,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100",
+            "sha256": "1ceec27363b8f6c056f088c2aa0edd1535abfb40476dfc93713be54965ce7bb0",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:13:54.317712Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "5a7ae487333bf919c345f659c2f82895dcc0bae307733f3f6ecd55189cf77646",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:13:59.473643Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "243b3d65cb2d84a3cf89c8da8b5365cfaf740263031d7edda8c0148c53ad5bce",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:09.48309Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "83d14654e023a40f7babe254670cc91b2b22463542332a57fe83a73ba86e80bd",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:19.383608Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "b8d2dd25512531c43c5a18ba6f03ccc48a4a61c2de530d8367df23cd3ea2f153",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:29.866356Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "2adc43d80e580fcb54230af97780883295560a805fa51e541d558dfc346fbf64",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:39.720484Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "6499b9e028888d9ad72e151b752a7ea9ea1aa433beabfeabfc8c7e85aa04c7d5",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:49.406284Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "ab1772292807d38496b8e6aba89f3556acd10a52ef41cfa9b85263bc9214a104",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T19:14:59.418233Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "c80843f43153c3d084409a8b858f2e224caa80bd13b2606ebfbd7297a0d9a43a",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T19:15:09.414638Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "b340084f6d4b016c462f7889f25a56d262ceed8811863a41375e9468e140c008",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T19:15:19.43128Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "80ef6f91f2f49c6377e59d8e2e4ce26bc6844d5f4f9447dcfc32c49fa809174b",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T19:15:29.448176Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "fbca38dd62f4e2e8dbc42237b087d2104d183303cb76c65b05329c48ef09301c",
+            "start": 1101,
+            "entries": 100,
+            "updated": "2026-12-12T19:15:39.461921Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/15/data.feed?results-count=100&sort=modified&page=13",
+            "sha256": "4e7ac59be49c0a94304a8c5d4f6fdb762413196f563ab4daa8da4bce3c0d103d",
+            "start": 1201,
+            "entries": 48,
+            "updated": "2026-12-12T19:15:49.484677Z",
+            "effect_entries": 48
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/16": {
+      "title": "Northern Ireland Assembly Members Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/16/enacted/data.xml",
+        "sha256": "8ddcd230604b0278f627b5818fdbf29553bd652b9c39b67d4e7e812eefd7bb09"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/16/2026-12-11/data.xml",
+        "sha256": "ad41ea6f066562518aa81812f9abd9858a02c0abd79f30625d26f87dcf513779"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/16/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/16/data.feed?results-count=100",
+            "sha256": "7ec4975f2a477ffa895cddb27fb6418faa5c24b6a4c12bd5f71125d40b6090b1",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T19:15:59.499039Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/17": {
+      "title": "Crime and Security Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/17/enacted/data.xml",
+        "sha256": "5c8776f11c7f2e16321e672c4848bdd76e99248f02063efe4695fdb3dd332f68"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/17/2026-12-11/data.xml",
+        "sha256": "51c49a94b66a6cd35445935255a1bfaa48f37e8c1761b8a9b801e95a2d66924b"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/17/data.feed",
+        "total_reported": 85,
+        "unique_entries": 85,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/17/data.feed?results-count=100",
+            "sha256": "837d1c5f91064e3bb2c41eebd171277b33ffd577ec9f0041d81a186f1a1a78bc",
+            "start": 1,
+            "entries": 85,
+            "updated": "2026-12-12T19:16:14.509515Z",
+            "effect_entries": 85
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/18": {
+      "title": "Personal Care at Home Act 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/18/enacted/data.xml",
+        "sha256": "b3784c3ec5462c0c4fb90440503ef05dce085f62f52c63b2c8cab61a3f778dd9"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/18/2026-12-11/data.xml",
+        "sha256": "b256490843f7fb6a01c17a61c7bd283bb14e0830970992488e4396a5f4c91e06"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/18/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/18/data.feed?results-count=100",
+            "sha256": "86d92c2b373db84b65df590f8d235721c9e2f696dc02a5be58a384f2a6dac433",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T19:16:29.528151Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/19": {
+      "title": "Mortgage Repossessions (Protection of Tenants etc) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/19/enacted/data.xml",
+        "sha256": "05910e1cb1ea33aebc7fde769916c9f1dabc22d43544452bc1af94a9266844a2"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/19/2026-12-11/data.xml",
+        "sha256": "c17db84d6e31a2bb0f76d44a08025d5fbad5db1248fb856c346adfe14c36b97c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/19/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/19/data.feed?results-count=100",
+            "sha256": "c58c95632b8e708c459fbe260181ba5ea55146e7615e67deea3f75bee89df5bd",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T19:16:49.558786Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/2": {
+      "title": "Terrorist Asset-Freezing (Temporary Provisions) Act 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/2/enacted/data.xml",
+        "sha256": "c1d9f9e3d132553e1f98bd2ce810e6a3a9f195d51a79a508465e801a709e06a2"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/2/2026-12-11/data.xml",
+        "sha256": "327334c7ab04c13ffaf786e8e4649bf3ca100fb1441b2f4bc33fab1512fe4b5c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/2/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/2/data.feed?results-count=100",
+            "sha256": "75bcc25ccc24f2e2954f38650050d6c55e0b2a6a182ada4ba3320b8f4cd746c7",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:03:50.67311Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/20": {
+      "title": "Sunbeds (Regulation) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/20/enacted/data.xml",
+        "sha256": "b96ca865e9aba70cdb7dd1a9276ca7362a456ece7808619dd4b602afd6af52ab"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/20/2026-12-11/data.xml",
+        "sha256": "df158c3cd99db750499cc9715e450f934dfc0bd71b93a9a996c5510ef8b68a16"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/20/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/20/data.feed?results-count=100",
+            "sha256": "7d6a250bc93a9bee150bce69249d17e5534da258c10c33d2e6f59961b79c478c",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T19:17:04.566097Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/21": {
+      "title": "Sustainable Communities Act 2007 (Amendment) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/21/enacted/data.xml",
+        "sha256": "732c95280d85d5382ee2017f93636a25f4a4a953e4e2d5a447749d0f48b9b619"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/21/2026-12-11/data.xml",
+        "sha256": "6c5328f5ba44737498bb316c47325f878a91b0f2d72781b4f5953c795548fbbd"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/21/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/21/data.feed?results-count=100",
+            "sha256": "6558976a74b919d710120e305cca3c2fdfbafd8baa4b67d80ef9bd6a2eccb5b1",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:17:24.597919Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/22": {
+      "title": "Debt Relief (Developing Countries) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/22/enacted/data.xml",
+        "sha256": "d4facdc6fef50cf3f5268719ed8b14f96a75b0572f04d892dec279b4ead4f3f7"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/22/2026-12-11/data.xml",
+        "sha256": "b0774994d71680a7d989ea95a934380bac9233500f6852ac850f258c56519e51"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/22/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/22/data.feed?results-count=100",
+            "sha256": "c80f257fb7f78c2c3efe604493eef95bf0d51a25a6b756606c7fc79ff3ec9cac",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T19:17:44.614972Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/23": {
+      "title": "Bribery Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/23/enacted/data.xml",
+        "sha256": "630115cc38b4f2af75538276d58af6550eac0d7dfac93cca7e91eb360e4351a0"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/23/2026-12-11/data.xml",
+        "sha256": "9d9d0121faa46e98211f6877c3e52c18a8ad6bccfc681cd487bc33e34289a173"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/23/data.feed",
+        "total_reported": 47,
+        "unique_entries": 47,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/23/data.feed?results-count=100",
+            "sha256": "40b4bff92f39ef36751f523cc415b7985d4d92991a2756990282c4bdbc4c7479",
+            "start": 1,
+            "entries": 47,
+            "updated": "2026-12-12T19:18:04.64683Z",
+            "effect_entries": 47
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/24": {
+      "title": "Digital Economy Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/24/enacted/data.xml",
+        "sha256": "7678eef84b19f866cc7955ad754350537fd02d28bae1d85f28306de170401366"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/24/2026-12-11/data.xml",
+        "sha256": "681dc42529bc3f64aa33c5ede4083a85134ba5799df66eed1eca4194ef9674f5"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/24/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/24/data.feed?results-count=100",
+            "sha256": "6ae856a19489d6b3c1fa17da31b4e8926ee6e32b7db86e0bb6a693ff5e601cf9",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T19:18:29.706079Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/25": {
+      "title": "Constitutional Reform and Governance Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/25/enacted/data.xml",
+        "sha256": "11376b17b3ebd74728cf299f03661a7e84f32c652475000b6520cee6a1e5a7d9"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/25/2026-12-11/data.xml",
+        "sha256": "dd1b90c32e167da3d9a074f02af1da62dab1c2c09d7bd9e6ce1a1925c0855593"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/25/data.feed",
+        "total_reported": 234,
+        "unique_entries": 234,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100",
+            "sha256": "c287f8daad9b26756abe5fbaadc7e9d410e697048b22e67e329c8d5b35ed88fc",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:19:04.745742Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "0ddf8a8e901d07dfd74c4be5cedb52266d514856699c3c5ab2324e3b70d07319",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:19:34.763917Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/25/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "d70ff8bebadbf151500f5c187861a0cbb6007410fb7a9b1dd70870d0f646cc30",
+            "start": 201,
+            "entries": 34,
+            "updated": "2026-12-12T19:20:09.818226Z",
+            "effect_entries": 34
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/26": {
+      "title": "Children, Schools and Families Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/26/enacted/data.xml",
+        "sha256": "a4aa38b82a49170ffb8e4d387f87af1593441db0548d446c667a3d066fffc465"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/26/2026-12-11/data.xml",
+        "sha256": "081292462e58eaf5912d7f1097c51d38d040610c8039c71bdccddb4443d81081"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/26/data.feed",
+        "total_reported": 32,
+        "unique_entries": 32,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/26/data.feed?results-count=100",
+            "sha256": "b8446749e0943006705434d640622e366da86bc129656b0e322b0971134d807f",
+            "start": 1,
+            "entries": 32,
+            "updated": "2026-12-12T19:20:44.86818Z",
+            "effect_entries": 32
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/27": {
+      "title": "Energy Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/27/enacted/data.xml",
+        "sha256": "fdb97cb7ed321c780f9619433bccffea8b9f301b957abb0776276150675156c3"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/27/2026-12-11/data.xml",
+        "sha256": "dc15d2d39de80dd82b1ec8fa1e4e3225b05809161c050c62bf7886dd0d2dbbe5"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/27/data.feed",
+        "total_reported": 18,
+        "unique_entries": 18,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/27/data.feed?results-count=100",
+            "sha256": "378120b9cb583ed4b677274a8bd42211980fbe14a29deff12403ca9c604d9489",
+            "start": 1,
+            "entries": 18,
+            "updated": "2026-12-12T19:21:14.939362Z",
+            "effect_entries": 18
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/28": {
+      "title": "Financial Services Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/28/enacted/data.xml",
+        "sha256": "604f6cd4d692774d3f2961f05b0fa4e4e7a9f81acb48bf79d41621eaf67bcb6f"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/28/2026-12-11/data.xml",
+        "sha256": "61db9434d22426c858d539b21e29fa7866e1f65d1214506f8066a2038231c5b8"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/28/data.feed",
+        "total_reported": 25,
+        "unique_entries": 25,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/28/data.feed?results-count=100",
+            "sha256": "83e4ba17ead1d65841925bd532b6c13c61ef57ca0e0ef4668a962b72b8c7c6e0",
+            "start": 1,
+            "entries": 25,
+            "updated": "2026-12-12T19:21:44.957181Z",
+            "effect_entries": 25
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/29": {
+      "title": "Flood and Water Management Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/29/enacted/data.xml",
+        "sha256": "4d6b7cde5121f86879028484d6dcf4adc79bbb0422b5c99a5becbd3a00d07a5c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/29/2026-12-11/data.xml",
+        "sha256": "cc0b49776be1176b8e8a2bb4b5d6e53939fa4f50abb555ab57026a3d3047fab6"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/29/data.feed",
+        "total_reported": 435,
+        "unique_entries": 435,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100",
+            "sha256": "8041d30e87e90810d779d096e66ca7046540d8de994e80a70f697170f61a974c",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:06:53.781613Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "5ef2d2ee2a64de2534f41d1218168ed843c34b7a1be153996a18aaf5adae357b",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:07:18.807775Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "f584cfc210c62ec12b371a573a884062377cb5f598cf25ed0287ed345898c484",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:07:43.863817Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "6a9a10ffeb454351ce15c3dda207a431a47b3751b6708987ffba08c5f97ea89e",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T19:07:58.868223Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/29/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "76fedfd1b16678346ba1ec96e48b425b18620d51c0731f7ecc0ba71eea1f0845",
+            "start": 401,
+            "entries": 35,
+            "updated": "2026-12-12T19:08:13.886108Z",
+            "effect_entries": 35
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/3": {
+      "title": "Fiscal Responsibility Act 2010 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/3/enacted/data.xml",
+        "sha256": "8b801799c548e499bfd0bd9da919d36664abc47b74eb80be83909173f722f3e8"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/3/2026-12-11/data.xml",
+        "sha256": "4d0f4364b27e1512b0ebed7abbfc81f8005e5a30c20a00b38d4e9bda3b2869c4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/3/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/3/data.feed?results-count=100",
+            "sha256": "e45139695ea948ff68ba7d15800a96b3140d211e9c1567d2fdc7bd9525cefdd8",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T19:03:55.56669Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/30": {
+      "title": "Appropriation (No. 3) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/30/enacted/data.xml",
+        "sha256": "56af02fc18f8939eccf9562ade27998ef474895b29137a4c91c7096bffa806b0"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/30/2026-12-11/data.xml",
+        "sha256": "885cab27df5ebf4557579c02fd1dc59cd555ee964d54f99d7ae7ba1b0f5faed0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/30/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/30/data.feed?results-count=100",
+            "sha256": "33308b58590c38e3e1f7b3b8dbc44bea9e46ec851a8b252b95099201ec8426c7",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:22:19.971549Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/31": {
+      "title": "Finance (No. 2) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/31/enacted/data.xml",
+        "sha256": "29155a87f572932c11ee853f22aae0376a1cf1cc4ff53ff5c1506c084c2cea20"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/31/2026-12-11/data.xml",
+        "sha256": "9b5fad0d733b011fb6c4f194c80f637cc66497c4c24f4f72d38ec7140fd88081"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/31/data.feed",
+        "total_reported": 5,
+        "unique_entries": 5,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/31/data.feed?results-count=100",
+            "sha256": "98aa058441cb5ed3143479899d498a1533850f0884f2a76bfd47602ae0e6672b",
+            "start": 1,
+            "entries": 5,
+            "updated": "2026-12-12T19:22:55.029821Z",
+            "effect_entries": 5
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/32": {
+      "title": "Academies Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/32/enacted/data.xml",
+        "sha256": "a1c56e549186e0943e45ef7267d8a7a08295966f08f8a6a71e68e6241e6f3550"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/32/2026-12-11/data.xml",
+        "sha256": "dfa3baefa0a2595e3bdbb34e69a7c3b10934a48464b043f20c766bb76c671412"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/32/data.feed",
+        "total_reported": 161,
+        "unique_entries": 161,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/32/data.feed?results-count=100",
+            "sha256": "92f1706c63d83038e4429297862ef058042c326c0eafa5178b837e52100e87d2",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:23:35.102353Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/32/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c75c1e9c879f881cb94232afcff7c1ec2b29c7b7f875b648743bc1d6375c8d72",
+            "start": 101,
+            "entries": 61,
+            "updated": "2026-12-12T19:24:15.146374Z",
+            "effect_entries": 61
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/33": {
+      "title": "Finance (No. 3) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/33/enacted/data.xml",
+        "sha256": "47f264f498bc62ef64738292bc9b4955a332a2f4977e51b0158e71209a51b301"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/33/2026-12-11/data.xml",
+        "sha256": "ce4aa554123e16dc3cabcc6b6231faeb71d2f48a487f4653a4f1cd0d175322be"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/33/data.feed",
+        "total_reported": 98,
+        "unique_entries": 98,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/33/data.feed?results-count=100",
+            "sha256": "85740e3ae5839f42bdbcff97269d57d88d69ddb18df36f25772ed61785178e57",
+            "start": 1,
+            "entries": 98,
+            "updated": "2026-12-12T19:24:45.212432Z",
+            "effect_entries": 98
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/34": {
+      "title": "Equitable Life (Payments) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/34/enacted/data.xml",
+        "sha256": "767f30b269365ef752fe6f700bd0bd5c30bf2e1920027a901f478af84e32bf80"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/34/2026-12-11/data.xml",
+        "sha256": "b28d25a801a75a2949012420a2dc65449aa84068a01c4f3a99f9b4142ca049e5"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/34/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/34/data.feed?results-count=100",
+            "sha256": "ce316b5033022102f91ca1aa31da5229a4969898c3e3fda1bc20795ed21d43b3",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:25:15.214611Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/35": {
+      "title": "Local Government Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/35/enacted/data.xml",
+        "sha256": "59f72ae25243bc0ab11d2c9c0c9c066b1c4fd77f01736f3e8ea17b00dfad9fee"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/35/2026-12-11/data.xml",
+        "sha256": "230f28ca240e40c9a862c1c3d67e3ab405f3d1c0e2a8db9f80227c54cf067749"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/35/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/35/data.feed?results-count=100",
+            "sha256": "1aba49f03e5430c0e58a886e4fb9ffccdc711df3376265e3bde0c95b95fd4108",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:25:45.234079Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/36": {
+      "title": "Savings Accounts and Health in Pregnancy Grant Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/36/enacted/data.xml",
+        "sha256": "0b62087459015b36c931f7a0e6f96bf97fa37f2ebd11e37f7a7938ed09e4c7b8"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/36/2026-12-11/data.xml",
+        "sha256": "116babef956799f0c66ffbbe9876327aba55633cdbab2b447494c1a6b48979c3"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/36/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/36/data.feed?results-count=100",
+            "sha256": "22be06c408a8ba7d756e8a9790a222b025ce150fc811c2bd76bdec36d0549a26",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:26:10.251456Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/37": {
+      "title": "Superannuation Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/37/enacted/data.xml",
+        "sha256": "df9719ab3464ca3d638b6c8fe6a68db12ec7ab22d8b952480b4860fae028847e"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/37/2026-12-11/data.xml",
+        "sha256": "fc898ec6223fc9f8f2ef5b3b9d43486f6588521d986bf2383423f436bb7825e2"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/37/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/37/data.feed?results-count=100",
+            "sha256": "485b1faa3851aa64885446d1f325a07f915c70eca477c8ea9f0c1a40200d8144",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:26:35.54781Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/38": {
+      "title": "Terrorist Asset-Freezing etc. Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/38/enacted/data.xml",
+        "sha256": "2d14c34f49aaa6d90cb0f12cef5c4e653469cdf150ab59061f91ac01c235dace"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/38/2026-12-11/data.xml",
+        "sha256": "ff50e11a62a11656560b56541539c9394191fcb97c2d8a846ff3a6d6bbfd0baf"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/38/data.feed",
+        "total_reported": 26,
+        "unique_entries": 26,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/38/data.feed?results-count=100",
+            "sha256": "e6baaa0a9c92c19ee20a7c62c77b299e87d0013b756a6cefa22219aeaa3639fd",
+            "start": 1,
+            "entries": 26,
+            "updated": "2026-12-12T19:27:10.529239Z",
+            "effect_entries": 26
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/39": {
+      "title": "Consolidated Fund Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/39/enacted/data.xml",
+        "sha256": "35694f5350d536940f2c33a22b73172eab3e379a5800b124f26d8241775efbe6"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/39/2026-12-11/data.xml",
+        "sha256": "4f490f93f9fec2047dfe0687b2aa57092a26294eeea57ccfd5f5b2dbecefdfab"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/39/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/39/data.feed?results-count=100",
+            "sha256": "83deae3553d187be04612aa3900fca3a79f409ba5362a9e6de1efcd96924925f",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:27:45.380371Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/4": {
+      "title": "Corporation Tax Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/4/enacted/data.xml",
+        "sha256": "a1a2faba7ab14fef7f1350c6d07c1ca992c29703356c484bc2977f24be84a7b7"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/4/2026-12-11/data.xml",
+        "sha256": "a9e29afb973f29819e2a9ff1731669e848d5df308e7e3f284d061ec922938228"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/4/data.feed",
+        "total_reported": 2202,
+        "unique_entries": 2202,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100",
+            "sha256": "f1a155deb5f11fe85903e52ae321b4f3b0c2f25f24d0710df6b366a96d7e3234",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:00.773006Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "0b8c857cf8a715a71ba194c8e1facae338547a8a6e23a7b278fdb2cee7d2c669",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:06.138154Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "c4019f5252b68b4622bc347995b644b4d80b47f7d9dae96d904b09452f30861f",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:10.094696Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "b3b7282d5349625934dc138a6b511f7b8c44d8281035b4ae78525537e4007bfc",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:20.117777Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "6389a047b6e04e6a007b3f529938f290608dd9dd6ebdc55e1db81bb5db5a69fc",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:25.118507Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "e7bf79af609fb3f205b7829f8d419d656ce54572a02001258ceee1db4304dd2f",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:35.124746Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "4b1aeff8cc0926d33e4f22de604d4e044c5dd98096ddba00b1e80e3f38bd23eb",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:45.168581Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "051feeab166d0e50fdcea13997b30dabba90aa17ed2f9c57da6beb678afceeb3",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T19:04:55.172275Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "44afabeefb11609872394838ea068eadf5d56cbb6afa92c27e8f12fe3b28c81f",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T19:05:05.547027Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "8d53c9e5e255aa749a391dc1854f36627060469e88531ad6985fe10de987f8ba",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T19:05:10.177707Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "479c960675886c22c89d42a53c13f1f61fc4959b77cbe17bfd6e56c88cf41e88",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T19:05:20.197687Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "e9dcc39b6d9a7bb7f107b1c24e33583406e6f593f81b28a1cc5310e01a40645a",
+            "start": 1101,
+            "entries": 100,
+            "updated": "2026-12-12T19:05:30.218425Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=13",
+            "sha256": "087864ad9796ef2e646c4ac0bb6a91df0ba84d9e39082d2107ad86b9c106c5fc",
+            "start": 1201,
+            "entries": 100,
+            "updated": "2026-12-12T19:05:50.452688Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=14",
+            "sha256": "88d190896b5fe7c2c476f7b3416d1a0573f45ec42c7afef4b7221b36c29b93f6",
+            "start": 1301,
+            "entries": 100,
+            "updated": "2026-12-12T19:06:05.978306Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=15",
+            "sha256": "179189526b4f3d050f6a49feae74a841aec30b6653cc7e574544d9e6555a2d80",
+            "start": 1401,
+            "entries": 100,
+            "updated": "2026-12-12T19:06:38.748754Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=16",
+            "sha256": "66085480987c07e57b018b3f8396e9f37a8c5ec53b21cf1cdcd143470daa23ae",
+            "start": 1501,
+            "entries": 100,
+            "updated": "2026-12-12T19:06:58.776081Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=17",
+            "sha256": "f43defdfe4aa7566c7bcbeda638407a2565a4334dc64e86869b9f7e73b1c7469",
+            "start": 1601,
+            "entries": 100,
+            "updated": "2026-12-12T19:07:23.814485Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=18",
+            "sha256": "2c6d37b9c1a2d82fcfb5b3024885844a672c1c0bef35cac980282b9931ef9bbf",
+            "start": 1701,
+            "entries": 100,
+            "updated": "2026-12-12T19:07:50.292073Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=19",
+            "sha256": "2f50e2fc12fab4a05da93639ae07119bc95d468a2f8d266921972b0c6a51bc7d",
+            "start": 1801,
+            "entries": 100,
+            "updated": "2026-12-12T19:08:03.883702Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=20",
+            "sha256": "f71db3c9d5b0345591fba9edaabe3ffb2dd9769fdde35cd0bda2ca0211a816bb",
+            "start": 1901,
+            "entries": 100,
+            "updated": "2026-12-12T19:08:18.898058Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=21",
+            "sha256": "07e78406d9a1cfad46dee06e0315a8be44b81f896687b3f54e35806d919ca1d9",
+            "start": 2001,
+            "entries": 100,
+            "updated": "2026-12-12T19:08:28.905227Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=22",
+            "sha256": "93d39dc6daf5a1677015e1b3145aaf6cf2e658c3095bd13b034f0c607449d97a",
+            "start": 2101,
+            "entries": 100,
+            "updated": "2026-12-12T19:08:38.925374Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/4/data.feed?results-count=100&sort=modified&page=23",
+            "sha256": "be5fa99263f20427683f665f2fe1c091ee67cf24691f4792ba922ffeb9900939",
+            "start": 2201,
+            "entries": 2,
+            "updated": "2026-12-12T19:08:48.932958Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/40": {
+      "title": "Identity Documents Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/40/enacted/data.xml",
+        "sha256": "0cef7dae948dcbfc86ea7a0ea82fae93827c42f38d4194342960e359835002b9"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/40/2026-12-11/data.xml",
+        "sha256": "d4edf0888b73794db03bd7e41827ec6fcb917cf20002725b9ece61ffc0596a13"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/40/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/40/data.feed?results-count=100",
+            "sha256": "83a4791d55c64debabd8cf88d6800fb5e0a6d1552af615dd847c02d953b128cf",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-12T19:28:25.432059Z",
+            "effect_entries": 8
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/41": {
+      "title": "Loans to Ireland Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/41/enacted/data.xml",
+        "sha256": "aab253ff55dd8c6e366fa51d9caae39e477315cc488ebb7adf2ad1d0f1ef2b92"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/41/2026-12-11/data.xml",
+        "sha256": "0cc1b77da571b08a661f17cdfb27c0440270bb1422ce60b65f86c84713056df3"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/41/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/41/data.feed?results-count=100",
+            "sha256": "047385ae8458344e3d38a4b2a167dec10bbd3df1cd780b3c17842e9bd352d4a2",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:29:00.689046Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/5": {
+      "title": "Appropriation Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/5/enacted/data.xml",
+        "sha256": "2f5ec11fcdb0c4b7c6945cf4cecd3b1e1fd6fbded36f7d19c8a79c1c678a490c"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/5/2026-12-11/data.xml",
+        "sha256": "20f54d80dda14b56bcbb81a891c08bcb30c1d6bc2cbaf78f4ff280842a88746f"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/5/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/5/data.feed?results-count=100",
+            "sha256": "cacd6bdfc5597403ae178430dbb8b751165f2c94afea8baf7b2ec5a365a42531",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T19:08:58.937801Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/6": {
+      "title": "Marriage (Wales) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/6/enacted/data.xml",
+        "sha256": "02d8aaf25b200d8208c258d5a16c28e132d52cea45c9bf8543bfa823bed02d12"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/6/2026-12-11/data.xml",
+        "sha256": "706fc5484021bca3517592db514e8a6565173e43159d0c52ca9b3860a5c688d1"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/6/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/6/data.feed?results-count=100",
+            "sha256": "260fc513d04258cbe0761760c536b0e783359bef2b765397d2183b9717006cc0",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T19:09:08.953914Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/7": {
+      "title": "Co-operative and Community Benefit Societies and Credit Unions Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/7/enacted/data.xml",
+        "sha256": "89c5b460857c296a431a9fec569bd3140712281a8cfb91b0d14ee832a0d549a7"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/7/2026-12-11/data.xml",
+        "sha256": "350805dc3c2d404aabaac89f0d08e7275a7e09cc5977d6fe69eb2683850c27e6"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/7/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/7/data.feed?results-count=100",
+            "sha256": "d6b57cd85cf697851ffd523c41bd8ee04b20fbc08cf7803e9cdb1dc90a35ba4d",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-12T14:30:40.892402Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/8": {
+      "title": "Taxation (International and Other Provisions) Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/8/enacted/data.xml",
+        "sha256": "cf8d0fb8fcbe83d2b424aaa0027be123bfae9fa4ae2b1032111a13fd054494fb"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/8/2026-12-11/data.xml",
+        "sha256": "b2e4eceabb890d6c75a8bddc5e166f88d5e24c291c377de7360cb6dd10511c21"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/8/data.feed",
+        "total_reported": 889,
+        "unique_entries": 889,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100",
+            "sha256": "f8e3f9f11f5de3fc3bbcb8eade83d02554f7d674121b27c7c648b39c66bf8c10",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T19:09:18.964595Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "8a694e2642c1d5975fcc8844808d1e80a7dae562e5653b736a3ebf13c2ad8e66",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T19:09:28.970933Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "11d73b029f9855580febef2ce46b17786528c99251186e512a8271b8699c2667",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T19:09:38.99633Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "4b1c54ad5c1fb818a4424a4ce6aaf6fa47a940490c17c9bad09d15d7dcd3c106",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T19:09:48.995285Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "e07e98089eb8d7d7970e5accd7c50d843e2f9f6242a2107e326f50d7ec71bf5a",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T19:09:59.007323Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "e56e458b3e4e9e4d891860a6e238b3fb2aa5ca3fe898858f80d9e7fbbccd02ff",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T19:10:14.025609Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "515d805eb2e8c20b57537a9229c981b76580c5dd653b778c2661c70d0cd0236d",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T19:10:29.048389Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "47a55be940914591aa2f196c9a0476768819a7e621f10c8791720d56c9cd2f59",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T19:10:44.059858Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/8/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "13e717d48573ee4bcf83e87ca16624a060bdefc3899a93ba42d0e57a6406c765",
+            "start": 801,
+            "entries": 89,
+            "updated": "2026-12-12T19:10:59.070457Z",
+            "effect_entries": 89
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    },
+    "ukpga/2010/9": {
+      "title": "Child Poverty Act 2010",
+      "source": "https://www.legislation.gov.uk/primary/2010/data.feed?results-count=200",
+      "catalogue_page_sha256": "a224599a34121f4aa383c684ecbc6a660bfc6ebde7420ba8144d939b7b4abbfb",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/9/enacted/data.xml",
+        "sha256": "e9bad35d8250b0da557cafdd0429229b824f4a51bca6275d3bf428d2f8b0c1f2"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/9/2026-12-11/data.xml",
+        "sha256": "a719e3d88c07de61373e7e4369f28e3f408539abd7e02acd162de795b60c4faa"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2010/9/data.feed",
+        "total_reported": 82,
+        "unique_entries": 82,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2010/9/data.feed?results-count=100",
+            "sha256": "59c95dead4c1e30263093c1a10102aa310d94004fabccfcb3ff2b32b40bf2bac",
+            "start": 1,
+            "entries": 82,
+            "updated": "2026-12-12T19:11:24.084847Z",
+            "effect_entries": 82
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      }
+    }
+  },
+  "orders": {
+    "nisr/2010/101": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/101/made/data.xml",
+      "sha256": "a6c43d99ea848332f5bfa810dde28839b6002c3e5e91515039ed7bc5a18893b8"
+    },
+    "nisr/2010/147": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/147/made/data.xml",
+      "sha256": "471901317b32d682fd0d4a50288027cd8ad1c09d123c6823641c397e2621385f"
+    },
+    "nisr/2010/251": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/251/made/data.xml",
+      "sha256": "7bbae2a563a4a7fc9eeabb16082b8a91285828b7ed2456b13c2861b3cb031fa0"
+    },
+    "nisr/2010/309": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/309/made/data.xml",
+      "sha256": "fe0a02f11813e148cc6a350a3f60182fccdbcc8b37970eb0874d8d17adfb96e8"
+    },
+    "nisr/2010/327": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/327/made/data.xml",
+      "sha256": "05a66184338792bb8e56af043f2dc4cc56361b5c76a5c7927ebcebab6857b7af"
+    },
+    "nisr/2010/341": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/341/made/data.xml",
+      "sha256": "9bcf27941d02c6538f4e5ac3d1c5573a04bca8e36a45e4b02bdf48574b8dc174"
+    },
+    "nisr/2010/70": {
+      "url": "https://www.legislation.gov.uk/nisr/2010/70/made/data.xml",
+      "sha256": "581c233912c8bafd3ba9eb6ff723871e7ee53c442281ebcf3288a483d49159f4"
+    },
+    "nisr/2011/13": {
+      "url": "https://www.legislation.gov.uk/nisr/2011/13/made/data.xml",
+      "sha256": "f647e509a39d390a41dfa754f4d89648c547febed65b1ca782be21d30ebdd886"
+    },
+    "nisr/2011/213": {
+      "url": "https://www.legislation.gov.uk/nisr/2011/213/made/data.xml",
+      "sha256": "15277cddce2251a56f62d2fa1cff3d29114a6f6b8147a92954de1161bd8489db"
+    },
+    "nisr/2011/222": {
+      "url": "https://www.legislation.gov.uk/nisr/2011/222/made/data.xml",
+      "sha256": "f82bfc7023c76f4bbaa5c31c0c2c00be1ef02a584a47f4aaa6f068b66209a06e"
+    },
+    "nisr/2011/227": {
+      "url": "https://www.legislation.gov.uk/nisr/2011/227/made/data.xml",
+      "sha256": "f23c19b147151024c46fc32472b685ae9c1f6b87c5ff945db942762482ebfa42"
+    },
+    "nisr/2011/430": {
+      "url": "https://www.legislation.gov.uk/nisr/2011/430/made/data.xml",
+      "sha256": "75f0ac2aec504c1e735b83f563fc002152d663fca6828c29749f4cc1a25a5d04"
+    },
+    "nisr/2012/247": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/247/made/data.xml",
+      "sha256": "6028f3417f5535a3b391277a65778580b551fcd636b09387458569dc39f7b591"
+    },
+    "nisr/2012/262": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/262/made/data.xml",
+      "sha256": "e0ca7eaf9ef4215d0d454ddd84b02b9f110822ac074962ec2376e40f8cb6c55e"
+    },
+    "nisr/2012/424": {
+      "url": "https://www.legislation.gov.uk/nisr/2012/424/made/data.xml",
+      "sha256": "cb8fc10cc871f3931cecb9cf3d5465724d298ee93cf204faa865017c762e214f"
+    },
+    "nisr/2013/138": {
+      "url": "https://www.legislation.gov.uk/nisr/2013/138/made/data.xml",
+      "sha256": "a3d194069c4e004a22ff0ee556f7e3617b803968f07fada0ff87eaed6f686359"
+    },
+    "nisr/2013/31": {
+      "url": "https://www.legislation.gov.uk/nisr/2013/31/made/data.xml",
+      "sha256": "530f6585ee442548254de2fd2894f94a81e423c9dd177a7927391e59cdc22ead"
+    },
+    "nisr/2017/34": {
+      "url": "https://www.legislation.gov.uk/nisr/2017/34/made/data.xml",
+      "sha256": "f8a6eaf454d4d8f42666d5b4cf19bd6d9e4e8a8f0faca788e46d3f184be270b6"
+    },
+    "nisr/2021/135": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/135/made/data.xml",
+      "sha256": "e0174e3791bdbdc09f1d8c03091d512aa87b8b13796e46e92490cf7d003f43a7"
+    },
+    "ssi/2010/195": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/195/made/data.xml",
+      "sha256": "02b2999ea502f116424c808e5e80412cf390eb4f6b1d786756ae65886407760c"
+    },
+    "ssi/2010/221": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/221/made/data.xml",
+      "sha256": "e6cd664fc48132c56f62d5acfb470dee2b7e65543bd58fe44a816688216856c5"
+    },
+    "ssi/2010/230": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/230/made/data.xml",
+      "sha256": "ad212e687984b49b44d7002f1dc6e5c049fa8d8aab2b8fb69c3c837ed1d07239"
+    },
+    "ssi/2010/297": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/297/made/data.xml",
+      "sha256": "c522e0e68d23f2722028208c94ae1cd3254508793496334a3f358de9701809e7"
+    },
+    "ssi/2010/314": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/314/made/data.xml",
+      "sha256": "fa7408bf6f69434001282ac3ea05e3eb3286f00eb2ef55030878b74ef3ce78f2"
+    },
+    "ssi/2010/321": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/321/made/data.xml",
+      "sha256": "a08bbae646ff06ba178793536e11370ef90024a552dbc52fcbaceca8815eafab"
+    },
+    "ssi/2010/339": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/339/made/data.xml",
+      "sha256": "7ce76d15f7f8f9d91cf1ce2d1c83d1c4926eec36941c59163ef7f9f07380fd24"
+    },
+    "ssi/2010/344": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/344/made/data.xml",
+      "sha256": "a91e4883ebb4ceea0d4b809247e569c680e75254075d4ca767e5aaab4fa6ddf1"
+    },
+    "ssi/2010/345": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/345/made/data.xml",
+      "sha256": "cadbb7b9e00ff2f693f2f9bf4a7775dcda938e6b7ea6e5e7f1ef03054863c147"
+    },
+    "ssi/2010/357": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/357/made/data.xml",
+      "sha256": "a7ce90990f2ab39d2705c5e6cb36e34adbe07ddc9ad830603cec95a94260423b"
+    },
+    "ssi/2010/372": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/372/made/data.xml",
+      "sha256": "4a9e25dcce567241d849c1d7088082b26c0725cc6c5fd2eb42598b8ccfcf9dfe"
+    },
+    "ssi/2010/385": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/385/made/data.xml",
+      "sha256": "67dd8dd532d9e1abaac92363219e5c3ddfffca364308627c2544678ed530e2db"
+    },
+    "ssi/2010/413": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/413/made/data.xml",
+      "sha256": "de85b412292b8814c9baa50775977de4f7592ee31ccc098b2b213d8099a8e23e"
+    },
+    "ssi/2010/437": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/437/made/data.xml",
+      "sha256": "d454736924b57b345d5a0e52748332279690e3019fe90613d5bc5c5fa39a5e48"
+    },
+    "ssi/2010/444": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/444/made/data.xml",
+      "sha256": "9449a7ca255c0ad8104a93a5aded5040e544fab61ed1a6194a68c29b1b46598e"
+    },
+    "ssi/2010/70": {
+      "url": "https://www.legislation.gov.uk/ssi/2010/70/made/data.xml",
+      "sha256": "59da52a13cb34c7c6ff5b07cce8ce8e7b6ab34d1f387bfe0485d68008e123cbd"
+    },
+    "ssi/2011/122": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/122/made/data.xml",
+      "sha256": "a5041fdc6a0d291eca214d9fa6e30ad5a3b989e87beff969c9ac96875ea808d8"
+    },
+    "ssi/2011/149": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/149/made/data.xml",
+      "sha256": "3ad3b626f4751f05f3f804d4394f40668d9a42235e9510b46dd2034cce3dacaf"
+    },
+    "ssi/2011/157": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/157/made/data.xml",
+      "sha256": "1691beeca3ee3cf591fd18b952b49094c8aeb5ab79a2db47a5ca83264243bc0a"
+    },
+    "ssi/2011/17": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/17/made/data.xml",
+      "sha256": "39eea78f96a19c8c5527125b316748dd3f69762aa8aaffc1f8a7545f128a4d2b"
+    },
+    "ssi/2011/178": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/178/made/data.xml",
+      "sha256": "4b3a0d031240bf01cc55598bb37358059117fad23be8df7db02f0255383cffac"
+    },
+    "ssi/2011/180": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/180/made/data.xml",
+      "sha256": "b46183ca3e4265d851ab96012f25a957774daaa5f8051715f1c8f98dc76bdc26"
+    },
+    "ssi/2011/181": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/181/made/data.xml",
+      "sha256": "4ac69cde8c27ecb48906607d279d9b459c32ff20072c11f0f200d0f0c59fc31c"
+    },
+    "ssi/2011/278": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/278/made/data.xml",
+      "sha256": "4fd3d075e934698f55f42d226ee9e2d03ded61b8a489cfc2740973e43d89a7da"
+    },
+    "ssi/2011/30": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/30/made/data.xml",
+      "sha256": "083a9e4579f954a669424fbc4f07492acc043fc254290e6d7ce519df449b436d"
+    },
+    "ssi/2011/334": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/334/made/data.xml",
+      "sha256": "14473f0a775d710aca178f50bc3a7c07fb3403823e8c9095a176ad6bf06a75d4"
+    },
+    "ssi/2011/339": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/339/made/data.xml",
+      "sha256": "1c2a77a1aeda41d55f9b2bf43d0d35c2658edd0d835d6577af3555b45c984121"
+    },
+    "ssi/2011/354": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/354/made/data.xml",
+      "sha256": "82886623385f3dd8cbcf0ac9a8cc20ca17424c39bbe3c4e2d584bf1448ffebd7"
+    },
+    "ssi/2011/58": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/58/made/data.xml",
+      "sha256": "e602055a7dc58b62b2f0d6bf90d334f97833a1acd63d2a2ff39f9ac63fc53384"
+    },
+    "ssi/2011/96": {
+      "url": "https://www.legislation.gov.uk/ssi/2011/96/made/data.xml",
+      "sha256": "15ac6ee93e9c102fd41b0a9c5528e98ef390cdc490c60ef1cfe8f5a32113557e"
+    },
+    "ssi/2012/152": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/152/made/data.xml",
+      "sha256": "6b69e955aa1aca158282ab00ba983d176299390b94e4592f3eba7c3cfa68d332"
+    },
+    "ssi/2012/160": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/160/made/data.xml",
+      "sha256": "747242321077bee3c0bc2bbda7118ad5efa9b7ea1d595af0ceab6a9d7a6c0fb4"
+    },
+    "ssi/2012/19": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/19/made/data.xml",
+      "sha256": "c76ffc07cdc36ce40b8298458945271b483eba8ca806c78a87c2cd921c73235c"
+    },
+    "ssi/2012/218": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/218/made/data.xml",
+      "sha256": "bd34cb2ce1441d7b5e429cb47c08a16339cc85429edd361b6f4065864a9415e0"
+    },
+    "ssi/2012/283": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/283/made/data.xml",
+      "sha256": "1ef6a033655975ad3e6a99b72641d4e3672f34a8bb402edfe36fbf61a2e8b692"
+    },
+    "ssi/2012/288": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/288/made/data.xml",
+      "sha256": "764cd24ce123d4d15c81977088356625dba12d63743f59643b8050fd2f640318"
+    },
+    "ssi/2012/39": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/39/made/data.xml",
+      "sha256": "5dd133d428482fba33c954b42da4d7723870b0eba017e58f125469f1995d461e"
+    },
+    "ssi/2012/91": {
+      "url": "https://www.legislation.gov.uk/ssi/2012/91/made/data.xml",
+      "sha256": "aaf35690007eb11db744a84bfe0ab9aedb541d76cc74c43a9dc09d8270f00d04"
+    },
+    "ssi/2013/106": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/106/made/data.xml",
+      "sha256": "3b1401b6a00b2e74ff1c58fbacd7024c721a5729cc44736b143737c0153a0ff5"
+    },
+    "ssi/2013/214": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/214/made/data.xml",
+      "sha256": "0666562b9b3fef9f30c0f41a0d7b777bd8f08bf39c642d9b64ef18339a945e9b"
+    },
+    "ssi/2013/276": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/276/made/data.xml",
+      "sha256": "8196d6b1e227fc4af3a8dfa6d679e41b0bcb3edd7377029a84a8adc9ede3ff00"
+    },
+    "ssi/2013/38": {
+      "url": "https://www.legislation.gov.uk/ssi/2013/38/made/data.xml",
+      "sha256": "b5c404b3e0551a64bc206c9e59a8ba8489353dbdbca9c840ac08697daa616baa"
+    },
+    "ssi/2015/177": {
+      "url": "https://www.legislation.gov.uk/ssi/2015/177/made/data.xml",
+      "sha256": "e36497766e410420ca225ac7f4745973d2126ac271660144ecb3670e944c303e"
+    },
+    "ssi/2015/336": {
+      "url": "https://www.legislation.gov.uk/ssi/2015/336/made/data.xml",
+      "sha256": "3f044d7aafb915affd12eba6d19a8b50cf93717a822a0315341ebeb43af3315f"
+    },
+    "ssi/2016/22": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/22/made/data.xml",
+      "sha256": "5efe90239ee4ccc5953789355365fa049ae92df12f7bf43f042d233a15d51def"
+    },
+    "ssi/2017/403": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/403/made/data.xml",
+      "sha256": "4f15b8992be31d7a6de7884facd6dd2565301d54307ea01a4862fdf3b5e48d3e"
+    },
+    "ssi/2017/445": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/445/made/data.xml",
+      "sha256": "ea87b9563b2dae9fc81228fc3c2b453e1afcccb13fb2502889f08a306f49c182"
+    },
+    "ssi/2018/102": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/102/made/data.xml",
+      "sha256": "5d8f36f3a8b28852945c26e2a8918042c558207ae6680b3dc245b7e8e240c2f6"
+    },
+    "ssi/2021/355": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/355/made/data.xml",
+      "sha256": "d70e712c0638eb7d6e52f14ea384996679f31880ecadaff8ae9bef71755828ca"
+    },
+    "ssi/2024/131": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/131/made/data.xml",
+      "sha256": "0878a0f191a540ae794493cb5bb40928b449c824a17c7e73a8b5217b6bd5a328"
+    },
+    "uksi/2010/1277": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1277/made/data.xml",
+      "sha256": "33b4cf65078498dbd473a1f611b728d0a1765e6d7cdd963a846f91fcdf73dcd6"
+    },
+    "uksi/2010/1705": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1705/made/data.xml",
+      "sha256": "58d84872d79bf3c182ac71c3364ed3291fb41bf9ec6d85f175b8d515a984515e"
+    },
+    "uksi/2010/1726": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1726/made/data.xml",
+      "sha256": "a52b94c5997f540286f381794daae83473ccfb37e1329da2e5a9e1db489ef4ea"
+    },
+    "uksi/2010/1736": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1736/made/data.xml",
+      "sha256": "7a1d6ffe7c1ce55b47fcd8b1fea69111a14b0c9ff630459f0cf29093d0adbd06"
+    },
+    "uksi/2010/1817": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1817/made/data.xml",
+      "sha256": "84032f15fdcd40b312be5cd205ab38cefd48c92bfa9bf96932b6ceacc59f1f1e"
+    },
+    "uksi/2010/1931": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1931/made/data.xml",
+      "sha256": "ebc1966a906553a83bd9ecaa7679bfe65d33f29f43793900af417e16ed347c8d"
+    },
+    "uksi/2010/1937": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1937/made/data.xml",
+      "sha256": "15423b73426cc04648d14b71601027f89414cfa1ead0f4f681682d3f69eea116"
+    },
+    "uksi/2010/1966": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/1966/made/data.xml",
+      "sha256": "63c2ea6d56fc60d7dfded3305edc7f27e01000698eacf2ffc60196b6ded3077f"
+    },
+    "uksi/2010/2169": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2169/made/data.xml",
+      "sha256": "bf9490bdaa6a9683222cbdfcc7cbee9e7b209c172ee53e75a06dd1ea4700bf2a"
+    },
+    "uksi/2010/2191": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2191/made/data.xml",
+      "sha256": "46d465848e5936d0750722914dc0f3cfe1ed1d1e683fe8a553dcdf98ac47cb5b"
+    },
+    "uksi/2010/2317": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2317/made/data.xml",
+      "sha256": "5fb1debc403f9f9bdf634bd7bf8846931bb998e5ee77d6a76b248e8e16d7f227"
+    },
+    "uksi/2010/2480": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2480/made/data.xml",
+      "sha256": "f97a257b6ae3c30232ea1b1b16605be9fb95bfe9d30093bc2d33786a1d147cba"
+    },
+    "uksi/2010/2703": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2703/made/data.xml",
+      "sha256": "0ef05410c71c3bafe176887671fab23251ea59d5ad5f546986fa551cbca08762"
+    },
+    "uksi/2010/2989": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/2989/made/data.xml",
+      "sha256": "6a8d3210543e3f870b7677f69878bf6fa1ff3717dd6145a19e25a3f1e00ed36f"
+    },
+    "uksi/2010/3019": {
+      "url": "https://www.legislation.gov.uk/uksi/2010/3019/made/data.xml",
+      "sha256": "225b74f67a88fa84141b772fe52caa89dda2c448b3eae52b2cc458e8cfc0bf9d"
+    },
+    "uksi/2011/1066": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1066/made/data.xml",
+      "sha256": "3c4853bb6357aef53450ed0ca93ccb7d2db85383358682eaabca9f008df9ac69"
+    },
+    "uksi/2011/1100": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1100/made/data.xml",
+      "sha256": "01596784abc2d088835524dff6ef897ad99214eb31d81555f94930938fa3b03d"
+    },
+    "uksi/2011/1149": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1149/made/data.xml",
+      "sha256": "a15bc79d4093643cfd7f892432ff18aefdfc96ac471e753076a5f1eff021e90c"
+    },
+    "uksi/2011/1170": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1170/made/data.xml",
+      "sha256": "fc3aed9901ad4acd9520236d4347e54548e608b1a8eac3443ccc0517e4491f52"
+    },
+    "uksi/2011/1274": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1274/made/data.xml",
+      "sha256": "35c4539d2cfb13ced61fbfda1e715e89800170043d92534196a3be0a57c13034"
+    },
+    "uksi/2011/132": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/132/made/data.xml",
+      "sha256": "1b8f95044ebf69ba1888347dfbd28f92d1fc4690a4033a6f10ec48d6b9d18375"
+    },
+    "uksi/2011/1418": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1418/made/data.xml",
+      "sha256": "2c3840a99863e8e15dfd91961460774f9813e8c6dcf0bb9388c17641819b6e66"
+    },
+    "uksi/2011/144": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/144/made/data.xml",
+      "sha256": "9c35b734c5225df858b66d28274c4796c175748ee68ef7122353b688441e620a"
+    },
+    "uksi/2011/1636": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1636/made/data.xml",
+      "sha256": "c33bcdf5a4ac835d6a57426c923f38b792ccaf5996e999c195abf51ef9166768"
+    },
+    "uksi/2011/1770": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/1770/made/data.xml",
+      "sha256": "c270275bcbf69eb54e333769d4129f60eca131dff5da73ac5ff86b8bf78d86fe"
+    },
+    "uksi/2011/2204": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2204/made/data.xml",
+      "sha256": "9ca1b24c945ee5f5b9648a1ccd57e866723a74939913e9659437657eec486d65"
+    },
+    "uksi/2011/2391": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2391/made/data.xml",
+      "sha256": "5dcb1ca9b171368b3cdc3c0c93408410196923477ceb15519145c7cb3bb0bc48"
+    },
+    "uksi/2011/2485": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2485/made/data.xml",
+      "sha256": "22dc815ad95254ab4a40fdad74f007b6ceaa84d4d1edc733f6695da2568682a8"
+    },
+    "uksi/2011/2646": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2646/made/data.xml",
+      "sha256": "df4b27feb0777d8c7a41c3994346b2cbb3aa03c5cad364e52318109d1d643d5d"
+    },
+    "uksi/2011/2835": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2835/made/data.xml",
+      "sha256": "d54ef75c6fef19cb01d4164f5a72e7c2158e1e523652fff482408dc11e3c7b45"
+    },
+    "uksi/2011/2856": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/2856/made/data.xml",
+      "sha256": "3ff821feb85685ada926b6b189aaeade28f0410796587dd0f8bf0c539c3d6381"
+    },
+    "uksi/2011/3016": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/3016/made/data.xml",
+      "sha256": "c12572a77cf2920d4d6d469ff970bfcc819fcce9bbfa9d0e9ca5551ae91ca083"
+    },
+    "uksi/2011/414": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/414/made/data.xml",
+      "sha256": "f51738be93e7e4fd1a0f75028473c943131e76c58628173241af31b7294cda4c"
+    },
+    "uksi/2011/46": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/46/made/data.xml",
+      "sha256": "d74aaf169522f86bcaa827dc13962b218eba4217b59dce45064cae9d42472fa9"
+    },
+    "uksi/2011/694": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/694/made/data.xml",
+      "sha256": "217aa72539cb321cb66efedc5231398a7d6e0978e0eece116f0d29a064c82524"
+    },
+    "uksi/2011/703": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/703/made/data.xml",
+      "sha256": "73c376bd58359bd578da210cfc4300590a17ac9177270645279bcfec0253efb2"
+    },
+    "uksi/2011/777": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/777/made/data.xml",
+      "sha256": "9d04b939fc306aaf998819edfaaf4b140eee454f05cb86ab039078f279ff649a"
+    },
+    "uksi/2011/95": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/95/made/data.xml",
+      "sha256": "7642ae624350439c940ed908108154544b3debfdec53d22bfc722520a7bb2e6a"
+    },
+    "uksi/2011/96": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/96/made/data.xml",
+      "sha256": "06d54eb7229c5b82d1c19f3a71f401be39491cf3a7f991e0c28548d55c88fd1d"
+    },
+    "uksi/2011/975": {
+      "url": "https://www.legislation.gov.uk/uksi/2011/975/made/data.xml",
+      "sha256": "26abfc21042dc954748c883b43c2723111c4ea0b8f0ce693008cdc2a0b91abe1"
+    },
+    "uksi/2012/1164": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1164/made/data.xml",
+      "sha256": "2b173ee784787f687a8d5256c0fb73c956aa0f73a945c260fd0346a604688f1f"
+    },
+    "uksi/2012/1569": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1569/made/data.xml",
+      "sha256": "4f5ff6452c851bed8a41d98210a7b991ef8732683316e2dfbbabeaca9f121508"
+    },
+    "uksi/2012/1615": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1615/made/data.xml",
+      "sha256": "045ea5c51d6196be221ed22f48a5a271cb584879ec49217a01025d80edd20da8"
+    },
+    "uksi/2012/1766": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1766/made/data.xml",
+      "sha256": "8622dcbe5f35ebb244d7105babcd6d5baf8657787225d5e71f6b54901c2e6755"
+    },
+    "uksi/2012/1841": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/1841/made/data.xml",
+      "sha256": "e5aca078ad2225d60f485273e1a6ce21e659901b3cae17ee60299028f70e2019"
+    },
+    "uksi/2012/2000": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2000/made/data.xml",
+      "sha256": "9cf2c92752501c806e4e5534bf5aafd9d94dd463d9404dfe41a9c215741ac1cd"
+    },
+    "uksi/2012/2184": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/2184/made/data.xml",
+      "sha256": "323e2f19e5a5ce6acb448dbc80e2bb2d702a920362d0720dd758db701490069f"
+    },
+    "uksi/2012/3001": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/3001/made/data.xml",
+      "sha256": "631fadf13b44bbbc3e494c6d105d6815c569419c025b74da2c35c5f56bd602b4"
+    },
+    "uksi/2012/584": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/584/made/data.xml",
+      "sha256": "13efd6597197b40c9054810ec4dd6ecba8754856c24642f43cd3222c36bd8b71"
+    },
+    "uksi/2012/736": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/736/made/data.xml",
+      "sha256": "fa7a9af462f45039fc6771190439605791f68b7320328705e432959e02543d3c"
+    },
+    "uksi/2012/879": {
+      "url": "https://www.legislation.gov.uk/uksi/2012/879/made/data.xml",
+      "sha256": "7df35a7a1911ca839cd22111c9d0bd53ecfc1dd0d2ca0ba2a7c764e43e5c5681"
+    },
+    "uksi/2013/1573": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1573/made/data.xml",
+      "sha256": "eb31a46d9f23f88aa08206de3b88f8e4cfab3c1cb46e46e446b2193c9ace84bf"
+    },
+    "uksi/2013/1590": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/1590/made/data.xml",
+      "sha256": "45905e6df7f59672f3a28d973ef47917bcfeb87b8dfda1414969a5b89cd2e1c2"
+    },
+    "uksi/2013/2826": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2826/made/data.xml",
+      "sha256": "937516f41a84c9b97f67fddce0f901f54787f6a76ae1c1d9f4d771451dd9126f"
+    },
+    "uksi/2013/2936": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/2936/made/data.xml",
+      "sha256": "6def73a898f7ee1829179a6a69bce7ea34f3dc7554af44d7aa78400e0e636783"
+    },
+    "uksi/2013/668": {
+      "url": "https://www.legislation.gov.uk/uksi/2013/668/made/data.xml",
+      "sha256": "272a4c6c64d60996a761c901b7792fa4be63ab073eecf4f84d973a786e7b7ba2"
+    },
+    "uksi/2014/1659": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/1659/made/data.xml",
+      "sha256": "bd62d7ec291cfceaa1ddfab77987f95d26fd34c2cdf2f24d9c8f05734b7eafe4"
+    },
+    "uksi/2014/183": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/183/made/data.xml",
+      "sha256": "cf53f53b545c059b1bef5af369d1ec49d360da4ec1f0a51e00ae65d9b4de47a5"
+    },
+    "uksi/2014/3245": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/3245/made/data.xml",
+      "sha256": "966e53eeaf872ed1c16707e170d17d52cb054bf449cdfa51324d982c16ecd5f7"
+    },
+    "uksi/2014/478": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/478/made/data.xml",
+      "sha256": "cca29d4b59dbdee665933689e57672c9fdefcf6ba1927d6c579f34fd1e9c9748"
+    },
+    "uksi/2016/550": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/550/made/data.xml",
+      "sha256": "d4103092ca8b5445ebf46d403994b5a687ee905d0773c818df89e8736a767c6a"
+    },
+    "uksi/2016/839": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/839/made/data.xml",
+      "sha256": "a57f2678f3b9f38d349b6786cebfced7c69d70548549cdad0be3dc3a8261a363"
+    },
+    "uksi/2017/107": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/107/made/data.xml",
+      "sha256": "b01144836ad1be167a3b83b23e4709fb7334966a4b534ace3995b81548bb178e"
+    },
+    "uksi/2021/1322": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/1322/made/data.xml",
+      "sha256": "a897c539a69d4fbd4c26e0d6df11d59486ad42e9170dfa781b7575b0bed9c9ca"
+    },
+    "uksi/2021/621": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/621/made/data.xml",
+      "sha256": "5aa0fbb10099f1b3b9cdb6c745edd20fdac31de12ceb04140b4d487e0b6ddddc"
+    },
+    "uksi/2022/1277": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/1277/made/data.xml",
+      "sha256": "fd898a0805e5a3a50c7113d7e128affeec42d536333ad8528761a4aec45046db"
+    },
+    "uksi/2023/792": {
+      "url": "https://www.legislation.gov.uk/uksi/2023/792/made/data.xml",
+      "sha256": "3f96716324351402e4af6bdde64cdb18606073b40447ba7a431feb403bbf1650"
+    },
+    "uksi/2024/35": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/35/made/data.xml",
+      "sha256": "8265a81cd74b1298a67b0d364dae9d036b5f4ab7fbc695ffde5d5d944a2f8189"
+    },
+    "uksi/2024/363": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/363/made/data.xml",
+      "sha256": "9ce8b4d3cd6b7562771edf8c818ea8da18a24ec362f4996a591cdca0b54f637f"
+    },
+    "wsi/2010/1699": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/1699/made/data.xml",
+      "sha256": "5ab67f73063dbc46b7adee41aefd79ebfa1a18d2d4fe48ee69e5fdb9f95a7072"
+    },
+    "wsi/2010/2582": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/2582/made/data.xml",
+      "sha256": "f07ad91d3a501715741b7d8b452769e2072a8a9f546b75ad574cb6b15c45709b"
+    },
+    "wsi/2010/2994": {
+      "url": "https://www.legislation.gov.uk/wsi/2010/2994/made/data.xml",
+      "sha256": "99c3dcedb4d66d3ffa2c7be2ea22fc1b870f54244cc5bb2530c9d0e2a53f7ecf"
+    },
+    "wsi/2011/2802": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/2802/made/data.xml",
+      "sha256": "7e54e22872a7c6d041c1878bf0acc8ba8f126dbc968cebcbeb07744b2496558f"
+    },
+    "wsi/2011/2842": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/2842/made/data.xml",
+      "sha256": "01b3c6dced82fb3ec2ba426afb2ca8819181831418b2e072e5f6e6c1afce3d24"
+    },
+    "wsi/2011/3046": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/3046/made/data.xml",
+      "sha256": "1367307c7e005596bf4ec03fd9c15f9f41759815a382175697a6bd7f4b02da8f"
+    },
+    "wsi/2011/476": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/476/made/data.xml",
+      "sha256": "d07a37397835c413f28d60286b7799e07c91d6534cfd59256626f0030ae4b3f1"
+    },
+    "wsi/2011/849": {
+      "url": "https://www.legislation.gov.uk/wsi/2011/849/made/data.xml",
+      "sha256": "3583c60244e8fe2ddfdb4024167fa5d2b6b2e17bc968171216a9d29a9cde72fe"
+    },
+    "wsi/2012/1397": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/1397/made/data.xml",
+      "sha256": "4da23c5268676a6fe8647304ba7f44ac3ebf6f2d333d009b2231737997904eaf"
+    },
+    "wsi/2012/191": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/191/made/data.xml",
+      "sha256": "97b5323341ba3b1e79eb640912a06b8514f71aafa5ec85b36c443b06b1cb8a71"
+    },
+    "wsi/2012/2048": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/2048/made/data.xml",
+      "sha256": "818bb2167de32350d968d799f3165e7f5c1c6a9ebbcd1afabe1a657c95ea9651"
+    },
+    "wsi/2012/2411": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/2411/made/data.xml",
+      "sha256": "7527422a0bd052fe34a747ca3f167af3de9e92a91269708047d0732ec5e1128c"
+    },
+    "wsi/2012/2453": {
+      "url": "https://www.legislation.gov.uk/wsi/2012/2453/made/data.xml",
+      "sha256": "4cb16b9ebb48ab4499aad8011f20ea50c57444efc78f120c4854bdce83a0275e"
+    },
+    "wsi/2013/18": {
+      "url": "https://www.legislation.gov.uk/wsi/2013/18/made/data.xml",
+      "sha256": "b4222a98876fac6ed9a9a2dc18a83ed9d19cefce0cc7b1d3338ff0b81a171089"
+    },
+    "wsi/2013/1830": {
+      "url": "https://www.legislation.gov.uk/wsi/2013/1830/made/data.xml",
+      "sha256": "9ffd55efc1fab8a1bec7f66ad8974dbf156cd83aec2da2ec9ec4b83d4ec44a2e"
+    },
+    "wsi/2014/1606": {
+      "url": "https://www.legislation.gov.uk/wsi/2014/1606/made/data.xml",
+      "sha256": "6c80a8fada65f79cddec7f9af4bd1d62dbdf8e9ad1293f1ef04babb253f5c367"
+    },
+    "wsi/2014/3155": {
+      "url": "https://www.legislation.gov.uk/wsi/2014/3155/made/data.xml",
+      "sha256": "6e0c86a253530ee20f56183066e0ce9c7eb9fa59f8008d6c25de5c75fc0f3684"
+    },
+    "wsi/2014/373": {
+      "url": "https://www.legislation.gov.uk/wsi/2014/373/made/data.xml",
+      "sha256": "8bcf25449febfdcc3449636e4ac41ee596d87545747c6a1d19df14f922265c9e"
+    },
+    "wsi/2016/79": {
+      "url": "https://www.legislation.gov.uk/wsi/2016/79/made/data.xml",
+      "sha256": "d05cecd88053e5119266b4ee2be8aa80b487814dded496eb7f8e1a6771ccc56d"
+    },
+    "wsi/2018/557": {
+      "url": "https://www.legislation.gov.uk/wsi/2018/557/made/data.xml",
+      "sha256": "cf3d4cacd0f55f8ee710fa588e95806ca5c9515a93824ede65ec1631ae2a2762"
+    },
+    "wsi/2019/1469": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/1469/made/data.xml",
+      "sha256": "b24d0872f852e112b8aeb0855203b124b25eaddaad2093b05ef632ac204a28b8"
+    },
+    "wsi/2021/298": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/298/made/data.xml",
+      "sha256": "a02edfe6b17207f1ef06a88dcfee1ff941f37c9df0904e4fe5f9eea4f814c49c"
+    },
+    "wsi/2025/1193": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/1193/made/data.xml",
+      "sha256": "2fafff10fd42ac2352bff47e07f560c030e56457b6408bd93ff2cd5dd9993358"
+    }
+  }
+}

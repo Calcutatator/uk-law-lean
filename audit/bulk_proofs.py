@@ -112,9 +112,55 @@ def render_packed(rows, inventory: dict[str, int], scopes: set[tuple[str, str]],
     )
 
 
-def generate(run: Path, destination: Path, packed: bool) -> tuple[list[Path], int, int]:
+def render_indexed(rows, inventory: dict[str, int], scopes: set[tuple[str, str]], ledger, batch: int) -> str:
+    """Use a URI-keyed inventory and proof of the actual lookup for every target."""
+    names = {path for target, _, parent, _, _, _ in rows for path in (target, parent) if path}
+    scope_keys = {(act, kind): f"!{act}/{kind}" for _, act, top, kind, _, _ in rows if top and act and kind}
+    names.update(scope_keys.values())
+    indices = {name: key for key, name in enumerate(sorted(names), 1)}
+    present = placeholders = indexed_scopes = 0
+    records = {name: inventory.get(name, 0) for name in names}
+    for pair, name in scope_keys.items():
+        if pair in scopes:
+            records[name] = 3
+    for name, key in indices.items():
+        value = records[name]
+        if value == 1:
+            present |= 1 << key
+        elif value == 2:
+            placeholders |= 1 << key
+        elif value == 3:
+            indexed_scopes |= 1 << key
+        ledger.writerow((batch, "key", key, name, value, "", "", ""))
+    totals: Counter[str] = Counter()
+    masks: Counter[str] = Counter()
+    queries = []
+    for position, (target, act, top, kind, count, outcome) in enumerate(rows):
+        target_key = indices[target]
+        parent_key = indices.get(top, 0) if top != target else 0
+        scope_key = indices.get(scope_keys.get((act, kind), ""), 0) if top else 0
+        queries.append(f"⟨{target_key}, {parent_key}, {scope_key}, {count}⟩")
+        masks[outcome] |= 1 << position
+        totals[outcome] += count
+        ledger.writerow((batch, "query", position, target_key, parent_key, scope_key, count, outcome))
+    dispositions = ", ".join(str(masks[outcome]) for outcome in OUTCOMES)
+    counts = ", ".join(str(totals[outcome]) for outcome in OUTCOMES)
+    return (
+        f"namespace Batch{batch}\n"
+        f"def inventory : InventoryBits := ⟨{present}, {placeholders}, {indexed_scopes}⟩\n"
+        f"def queries : List Lookup := {lean_list(queries)}\n"
+        f"def expected : Dispositions := ⟨{dispositions}⟩\n"
+        f"theorem validInventory : inventory.valid {len(indices) + 1} = true := by decide +kernel\n"
+        f"theorem validQueries : Lookup.validList {len(indices) + 1} queries 0 = true := by decide +kernel\n"
+        f"theorem exactSets : classify (observe inventory queries) {len(rows)} = expected := by decide +kernel\n"
+        f"theorem counts : weightedCounts expected (queries.map Lookup.weight) = ({counts}) := by decide +kernel\n"
+        f"end Batch{batch}\n\n"
+    )
+
+
+def generate(run: Path, destination: Path, packed: bool, indexed: bool = False) -> tuple[list[Path], int, int]:
     module = "PackedRules" if packed else "CorpusRules"
-    render = render_packed if packed else render_tree
+    render = render_indexed if indexed else (render_packed if packed else render_tree)
     with duckdb.connect(str(run / "corpus.duckdb"), read_only=True, config={"threads": 2}) as con:
         inventory = dict(con.execute("""
             select path, status from inventory union all select act, 1 from catalogue
@@ -129,7 +175,10 @@ def generate(run: Path, destination: Path, packed: bool) -> tuple[list[Path], in
             io.TextIOWrapper(zipped, encoding="utf-8", newline="") as handle,
         ):
             ledger = csv.writer(handle)
-            if packed:
+            if indexed:
+                ledger.writerow(("batch", "row_type", "index", "uri_or_target_rank",
+                                 "inventory_value_or_ancestor_rank", "scope_rank", "occurrences", "outcome"))
+            elif packed:
                 ledger.writerow(("batch", "position", "target", "top_level", "act", "division", "occurrences",
                                  "exact_inventory_value", "ancestor_inventory_value", "has_scope"))
             else:
@@ -157,7 +206,9 @@ def check(path: Path, env: dict[str, str]) -> None:
         raise RuntimeError(f"Lean verification returned {result.returncode} for {path.name}\n{result.stdout}{result.stderr}")
 
 
-def run_proofs(run: Path, jobs: int, packed: bool = True) -> None:
+def run_proofs(run: Path, jobs: int, packed: bool = True, indexed: bool = False) -> None:
+    if indexed and not packed:
+        raise ValueError("The indexed checker uses PackedRules")
     scan_path = run / "scan-coverage.json"
     scan_data = scan_path.read_bytes()
     scan_sha = sha256(scan_data).hexdigest()
@@ -170,7 +221,7 @@ def run_proofs(run: Path, jobs: int, packed: bool = True) -> None:
     rules_path = LEAN_ROOT / f"{rules}.lean"
     with TemporaryDirectory(prefix="proofs-", dir=run) as temp:
         scratch = Path(temp).resolve()
-        paths, targets, occurrences = generate(run, scratch, packed)
+        paths, targets, occurrences = generate(run, scratch, packed, indexed)
         if targets != sum(row["targets"] for row in coverage["classified_targets"]):
             raise ValueError("Lean input does not cover every classified target")
         if occurrences != coverage["reference_occurrences"] - coverage["unresolved_occurrences"]:
@@ -200,7 +251,8 @@ def run_proofs(run: Path, jobs: int, packed: bool = True) -> None:
             "targets_checked": targets,
             "occurrences_represented": occurrences,
             "batches_checked": batch_count,
-            "theorems_checked": batch_count * 3,
+            "theorems_checked": batch_count * (4 if indexed else 3),
+            "input_mode": "indexed_inventory" if indexed else ("observations" if packed else "ordered_tree"),
             "rules_module": rules,
             "rules_sha256": digest(rules_path),
             "keys_sha256": digest(destination / "keys.csv.gz"),
@@ -212,8 +264,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", type=Path, default=CACHE / f"uk-bulk-{SNAPSHOT}")
     parser.add_argument("--jobs", type=int, default=6)
+    parser.add_argument("--indexed", action="store_true", help="Check the inventory lookups in Lean.")
     args = parser.parse_args()
-    run_proofs(args.run, args.jobs)
+    run_proofs(args.run, args.jobs, indexed=args.indexed)
 
 
 if __name__ == "__main__":

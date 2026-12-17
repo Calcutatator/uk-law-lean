@@ -1,0 +1,245 @@
+{
+  "year": 2010,
+  "as_of": "2026-12-11",
+  "diagnostic": false,
+  "selected": 9454,
+  "paired_selected": 9454,
+  "unpaired_selected": 0,
+  "counts": {
+    "passageNeedsReview": 888,
+    "matchingPassages": 7056,
+    "changedPassage": 1225,
+    "changeNeedsReview": 269,
+    "displayNeedsReview": 16
+  },
+  "display": {
+    "displayedWording": 9448,
+    "retainedWording": 6
+  },
+  "edition_readings": {
+    "displayed": 9432,
+    "other": 22
+  },
+  "owners_with_selected_pairs": 38,
+  "differences_within_changed_passage": {
+    "quotesWithPossibleSpacing": 212,
+    "whitespace": 982,
+    "blockCount": 12,
+    "otherCharacters": 19
+  },
+  "unpaired": {
+    "ukla/2010/1": {
+      "title": "Beverley Freemen Act 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/1/enacted/data.xml",
+        "sha256": "8d895dfc7bb404f08d8670b81c9010d64771e92d9f5748dcde9b55f51f5dab84"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/1/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "unqualified": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/1/data.xml",
+        "sha256": "8d895dfc7bb404f08d8670b81c9010d64771e92d9f5748dcde9b55f51f5dab84",
+        "edition": "enacted"
+      },
+      "addresses": 13,
+      "rows": 52,
+      "ordinary": {
+        "startNeedsReview": 52
+      }
+    },
+    "ukla/2010/2": {
+      "title": "Bournemouth Borough Council Act 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/2/enacted/data.xml",
+        "sha256": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/2/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "unqualified": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/2/data.xml",
+        "sha256": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123",
+        "edition": "enacted"
+      },
+      "addresses": 74,
+      "rows": 296,
+      "ordinary": {
+        "startNeedsReview": 296
+      }
+    },
+    "ukla/2010/3": {
+      "title": "Manchester City Council Act 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/3/enacted/data.xml",
+        "sha256": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/3/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "unqualified": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/3/data.xml",
+        "sha256": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d",
+        "edition": "enacted"
+      },
+      "addresses": 74,
+      "rows": 296,
+      "ordinary": {
+        "startNeedsReview": 296
+      }
+    },
+    "ukla/2010/4": {
+      "title": "Kent County Council (Filming on Highways) Act 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/4/enacted/data.xml",
+        "sha256": "a424f3f04dcab5b9bb8ac77af9d3dc16b04ab8daf4cd060deb8e208fe672c443"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/4/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "unqualified": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/4/data.xml",
+        "sha256": "a424f3f04dcab5b9bb8ac77af9d3dc16b04ab8daf4cd060deb8e208fe672c443",
+        "edition": "enacted"
+      },
+      "addresses": 27,
+      "rows": 108,
+      "ordinary": {
+        "startNeedsReview": 108
+      }
+    },
+    "ukla/2010/5": {
+      "title": "Allhallows Staining Church Act 2010",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/5/enacted/data.xml",
+        "sha256": "d315e7844f8c62a79492d6d72a990112e63a7ea439b54335b6e0858246947011"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/5/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "unqualified": {
+        "url": "https://www.legislation.gov.uk/ukla/2010/5/data.xml",
+        "sha256": "d315e7844f8c62a79492d6d72a990112e63a7ea439b54335b6e0858246947011",
+        "edition": "enacted"
+      },
+      "addresses": 60,
+      "rows": 240,
+      "ordinary": {
+        "startNeedsReview": 240
+      }
+    }
+  },
+  "no_comparison_addresses": 248,
+  "no_comparison_rows": 992,
+  "annual_sha256": "8a2a6e7e4e7e056c3f9e725ee5ab11da77dc783c14202a924f541890ce86bf37",
+  "sources_sha256": "1c9a6fd2c3a8182c0ef9be12693b01c676d124ecfcfb31f9f1dda714b897a85e",
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/asp/2010/12/2026-12-11/data.xml": "9c24d5790b9d2475db050abce30e2e5bbbd761b0e86f3612e7cd3e5c91da8bab",
+    "https://www.legislation.gov.uk/asp/2010/12/enacted/data.xml": "0ce2b8dbdaacfe4190b38e3e2b1b78e58b0509457c89b83b2476e53b1a304ff4",
+    "https://www.legislation.gov.uk/asp/2010/15/2026-12-11/data.xml": "b0d9fa27fc8a8a7a81c2de791ca6ebe0eabb87f9d0ad61d200b0f5d770e7bcad",
+    "https://www.legislation.gov.uk/asp/2010/15/enacted/data.xml": "6c6856b36292037ab3e8d53e35802857290af1e65e9e1bab5a0e5305524d60e4",
+    "https://www.legislation.gov.uk/asp/2010/18/2026-12-11/data.xml": "3d0d32a2905077f0bb4d7458c4e9747eb8aca126173b00b49950ebb0c625fb55",
+    "https://www.legislation.gov.uk/asp/2010/18/enacted/data.xml": "f4c3e690f63eff4f3e3906e48b959d154f49d6ce6513951b0b0b66bfa8a3b495",
+    "https://www.legislation.gov.uk/asp/2010/4/2026-12-11/data.xml": "70658906d31c2afa6fe0eb7f2b0c84dfd69e92b866ec96ba8859195804e2bd40",
+    "https://www.legislation.gov.uk/asp/2010/4/enacted/data.xml": "b2e6c0643b76d3f51f7571e65a79efe0b06974be33e6d33abfd9e1db7e9e8a4c",
+    "https://www.legislation.gov.uk/asp/2010/7/2026-12-11/data.xml": "2ce6d978c5c388f9c59a8c520df4bfd5387513503a4a6a90eff0701007b6fbd7",
+    "https://www.legislation.gov.uk/asp/2010/7/enacted/data.xml": "13b8daf9f97bb380f8c1db3d73b42d9b2d37766ddb68650428af3387a4b6f146",
+    "https://www.legislation.gov.uk/asp/2010/9/2026-12-11/data.xml": "09dbd638b842fb9c3af2447defc993b68c9aaca5276e41ed993b7fa5c8492082",
+    "https://www.legislation.gov.uk/asp/2010/9/enacted/data.xml": "ab590abd97857eab9d6341629803d36dbcdd5baa32b617044d216e2f512a92d5",
+    "https://www.legislation.gov.uk/mwa/2010/3/2026-12-11/data.xml": "3146ce2625400266bf82716d1d0abb721b26b592100f385b5c6e543647bc0436",
+    "https://www.legislation.gov.uk/mwa/2010/3/enacted/data.xml": "b6ebb74eeec69bcd04a6d582af9207404e5f4a0a7301c8c431a34cfa778fd732",
+    "https://www.legislation.gov.uk/mwa/2010/6/2026-12-11/data.xml": "24d506c4c97048d5f23a925369626c689d64d547af064509f317c24ae6a52510",
+    "https://www.legislation.gov.uk/mwa/2010/6/enacted/data.xml": "e3a7a0b10346b4de6dffd453ef1e43228a4f25553b15c4b653e51c348fecbcef",
+    "https://www.legislation.gov.uk/nia/2010/1/2026-12-11/data.xml": "da7c8c55c3dbf088c4f545295eb55ff938e6e333b70a3e820d5812ec7730dd36",
+    "https://www.legislation.gov.uk/nia/2010/1/enacted/data.xml": "7d7f3eeb7ae05442dc165e2dfe03a11ff24c3c6f7a2f0578d340b912211d6a7b",
+    "https://www.legislation.gov.uk/nia/2010/12/2026-12-11/data.xml": "65db78ce502e7b5ef325706454377a290c4b932804d3ac6b90452f411f5f8429",
+    "https://www.legislation.gov.uk/nia/2010/12/enacted/data.xml": "cd566b27b3441d51a1bb9ecaff2d4b503933efb840a8add2fa81493f71f46392",
+    "https://www.legislation.gov.uk/nia/2010/14/2026-12-11/data.xml": "8f919186efe122d42c4b3046b45593b3840ebe21a3edd08b75f781434fe8f930",
+    "https://www.legislation.gov.uk/nia/2010/14/enacted/data.xml": "7a405cfe1d0e7e677ea24d8c386eabc717563b744ed5f1c31d6d7a4d94551821",
+    "https://www.legislation.gov.uk/nia/2010/15/2026-12-11/data.xml": "9abe6c3e9d91c1759d1304918e20429f73fb36c80cc5e127971875b16cd30970",
+    "https://www.legislation.gov.uk/nia/2010/15/enacted/data.xml": "f5553073a2ba0d01c4511dbf2a217482a2f950fe33f610285f2ff10979c25404",
+    "https://www.legislation.gov.uk/nia/2010/16/2026-12-11/data.xml": "0cc37f896c73235fa071eaa3f97da19451b085dcf8d6f8bfc2f2323b8a851762",
+    "https://www.legislation.gov.uk/nia/2010/16/enacted/data.xml": "a828f0995451c7c3bb5634cba689a3a46f24415644f96a2f20727dc82947b6d2",
+    "https://www.legislation.gov.uk/nia/2010/3/2026-12-11/data.xml": "f8668682549239037ab38f59e6d38ab58e0ddf230b5a6ae32df2bd0792f9756f",
+    "https://www.legislation.gov.uk/nia/2010/3/enacted/data.xml": "b908a2eb397ebd68c033945a52d9c0414d983d3ddad22899fa7f130ab98e2829",
+    "https://www.legislation.gov.uk/nia/2010/4/2026-12-11/data.xml": "db05f990fd1ac10644ead888e4354613e5689785b11935714a5916046d060fd8",
+    "https://www.legislation.gov.uk/nia/2010/4/enacted/data.xml": "59a54f472532437fc815846f8e0642397ced2338eed45fc98bbdb66271a629dd",
+    "https://www.legislation.gov.uk/nia/2010/5/2026-12-11/data.xml": "c9b92cb3dc9e08078881a20d54c80e7de8d4061279983bf40854a8e76c0f89d4",
+    "https://www.legislation.gov.uk/nia/2010/5/enacted/data.xml": "3871634f2d53ae4160164ddb0d4b58dec1e55ab0158ece6494c61d9956753d8f",
+    "https://www.legislation.gov.uk/ukla/2010/1/data.xml": "8d895dfc7bb404f08d8670b81c9010d64771e92d9f5748dcde9b55f51f5dab84",
+    "https://www.legislation.gov.uk/ukla/2010/1/enacted/data.xml": "8d895dfc7bb404f08d8670b81c9010d64771e92d9f5748dcde9b55f51f5dab84",
+    "https://www.legislation.gov.uk/ukla/2010/2/data.xml": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123",
+    "https://www.legislation.gov.uk/ukla/2010/2/enacted/data.xml": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123",
+    "https://www.legislation.gov.uk/ukla/2010/3/data.xml": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d",
+    "https://www.legislation.gov.uk/ukla/2010/3/enacted/data.xml": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d",
+    "https://www.legislation.gov.uk/ukla/2010/4/data.xml": "a424f3f04dcab5b9bb8ac77af9d3dc16b04ab8daf4cd060deb8e208fe672c443",
+    "https://www.legislation.gov.uk/ukla/2010/4/enacted/data.xml": "a424f3f04dcab5b9bb8ac77af9d3dc16b04ab8daf4cd060deb8e208fe672c443",
+    "https://www.legislation.gov.uk/ukla/2010/5/data.xml": "d315e7844f8c62a79492d6d72a990112e63a7ea439b54335b6e0858246947011",
+    "https://www.legislation.gov.uk/ukla/2010/5/enacted/data.xml": "d315e7844f8c62a79492d6d72a990112e63a7ea439b54335b6e0858246947011",
+    "https://www.legislation.gov.uk/ukpga/2010/1/2026-12-11/data.xml": "cae9f25a557a909e6e350fb4f834e377941744ff8aa0e8ff35ae897bc158bf58",
+    "https://www.legislation.gov.uk/ukpga/2010/1/enacted/data.xml": "dd500ec1664f27196ff5747dc49b83fe3f5c5277f457f8f17019df5e2b49ebdd",
+    "https://www.legislation.gov.uk/ukpga/2010/12/2026-12-11/data.xml": "10b676b6a2c94ac0532218c2d64bebde9631c0e473b048f20bd1c95ed37ae504",
+    "https://www.legislation.gov.uk/ukpga/2010/12/enacted/data.xml": "7cb2f545fb58f47982fb41ba47e79675c55f64debbdcfae3216467463a27cf43",
+    "https://www.legislation.gov.uk/ukpga/2010/14/2026-12-11/data.xml": "cb6afdabf02754f57bdd867f22158cd8eceddde3f13f300f4f85688f00cbe16c",
+    "https://www.legislation.gov.uk/ukpga/2010/14/enacted/data.xml": "f322833e143a0a3dac30f9d6f067ddd117874bdaceb887d2e483ca827c3e0223",
+    "https://www.legislation.gov.uk/ukpga/2010/16/2026-12-11/data.xml": "ad41ea6f066562518aa81812f9abd9858a02c0abd79f30625d26f87dcf513779",
+    "https://www.legislation.gov.uk/ukpga/2010/16/enacted/data.xml": "8ddcd230604b0278f627b5818fdbf29553bd652b9c39b67d4e7e812eefd7bb09",
+    "https://www.legislation.gov.uk/ukpga/2010/19/2026-12-11/data.xml": "c17db84d6e31a2bb0f76d44a08025d5fbad5db1248fb856c346adfe14c36b97c",
+    "https://www.legislation.gov.uk/ukpga/2010/19/enacted/data.xml": "05910e1cb1ea33aebc7fde769916c9f1dabc22d43544452bc1af94a9266844a2",
+    "https://www.legislation.gov.uk/ukpga/2010/20/2026-12-11/data.xml": "df158c3cd99db750499cc9715e450f934dfc0bd71b93a9a996c5510ef8b68a16",
+    "https://www.legislation.gov.uk/ukpga/2010/20/enacted/data.xml": "b96ca865e9aba70cdb7dd1a9276ca7362a456ece7808619dd4b602afd6af52ab",
+    "https://www.legislation.gov.uk/ukpga/2010/21/2026-12-11/data.xml": "6c5328f5ba44737498bb316c47325f878a91b0f2d72781b4f5953c795548fbbd",
+    "https://www.legislation.gov.uk/ukpga/2010/21/enacted/data.xml": "732c95280d85d5382ee2017f93636a25f4a4a953e4e2d5a447749d0f48b9b619",
+    "https://www.legislation.gov.uk/ukpga/2010/24/2026-12-11/data.xml": "681dc42529bc3f64aa33c5ede4083a85134ba5799df66eed1eca4194ef9674f5",
+    "https://www.legislation.gov.uk/ukpga/2010/24/enacted/data.xml": "7678eef84b19f866cc7955ad754350537fd02d28bae1d85f28306de170401366",
+    "https://www.legislation.gov.uk/ukpga/2010/27/2026-12-11/data.xml": "dc15d2d39de80dd82b1ec8fa1e4e3225b05809161c050c62bf7886dd0d2dbbe5",
+    "https://www.legislation.gov.uk/ukpga/2010/27/enacted/data.xml": "fdb97cb7ed321c780f9619433bccffea8b9f301b957abb0776276150675156c3",
+    "https://www.legislation.gov.uk/ukpga/2010/28/2026-12-11/data.xml": "61db9434d22426c858d539b21e29fa7866e1f65d1214506f8066a2038231c5b8",
+    "https://www.legislation.gov.uk/ukpga/2010/28/enacted/data.xml": "604f6cd4d692774d3f2961f05b0fa4e4e7a9f81acb48bf79d41621eaf67bcb6f",
+    "https://www.legislation.gov.uk/ukpga/2010/31/2026-12-11/data.xml": "9b5fad0d733b011fb6c4f194c80f637cc66497c4c24f4f72d38ec7140fd88081",
+    "https://www.legislation.gov.uk/ukpga/2010/31/enacted/data.xml": "29155a87f572932c11ee853f22aae0376a1cf1cc4ff53ff5c1506c084c2cea20",
+    "https://www.legislation.gov.uk/ukpga/2010/33/2026-12-11/data.xml": "ce4aa554123e16dc3cabcc6b6231faeb71d2f48a487f4653a4f1cd0d175322be",
+    "https://www.legislation.gov.uk/ukpga/2010/33/enacted/data.xml": "47f264f498bc62ef64738292bc9b4955a332a2f4977e51b0158e71209a51b301",
+    "https://www.legislation.gov.uk/ukpga/2010/34/2026-12-11/data.xml": "b28d25a801a75a2949012420a2dc65449aa84068a01c4f3a99f9b4142ca049e5",
+    "https://www.legislation.gov.uk/ukpga/2010/34/enacted/data.xml": "767f30b269365ef752fe6f700bd0bd5c30bf2e1920027a901f478af84e32bf80",
+    "https://www.legislation.gov.uk/ukpga/2010/35/2026-12-11/data.xml": "230f28ca240e40c9a862c1c3d67e3ab405f3d1c0e2a8db9f80227c54cf067749",
+    "https://www.legislation.gov.uk/ukpga/2010/35/enacted/data.xml": "59f72ae25243bc0ab11d2c9c0c9c066b1c4fd77f01736f3e8ea17b00dfad9fee",
+    "https://www.legislation.gov.uk/ukpga/2010/36/2026-12-11/data.xml": "116babef956799f0c66ffbbe9876327aba55633cdbab2b447494c1a6b48979c3",
+    "https://www.legislation.gov.uk/ukpga/2010/36/enacted/data.xml": "0b62087459015b36c931f7a0e6f96bf97fa37f2ebd11e37f7a7938ed09e4c7b8",
+    "https://www.legislation.gov.uk/ukpga/2010/37/2026-12-11/data.xml": "fc898ec6223fc9f8f2ef5b3b9d43486f6588521d986bf2383423f436bb7825e2",
+    "https://www.legislation.gov.uk/ukpga/2010/37/enacted/data.xml": "df9719ab3464ca3d638b6c8fe6a68db12ec7ab22d8b952480b4860fae028847e",
+    "https://www.legislation.gov.uk/ukpga/2010/38/2026-12-11/data.xml": "ff50e11a62a11656560b56541539c9394191fcb97c2d8a846ff3a6d6bbfd0baf",
+    "https://www.legislation.gov.uk/ukpga/2010/38/enacted/data.xml": "2d14c34f49aaa6d90cb0f12cef5c4e653469cdf150ab59061f91ac01c235dace",
+    "https://www.legislation.gov.uk/ukpga/2010/39/2026-12-11/data.xml": "4f490f93f9fec2047dfe0687b2aa57092a26294eeea57ccfd5f5b2dbecefdfab",
+    "https://www.legislation.gov.uk/ukpga/2010/39/enacted/data.xml": "35694f5350d536940f2c33a22b73172eab3e379a5800b124f26d8241775efbe6",
+    "https://www.legislation.gov.uk/ukpga/2010/40/2026-12-11/data.xml": "d4edf0888b73794db03bd7e41827ec6fcb917cf20002725b9ece61ffc0596a13",
+    "https://www.legislation.gov.uk/ukpga/2010/40/enacted/data.xml": "0cef7dae948dcbfc86ea7a0ea82fae93827c42f38d4194342960e359835002b9",
+    "https://www.legislation.gov.uk/ukpga/2010/41/2026-12-11/data.xml": "0cc1b77da571b08a661f17cdfb27c0440270bb1422ce60b65f86c84713056df3",
+    "https://www.legislation.gov.uk/ukpga/2010/41/enacted/data.xml": "aab253ff55dd8c6e366fa51d9caae39e477315cc488ebb7adf2ad1d0f1ef2b92",
+    "https://www.legislation.gov.uk/ukpga/2010/6/2026-12-11/data.xml": "706fc5484021bca3517592db514e8a6565173e43159d0c52ca9b3860a5c688d1",
+    "https://www.legislation.gov.uk/ukpga/2010/6/enacted/data.xml": "02d8aaf25b200d8208c258d5a16c28e132d52cea45c9bf8543bfa823bed02d12",
+    "https://www.legislation.gov.uk/ukpga/2010/7/2026-12-11/data.xml": "350805dc3c2d404aabaac89f0d08e7275a7e09cc5977d6fe69eb2683850c27e6",
+    "https://www.legislation.gov.uk/ukpga/2010/7/enacted/data.xml": "89c5b460857c296a431a9fec569bd3140712281a8cfb91b0d14ee832a0d549a7"
+  },
+  "in_force_denominator": null,
+  "dependencies": {
+    "results/2026-12-11/primary-2010/editions/dated-sources.json": "afa8ad2b44a02671ddaec221e4abe0e5542a87f1c28f11bedf01b26d60d0a3b0",
+    "UKLaw/Interpretation/Continuity.lean": "5853fcfd0894668eea7f24f69dcb096dca2aeff669fabecad41dc8d4b48d4854",
+    "audit/continuity_2010.py": "6ac5f91470e259dd0c85d49d30e01b32f8fb33703a7259b80e46b97a95368d9e",
+    "audit/continuity_2011.py": "496c0ffdc4b7fe256f0285330b03bec6ae0532091c351a0360d6a1642d98c452",
+    "audit/primary_span.py": "6ce812c9d9be26175c21c6f31e1f13d5488d97665dd9cd067ccd57d695e0392f",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "proof_sha256": "aeb57781be4278cae6b6f38b609c5bb4ef12e0dde0304a6a2012b56edaf6e25d",
+  "pairs_sha256": "3f6420de1661f2f0cdffadf593ff359cbc288f2a77927db66ef92617568a0ea4",
+  "unpaired_sha256": "fdb503b96cef439c592576fe00d54edb20766ddf34946dc020f57a2badb0fd8b"
+}

@@ -1,0 +1,86 @@
+import UKLaw.Interpretation.HistoricalRuleTables
+
+open UKLaw.Interpretation.HistoricalRuleTables
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def table : Option (List Entry) := some [
+  ⟨"35", "Slaughte…", true, ["- spent"]⟩,
+  ⟨"36", "Local", true, []⟩,
+  ⟨"37", "Local", true, []⟩,
+  ⟨"38", "Local", true, []⟩,
+  ⟨"39", "Local", true, []⟩,
+  ⟨"4", "Local", true, []⟩,
+  ⟨"40", "Parliame…", true, ["- rev. 193…"]⟩,
+  ⟨"41", "Local", true, []⟩,
+  ⟨"42", "Local", true, []⟩,
+  ⟨"43", "County a…", true, ["- rev. 194…"]⟩,
+  ⟨"44", "Guardian…", true, ["- spent"]⟩,
+  ⟨"45", "Urban Di…", true, ["- rev. 194…"]⟩,
+  ⟨"46", "Aldermen…", true, ["- rev. 194…"]⟩,
+  ⟨"47", "Local", true, []⟩,
+  ⟨"48", "Local", true, []⟩,
+  ⟨"49", "Universi…", true, ["- expired"]⟩,
+  ⟨"5", "Gas: Rat…", true, ["- expired"]⟩,
+  ⟨"50", "Secondar…", true, ["- rev. 193…"]⟩,
+  ⟨"51", "Local", true, []⟩,
+  ⟨"52", "Local", true, []⟩,
+  ⟨"53", "Local", true, []⟩,
+  ⟨"54", "Teachers…", true, ["- spent"]⟩,
+  ⟨"55", "Salaries…", true, ["- rev. 193…"]⟩,
+  ⟨"56", "Live Sto…", true, ["- rev. 195…"]⟩,
+  ⟨"57", "Recognit…", true, ["- rev. 193…"]⟩,
+  ⟨"58", "Fisherie…", true, ["- rev. 196…"]⟩,
+  ⟨"59", "Educatio…", true, ["- rev. 193…"]⟩,
+  ⟨"6", "Election…", true, ["- rev. 193…"]⟩,
+  ⟨"60", "Unemploy…", true, ["- spent"]⟩,
+  ⟨"61", "Unemploy…", true, ["- expired"]⟩,
+  ⟨"62", "Local", true, []⟩,
+  ⟨"63", "Local", true, []⟩,
+  ⟨"64", "Contribu…", true, ["- rev. 193…"]⟩,
+  ⟨"65", "Local", true, []⟩,
+  ⟨"66", "Local", true, []⟩,
+  ⟨"67", "Local", true, []⟩,
+  ⟨"68", "Noxious …", true, ["- rev. SI …"]⟩,
+  ⟨"69", "Housing …", true, ["- spent"]⟩,
+  ⟨"7", "Dangerou…", true, ["- spent"]⟩,
+  ⟨"70", "Local Go…", true, ["- spent"]⟩,
+  ⟨"71", "Public B…", true, ["- expired"]⟩,
+  ⟨"72", "Local", true, []⟩,
+  ⟨"73", "Local", true, []⟩,
+  ⟨"74", "Local", true, []⟩,
+  ⟨"75", "Midwives…", true, ["- spent"]⟩,
+  ⟨"76", "Noxious …", true, ["- spent"]⟩,
+  ⟨"77", "Local", true, []⟩,
+  ⟨"78", "Intoxica…", true, ["- expired"]⟩,
+  ⟨"79", "Local", true, []⟩,
+  ⟨"8", "Housing …", true, ["- rev. 193…"]⟩,
+  ⟨"80", "Local", true, []⟩,
+  ⟨"81", "Trade Bo…", true, ["- spent"]⟩,
+  ⟨"82", "Diseases…", true, ["- rev. 193…"]⟩,
+  ⟨"83", "Local", true, []⟩,
+  ⟨"84", "Local", true, []⟩,
+  ⟨"85", "Local", true, []⟩,
+  ⟨"86", "Local", true, []⟩,
+  ⟨"87", "Local", true, []⟩,
+  ⟨"88", "Salaries…", true, ["- rev. 193…"]⟩,
+  ⟨"89", "Midwives…", false, ["- rev. 197…"]⟩,
+  ⟨"9", "Diseases…", true, ["- rev. 192…"]⟩,
+  ⟨"90", "Royal Ul…", true, ["- rev. 194…"]⟩,
+  ⟨"91", "Educatio…", true, ["- rev. 193…"]⟩,
+  ⟨"92", "Local", true, []⟩,
+  ⟨"93", "Marketin…", true, ["- rev. 193…"]⟩,
+  ⟨"94", "Local", true, []⟩,
+  ⟨"95", "Unemploy…", true, ["- rev. 193…"]⟩,
+  ⟨"96", "Unemploy…", true, ["- rev. 193…"]⟩,
+  ⟨"97", "Local", true, []⟩,
+  ⟨"98", "Malone T…", true, ["- rev. 193…"]⟩,
+  ⟨"99", "Public H…", true, ["- rev. 193…"]⟩
+]
+private def catalogueNumbers : List String := ["35", "40", "43", "44", "45", "46", "49", "5", "50", "54", "55", "56", "57", "58", "59", "6", "60", "61", "64", "68", "69", "7", "70", "75", "76", "78", "8", "81", "89", "9", "90", "91", "93", "95", "96", "98", "99"]
+
+example : strictlyIncreasing ((table.getD []).map Entry.number) = true ∧
+    strictlyIncreasing catalogueNumbers = true := by decide +kernel
+
+example : orderedReadings table catalogueNumbers = [.spent, .revocationRecorded, .revocationRecorded, .spent, .revocationRecorded, .revocationRecorded, .expired, .expired, .revocationRecorded, .spent, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .spent, .expired, .revocationRecorded, .revocationRecorded, .spent, .spent, .spent, .spent, .spent, .expired, .revocationRecorded, .spent, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded] := by decide +kernel

@@ -1,0 +1,12 @@
+name = "UKLaw"
+defaultTargets = ["UKLaw", "UKLawTests"]
+
+[[lean_lib]]
+name = "UKLaw"
+
+[[lean_lib]]
+name = "UKLawTests"
+
+[[lean_exe]]
+name = "scopeAudit"
+root = "ScopeAudit"

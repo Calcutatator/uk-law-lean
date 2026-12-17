@@ -1,0 +1,199 @@
+{
+  "as_of": "2026-12-11",
+  "act": "ukpga/2012/17",
+  "original": {
+    "url": "https://www.legislation.gov.uk/ukpga/2012/17/enacted/data.xml",
+    "sha256": "af376c48c9a508fc7eedb4a09e3244cca3400374552cc11559f6d5db6c922b07"
+  },
+  "audit_edition": {
+    "url": "https://www.legislation.gov.uk/ukpga/2012/17/2026-12-11/data.xml",
+    "sha256": "3c9776383751455cb1737a79adcb0459a19a99f46abf2d06c606f14d9bef3230"
+  },
+  "at_assent": {
+    "url": "https://www.legislation.gov.uk/ukpga/2012/17/2012-10-31/data.xml",
+    "sha256": "ddfb3ee9ce26853bcb501e332c994ae13a843a347de6fc818f347b298d6a0c22"
+  },
+  "section_13": {
+    "url": "https://www.legislation.gov.uk/ukpga/2012/17/section/13/2026-12-11/data.xml",
+    "sha256": "b5db72dcbd33c003e4ad8e0a759e925b99291b152a2e1f0653817e2378f3b9ae"
+  },
+  "default": {
+    "authority": {
+      "clause": "ukpga/1978/30/section/4/b",
+      "day": "2012-10-31",
+      "included": [
+        "ukpga/2012/17"
+      ],
+      "excluded": [
+        "ukpga/2012/17/section/13"
+      ],
+      "territories": null,
+      "quality": "whole"
+    },
+    "basis": "statutoryDefaultExceptSection13",
+    "source": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2026-12-11/data.xml"
+  },
+  "default_text": {
+    "section/4": "An Act or provision of an Act comes into force—",
+    "section/4/b": "where no provision is made for its coming into force, at the beginning of the day on which the Act receives the Royal Assent.",
+    "section/13": "Where an Act which (or any provision of which) does not come into force immediately on its passing confers power to make subordinate legislation, or to make appointments, give notices, prescribe forms or do any other thing for the purposes of the Act, then, unless the contrary intention appears, the power may be exercised, and any instrument made thereunder may be made so as to come into force, at any time after the passing of the Act so far as may be necessary or expedient for the purpose—",
+    "section/13/a": "of bringing the Act or any provision of the Act into force; or",
+    "section/22/1": "This Act applies to itself, to any Act passed after the commencement of this Act (subject, in the case of section 20A, to the provision made in that section) and, to the extent specified in Part I of Schedule 2, to Acts passed before the commencement of this Act.",
+    "section/26": "This Act shall come into force on 1st January 1979."
+  },
+  "interpretation": {
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/2012-10-31/data.xml",
+    "sha256": "5e740b019a93ff7ed1c495958a288d4c4fb1438fc4778ec8bf94aea84bc1c696"
+  },
+  "current_default": {
+    "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2026-12-11/data.xml",
+    "sha256": "bcce6919370829702a08166deb562c32c8f362efb33ddedede9328e6a913d137"
+  },
+  "timing": {
+    "section/1/6": "The amendments made by this section and Schedule 1 have effect in relation to the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/2/2": "The amendments made by Schedule 2 have effect in relation to the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/3/13": "The amendments made by this section have effect in relation to the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/4/4": "The amendments made by this section have effect in relation to the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/5/3": "The amendments made by that Schedule have effect for the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/6/4": "This section has effect in relation to liability to a non-domestic rate for the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/7/5": "The amendments made by this section have effect in relation to the financial year beginning with 1 April 2013 and subsequent financial years.",
+    "section/9/2": "A review under subsection (1) shall take place within three years after this Act comes into effect.",
+    "section/10/4": "Each billing authority in England must make a council tax reduction scheme under section 13A(2) of the LGFA 1992 no later than 31 January 2013; and the first financial year to which that scheme relates must be the year beginning with 1 April 2013.",
+    "section/10/5": "But the Secretary of State may by order made by statutory instrument amend subsection (4) by substituting a different date or a later financial year (or both).",
+    "section/11/3": "Regulations may be made for the purposes of the subsection inserted by subsection (1) for a financial year beginning with or after 1 April 2013 (and, if a class of dwelling is prescribed by reference to a period of time for which a condition is met, it does not matter whether the period begins before this section comes into force).",
+    "section/12/15": "A determination may be made for the purposes of the section inserted by subsection (2) for a financial year beginning with or after 1 April 2013 (and it does not matter whether the period mentioned in subsection (8) of that section begins before this section comes into force).",
+    "section/13/2": "This section comes into force on such day as the Secretary of State may by order made by statutory instrument appoint.",
+    "section/20/1": "The Secretary of State may by order made by statutory instrument make such transitory or transitional provision, or savings, as the Secretary of State considers appropriate in connection with the coming into force of any provision of this Act.",
+    "section/19": "In this Act— “financial year” means a period of 12 months beginning with 1 April; “the LGFA 1988” means the Local Government Finance Act 1988; “the LGFA 1992” means the Local Government Finance Act 1992.",
+    "section/22/1": "This Act extends to England and Wales only, subject to subsections (2) and (3).",
+    "section/22/2": "Section 17 extends also to Scotland.",
+    "section/22/3": "Sections 18 and 20 extend to England and Wales, Scotland and Northern Ireland."
+  },
+  "outgoing": {
+    "feed": {
+      "path": "/changes/affecting/ukpga/2012/17/data.feed",
+      "total_reported": 243,
+      "unique_entries": 243,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affecting/ukpga/2012/17/data.feed?results-count=100",
+          "sha256": "fff788c636e96483f5fdeaea4cda32617fa1ba9a02bdf25a0270a274529dc6b3",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T16:49:43.126314Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affecting/ukpga/2012/17/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "f292f84afc09ffda7e78cb530e4e81d109fde410d04e5192bd0e1934d61d5fbb",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T16:50:04.380319Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affecting/ukpga/2012/17/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "699ae44403a2c92d146ca2d3e989d11de225d411362103d09f54d76fe68ca1af",
+          "start": 201,
+          "entries": 43,
+          "updated": "2026-12-12T16:50:14.17146Z",
+          "effect_entries": 43
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "assent_day": {
+      "s. 5(3)": 146,
+      "whole": 48,
+      "s. 1(6)": 5,
+      "s. 3(13)": 16,
+      "s. 2(2)": 18,
+      "s. 6(4)": 2,
+      "s. 7(5)": 4,
+      "s. 4(4)": 2
+    },
+    "prospective": [
+      {
+        "id": "key-bd304940abe0f39851c999c2cc04c5a5",
+        "target": "s. 6(2)(e)",
+        "type": "word omitted",
+        "authority": "ukpga/2012/17/section/13/2",
+        "stage": "undatedProspective"
+      },
+      {
+        "id": "key-45482de9450c7989a818e210312a2c68",
+        "target": "s. 6(2)(ea)",
+        "type": "inserted",
+        "authority": "ukpga/2012/17/section/13/2",
+        "stage": "undatedProspective"
+      }
+    ],
+    "target": {
+      "url": "https://www.legislation.gov.uk/ukpga/1992/14/section/6/2026-12-11/data.xml",
+      "sha256": "2f20381d9eea529a84ebbacf914cf6b273d11d15007dce9fea3f4b5b1f748858"
+    }
+  },
+  "incoming": {
+    "feed": {
+      "path": "/changes/affected/ukpga/2012/17/data.feed",
+      "total_reported": 1,
+      "unique_entries": 1,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2012/17/data.feed?results-count=100",
+          "sha256": "71e184a244ccf9f445be1c89bdde3ee8565457882c70c738b17313f48d6e652f",
+          "start": 1,
+          "entries": 1,
+          "updated": "2026-12-12T16:24:02.437871Z",
+          "effect_entries": 1
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "effect_id": "key-62caddbe83700e53431dd23ac79d58ae",
+    "repealing_act": {
+      "url": "https://www.legislation.gov.uk/ukpga/2014/2/enacted/data.xml",
+      "sha256": "6352e97b2cc226fac302097dd348663d74c5016494c62708d023b01ff310bb36"
+    },
+    "order": {
+      "url": "https://www.legislation.gov.uk/uksi/2015/841/made/data.xml",
+      "sha256": "18e2848730ce88207f74836c2fabf5594c28763bb0f0885bf28fe489e7f2d689"
+    },
+    "day": "2015-04-01",
+    "order_changes": {
+      "path": "/changes/affected/uksi/2015/841/data.feed",
+      "total_reported": 32,
+      "unique_entries": 32,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2015/841/data.feed?results-count=100",
+          "sha256": "990413b49daaff555a5e78a4b403bf595373743c27d0149b94cd471654e5b545",
+          "start": 1,
+          "entries": 32,
+          "updated": "2026-12-12T14:51:07.887382Z",
+          "effect_entries": 32
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "saving_scope": "unresolved"
+  },
+  "enacted_addresses": 456,
+  "excluded": [
+    "section/13",
+    "section/13/1",
+    "section/13/2"
+  ],
+  "reader_sha256": "a3361ef6e3685df37d874e681ac9a7039d6ff840d93f59c34530f0cca2f35130",
+  "proof_sha256": "f2dfea5d440884b8734f38c548b736fd29c835e13af897a71e65b08d183e716f",
+  "report_sha256": "8639e2a834da9e893288f8806640a97dfbfacd9db82e936ee6ca82b7361578d9"
+}

@@ -1,0 +1,816 @@
+{
+  "mode": "unreviewed_ocr",
+  "dpi": 300,
+  "pdf_tool": "pdftoppm version 26.10.0",
+  "ocr_tool": "tesseract 5.5.3",
+  "original_receipt_sha256": "e9fe4dc92bf10a164c2a255a002ac7501879f83d713423e872f6719400dcc42d",
+  "items": [
+    {
+      "act": "ukla/1988/27",
+      "original_url": "https://www.legislation.gov.uk/ukla/1988/27/pdfs/ukla_19880027_en.pdf",
+      "original_sha256": "06dff909fef4ee00d2c31b1fc935197224d398738caff911ed750521fbf31fed",
+      "directory": "ukla-1988-27",
+      "pages": [
+        {
+          "page": 1,
+          "filename": "page-001.txt",
+          "sha256": "720f9041f703740c778e1b3051f7a6ca580740bba643ff363f2268b06b7fb2b4",
+          "alphanumeric_characters": 1054
+        },
+        {
+          "page": 2,
+          "filename": "page-002.txt",
+          "sha256": "4d833cd430c3ffe71a3ac18cb98bd768cc6fb0749cca3630e304c101e1dd796f",
+          "alphanumeric_characters": 1860
+        },
+        {
+          "page": 3,
+          "filename": "page-003.txt",
+          "sha256": "444c0b2e472b087a25e5eb0c28e377a57101d459a7deb765455d95f85b8dc43e",
+          "alphanumeric_characters": 1659
+        },
+        {
+          "page": 4,
+          "filename": "page-004.txt",
+          "sha256": "78f646d1aab64b4b554a90a8e9c4b48433e4a9002b500a2901ca855f6082634e",
+          "alphanumeric_characters": 1662
+        },
+        {
+          "page": 5,
+          "filename": "page-005.txt",
+          "sha256": "d487d80ec7baf1b77cdeb1441e9a9842e196b71fa01c88368ab7ccf50aed2338",
+          "alphanumeric_characters": 1832
+        },
+        {
+          "page": 6,
+          "filename": "page-006.txt",
+          "sha256": "ea04767ae35321cd3a1995e882d58f63ccbb3ee6ac594d2a299f664637c233a4",
+          "alphanumeric_characters": 1888
+        },
+        {
+          "page": 7,
+          "filename": "page-007.txt",
+          "sha256": "066c14985b5d19658f1590d5bcbbd9c4c51a14375cee2cdb295783c8a5779a71",
+          "alphanumeric_characters": 2025
+        },
+        {
+          "page": 8,
+          "filename": "page-008.txt",
+          "sha256": "1a160cceaa0fafe53eba7d4a446da29cee346c90d10bc83881d13eb19734a95a",
+          "alphanumeric_characters": 1531
+        },
+        {
+          "page": 9,
+          "filename": "page-009.txt",
+          "sha256": "e236f838dd1c13cefe8f4ed615fad0c4b2fa7a89e7798a9f2175733843ea7862",
+          "alphanumeric_characters": 1906
+        },
+        {
+          "page": 10,
+          "filename": "page-010.txt",
+          "sha256": "ad7748e71fb39b0de2e6d77e3915bfa7de7b797a25060d8d6b17df74451019f7",
+          "alphanumeric_characters": 1898
+        },
+        {
+          "page": 11,
+          "filename": "page-011.txt",
+          "sha256": "bea04cc2d51ef90451f0bee1d715c06f0ab70aa6946370fe30b16304281a7245",
+          "alphanumeric_characters": 2248
+        },
+        {
+          "page": 12,
+          "filename": "page-012.txt",
+          "sha256": "50944be4e7dd133bc57b29c708facbc082bcef4837ad318af8017b7aa234523b",
+          "alphanumeric_characters": 2049
+        },
+        {
+          "page": 13,
+          "filename": "page-013.txt",
+          "sha256": "2b5cddef70564f66e90bb236b077479e1ea7af7cf23faf017f1b40bfd6adb507",
+          "alphanumeric_characters": 1956
+        },
+        {
+          "page": 14,
+          "filename": "page-014.txt",
+          "sha256": "a04bfddfa635dd79c03e3f3b6a7771375578a656445e8229495ccd57a97c6dec",
+          "alphanumeric_characters": 1903
+        },
+        {
+          "page": 15,
+          "filename": "page-015.txt",
+          "sha256": "fd3140700c547c10037930dc76e2686c1b5de515b39553f1c8728513e94d162c",
+          "alphanumeric_characters": 1912
+        },
+        {
+          "page": 16,
+          "filename": "page-016.txt",
+          "sha256": "81e9c3e019ce6c75d358983f2982b09e94c6e61a52f531ed54a07e6e1b0acd8e",
+          "alphanumeric_characters": 1805
+        },
+        {
+          "page": 17,
+          "filename": "page-017.txt",
+          "sha256": "930459262d93b3538f671e894e957dd1ff30de3c6ce0433eccd8befc1d62a61b",
+          "alphanumeric_characters": 1713
+        },
+        {
+          "page": 18,
+          "filename": "page-018.txt",
+          "sha256": "4cbf199cc32bc4222ab48cfc2abb8a309d1a6c361db5dce4d67a867615ff544e",
+          "alphanumeric_characters": 1993
+        },
+        {
+          "page": 19,
+          "filename": "page-019.txt",
+          "sha256": "947ef86810ad298bdfdcd5894f62a33b4db9f39ca1b29029b5b5660514149608",
+          "alphanumeric_characters": 2228
+        },
+        {
+          "page": 20,
+          "filename": "page-020.txt",
+          "sha256": "05bf15dff9fb17fc3fb77412d7323d6a5f1f06171583b60b7b584c0bf0e84ac0",
+          "alphanumeric_characters": 2240
+        },
+        {
+          "page": 21,
+          "filename": "page-021.txt",
+          "sha256": "331551d02080179e3ad46dc25385af52f745c3c327a452e1e0c323c9b156c8eb",
+          "alphanumeric_characters": 1872
+        },
+        {
+          "page": 22,
+          "filename": "page-022.txt",
+          "sha256": "27a49d5af94695a132abfd72723013200792dd876440c39d592da8c17c226326",
+          "alphanumeric_characters": 2084
+        },
+        {
+          "page": 23,
+          "filename": "page-023.txt",
+          "sha256": "1462cbb04dfaa245c16fa0bf906c8c8801c614867ec55b9ce2fdebbfe944a48e",
+          "alphanumeric_characters": 1615
+        },
+        {
+          "page": 24,
+          "filename": "page-024.txt",
+          "sha256": "ab4410a9e7b1bd80b9a1a1b69792c0163d8980e78fa46e68542ed0e3d8f00ac0",
+          "alphanumeric_characters": 1932
+        },
+        {
+          "page": 25,
+          "filename": "page-025.txt",
+          "sha256": "cd0b54a88702d62a305250a19edfed9d4beeb13c4c4bb11a9c3d3741ed197927",
+          "alphanumeric_characters": 1957
+        },
+        {
+          "page": 26,
+          "filename": "page-026.txt",
+          "sha256": "b62a2599c4c7b8b7b1047cf3096f086565e6a8124571f7ccac156bbff02dcc49",
+          "alphanumeric_characters": 1826
+        },
+        {
+          "page": 27,
+          "filename": "page-027.txt",
+          "sha256": "b2b5e8082d181ede3814dc9144b351347674ecbda41a7a014197d0b5d5d25343",
+          "alphanumeric_characters": 1827
+        },
+        {
+          "page": 28,
+          "filename": "page-028.txt",
+          "sha256": "2b7ee803603c80c46a1068c089b47252ae14430d7cc923e6ee720d0d74a2325b",
+          "alphanumeric_characters": 1959
+        },
+        {
+          "page": 29,
+          "filename": "page-029.txt",
+          "sha256": "d7bb547327cc011aa80daf9e32a429b945e618ccc6aa50fceed3c4166db2daec",
+          "alphanumeric_characters": 1895
+        },
+        {
+          "page": 30,
+          "filename": "page-030.txt",
+          "sha256": "2d7d2500ab57b18a8c4236ac59045d1fb6e11f112f9f83dd849373a3be6c5b9c",
+          "alphanumeric_characters": 2023
+        },
+        {
+          "page": 31,
+          "filename": "page-031.txt",
+          "sha256": "df31b929ad46d72e2ed1b2a6191da02830f720e59a6b593503f1a5a012890f1b",
+          "alphanumeric_characters": 1843
+        },
+        {
+          "page": 32,
+          "filename": "page-032.txt",
+          "sha256": "860810356f8e01c36c1b243f244f2851c61fa7069b75d2d2263c8a48d9768abf",
+          "alphanumeric_characters": 1716
+        },
+        {
+          "page": 33,
+          "filename": "page-033.txt",
+          "sha256": "a3f389f6e00a38a0117b4d4243fa184e113a1cb7a1141e08413028cf80a238e7",
+          "alphanumeric_characters": 1958
+        },
+        {
+          "page": 34,
+          "filename": "page-034.txt",
+          "sha256": "6f6f153a78ca3c4851bd1398e37a249bbc45b17d77351c0e6ed077983e5d6ea7",
+          "alphanumeric_characters": 1994
+        },
+        {
+          "page": 35,
+          "filename": "page-035.txt",
+          "sha256": "6d215a5d87dc9a608c4b0911b177d29f327346c0dc97b2f449bf2c7b1a48c7dd",
+          "alphanumeric_characters": 1773
+        },
+        {
+          "page": 36,
+          "filename": "page-036.txt",
+          "sha256": "6e738a5265803eeae70f1477567a7830ff0526a13e9773714011ab3c822dd4c4",
+          "alphanumeric_characters": 1853
+        },
+        {
+          "page": 37,
+          "filename": "page-037.txt",
+          "sha256": "4b0e79d4fe79da0467e6efbe47e62bdc5619bf7d36285387d615c0263f88a570",
+          "alphanumeric_characters": 1971
+        },
+        {
+          "page": 38,
+          "filename": "page-038.txt",
+          "sha256": "91948bc82f5ff85680ee9e34c739512afde0960d60dcdfe52fd30c804c2e5e0c",
+          "alphanumeric_characters": 1824
+        },
+        {
+          "page": 39,
+          "filename": "page-039.txt",
+          "sha256": "9a3a1e594c679b3f9e8b2f5b18ba41f8f3c21d120f7376be318153277aced911",
+          "alphanumeric_characters": 1756
+        },
+        {
+          "page": 40,
+          "filename": "page-040.txt",
+          "sha256": "6249fa4407dc3f6682262c80410475cb5b05b8df4a73100115a8fbcbbddb9fa1",
+          "alphanumeric_characters": 1733
+        },
+        {
+          "page": 41,
+          "filename": "page-041.txt",
+          "sha256": "79b243a23de64f03b620051bf4e448e01ab3c44dce0105a8654b6b1f0d02d539",
+          "alphanumeric_characters": 1841
+        },
+        {
+          "page": 42,
+          "filename": "page-042.txt",
+          "sha256": "6c11f301331c722f649e991efd686296776c850bcbcf64951ca5ba65b45102f6",
+          "alphanumeric_characters": 1932
+        },
+        {
+          "page": 43,
+          "filename": "page-043.txt",
+          "sha256": "0042c1075f03ee97b70786a243526fe5f3a0148bf955cd59d28b7a51408ce265",
+          "alphanumeric_characters": 1841
+        },
+        {
+          "page": 44,
+          "filename": "page-044.txt",
+          "sha256": "e6c3e488edbb062105c4976cc0f50e2cc767a8c6ff18fb11cee6e8b42ee5a815",
+          "alphanumeric_characters": 2007
+        },
+        {
+          "page": 45,
+          "filename": "page-045.txt",
+          "sha256": "351867a65c7ffb79642d5cc749306aa0a46ebbcdfe4186031c8987847135c7be",
+          "alphanumeric_characters": 1869
+        },
+        {
+          "page": 46,
+          "filename": "page-046.txt",
+          "sha256": "44bff82589266b8e67b95be3b93b9a02fce6fa3881e0c2925df0421c4da4bb69",
+          "alphanumeric_characters": 1919
+        },
+        {
+          "page": 47,
+          "filename": "page-047.txt",
+          "sha256": "7c5565b3994fe657bc45ae0607b637ec1e666780bd8b63fecf52ca6a9aa4bf70",
+          "alphanumeric_characters": 2143
+        },
+        {
+          "page": 48,
+          "filename": "page-048.txt",
+          "sha256": "62a846213c8dc06ab4126bdebd6f24f72c86165067a086d55832e4b04fda14ea",
+          "alphanumeric_characters": 1891
+        },
+        {
+          "page": 49,
+          "filename": "page-049.txt",
+          "sha256": "036ac0626e450c29cd45bdc27b8ecf57cfed77bc12fc5dfd7a3e36dfc03bf837",
+          "alphanumeric_characters": 2034
+        },
+        {
+          "page": 50,
+          "filename": "page-050.txt",
+          "sha256": "ff24a607abf8e3079936044a6af6e60d81d1ba363bffc540707cd6c539999ede",
+          "alphanumeric_characters": 2107
+        },
+        {
+          "page": 51,
+          "filename": "page-051.txt",
+          "sha256": "8e945f09ccb86d22778358468d03ab2080668c08e94250adab8ace22c546cef3",
+          "alphanumeric_characters": 1924
+        },
+        {
+          "page": 52,
+          "filename": "page-052.txt",
+          "sha256": "f79a53264fa5d006d384a60b85d01ce1f9181b32e80107ce27c923bb8074fce9",
+          "alphanumeric_characters": 1856
+        },
+        {
+          "page": 53,
+          "filename": "page-053.txt",
+          "sha256": "e98ee656055d5b51528663d96f268e9eaa30498ff6f16b9f1605f88e90361d40",
+          "alphanumeric_characters": 2325
+        },
+        {
+          "page": 54,
+          "filename": "page-054.txt",
+          "sha256": "c333a7db19c78051c03b46e8d7db5f2cf75454fed567f002c3b6bfdf19639eb4",
+          "alphanumeric_characters": 2391
+        },
+        {
+          "page": 55,
+          "filename": "page-055.txt",
+          "sha256": "1cab56d6235a72ec90509d27c23d6e3ee7335169fee97264a2269a0b200e8042",
+          "alphanumeric_characters": 2271
+        },
+        {
+          "page": 56,
+          "filename": "page-056.txt",
+          "sha256": "fc739abad0eca4d77e72195a631ffe61f8cd930a53e890f36c6602988579a8eb",
+          "alphanumeric_characters": 2132
+        },
+        {
+          "page": 57,
+          "filename": "page-057.txt",
+          "sha256": "63fe3c0e5a701919618b7943f6033634fb99111b4f8a2cfac5e4f6be30b39ce5",
+          "alphanumeric_characters": 1859
+        },
+        {
+          "page": 58,
+          "filename": "page-058.txt",
+          "sha256": "154c5328c1284e57fdaed83659d46e6b1168eff9bc7bea26476551664d66cfd8",
+          "alphanumeric_characters": 1903
+        },
+        {
+          "page": 59,
+          "filename": "page-059.txt",
+          "sha256": "e79ed69fbd4b9d62c56e1c7ee2c85bda2cbf4a4cab91b62bb2a676b4e07dc048",
+          "alphanumeric_characters": 1862
+        },
+        {
+          "page": 60,
+          "filename": "page-060.txt",
+          "sha256": "bcafb7881550851d68b61ecc56d8d15990da1cc4cc4b5b1e0a7c9a58d559538d",
+          "alphanumeric_characters": 1885
+        },
+        {
+          "page": 61,
+          "filename": "page-061.txt",
+          "sha256": "a10f9d9f2135b789c4e7c6b5d0727232567a04d878caffcc5af808fb5f2768af",
+          "alphanumeric_characters": 2072
+        },
+        {
+          "page": 62,
+          "filename": "page-062.txt",
+          "sha256": "3ad193790ef1bfc30cbdfe8e7f1bda28e847dc344fc102fbc64a7c57e95df6a4",
+          "alphanumeric_characters": 2041
+        },
+        {
+          "page": 63,
+          "filename": "page-063.txt",
+          "sha256": "676598879205a5c8af3d41a831c2de358170d25dfca022624539dab05d855bee",
+          "alphanumeric_characters": 1810
+        },
+        {
+          "page": 64,
+          "filename": "page-064.txt",
+          "sha256": "9f60098c4a752b419280548b35ff5bd08c1216ab005cc87e217e1b342b520c30",
+          "alphanumeric_characters": 1207
+        },
+        {
+          "page": 65,
+          "filename": "page-065.txt",
+          "sha256": "ba9052f52f2fd56e20eadea0bd1e77e29327b0baa9e7928b514390944176a530",
+          "alphanumeric_characters": 2223
+        },
+        {
+          "page": 66,
+          "filename": "page-066.txt",
+          "sha256": "2df378856f1e1602d77c54de4afde3f6b454755336c2f2f166a507a28a6a0871",
+          "alphanumeric_characters": 789
+        },
+        {
+          "page": 67,
+          "filename": "page-067.txt",
+          "sha256": "0cf48b3cd08e6b193b4e975957e3574b0d9bbcd57a0f96998104df483c9a1b3b",
+          "alphanumeric_characters": 319
+        },
+        {
+          "page": 68,
+          "filename": "page-068.txt",
+          "sha256": "4c8c814e3fd35f4ce56e7cac01ba46d2614be523e1a34442aeecf559d55f1f6c",
+          "alphanumeric_characters": 1225
+        },
+        {
+          "page": 69,
+          "filename": "page-069.txt",
+          "sha256": "4dc8218228afadce5d3cfeb06225b1f5dd8f9b7a1ee36b5de4f67c1ebb0fadb6",
+          "alphanumeric_characters": 542
+        }
+      ],
+      "draft_sha256": "56bddd69ba94efc91bebb87308ae0e97d39ea21e26fa06cdfe9a444e9c09de12"
+    },
+    {
+      "act": "ukla/1988/6",
+      "original_url": "https://www.legislation.gov.uk/ukla/1988/6/pdfs/ukla_19880006_en.pdf",
+      "original_sha256": "6016b5b580ad936ba58a181a8f259b9a132c0487f2523e11d3321061858be18f",
+      "directory": "ukla-1988-6",
+      "pages": [
+        {
+          "page": 1,
+          "filename": "page-001.txt",
+          "sha256": "fc888f6a7b80f189eb8e9c5ca7d17083541fcead421ceb6c1ad8083c57367950",
+          "alphanumeric_characters": 1209
+        },
+        {
+          "page": 2,
+          "filename": "page-002.txt",
+          "sha256": "c0e46d456e034c1136e59f7e8d0b313535c2562d2db64c6297c44e3931d31c1a",
+          "alphanumeric_characters": 2516
+        },
+        {
+          "page": 3,
+          "filename": "page-003.txt",
+          "sha256": "cb8703b0cdaad8ea5246a8747aa33ee54669497f22bdf8992ebec0a70fad5166",
+          "alphanumeric_characters": 2426
+        },
+        {
+          "page": 4,
+          "filename": "page-004.txt",
+          "sha256": "ea805617553ab89dd8437d1aec1e63820e8595453325ba82c54facc417e4d0d8",
+          "alphanumeric_characters": 1636
+        },
+        {
+          "page": 5,
+          "filename": "page-005.txt",
+          "sha256": "ad778dd2c7b14d67408ef59747c077a6a23ed74bae9a4454ea988a9363acd746",
+          "alphanumeric_characters": 1153
+        },
+        {
+          "page": 6,
+          "filename": "page-006.txt",
+          "sha256": "7c480120bb04aa6e92d243a2b355955c4c09f9b0dfaddaee83e1209970b68014",
+          "alphanumeric_characters": 1532
+        },
+        {
+          "page": 7,
+          "filename": "page-007.txt",
+          "sha256": "affe2dd3ea73535c04eb61140e5c913be29a4e2d6d8e4e7aca2f08a9eb7753c1",
+          "alphanumeric_characters": 1230
+        },
+        {
+          "page": 8,
+          "filename": "page-008.txt",
+          "sha256": "c77d6730a57a745c74da42fd7e25effed8e14b61bee07dd4c7878a04f2bd8610",
+          "alphanumeric_characters": 92
+        },
+        {
+          "page": 9,
+          "filename": "page-009.txt",
+          "sha256": "c1f9508eec9ddfd36dcd5c0cb306b3ba027ba062534bdeeb1532685ceb1cc281",
+          "alphanumeric_characters": 446
+        }
+      ],
+      "draft_sha256": "728ffbdaa2b4f85c3558cc20ae6c20159437df05ef53a41657e5ba5fbab22c69"
+    },
+    {
+      "act": "ukla/1990/19",
+      "original_url": "https://www.legislation.gov.uk/ukla/1990/19/pdfs/ukla_19900019_en.pdf",
+      "original_sha256": "d1f0a4cb9aad7f3a88e6928d654d86b860a27051d53b8b64246ef8f3e624645d",
+      "directory": "ukla-1990-19",
+      "pages": [
+        {
+          "page": 1,
+          "filename": "page-001.txt",
+          "sha256": "7d82b62680569ab5941a1b2148d610f1c0de849ef362ff6c64c6d7103852706b",
+          "alphanumeric_characters": 884
+        },
+        {
+          "page": 2,
+          "filename": "page-002.txt",
+          "sha256": "7e6bea2dda76a3eaf46f4419f98340a4a4169fbfce1410964ca396db446b83dc",
+          "alphanumeric_characters": 2104
+        },
+        {
+          "page": 3,
+          "filename": "page-003.txt",
+          "sha256": "616915995c70c9cdf15042ea10519cf2d20aa54a4f03939fb44facbca2be8c67",
+          "alphanumeric_characters": 2199
+        },
+        {
+          "page": 4,
+          "filename": "page-004.txt",
+          "sha256": "020c4607a240de2a68b5fbc136c0c69c9de2baf3d32d2a03adc431592500282d",
+          "alphanumeric_characters": 2497
+        },
+        {
+          "page": 5,
+          "filename": "page-005.txt",
+          "sha256": "03be35005139540d129401c72c6abc8fee055aebc6d4cd678c58f4ce0a377c09",
+          "alphanumeric_characters": 2619
+        },
+        {
+          "page": 6,
+          "filename": "page-006.txt",
+          "sha256": "86e2a9788079b1964bd39291eb61b7828a07acebcfa71125bddde8cc3b124ead",
+          "alphanumeric_characters": 2856
+        },
+        {
+          "page": 7,
+          "filename": "page-007.txt",
+          "sha256": "5ada6a9233aec4b6473a695fd92b50f0ce4aa3afbe97571cb139e168a5b228f5",
+          "alphanumeric_characters": 2768
+        },
+        {
+          "page": 8,
+          "filename": "page-008.txt",
+          "sha256": "835686b3f579d1d68b6d0042c1c7f05e2a0f7a22a6884ca49e5704a87bf642ec",
+          "alphanumeric_characters": 2749
+        },
+        {
+          "page": 9,
+          "filename": "page-009.txt",
+          "sha256": "9f3c9628075374b10990c8945c723f7df82136ec4bf60c9563dc736b434b2ac1",
+          "alphanumeric_characters": 2353
+        },
+        {
+          "page": 10,
+          "filename": "page-010.txt",
+          "sha256": "dd79c6e35c0b7f802fe369374094c3e052901ac5a65f75306986a06802626a2f",
+          "alphanumeric_characters": 2546
+        },
+        {
+          "page": 11,
+          "filename": "page-011.txt",
+          "sha256": "8bc5bd02967f8a8d8cbc7dda50159a1cc9ad64e9f31a5bb7b935060763e8cdab",
+          "alphanumeric_characters": 2882
+        },
+        {
+          "page": 12,
+          "filename": "page-012.txt",
+          "sha256": "005c13cfdd86169c1a66244bb84196c3afd5d46792e151f9d75d596ed5bf721b",
+          "alphanumeric_characters": 2359
+        },
+        {
+          "page": 13,
+          "filename": "page-013.txt",
+          "sha256": "076c7bd1ff1ceed917747bef5874371be1aa738b0b9cf7be4b2fc9085e1a8e50",
+          "alphanumeric_characters": 2574
+        },
+        {
+          "page": 14,
+          "filename": "page-014.txt",
+          "sha256": "6bb8419eb7489263a4c0a255d6f240204392d186cad61e1e7c2c967f4db0c517",
+          "alphanumeric_characters": 2221
+        },
+        {
+          "page": 15,
+          "filename": "page-015.txt",
+          "sha256": "159dd3ff5d6ffcc10cdaed7a4324ed5eecc793328adc7b43a74fee8f435b2aea",
+          "alphanumeric_characters": 2490
+        },
+        {
+          "page": 16,
+          "filename": "page-016.txt",
+          "sha256": "bab5b4ba4b6e12b72cdb85c8f1ebd241372af7b09a676abc4ba560e104b21c35",
+          "alphanumeric_characters": 2512
+        },
+        {
+          "page": 17,
+          "filename": "page-017.txt",
+          "sha256": "94d8ec88ebc441e8da9173910b01f3383e1c1dde2f6acecaa8317bda6a61206b",
+          "alphanumeric_characters": 2599
+        },
+        {
+          "page": 18,
+          "filename": "page-018.txt",
+          "sha256": "e1c3d5be30f1ec1b601138becc38dc36b6eaefa66a1c18e3b7be05b96703d709",
+          "alphanumeric_characters": 2668
+        },
+        {
+          "page": 19,
+          "filename": "page-019.txt",
+          "sha256": "c09d4962308bfdda9cd9d16272fefb622033e3c8bb4caceef46930f3f753ad9f",
+          "alphanumeric_characters": 2735
+        },
+        {
+          "page": 20,
+          "filename": "page-020.txt",
+          "sha256": "9c4f1daae2b5e6ae3881873499f319f98af6033b41a5138688f6099edf1e319b",
+          "alphanumeric_characters": 2685
+        },
+        {
+          "page": 21,
+          "filename": "page-021.txt",
+          "sha256": "069afdc4370600894f2b36bda7223ea0aa428d184145cadbe120ac963b766ea6",
+          "alphanumeric_characters": 2436
+        },
+        {
+          "page": 22,
+          "filename": "page-022.txt",
+          "sha256": "5f2c44d9f0bacc6f184b5030dd6f33e6dec96fd759672dadbe00dc5fb171bffc",
+          "alphanumeric_characters": 2408
+        },
+        {
+          "page": 23,
+          "filename": "page-023.txt",
+          "sha256": "39beede8cc2b08831be8b5f474f219541adefcce03ed29fa6e7cc682a1ca6cf7",
+          "alphanumeric_characters": 2500
+        },
+        {
+          "page": 24,
+          "filename": "page-024.txt",
+          "sha256": "b33e6944caeef77877e1bf4f5ffd96c2e1c381ceb97b1d4d4e3b6a91eb657cc7",
+          "alphanumeric_characters": 2642
+        },
+        {
+          "page": 25,
+          "filename": "page-025.txt",
+          "sha256": "ae891c4116570df91a6b901b897371bcdad5fabf86935ae9b1aee11b0777915d",
+          "alphanumeric_characters": 2862
+        },
+        {
+          "page": 26,
+          "filename": "page-026.txt",
+          "sha256": "28dc0c95154dfc854bca432e508680970e833fb882bd4acb82034d8b791accca",
+          "alphanumeric_characters": 2491
+        },
+        {
+          "page": 27,
+          "filename": "page-027.txt",
+          "sha256": "48412eb5bab73525de188d5d2c45c4a991bf6f4fc600c20f44b304606701d338",
+          "alphanumeric_characters": 2366
+        },
+        {
+          "page": 28,
+          "filename": "page-028.txt",
+          "sha256": "51931fc84ac06506133a04a1ed5a3ab31d9f4842318552208c0a56dff4576c08",
+          "alphanumeric_characters": 2421
+        },
+        {
+          "page": 29,
+          "filename": "page-029.txt",
+          "sha256": "afb948ac2c60a10f7b71d3e69b01d0631ce193be9358fba8f3200742ea70933b",
+          "alphanumeric_characters": 2798
+        },
+        {
+          "page": 30,
+          "filename": "page-030.txt",
+          "sha256": "83cc2a0c40871316f7c7ddb2f4390e91cc17abef8eafe20b333fdbbe5a8a419f",
+          "alphanumeric_characters": 2653
+        },
+        {
+          "page": 31,
+          "filename": "page-031.txt",
+          "sha256": "ca6373e3db27d1044a2f746b8f97146e2925688153089b8604be85b290202358",
+          "alphanumeric_characters": 2611
+        },
+        {
+          "page": 32,
+          "filename": "page-032.txt",
+          "sha256": "3d5c0801fed2eb8253f2cf8066f9570a9b347d64e4a716d3486327270a1dc4d0",
+          "alphanumeric_characters": 2457
+        },
+        {
+          "page": 33,
+          "filename": "page-033.txt",
+          "sha256": "ce7952680e00cda670272989749d0ccbcb6c95236c9efed5b87b5a2d23f80a94",
+          "alphanumeric_characters": 2833
+        },
+        {
+          "page": 34,
+          "filename": "page-034.txt",
+          "sha256": "dce8be8f2a28e752932e82dcac74cd6679ba3c52e251674c8ce9701576aafed2",
+          "alphanumeric_characters": 2513
+        },
+        {
+          "page": 35,
+          "filename": "page-035.txt",
+          "sha256": "7da1043629f1a62da7314439e1b7e62552404de228463b0f83c3bc57993ad626",
+          "alphanumeric_characters": 2535
+        },
+        {
+          "page": 36,
+          "filename": "page-036.txt",
+          "sha256": "2b09c451e00bc249f1ae195860850865529bd237e2738e3937a3ae782ea9a1b3",
+          "alphanumeric_characters": 2383
+        },
+        {
+          "page": 37,
+          "filename": "page-037.txt",
+          "sha256": "306fdb27575d2b56ca6ef73d21f7163bb330712c8c1b67278865bb5368733191",
+          "alphanumeric_characters": 2560
+        },
+        {
+          "page": 38,
+          "filename": "page-038.txt",
+          "sha256": "83b03771e80bc074fe2eac237c43746b8a3a80dc6c12f7cbc47d85ef959fb4f1",
+          "alphanumeric_characters": 2389
+        },
+        {
+          "page": 39,
+          "filename": "page-039.txt",
+          "sha256": "332f8bcd5e39593112434512f2c46745c0ad24bc230ca1cce09ef537eedca546",
+          "alphanumeric_characters": 2889
+        },
+        {
+          "page": 40,
+          "filename": "page-040.txt",
+          "sha256": "0e77a52da6976909140833fcf6694939ccba5a21ad92398e608f51ab4c9a4ca8",
+          "alphanumeric_characters": 763
+        },
+        {
+          "page": 41,
+          "filename": "page-041.txt",
+          "sha256": "592eecc69de40a68f16d4aa1c4e37c73fff1d8f8c4886d38fb6c4b0e4ac2b830",
+          "alphanumeric_characters": 2160
+        },
+        {
+          "page": 42,
+          "filename": "page-042.txt",
+          "sha256": "e8a5ed644abd3c01ec7f3370f904b4d70735efaad3eeaf7a5c6417bdda845268",
+          "alphanumeric_characters": 896
+        },
+        {
+          "page": 43,
+          "filename": "page-043.txt",
+          "sha256": "cd517a36e38c4e6fc1dd56ee746662f5e8722551a5e648cceb74a595d35fad0b",
+          "alphanumeric_characters": 2612
+        },
+        {
+          "page": 44,
+          "filename": "page-044.txt",
+          "sha256": "31a09ef7340da2e549c0a1db936cde40f7bc2078a9df44017f78a2b8674a3ed7",
+          "alphanumeric_characters": 2567
+        },
+        {
+          "page": 45,
+          "filename": "page-045.txt",
+          "sha256": "b90ab4a3b85c7d1b0dc662efc8089790f42468158e3c9a1f03953af67013f8a5",
+          "alphanumeric_characters": 388
+        },
+        {
+          "page": 46,
+          "filename": "page-046.txt",
+          "sha256": "fd1be1d24abf0d396ca51f727fbc0d25000e40f644abb8992d51cff899a79db7",
+          "alphanumeric_characters": 1668
+        },
+        {
+          "page": 47,
+          "filename": "page-047.txt",
+          "sha256": "deafca53efe5055e5abdf3a6bcfaf281fc6b0bd81b45789ff453fa6d6a400c0a",
+          "alphanumeric_characters": 1186
+        },
+        {
+          "page": 48,
+          "filename": "page-048.txt",
+          "sha256": "48ffb5c122036ccc230203f75cf9b9d90da2f2a1e3835c8c1f83d9555172d3bd",
+          "alphanumeric_characters": 99
+        },
+        {
+          "page": 49,
+          "filename": "page-049.txt",
+          "sha256": "84e3b793c1cc7d47c5a8589c940c380d4cfd5925cf6230241e1f36056dfda988",
+          "alphanumeric_characters": 731
+        },
+        {
+          "page": 50,
+          "filename": "page-050.txt",
+          "sha256": "ed816eb6d063090f9ddc12e313f06091733f0a8b44edf7aacaf3579f6eec73fb",
+          "alphanumeric_characters": 1242
+        },
+        {
+          "page": 51,
+          "filename": "page-051.txt",
+          "sha256": "71764b3e9424ed073f0ed4e1808c3c0a9f6f99b9d51d188743f165ed94564e45",
+          "alphanumeric_characters": 1117
+        },
+        {
+          "page": 52,
+          "filename": "page-052.txt",
+          "sha256": "145df2da2c08109e78e55ae7ee03d3410bd7c3a2fe933399123d8b0a30b9c3cc",
+          "alphanumeric_characters": 4
+        }
+      ],
+      "draft_sha256": "de491f7b0988d4becefef8242db294a89b9d23c8178339b7ade5f31125f1500f"
+    }
+  ]
+}

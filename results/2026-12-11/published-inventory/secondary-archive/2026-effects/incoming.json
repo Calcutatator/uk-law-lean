@@ -1,0 +1,149 @@
+{
+  "years": [
+    2026
+  ],
+  "feeds": [
+    {
+      "path": "/changes/affected/nisr/2026/data.feed",
+      "total_reported": 1206,
+      "unique_entries": 1206,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2026/data.feed?results-count=500",
+          "sha256": "b29b317fd2d2fdf403513d0f2b1389c8ecf42553864212c5fe73bf87bdf0cbfc",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T12:45:20.316075Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2026/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "e4f8771b8b0e8c7c98c3d21d87aeb67c412137b6ee72376d0c712114667c0be0",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T12:45:52.302691Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/nisr/2026/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "a5a8e37002853d56699c67144b4c53e19a1e7d868c82a140ca842f4ef67329e5",
+          "start": 1001,
+          "entries": 206,
+          "updated": "2026-12-12T12:46:26.888397Z",
+          "effect_entries": 206
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/ssi/2026/data.feed",
+      "total_reported": 375,
+      "unique_entries": 375,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/data.feed?results-count=500",
+          "sha256": "736af3462cb40709a655cd403ad501e07ec9e89e3c0a48a23b52d5f1cbf8b6dd",
+          "start": 1,
+          "entries": 375,
+          "updated": "2026-12-12T12:47:21.229703Z",
+          "effect_entries": 375
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/ukmo/2026/data.feed",
+      "total_reported": null,
+      "unique_entries": 0,
+      "complete": false,
+      "access_blocked": false,
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "pages": [],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/wsi/2026/data.feed",
+      "total_reported": 928,
+      "unique_entries": 928,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/data.feed?results-count=500",
+          "sha256": "b091057d6f8092a3d07bdddfdacdaae64cffe647513acb98d8073ce44bb9b19d",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T13:00:53.684127Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "eadc0708afda4e9deafef209eded38f598ad256e7ec0dae4900ac37aa27f4afb",
+          "start": 501,
+          "entries": 428,
+          "updated": "2026-12-12T13:01:47.648722Z",
+          "effect_entries": 428
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    {
+      "path": "/changes/affected/uksi/2026/data.feed",
+      "total_reported": 2079,
+      "unique_entries": 2079,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/data.feed?results-count=500",
+          "sha256": "71ec89870d06cb5a51305a572f8d91a625facee66f41d07319835638f2020f38",
+          "start": 1,
+          "entries": 500,
+          "updated": "2026-12-12T12:48:50.64318Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/data.feed?results-count=500&sort=modified&page=2",
+          "sha256": "11f826b6afbb05376581742384855ed10dd9847b6dcdc5be969096466645bf86",
+          "start": 501,
+          "entries": 500,
+          "updated": "2026-12-12T12:49:48.060498Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/data.feed?results-count=500&sort=modified&page=3",
+          "sha256": "e2233bc146d5b03d9bcba1f978a14f8c48e650d633f620f701dbe2ac80aed164",
+          "start": 1001,
+          "entries": 500,
+          "updated": "2026-12-12T12:50:57.256603Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/data.feed?results-count=500&sort=modified&page=4",
+          "sha256": "5bd4c94c8f7c1e572dfba354a8906bc374cb4f53721710323cde09fa3388c996",
+          "start": 1501,
+          "entries": 500,
+          "updated": "2026-12-12T13:03:04.745341Z",
+          "effect_entries": 500
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2026/data.feed?results-count=500&sort=modified&page=5",
+          "sha256": "cca813586424dd4ede4aafa6037102b12fb61ee1b0f00436a7572cde3e086258",
+          "start": 2001,
+          "entries": 79,
+          "updated": "2026-12-12T13:04:12.523611Z",
+          "effect_entries": 79
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "as_of": "2026-12-11",
+  "act": "ukpga/2023/50",
+  "in_force_denominator": null,
+  "baseline_open": 9468,
+  "baseline_kinds": {
+    "noWholeAuthorityLocated": 9452,
+    "extentUnresolved": 16
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2023/coverage.json": "54e16206dc217ddf48860f26785321913f7a2ca092148232d62228143f10458e",
+    "results/2026-12-11/primary-2023/lifecycle.jsonl.gz": "144046c57d11dbaa29c23e8cb12907e2790efa2d974f7bb42d080eef2ffb9db0",
+    "results/2026-12-11/territory-decisions/profiles.json.gz": "7a6ec0e6bec89571c5b1d36c33755438c49a1c4f048293477dc86c324cdf497d",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1",
+    "audit/online_safety_2023.py": "cd58a3178f6ff84ac0c152279a97182660464dfe6b72175f7819dfaa12905800",
+    "audit/additional_followups.py": "d98b417969d4c4bca1de2786996054d5ad774403c4f62b961a29b3ee1e083fb0",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/finance_originals.py": "0c3fb9fe4c3f5bf766e0458b3925318f0ca20ee7ce350a8ea921bd62dd157608",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed"
+  },
+  "orders": {
+    "uksi/2023/1242": {
+      "made": "2023-11-21",
+      "effects": 0,
+      "later": [],
+      "clauses": {
+        "regulation/2": "Subsections (2) and (7) of section 114 of the Online Safety Act 2023 come into force on the day after the day on which these Regulations are made.",
+        "regulation/1/2": "These Regulations extend to England and Wales, Scotland and Northern Ireland."
+      }
+    },
+    "uksi/2023/1420": {
+      "made": "2023-12-19",
+      "effects": 0,
+      "later": [],
+      "clauses": {
+        "regulation/2": "The following provisions of the Online Safety Act 2023 come into force on 10th January 2024—",
+        "regulation/2/a": "section 7 (providers of user-to-user services: duties of care), except subsection (5)(f);",
+        "regulation/2/c": "sections 9 and 10 (illegal content duties for user-to-user services);",
+        "regulation/2/f": "section 20 (duty about content reporting), except subsection (7)(b);",
+        "regulation/2/g": "section 21 (duties about complaints procedures), except subsections (6)(c) and (9)(b);",
+        "regulation/2/i": "section 23 (record-keeping and review duties), except in subsection (11), in the closing words of the definition of “relevant duties”, the references to the duties in sections 18, 71, 72(2) to (9) and (12), and 75;",
+        "regulation/2/j": "sections 24 to 34 (providers of search services: duties of care), except in subsection 34(10), the closing words of the definition of “relevant duties”;",
+        "regulation/2/m": "section 41(4) (codes of practice about duties);",
+        "regulation/2/o": "section 52(1) and (2) (OFCOM’s guidance about certain duties in Part 3);",
+        "regulation/2/p": "section 53(2) (OFCOM’s guidance: content that is harmful to children and user empowerment);",
+        "regulation/2/u": "subsections 72(1), (10) and (11) (further duties about terms of service);",
+        "regulation/2/x": "sections 77 and 78 (transparency reporting) and Schedule 8, except paragraphs 11, 12, 13 in respect of section 71 and section 72(2) to (9) and (12), 14, 29 and 30;",
+        "regulation/2/y": "section 80(1) to (3) and (5) to (8) (scope of duties about regulated provider pornographic content) and Schedule 9;",
+        "regulation/2/z5": "section 100 (power to require information), except subsection (6)(a)(ii), (iii), (iv) in respect of sections 71 and 72(2) to (9) and (12), (v) and (vii);",
+        "regulation/2/z6": "section 102 (information notices) in respect of notices given under section 100;",
+        "regulation/2/z8": "section 104 (reports by skilled persons), except subsection (13)(a)(xi), (xii), (xiii) in respect of sections 71 and 72(2) to (9) and (12), (xiv) and (xvi);",
+        "regulation/2/z12": "section 114(1) and (3) to (6) (co-operation and disclosure of information: overseas regulators);",
+        "regulation/2/z15": "section 120 (admissibility of statements), except subsection (2)(a);",
+        "regulation/2/z17": "sections 130 to 143, Schedule 13, and sections 144 to 150 (enforcement powers), except sections 136(2)(b) and 138(2)(c) and (d);",
+        "regulation/2/z18": "sections 152, 153, 154 (so far as it is not already in force), 155 to 159 and 161 to 164 (committees, research and reports), except section 162(7) to (10);",
+        "regulation/2/z25": "sections 199 to 203, 204(2) to (4) and section 205, except in respect of section 69 (information offences: supplementary and general);",
+        "regulation/3": "The following provisions of the Online Safety Act 2023 come into force on 1st April 2024 —",
+        "regulation/3/b": "section 102 (information notices) in respect of notices given under section 101."
+      }
+    },
+    "uksi/2024/1333": {
+      "made": "2024-12-10",
+      "effects": 0,
+      "later": [],
+      "clauses": {
+        "regulation/2/1": "The following provisions of the Online Safety Act 2023 come into force on 17th January 2025—",
+        "regulation/2/1/b": "section 100(6)(a)(vii) (power to require information);",
+        "regulation/2/1/c": "section 104(13)(a)(xvi) (reports by skilled persons);",
+        "regulation/2/1/d": "section 136(2)(b) (confirmation decisions: proactive technology);",
+        "regulation/2/1/e": "section 138(2)(c) and (d) (confirmation decisions: offences).",
+        "regulation/1/2": "These Regulations extend to England and Wales, Scotland and Northern Ireland."
+      }
+    },
+    "uksi/2025/371": {
+      "made": "2025-03-19",
+      "effects": 3,
+      "later": [
+        [
+          "revoked",
+          "uksi/2025/1064"
+        ]
+      ],
+      "clauses": {
+        "regulation/2/1": "Subject to paragraph (2), the following provisions of the Online Safety Act 2023 come into force on 3rd November 2025—",
+        "regulation/2/2": "The provisions referred to in sub-paragraphs (b) to (h) of paragraph 1 come into force only so far as they relate to regulated user-to-user services."
+      }
+    },
+    "uksi/2026/262": {
+      "made": "2026-03-09",
+      "effects": 0,
+      "later": [],
+      "clauses": {
+        "regulation/2/1": "Subject to paragraph (2), the following provisions of the Online Safety Act 2023 come into force on 7th April 2026—",
+        "regulation/2/1/a": "section 66(1) and (2) (requirement to report CSEA content: regulated user-to-user services);",
+        "regulation/2/1/c": "section 69 (offence in relation to CSEA reporting);",
+        "regulation/2/1/j": "paragraph 12 of Schedule 8 (transparency reports: matters about which information may be required).",
+        "regulation/2/2": "The provisions referred to in sub-paragraphs (b) to (i) of paragraph (1) come into force only so far as they relate to regulated user-to-user services."
+      }
+    },
+    "uksi/2026/1201": {
+      "made": "2026-11-11",
+      "effects": 0,
+      "later": [],
+      "clauses": {
+        "regulation/2": "The following provisions of the Online Safety Act 2023 come into force on 11th November 2026—",
+        "regulation/2/c": "section 34 (record-keeping and review duties: search services), so far as not already commenced;",
+        "regulation/2/d": "section 100(6)(a)(v) (power to require information);",
+        "regulation/2/e": "section 104(13)(a)(xiv) (reports by skilled persons);",
+        "regulation/2/f": "paragraphs 14 and 30 of Schedule 8 (transparency reports: matters about which information may be required).",
+        "regulation/1/2": "These Regulations extend to England and Wales, Scotland and Northern Ireland."
+      }
+    },
+    "uksi/2025/1064": {
+      "made": "2025-10-09",
+      "clauses": {
+        "regulation/2": "The Online Safety Act 2023 (Commencement No. 5) Regulations 2025 are revoked."
+      }
+    }
+  },
+  "control_text": {
+    "section-240-1": "1 Except as provided by subsection (4), this Act comes into force on such day as the Secretary of State may by regulations appoint.",
+    "section-240-2": "2 The power to make regulations under subsection (1) includes power to appoint different days for different purposes.",
+    "section-240-4-b": "b Chapter 1 of Part 3;",
+    "section-240-4-c": "c section 41, except subsection (4) of that section;",
+    "section-240-4-f": "f section 52(3), (4) and (5);",
+    "section-240-4-g": "g section 53, except subsection (2) of that section;",
+    "section-240-4-h": "h Chapter 7 of Part 3 and Schedules 5, 6 and 7;",
+    "section-240-4-l": "l section 80(4);",
+    "section-240-4-q": "q Chapter 3 of Part 7;",
+    "section-240-4-u": "u section 154 so far as relating to a duty imposed on OFCOM under Schedule 11;",
+    "section-240-4-w": "w section 193, except subsection (2)(b) of that section;",
+    "section-239-1": "1 Subject to the following provisions of this section, this Act extends to England and Wales, Scotland and Northern Ireland.",
+    "section-239-6": "6 An amendment or repeal made by Schedule 14 has the same extent within the United Kingdom as the provision amended or repealed.",
+    "section-102-1": "1 A notice given under section 100(1) or 101(1) is referred to in this Act as an information notice.",
+    "section-191-1": "1 Part 1 of Schedule 14 contains amendments consequential on sections 179, 181 and 183."
+  },
+  "chapters": {
+    "part/3/chapter/1": [
+      "section/6"
+    ],
+    "part/3/chapter/7": [
+      "section/55",
+      "section/56",
+      "section/57",
+      "section/58",
+      "section/59",
+      "section/60",
+      "section/61",
+      "section/62",
+      "section/63"
+    ],
+    "part/7/chapter/3": [
+      "section/98",
+      "section/99"
+    ]
+  },
+  "assents": {
+    "ukpga/2026/20": "2026-04-29",
+    "ukpga/2026/21": "2026-04-29",
+    "ukpga/2025/18": "2025-06-19",
+    "ukpga/2024/15": "2024-05-24"
+  },
+  "commencing": {
+    "uksi/2026/689": {
+      "made": "2026-06-25",
+      "clauses": {
+        "regulation/2/1": "Subject to paragraph (2), the following provisions of the 2026 Act come into force on 29th June 2026—",
+        "regulation/2/1/j": "section 100 and 101 (taking down intimate image content and consequential amendments);",
+        "regulation/2/1/z7": "section 247(3)(b) (regulations relating to information in connection with an investigation into the death of a child);",
+        "regulation/2/1/z9": "paragraph 24 of Schedule 13 (priority offences under the Online Safety Act 2023);",
+        "regulation/2/2": "Paragraph 26(3) of Schedule 21 to the 2026 Act comes into force only for the purpose of making regulations and for any purpose connected to the making of regulations."
+      }
+    },
+    "uksi/2026/1090": {
+      "made": "2026-10-15",
+      "clauses": {
+        "regulation/2": "The following provisions of the Act come into force on 6th November 2026—",
+        "regulation/2/b": "section 104(4) and (5);",
+        "regulation/2/c": "section 106 (pornographic images of sex between relatives);",
+        "regulation/2/d": "section 107 (pornographic images of sexual activity with child under 16);"
+      }
+    },
+    "uksi/2025/904": {
+      "made": "2025-07-21",
+      "clauses": {
+        "regulation/2": "The following provisions of the Act, so far as not already in force (see section 142(2)(h) of the Act), come into force on 20th August 2025—",
+        "regulation/2/s": "section 125 (information for research about online safety matters);"
+      }
+    },
+    "uksi/2025/982": {
+      "made": "2025-09-02",
+      "clauses": {
+        "regulation/2": "Section 124 of the Data (Use and Access) Act 2025 (retention of information by providers of internet services in connection with death of child) comes into force, so far as not already in force, on 30th September 2025."
+      }
+    },
+    "uksi/2024/858": {
+      "made": "2024-08-15",
+      "clauses": {
+        "regulation/2/1": "The following provisions of the 2024 Act come into force on 23rd August 2024—",
+        "regulation/2/1/z1": "Schedule 7 (tier 1 services: amendments of other legislation);"
+      }
+    },
+    "uksi/2025/1352": {
+      "made": "2025-12-18",
+      "clauses": {
+        "regulation/1/2": "These Regulations come into force on the 21st day after the day on which they are made.",
+        "regulation/1/3": "These Regulations extend to England and Wales, Scotland and Northern Ireland.",
+        "regulation/2/2": "After paragraph 2 insert—",
+        "regulation/2/3": "For paragraph 28A substitute—"
+      }
+    }
+  },
+  "commencement_entries": 965,
+  "later_effects": 111,
+  "feed_inserts": 38,
+  "feed_starts": 85,
+  "feed_defects": [
+    [
+      "s. 64",
+      "ukpga/2023/50",
+      "s. 240",
+      [
+        [
+          "2023-10-26",
+          "whole"
+        ]
+      ]
+    ],
+    [
+      "s. 65",
+      "ukpga/2023/50",
+      "s. 240",
+      [
+        [
+          "2023-10-26",
+          "whole"
+        ]
+      ]
+    ],
+    [
+      "s. 81",
+      "ukpga/2023/50",
+      "s. 240",
+      [
+        [
+          "2023-10-26",
+          "whole"
+        ]
+      ]
+    ],
+    [
+      "s. 52(2)-(4)",
+      "ukpga/2023/50",
+      "s. 240(4)(f)",
+      [
+        [
+          "2023-10-26",
+          "whole"
+        ]
+      ]
+    ]
+  ],
+  "revoked_order_entries": 14,
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100": "658476ab03488bc51345e519f46a56fbb4ddaf28fbfffe0e40b7505bcc4ad258",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=10": "eedda288126b006373fe439872fab1ce06e69e9a447f1338eddfffb374e8ec05",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=11": "f8add6d0f2d9d17e5c7687447ee1b062da588fa22c983dd391732e0ea6947229",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=2": "0477ca93fa7416ecdd01a1197e08b90967bc492ed4332a74e9f9dac3998d7711",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=3": "b25901211391c4316d13e66b2090a3ccfc6b74f7b1c066498aec13683bf0a2aa",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=4": "03b871f0a108085abac3e12c45523b05b93049de112d3b402ffa69ee11a6fd8e",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=5": "e680b5153078a3d9e36f9e9b19f07e8a0e79b978e876bc42a3334d87acc53400",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=6": "fc710bb6086268254f8c0e70b6ee797b5d951765dc292112a9ee4cc5e84f1dda",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=7": "e3cf87ffc1227092db66953e6601dc006995c68985725685c79493faaa1840e1",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=8": "ac2867638ff1a725c2efc75dc8c57d6ec7153394a630943e361b813fb16822da",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=100&sort=modified&page=9": "464186a63c494218c49042d56cbab050810d9a1e87834606eddfa4f18bc67f30",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/1242/data.feed?results-count=100": "4f2a2d4b68c77a66617e3a2ff41c9a4d4070c3c0dc93dc377c4c920f75f4b150",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/1420/data.feed?results-count=100": "360b75bdb4806f16c27e1f56ff45badfd97bdf6b002c81059bacab7f2b7f0923",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/1333/data.feed?results-count=100": "1f158383f7cc3c255b93a6fd0fc127f21eae2bb412664b238b2455dd85ca637f",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/371/data.feed?results-count=100": "2cbc68583b1bd536b0898e04cbba552c9a40c1cbe9c10299a1eaa56ed637ecab",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/1201/data.feed?results-count=100": "9c770acedd01caf564a5eea877853048dfdfc22501e2139481380c23e55f879d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/262/data.feed?results-count=100": "81daf1bfc2bf5bd9725680dce40904ed0f9562e2e5961274b2d01474a1b67186",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2023-10-26/data.xml": "13b208cec90fcc8a560c37ef41aca3c423a614ed638d657cecd97b97e0b8f7b6",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2024-01-10/data.xml": "54775dd55590f8a553a5c490addb6f15ab8362aa6fd3d357a675c2e84d416bd7",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2024-04-01/data.xml": "6993e46cd0c06c65d0762573e97faebf69bdb3052a0571d5b40d1ab063ce36a1",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2024-08-23/data.xml": "bc46a19a58ad87da0db932465388fae6b8b902defe0f2463b2da8e84c2c830b3",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2025-01-17/data.xml": "3d22554f5ec6d45c16c8671f5dc046c2cbd3e7b4f9e013eca50d1fced5ddb66e",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2025-08-20/data.xml": "357e8dd2b7748768e35df7ec4e913b275c4506af7aff2e5375519505f95c3d9d",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2025-09-30/data.xml": "aebb7be30fffd5081ff72b2b491cb29c9a487998483aeb6aad68d59138ef3f31",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-01-08/data.xml": "206dee4d785b7e87fe690a94c899878a40d84f56993db90b3cb8e86191d775b1",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-04-07/data.xml": "763ee88c9e50d2d94ca8e47bc586da9c5eb5aec5b0017967003460e3d769b781",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-04-29/data.xml": "1f5fa1b0222564b46695879bd251faa934462c7f897d663827087b790cf49e57",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-06-29/data.xml": "cb388e0e5d74ff8e8c3d4ac53af5f62e4afd565371b0d8394901bfaed0267894",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-11-06/data.xml": "c128aa5b8e66614947d672047429c97810cb35ca65463661d6f28c508d6abd4f",
+    "https://www.legislation.gov.uk/ukpga/2023/50/2026-12-11/data.xml": "a51cc6b8a10c299237410a5ddfc5775f4b5644360d854d4a02610a97b9e552e4",
+    "https://www.legislation.gov.uk/ukpga/2023/50/enacted/data.xml": "b2d8aa21289e55b6dd7452d81dfac8d5bb90c29f832a39a1822a8df688a0de29",
+    "https://www.legislation.gov.uk/ukpga/2024/15/enacted/data.xml": "61baa8887380a7d0cf46fa58f8bea1fc7d5969b536802e9dde8ff3a4cf541684",
+    "https://www.legislation.gov.uk/ukpga/2025/18/enacted/data.xml": "1549378b8f727389592a08aebe5c690427bf14164f063bf88b705e3a55325e34",
+    "https://www.legislation.gov.uk/ukpga/2026/20/enacted/data.xml": "1cd7696180431b02df44736395f5c5aa40c6ca0176b35e693cc6caa7c537469b",
+    "https://www.legislation.gov.uk/ukpga/2026/21/enacted/data.xml": "b0ab67ce14796392783f316bbea7b29a8f33ab658536c15d0927ba9c8c0acfc1",
+    "https://www.legislation.gov.uk/uksi/2023/1242/made/data.xml": "9510b2a584db65c23c9a4336fc485e562cdc7a6adade4f4371540c250322d494",
+    "https://www.legislation.gov.uk/uksi/2023/1420/made/data.xml": "9ac5eebf3ff84651309e5f11b3ccba7ec880aed155ab8cc70550cc51ba044f34",
+    "https://www.legislation.gov.uk/uksi/2024/1333/made/data.xml": "a3db7372ab812730e8ad49a17b838251ac7eaadda79e571dfe7e1d0eb4e82047",
+    "https://www.legislation.gov.uk/uksi/2024/858/made/data.xml": "90f8331cfeb6f61126fa26dfecb261835de29bdfed8b2fd24b2ee919868481e7",
+    "https://www.legislation.gov.uk/uksi/2025/1064/made/data.xml": "9309c10192d0c28c2747341c44184fdef123deb895ff293be4c05f8f50abb807",
+    "https://www.legislation.gov.uk/uksi/2025/1352/made/data.xml": "388a57b1dbcff4a757feefb2f161f00b7365046be88d8d821797dd91be7f7c8c",
+    "https://www.legislation.gov.uk/uksi/2025/371/made/data.xml": "fd17223650262dd0abd35a7985d3ed248f1892344853fdc4c05648c5a20aa618",
+    "https://www.legislation.gov.uk/uksi/2025/904/made/data.xml": "04669311b3d2f8bd065ed2df20d44f3814411e6a580407ba6976b09fccc426c9",
+    "https://www.legislation.gov.uk/uksi/2025/982/made/data.xml": "902a7cdfc7a2ee0a08b482050c5a7b88de97865a9cb945fe543d733f207c4ffc",
+    "https://www.legislation.gov.uk/uksi/2026/1090/made/data.xml": "e2e26427db39de2b2b2a93a14397370afb5ec8f3d62fad88ca3e3cacdd818bc5",
+    "https://www.legislation.gov.uk/uksi/2026/1201/made/data.xml": "7f243d358386b1208d79d3bdc47ba135deb24d27910e4c6ec4f5985f6e4625a9",
+    "https://www.legislation.gov.uk/uksi/2026/262/made/data.xml": "96bb794973dbfe564126421c8e1f9a763422417207c5d84370131679fed2f017",
+    "https://www.legislation.gov.uk/uksi/2026/689/made/data.xml": "98e39d931e497f5b9ee06236c2428953f9c9f28c6c37649c26e9f9045a495d6b"
+  },
+  "resolved": 7404,
+  "counts": {
+    "wholeStarted": 6916,
+    "fullyStartedBy": 488
+  },
+  "reserved": {
+    "schedule/1": 676,
+    "schedule/14": 212,
+    "schedule/16": 8,
+    "schedule/2": 108,
+    "schedule/7": 4,
+    "schedule/8": 16,
+    "section/10": 4,
+    "section/100": 24,
+    "section/104": 24,
+    "section/120": 12,
+    "section/160": 96,
+    "section/162": 20,
+    "section/18": 156,
+    "section/193": 12,
+    "section/199": 64,
+    "section/20": 12,
+    "section/200": 24,
+    "section/201": 12,
+    "section/202": 56,
+    "section/203": 88,
+    "section/204": 16,
+    "section/205": 48,
+    "section/21": 20,
+    "section/23": 8,
+    "section/64": 52,
+    "section/66": 44,
+    "section/69": 36,
+    "section/7": 12,
+    "section/71": 88,
+    "section/72": 112
+  },
+  "reserved_kinds": {
+    "noWholeAuthorityLocated": 2048,
+    "extentUnresolved": 16
+  },
+  "historical_editions": {
+    "identical": 1604,
+    "laterInsertion": 247
+  },
+  "dates": {
+    "2023-10-26": 1980,
+    "2024-01-10": 4320,
+    "2024-04-01": 88,
+    "2024-08-23": 4,
+    "2025-01-17": 16,
+    "2025-08-20": 176,
+    "2025-09-30": 172,
+    "2026-01-08": 12,
+    "2026-04-07": 12,
+    "2026-04-29": 328,
+    "2026-06-29": 280,
+    "2026-11-06": 16
+  },
+  "territories": {
+    "england": 1851,
+    "wales": 1851,
+    "scotland": 1851,
+    "northernIreland": 1851
+  },
+  "proved_classes": 1847,
+  "open_classes": 440,
+  "outputs": {
+    "Checked.lean": "bd93384bb52df126a0e463fad8f9af7607c501431c251b742d5fff51c428c458",
+    "REPORT.md": "83665176c739009ceabd81af222ebe0baeffd5e8be898706be8b70b416848f91",
+    "resolutions.jsonl.gz": "ff62d0ecfa99f98579328b4dfbfd778f84d26bd35a6eb435819a051879b0d3b6"
+  }
+}

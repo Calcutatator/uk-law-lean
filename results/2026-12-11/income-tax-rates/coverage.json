@@ -1,0 +1,401 @@
+{
+  "as_of": "2026-12-11",
+  "annual_rates": [
+    {
+      "year": 2015,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2015/11/section/1"
+    },
+    {
+      "year": 2016,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2016/24/section/1"
+    },
+    {
+      "year": 2017,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2017/10/section/2"
+    },
+    {
+      "year": 2017,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2017/10/section/3/1"
+    },
+    {
+      "year": 2017,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2017/10/section/3/2"
+    },
+    {
+      "year": 2018,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2018/3/section/3"
+    },
+    {
+      "year": 2018,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2018/3/section/4/1"
+    },
+    {
+      "year": 2018,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2018/3/section/4/2"
+    },
+    {
+      "year": 2019,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2019/1/section/3"
+    },
+    {
+      "year": 2019,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2019/1/section/4/1"
+    },
+    {
+      "year": 2019,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2019/1/section/4/2"
+    },
+    {
+      "year": 2020,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2020/14/section/2"
+    },
+    {
+      "year": 2020,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2020/14/section/3/1"
+    },
+    {
+      "year": 2020,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2020/14/section/3/2"
+    },
+    {
+      "year": 2021,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2021/26/section/2"
+    },
+    {
+      "year": 2021,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2021/26/section/3/1"
+    },
+    {
+      "year": 2021,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2021/26/section/3/2"
+    },
+    {
+      "year": 2022,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2022/3/section/2"
+    },
+    {
+      "year": 2022,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2022/3/section/3/1"
+    },
+    {
+      "year": 2022,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2022/3/section/3/2"
+    },
+    {
+      "year": 2023,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2023/30/section/2"
+    },
+    {
+      "year": 2023,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2023/30/section/3/1"
+    },
+    {
+      "year": 2023,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2023/30/section/3/2"
+    },
+    {
+      "year": 2024,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2024/12/section/2"
+    },
+    {
+      "year": 2024,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2024/12/section/3/1"
+    },
+    {
+      "year": 2024,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2024/12/section/3/2"
+    },
+    {
+      "year": 2025,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2025/8/section/2"
+    },
+    {
+      "year": 2025,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2025/8/section/3/1"
+    },
+    {
+      "year": 2025,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2025/8/section/3/2"
+    },
+    {
+      "year": 2026,
+      "series": "main",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2026/11/section/2"
+    },
+    {
+      "year": 2026,
+      "series": "default",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2026/11/section/3/1"
+    },
+    {
+      "year": 2026,
+      "series": "savings",
+      "percent": [
+        20,
+        40,
+        45
+      ],
+      "address": "ukpga/2026/11/section/3/2"
+    },
+    {
+      "year": 2027,
+      "series": "savings",
+      "percent": [
+        22,
+        42,
+        47
+      ],
+      "address": "ukpga/2026/11/section/5"
+    },
+    {
+      "year": 2027,
+      "series": "property",
+      "percent": [
+        22,
+        42,
+        47
+      ],
+      "address": "ukpga/2026/11/section/7"
+    }
+  ],
+  "wording": {
+    "address": "ukpga/2016/24/section/6/9",
+    "receiving_address": "ukpga/2007/3/section/11D/1/a",
+    "phrase": "is saving income,",
+    "print": {
+      "url": "https://www.legislation.gov.uk/ukpga/2016/24/pdfs/ukpga_20160024_en.pdf",
+      "sha256": "f1d3b36fe547bf08d604aec9cedfa6ebd8ff8a21bc265262e21562ece5f0ff77",
+      "pdf_page": 21,
+      "printed_page": 10,
+      "bytes": 4974994,
+      "metadata_bytes": 4975245,
+      "phrase": "is saving income, and"
+    },
+    "slip": {
+      "url": "https://www.legislation.gov.uk/ukpga/2016/24/pdfs/ukpgacs_20160024_en.pdf",
+      "sha256": "223b28a3805bc8d197df03892bce9d8d34df8b9fc130760a8c8e8508d66bf8e9"
+    },
+    "appointment": "uksi/2016/1161",
+    "appointed_day": "2016-11-30",
+    "first_tax_year": "2017-18",
+    "subject_to": "ukpga/2016/24/section/6/25/b"
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/ukpga/2007/3/part/2/2026-12-11/data.xml": "8fa72dacda815ea484fa71d3b0cdc9e7cc0c913b529d51b85415e11fd65ffc57",
+    "https://www.legislation.gov.uk/ukpga/2007/3/part/3/2026-12-11/data.xml": "879b77258192fb9138b9811e2da9cf62c6eaeacd5d0a4d8cd7e442a3d557da8c",
+    "https://www.legislation.gov.uk/ukpga/2015/11/enacted/data.xml": "3f33e79522f831ad190b21b8971f9b714e6624dc62a6eebb76f578be7c46dd74",
+    "https://www.legislation.gov.uk/ukpga/2016/11/enacted/data.xml": "8e8387fa0a05cec4a5c020de3194e6f87a2d79846d35dce8392b3d99ec1962f8",
+    "https://www.legislation.gov.uk/ukpga/2016/24/2026-12-11/data.xml": "217da919fc813065551b67aaf9b68a372f153e9ecd728137f88fbf81041b7e84",
+    "https://www.legislation.gov.uk/ukpga/2016/24/enacted/data.xml": "4178ea28d4c629f3333344b5090ddd1f59d817afa1c5de173584ce0f065dd23f",
+    "https://www.legislation.gov.uk/ukpga/2017/10/enacted/data.xml": "6ac01ad41ac7872edd3260f5c605a8effecc8d3bb427b483e63eefc8d55bf90c",
+    "https://www.legislation.gov.uk/ukpga/2018/3/enacted/data.xml": "ba6d6bee26fc17de138c76bdf477c850342d7df8f13c5ee3727789e78e459076",
+    "https://www.legislation.gov.uk/ukpga/2019/1/enacted/data.xml": "23e1dfafa53165df3bcdabf26bbccc896af8bd43c8be5cfd336ce3f67029336e",
+    "https://www.legislation.gov.uk/ukpga/2020/14/enacted/data.xml": "9c2fa19c871e3bd2d8960a3a0e3c7503fea52917992f61d9fdb0176d3c0e0a39",
+    "https://www.legislation.gov.uk/ukpga/2021/26/2026-12-11/data.xml": "d2766c144b9f37a8920f7fd825b91404165ae5a9b54a3c2444e6b625c1672c24",
+    "https://www.legislation.gov.uk/ukpga/2021/26/enacted/data.xml": "bd0c5a9a45a9a357d84df6b68b597109b3ee4e19368bdd237170a23afd1d0160",
+    "https://www.legislation.gov.uk/ukpga/2022/3/enacted/data.xml": "0618658b268837a8fffea74e76ca6280e10548bc345d40a218ac7217764f6886",
+    "https://www.legislation.gov.uk/ukpga/2023/30/enacted/data.xml": "0ee83e7cd939f2a32f601428abee5512b002836d9fca88f4faf17b55a958189c",
+    "https://www.legislation.gov.uk/ukpga/2024/12/enacted/data.xml": "9e2dbe0ef7994d0eaad7495ea02e0b8de50dcc67d3e00b6cf5bfda14b66fa20a",
+    "https://www.legislation.gov.uk/ukpga/2025/8/enacted/data.xml": "dd3d383fb4e8f184970bbf5367285546fd1a8ad2f5ab8346a9a5d3f2a640d3a4",
+    "https://www.legislation.gov.uk/ukpga/2026/11/enacted/data.xml": "5b9d22185feaaa62d7059acd178dd329e87b4d97ce90a0365062ae339c8e9b9b",
+    "https://www.legislation.gov.uk/uksi/2016/1161/made/data.xml": "5a531c62398e8e6bec473cb7c62f253cef48a5822513e8ac294ab367898dfa69"
+  },
+  "dependencies": {
+    "audit/income_tax_rates.py": "0e83abc8210cd5de7ecd5adb48a33f71b2618f418c0c996be1168f65ec715331",
+    "UKLaw/Legislation/IncomeTaxRates.lean": "fb85fe46aad294b14d791da7f0b64f8ec47b0f22afa90c1f707c2bd7b6229a53",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/tax_publications.py": "28b21932988f742f28f83ba748e97c9b687a3864bf2f34be498e637aa38d1aba",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176"
+  },
+  "outputs": {
+    "REPORT.md": "b2799c256489fc29b5cd236c8156852802728ecc45ca29e71798bb549f6bf89b",
+    "Checked.lean": "44771f03316bae0bd5b651dc0b58f53260e3e2bc976c11951499a721b0404425"
+  }
+}

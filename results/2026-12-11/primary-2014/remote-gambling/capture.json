@@ -1,0 +1,111 @@
+{
+  "audit_day": "2026-12-11",
+  "text": {
+    "ukpga/2014/17": {
+      "url": "https://www.legislation.gov.uk/ukpga/2014/17/2026-12-11/data.xml",
+      "sha256": "8e137adffe1070752dd4f01413748bb4be79aea73cde0b19a802f3828b8d1b2d"
+    },
+    "uksi/2014/2444": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2444/made/data.xml",
+      "sha256": "54c2007ce0db0d1a82a31f0e92287b385fe2d769f07c0b8ef2281cf0065e3528"
+    },
+    "uksi/2014/2646": {
+      "url": "https://www.legislation.gov.uk/uksi/2014/2646/made/data.xml",
+      "sha256": "566d502f6199e109e0db7db38481a92adf4bb02e5a8df4e7b62d083009836f6f"
+    },
+    "uksi/2017/20": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/20/made/data.xml",
+      "sha256": "aca074e1b8821efaf6863fd56b1f6b7b32c541c58b4fbd2a3fe58f7ab8955e40"
+    },
+    "ukpga/2005/19/section/36": {
+      "url": "https://www.legislation.gov.uk/ukpga/2005/19/section/36/2026-12-11/data.xml",
+      "sha256": "0f79a73c78847f3e834819bca29570ea96ea951cdd025570a7babd5075a2bb08"
+    },
+    "ukpga/2005/19/section/333": {
+      "url": "https://www.legislation.gov.uk/ukpga/2005/19/section/333/2026-12-11/data.xml",
+      "sha256": "8a0f8a72f6d84334645f9a0796463fbb8ea8766405cf6d6ca87d4cb26aefb057"
+    },
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2014/17/enacted/data.xml",
+      "sha256": "2d99a6dab347b1fe5d91058bea57cea5a483efadf8583a19b811647ff338ec8e"
+    }
+  },
+  "changes": {
+    "uksi/2014/2444": {
+      "path": "/changes/affected/uksi/2014/2444/data.feed",
+      "total_reported": 3,
+      "unique_entries": 3,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/2444/data.feed?results-count=100",
+          "sha256": "4b511fb3994667d3eb6cf7d2b6e499274c4afc01913af29f2e21fa2b4a1f6189",
+          "start": 1,
+          "entries": 3,
+          "updated": "2026-12-12T13:22:33.554597Z",
+          "effect_entries": 3
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2014/2646": {
+      "path": "/changes/affected/uksi/2014/2646/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2014/2646/data.feed?results-count=100",
+          "sha256": "dbb5186f32afbc4e6b03b74aea6c5fce583ec27bedc28ab3c6374c7aaaba08af",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T13:23:46.945366Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "uksi/2017/20": {
+      "path": "/changes/affected/uksi/2017/20/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2017/20/data.feed?results-count=100",
+          "sha256": "085eedb21f7c9ff5b869d9a5feb8508de692d26f62514a4d1a6935af4207b957",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T13:24:38.776267Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "ukpga/2014/17": {
+      "path": "/changes/affected/ukpga/2014/17/data.feed",
+      "total_reported": 6,
+      "unique_entries": 6,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2014/17/data.feed?results-count=100",
+          "sha256": "23266919e0796eadf4ff785b8216c205e97a8a5d5f2adb5334e6d1b22ee5aa02",
+          "start": 1,
+          "entries": 6,
+          "updated": "2026-12-12T12:22:34.063578Z",
+          "effect_entries": 6
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  }
+}

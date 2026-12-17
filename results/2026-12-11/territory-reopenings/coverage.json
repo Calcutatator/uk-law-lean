@@ -1,0 +1,5096 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "addresses": 687110,
+  "registrations": 1097,
+  "profiles": 3498,
+  "start_profiles": 2451,
+  "before_final": {
+    "registrations": 1097,
+    "addresses": 687110,
+    "territory_rows": 2748440,
+    "whole_started": 846953,
+    "started_by": 226785,
+    "future": 5388,
+    "outside_extent": 906838,
+    "unresolved": 762476,
+    "proof_files": 5240
+  },
+  "movements": [
+    {
+      "study": "reopened",
+      "old": "fullyStartedBy",
+      "new": "extentUnresolved",
+      "pairs": 23899
+    },
+    {
+      "study": "reopened",
+      "old": "wholeStarted",
+      "new": "extentUnresolved",
+      "pairs": 63053
+    }
+  ],
+  "totals": {
+    "registrations": 1097,
+    "addresses": 687110,
+    "territory_rows": 2748440,
+    "whole_started": 783900,
+    "started_by": 202886,
+    "future": 5388,
+    "outside_extent": 906838,
+    "unresolved": 849428,
+    "proof_files": 5240
+  },
+  "classifications": {
+    "outsidePublishedExtent": 906838,
+    "fullyStartedBy": 202886,
+    "wholeStarted": 783900,
+    "noWholeAuthorityLocated": 685713,
+    "extentUnresolved": 163715,
+    "conflictingWholeDates": 0,
+    "remainderScheduled": 1513,
+    "wholeStartScheduled": 3875
+  },
+  "annual": {
+    "2010": {
+      "registrations": 91,
+      "addresses": 71949,
+      "territory_rows": 287796,
+      "unresolved": 50037,
+      "whole_started": 151378,
+      "started_by": 13321,
+      "outside_extent": 73060,
+      "future": 0
+    },
+    "2011": {
+      "registrations": 80,
+      "addresses": 58176,
+      "territory_rows": 232704,
+      "unresolved": 33095,
+      "whole_started": 70703,
+      "started_by": 23815,
+      "outside_extent": 105091,
+      "future": 0
+    },
+    "2012": {
+      "registrations": 44,
+      "addresses": 36927,
+      "territory_rows": 147708,
+      "unresolved": 34204,
+      "whole_started": 43418,
+      "started_by": 23410,
+      "outside_extent": 46676,
+      "future": 0
+    },
+    "2013": {
+      "registrations": 73,
+      "addresses": 44901,
+      "territory_rows": 179604,
+      "unresolved": 59110,
+      "whole_started": 46603,
+      "started_by": 22774,
+      "outside_extent": 51117,
+      "future": 0
+    },
+    "2014": {
+      "registrations": 72,
+      "addresses": 55663,
+      "territory_rows": 222652,
+      "unresolved": 97633,
+      "whole_started": 33407,
+      "started_by": 3902,
+      "outside_extent": 87710,
+      "future": 0
+    },
+    "2015": {
+      "registrations": 69,
+      "addresses": 39592,
+      "territory_rows": 158368,
+      "unresolved": 72634,
+      "whole_started": 29165,
+      "started_by": 2957,
+      "outside_extent": 53612,
+      "future": 0
+    },
+    "2016": {
+      "registrations": 87,
+      "addresses": 60558,
+      "territory_rows": 242232,
+      "unresolved": 81759,
+      "whole_started": 46614,
+      "started_by": 7738,
+      "outside_extent": 106121,
+      "future": 0
+    },
+    "2017": {
+      "registrations": 48,
+      "addresses": 33832,
+      "territory_rows": 135328,
+      "unresolved": 54118,
+      "whole_started": 41986,
+      "started_by": 7536,
+      "outside_extent": 31688,
+      "future": 0
+    },
+    "2018": {
+      "registrations": 66,
+      "addresses": 32516,
+      "territory_rows": 130064,
+      "unresolved": 42441,
+      "whole_started": 24538,
+      "started_by": 33069,
+      "outside_extent": 30016,
+      "future": 0
+    },
+    "2019": {
+      "registrations": 53,
+      "addresses": 17441,
+      "territory_rows": 69764,
+      "unresolved": 22331,
+      "whole_started": 19486,
+      "started_by": 519,
+      "outside_extent": 27428,
+      "future": 0
+    },
+    "2020": {
+      "registrations": 61,
+      "addresses": 44054,
+      "territory_rows": 176216,
+      "unresolved": 64103,
+      "whole_started": 47462,
+      "started_by": 655,
+      "outside_extent": 63996,
+      "future": 0
+    },
+    "2021": {
+      "registrations": 70,
+      "addresses": 34563,
+      "territory_rows": 138252,
+      "unresolved": 48768,
+      "whole_started": 35696,
+      "started_by": 7287,
+      "outside_extent": 46501,
+      "future": 0
+    },
+    "2022": {
+      "registrations": 93,
+      "addresses": 40162,
+      "territory_rows": 160648,
+      "unresolved": 67452,
+      "whole_started": 35492,
+      "started_by": 5954,
+      "outside_extent": 51696,
+      "future": 54
+    },
+    "2023": {
+      "registrations": 69,
+      "addresses": 53568,
+      "territory_rows": 214272,
+      "unresolved": 48714,
+      "whole_started": 113622,
+      "started_by": 18273,
+      "outside_extent": 33663,
+      "future": 0
+    },
+    "2024": {
+      "registrations": 53,
+      "addresses": 27094,
+      "territory_rows": 108376,
+      "unresolved": 27500,
+      "whole_started": 19966,
+      "started_by": 21595,
+      "outside_extent": 37701,
+      "future": 1614
+    },
+    "2025": {
+      "registrations": 68,
+      "addresses": 36114,
+      "territory_rows": 144456,
+      "unresolved": 45529,
+      "whole_started": 24364,
+      "started_by": 10081,
+      "outside_extent": 60762,
+      "future": 3720
+    }
+  },
+  "unresolved_by_registration": {
+    "asp/2010/1": {
+      "noWholeAuthorityLocated": 863
+    },
+    "asp/2010/10": {
+      "noWholeAuthorityLocated": 30
+    },
+    "asp/2010/11": {
+      "noWholeAuthorityLocated": 290,
+      "extentUnresolved": 28
+    },
+    "asp/2010/13": {
+      "noWholeAuthorityLocated": 1600,
+      "extentUnresolved": 12
+    },
+    "asp/2010/14": {
+      "noWholeAuthorityLocated": 2
+    },
+    "asp/2010/16": {
+      "noWholeAuthorityLocated": 379
+    },
+    "asp/2010/17": {
+      "noWholeAuthorityLocated": 198,
+      "extentUnresolved": 20
+    },
+    "asp/2010/18": {
+      "noWholeAuthorityLocated": 10,
+      "extentUnresolved": 20
+    },
+    "asp/2010/2": {
+      "noWholeAuthorityLocated": 228
+    },
+    "asp/2010/3": {
+      "noWholeAuthorityLocated": 214
+    },
+    "asp/2010/5": {
+      "noWholeAuthorityLocated": 362,
+      "extentUnresolved": 4
+    },
+    "asp/2010/8": {
+      "noWholeAuthorityLocated": 239
+    },
+    "asp/2010/9": {
+      "noWholeAuthorityLocated": 16
+    },
+    "mwa/2010/1": {
+      "noWholeAuthorityLocated": 937,
+      "extentUnresolved": 4
+    },
+    "mwa/2010/2": {
+      "noWholeAuthorityLocated": 166
+    },
+    "mwa/2010/3": {
+      "noWholeAuthorityLocated": 276
+    },
+    "mwa/2010/4": {
+      "extentUnresolved": 4
+    },
+    "mwa/2010/5": {
+      "noWholeAuthorityLocated": 67
+    },
+    "mwa/2010/7": {
+      "noWholeAuthorityLocated": 375
+    },
+    "mwa/2010/8": {
+      "noWholeAuthorityLocated": 136
+    },
+    "nia/2010/10": {
+      "noWholeAuthorityLocated": 41
+    },
+    "nia/2010/13": {
+      "noWholeAuthorityLocated": 114,
+      "extentUnresolved": 256
+    },
+    "nia/2010/14": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2010/16": {
+      "noWholeAuthorityLocated": 2
+    },
+    "nia/2010/2": {
+      "noWholeAuthorityLocated": 86,
+      "extentUnresolved": 4
+    },
+    "nia/2010/3": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2010/7": {
+      "noWholeAuthorityLocated": 3
+    },
+    "ukcm/2010/1": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukcm/2010/2": {
+      "noWholeAuthorityLocated": 22
+    },
+    "ukcm/2010/3": {
+      "noWholeAuthorityLocated": 9
+    },
+    "ukla/2010/1": {
+      "extentUnresolved": 52
+    },
+    "ukla/2010/2": {
+      "extentUnresolved": 296
+    },
+    "ukla/2010/3": {
+      "extentUnresolved": 296
+    },
+    "ukla/2010/4": {
+      "extentUnresolved": 108
+    },
+    "ukla/2010/5": {
+      "extentUnresolved": 240
+    },
+    "ukpga/2010/10": {
+      "noWholeAuthorityLocated": 259,
+      "extentUnresolved": 105
+    },
+    "ukpga/2010/13": {
+      "noWholeAuthorityLocated": 1004,
+      "extentUnresolved": 12
+    },
+    "ukpga/2010/15": {
+      "noWholeAuthorityLocated": 4511,
+      "extentUnresolved": 44
+    },
+    "ukpga/2010/17": {
+      "noWholeAuthorityLocated": 909,
+      "extentUnresolved": 4
+    },
+    "ukpga/2010/18": {
+      "noWholeAuthorityLocated": 32
+    },
+    "ukpga/2010/19": {
+      "noWholeAuthorityLocated": 1
+    },
+    "ukpga/2010/2": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2010/23": {
+      "noWholeAuthorityLocated": 34,
+      "extentUnresolved": 78
+    },
+    "ukpga/2010/24": {
+      "noWholeAuthorityLocated": 92
+    },
+    "ukpga/2010/25": {
+      "noWholeAuthorityLocated": 84,
+      "extentUnresolved": 1146
+    },
+    "ukpga/2010/26": {
+      "noWholeAuthorityLocated": 400,
+      "extentUnresolved": 56
+    },
+    "ukpga/2010/27": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2010/28": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2010/29": {
+      "noWholeAuthorityLocated": 652
+    },
+    "ukpga/2010/32": {
+      "noWholeAuthorityLocated": 678,
+      "extentUnresolved": 64
+    },
+    "ukpga/2010/33": {
+      "noWholeAuthorityLocated": 716,
+      "extentUnresolved": 8
+    },
+    "ukpga/2010/36": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/38": {
+      "noWholeAuthorityLocated": 84
+    },
+    "ukpga/2010/4": {
+      "noWholeAuthorityLocated": 16136,
+      "extentUnresolved": 6409
+    },
+    "ukpga/2010/40": {
+      "noWholeAuthorityLocated": 16,
+      "extentUnresolved": 245
+    },
+    "ukpga/2010/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/7": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2010/8": {
+      "noWholeAuthorityLocated": 5188,
+      "extentUnresolved": 2394
+    },
+    "ukpga/2010/9": {
+      "noWholeAuthorityLocated": 208
+    },
+    "asp/2011/1": {
+      "noWholeAuthorityLocated": 241,
+      "extentUnresolved": 36
+    },
+    "asp/2011/2": {
+      "noWholeAuthorityLocated": 23
+    },
+    "asp/2011/3": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/4": {
+      "extentUnresolved": 36
+    },
+    "asp/2011/5": {
+      "noWholeAuthorityLocated": 9
+    },
+    "asp/2011/6": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/8": {
+      "noWholeAuthorityLocated": 90
+    },
+    "asp/2011/9": {
+      "noWholeAuthorityLocated": 62,
+      "extentUnresolved": 344
+    },
+    "asp/2011/10": {
+      "noWholeAuthorityLocated": 184
+    },
+    "asp/2011/11": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2011/14": {
+      "noWholeAuthorityLocated": 167
+    },
+    "asp/2011/15": {
+      "noWholeAuthorityLocated": 1
+    },
+    "mwa/2011/1": {
+      "noWholeAuthorityLocated": 42,
+      "extentUnresolved": 84
+    },
+    "mwa/2011/2": {
+      "noWholeAuthorityLocated": 334,
+      "extentUnresolved": 168
+    },
+    "mwa/2011/3": {
+      "noWholeAuthorityLocated": 98,
+      "extentUnresolved": 344
+    },
+    "mwa/2011/4": {
+      "noWholeAuthorityLocated": 658,
+      "extentUnresolved": 24
+    },
+    "mwa/2011/5": {
+      "noWholeAuthorityLocated": 401
+    },
+    "mwa/2011/7": {
+      "noWholeAuthorityLocated": 336,
+      "extentUnresolved": 12
+    },
+    "nia/2011/3": {
+      "noWholeAuthorityLocated": 4
+    },
+    "nia/2011/5": {
+      "noWholeAuthorityLocated": 41
+    },
+    "nia/2011/6": {
+      "noWholeAuthorityLocated": 38
+    },
+    "nia/2011/7": {
+      "noWholeAuthorityLocated": 8
+    },
+    "nia/2011/10": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2011/11": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/13": {
+      "noWholeAuthorityLocated": 19
+    },
+    "nia/2011/15": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/16": {
+      "noWholeAuthorityLocated": 27
+    },
+    "nia/2011/17": {
+      "noWholeAuthorityLocated": 31
+    },
+    "nia/2011/18": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2011/19": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2011/20": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2011/21": {
+      "noWholeAuthorityLocated": 2
+    },
+    "nia/2011/22": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2011/24": {
+      "noWholeAuthorityLocated": 233,
+      "extentUnresolved": 56
+    },
+    "nia/2011/25": {
+      "noWholeAuthorityLocated": 465
+    },
+    "nia/2011/27": {
+      "noWholeAuthorityLocated": 56
+    },
+    "nia/2011/28": {
+      "noWholeAuthorityLocated": 13
+    },
+    "ukcm/2011/1": {
+      "noWholeAuthorityLocated": 381
+    },
+    "ukcm/2011/2": {
+      "noWholeAuthorityLocated": 41,
+      "extentUnresolved": 32
+    },
+    "ukcm/2011/3": {
+      "noWholeAuthorityLocated": 1404,
+      "extentUnresolved": 36
+    },
+    "ukpga/2011/1": {
+      "noWholeAuthorityLocated": 112,
+      "extentUnresolved": 559
+    },
+    "ukpga/2011/2": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2011/4": {
+      "noWholeAuthorityLocated": 776,
+      "extentUnresolved": 156
+    },
+    "ukpga/2011/5": {
+      "noWholeAuthorityLocated": 124,
+      "extentUnresolved": 1963
+    },
+    "ukpga/2011/11": {
+      "noWholeAuthorityLocated": 3800,
+      "extentUnresolved": 232
+    },
+    "ukpga/2011/13": {
+      "noWholeAuthorityLocated": 1138,
+      "extentUnresolved": 2930
+    },
+    "ukpga/2011/16": {
+      "noWholeAuthorityLocated": 309,
+      "extentUnresolved": 783
+    },
+    "ukpga/2011/18": {
+      "noWholeAuthorityLocated": 52
+    },
+    "ukpga/2011/19": {
+      "noWholeAuthorityLocated": 172,
+      "extentUnresolved": 1708
+    },
+    "ukpga/2011/20": {
+      "noWholeAuthorityLocated": 2831,
+      "extentUnresolved": 3472
+    },
+    "ukpga/2011/21": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 2385
+    },
+    "ukpga/2011/23": {
+      "noWholeAuthorityLocated": 568
+    },
+    "ukpga/2011/24": {
+      "noWholeAuthorityLocated": 20,
+      "extentUnresolved": 18
+    },
+    "ukpga/2011/25": {
+      "noWholeAuthorityLocated": 1533,
+      "extentUnresolved": 526
+    },
+    "anaw/2012/2": {
+      "noWholeAuthorityLocated": 267,
+      "extentUnresolved": 20
+    },
+    "asp/2012/1": {
+      "extentUnresolved": 16
+    },
+    "asp/2012/5": {
+      "noWholeAuthorityLocated": 282,
+      "extentUnresolved": 44
+    },
+    "asp/2012/8": {
+      "noWholeAuthorityLocated": 315,
+      "extentUnresolved": 40
+    },
+    "asp/2012/9": {
+      "noWholeAuthorityLocated": 886
+    },
+    "nia/2012/3": {
+      "noWholeAuthorityLocated": 39,
+      "extentUnresolved": 124
+    },
+    "ukcm/2012/1": {
+      "noWholeAuthorityLocated": 5
+    },
+    "ukla/2012/1": {
+      "extentUnresolved": 108
+    },
+    "ukla/2012/2": {
+      "extentUnresolved": 776
+    },
+    "ukpga/2012/3": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2012/5": {
+      "noWholeAuthorityLocated": 4642,
+      "extentUnresolved": 432
+    },
+    "ukpga/2012/7": {
+      "noWholeAuthorityLocated": 1897,
+      "extentUnresolved": 6217
+    },
+    "ukpga/2012/9": {
+      "noWholeAuthorityLocated": 2099,
+      "extentUnresolved": 672
+    },
+    "ukpga/2012/10": {
+      "noWholeAuthorityLocated": 1385,
+      "extentUnresolved": 4217
+    },
+    "ukpga/2012/11": {
+      "noWholeAuthorityLocated": 888,
+      "extentUnresolved": 128
+    },
+    "ukpga/2012/14": {
+      "noWholeAuthorityLocated": 7204,
+      "extentUnresolved": 504
+    },
+    "ukpga/2012/17": {
+      "noWholeAuthorityLocated": 6,
+      "extentUnresolved": 4
+    },
+    "ukpga/2012/19": {
+      "noWholeAuthorityLocated": 48,
+      "extentUnresolved": 336
+    },
+    "ukpga/2012/20": {
+      "noWholeAuthorityLocated": 3
+    },
+    "ukpga/2012/21": {
+      "noWholeAuthorityLocated": 456
+    },
+    "ukpga/2012/23": {
+      "noWholeAuthorityLocated": 96
+    },
+    "anaw/2013/1": {
+      "noWholeAuthorityLocated": 2965,
+      "extentUnresolved": 256
+    },
+    "anaw/2013/2": {
+      "noWholeAuthorityLocated": 241
+    },
+    "anaw/2013/3": {
+      "noWholeAuthorityLocated": 1752,
+      "extentUnresolved": 32
+    },
+    "anaw/2013/4": {
+      "noWholeAuthorityLocated": 1212,
+      "extentUnresolved": 124
+    },
+    "anaw/2013/5": {
+      "noWholeAuthorityLocated": 216
+    },
+    "anaw/2013/6": {
+      "noWholeAuthorityLocated": 2534
+    },
+    "anaw/2013/7": {
+      "noWholeAuthorityLocated": 158
+    },
+    "asp/2013/1": {
+      "noWholeAuthorityLocated": 169,
+      "extentUnresolved": 44
+    },
+    "asp/2013/3": {
+      "noWholeAuthorityLocated": 52
+    },
+    "asp/2013/4": {
+      "extentUnresolved": 36
+    },
+    "asp/2013/5": {
+      "noWholeAuthorityLocated": 619,
+      "extentUnresolved": 16
+    },
+    "asp/2013/11": {
+      "noWholeAuthorityLocated": 550,
+      "extentUnresolved": 76
+    },
+    "asp/2013/13": {
+      "noWholeAuthorityLocated": 1,
+      "extentUnresolved": 384
+    },
+    "asp/2013/14": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2013/3": {
+      "noWholeAuthorityLocated": 6
+    },
+    "nia/2013/4": {
+      "extentUnresolved": 132
+    },
+    "nia/2013/7": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 68
+    },
+    "nia/2013/8": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2013/9": {
+      "extentUnresolved": 64
+    },
+    "nia/2013/10": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukcm/2013/1": {
+      "noWholeAuthorityLocated": 11
+    },
+    "ukcm/2013/2": {
+      "noWholeAuthorityLocated": 87
+    },
+    "ukla/2013/1": {
+      "extentUnresolved": 364
+    },
+    "ukla/2013/2": {
+      "extentUnresolved": 328
+    },
+    "ukla/2013/3": {
+      "extentUnresolved": 340
+    },
+    "ukla/2013/4": {
+      "extentUnresolved": 428
+    },
+    "ukla/2013/5": {
+      "extentUnresolved": 768
+    },
+    "ukla/2013/6": {
+      "extentUnresolved": 376
+    },
+    "ukla/2013/7": {
+      "extentUnresolved": 136
+    },
+    "ukpga/2013/3": {
+      "noWholeAuthorityLocated": 5,
+      "extentUnresolved": 172
+    },
+    "ukpga/2013/5": {
+      "extentUnresolved": 220
+    },
+    "ukpga/2013/6": {
+      "noWholeAuthorityLocated": 1111,
+      "extentUnresolved": 271
+    },
+    "ukpga/2013/7": {
+      "noWholeAuthorityLocated": 144,
+      "extentUnresolved": 52
+    },
+    "ukpga/2013/8": {
+      "noWholeAuthorityLocated": 120,
+      "extentUnresolved": 64
+    },
+    "ukpga/2013/9": {
+      "extentUnresolved": 32
+    },
+    "ukpga/2013/10": {
+      "noWholeAuthorityLocated": 28
+    },
+    "ukpga/2013/13": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2013/15": {
+      "noWholeAuthorityLocated": 920
+    },
+    "ukpga/2013/16": {
+      "noWholeAuthorityLocated": 83
+    },
+    "ukpga/2013/17": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2013/18": {
+      "extentUnresolved": 68
+    },
+    "ukpga/2013/22": {
+      "noWholeAuthorityLocated": 6441,
+      "extentUnresolved": 10291
+    },
+    "ukpga/2013/23": {
+      "noWholeAuthorityLocated": 56,
+      "extentUnresolved": 152
+    },
+    "ukpga/2013/24": {
+      "noWholeAuthorityLocated": 243,
+      "extentUnresolved": 1051
+    },
+    "ukpga/2013/25": {
+      "noWholeAuthorityLocated": 2956,
+      "extentUnresolved": 104
+    },
+    "ukpga/2013/26": {
+      "noWholeAuthorityLocated": 19,
+      "extentUnresolved": 28
+    },
+    "ukpga/2013/27": {
+      "noWholeAuthorityLocated": 267,
+      "extentUnresolved": 180
+    },
+    "ukpga/2013/29": {
+      "noWholeAuthorityLocated": 256
+    },
+    "ukpga/2013/30": {
+      "noWholeAuthorityLocated": 1016,
+      "extentUnresolved": 222
+    },
+    "ukpga/2013/32": {
+      "noWholeAuthorityLocated": 8455,
+      "extentUnresolved": 228
+    },
+    "ukpga/2013/33": {
+      "noWholeAuthorityLocated": 8938,
+      "extentUnresolved": 122
+    },
+    "anaw/2014/1": {
+      "noWholeAuthorityLocated": 44
+    },
+    "anaw/2014/4": {
+      "noWholeAuthorityLocated": 6464,
+      "extentUnresolved": 120
+    },
+    "anaw/2014/5": {
+      "noWholeAuthorityLocated": 1172,
+      "extentUnresolved": 8
+    },
+    "anaw/2014/6": {
+      "noWholeAuthorityLocated": 302
+    },
+    "anaw/2014/7": {
+      "noWholeAuthorityLocated": 3286
+    },
+    "asp/2014/1": {
+      "noWholeAuthorityLocated": 449,
+      "extentUnresolved": 24
+    },
+    "asp/2014/2": {
+      "noWholeAuthorityLocated": 439,
+      "extentUnresolved": 168
+    },
+    "asp/2014/3": {
+      "noWholeAuthorityLocated": 1285,
+      "extentUnresolved": 108
+    },
+    "asp/2014/4": {
+      "noWholeAuthorityLocated": 10
+    },
+    "asp/2014/5": {
+      "noWholeAuthorityLocated": 432
+    },
+    "asp/2014/6": {
+      "extentUnresolved": 36
+    },
+    "asp/2014/8": {
+      "noWholeAuthorityLocated": 659,
+      "extentUnresolved": 1476
+    },
+    "asp/2014/9": {
+      "noWholeAuthorityLocated": 730
+    },
+    "asp/2014/10": {
+      "noWholeAuthorityLocated": 1332,
+      "extentUnresolved": 72
+    },
+    "asp/2014/11": {
+      "noWholeAuthorityLocated": 103,
+      "extentUnresolved": 964
+    },
+    "asp/2014/12": {
+      "noWholeAuthorityLocated": 375,
+      "extentUnresolved": 16
+    },
+    "asp/2014/13": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2014/14": {
+      "noWholeAuthorityLocated": 937
+    },
+    "asp/2014/16": {
+      "noWholeAuthorityLocated": 2391,
+      "extentUnresolved": 2068
+    },
+    "asp/2014/17": {
+      "noWholeAuthorityLocated": 13
+    },
+    "asp/2014/18": {
+      "noWholeAuthorityLocated": 1784
+    },
+    "asp/2014/19": {
+      "noWholeAuthorityLocated": 711
+    },
+    "nia/2014/1": {
+      "noWholeAuthorityLocated": 7
+    },
+    "nia/2014/2": {
+      "noWholeAuthorityLocated": 637,
+      "extentUnresolved": 24
+    },
+    "nia/2014/3": {
+      "noWholeAuthorityLocated": 11,
+      "extentUnresolved": 132
+    },
+    "nia/2014/4": {
+      "noWholeAuthorityLocated": 412
+    },
+    "nia/2014/5": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 12
+    },
+    "nia/2014/6": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2014/7": {
+      "noWholeAuthorityLocated": 57
+    },
+    "nia/2014/8": {
+      "noWholeAuthorityLocated": 1692
+    },
+    "nia/2014/9": {
+      "noWholeAuthorityLocated": 377
+    },
+    "nia/2014/10": {
+      "noWholeAuthorityLocated": 10,
+      "extentUnresolved": 64
+    },
+    "nia/2014/11": {
+      "noWholeAuthorityLocated": 222
+    },
+    "nia/2014/12": {
+      "noWholeAuthorityLocated": 422
+    },
+    "ukcm/2014/1": {
+      "noWholeAuthorityLocated": 162,
+      "extentUnresolved": 172
+    },
+    "ukcm/2014/2": {
+      "noWholeAuthorityLocated": 13
+    },
+    "ukla/2014/1": {
+      "extentUnresolved": 132
+    },
+    "ukla/2014/2": {
+      "extentUnresolved": 132
+    },
+    "ukpga/2014/1": {
+      "noWholeAuthorityLocated": 156,
+      "extentUnresolved": 188
+    },
+    "ukpga/2014/2": {
+      "noWholeAuthorityLocated": 5300,
+      "extentUnresolved": 86
+    },
+    "ukpga/2014/3": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "ukpga/2014/4": {
+      "noWholeAuthorityLocated": 1000,
+      "extentUnresolved": 156
+    },
+    "ukpga/2014/5": {
+      "noWholeAuthorityLocated": 412
+    },
+    "ukpga/2014/6": {
+      "noWholeAuthorityLocated": 5417,
+      "extentUnresolved": 744
+    },
+    "ukpga/2014/7": {
+      "noWholeAuthorityLocated": 664,
+      "extentUnresolved": 36
+    },
+    "ukpga/2014/8": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/9": {
+      "noWholeAuthorityLocated": 40
+    },
+    "ukpga/2014/10": {
+      "noWholeAuthorityLocated": 10
+    },
+    "ukpga/2014/11": {
+      "noWholeAuthorityLocated": 56,
+      "extentUnresolved": 1176
+    },
+    "ukpga/2014/12": {
+      "noWholeAuthorityLocated": 5206,
+      "extentUnresolved": 790
+    },
+    "ukpga/2014/13": {
+      "noWholeAuthorityLocated": 721,
+      "extentUnresolved": 232
+    },
+    "ukpga/2014/14": {
+      "noWholeAuthorityLocated": 6464
+    },
+    "ukpga/2014/16": {
+      "noWholeAuthorityLocated": 202
+    },
+    "ukpga/2014/17": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2014/18": {
+      "noWholeAuthorityLocated": 788
+    },
+    "ukpga/2014/19": {
+      "noWholeAuthorityLocated": 3886,
+      "extentUnresolved": 1042
+    },
+    "ukpga/2014/20": {
+      "noWholeAuthorityLocated": 2012,
+      "extentUnresolved": 232
+    },
+    "ukpga/2014/21": {
+      "noWholeAuthorityLocated": 4128,
+      "extentUnresolved": 286
+    },
+    "ukpga/2014/22": {
+      "noWholeAuthorityLocated": 6550,
+      "extentUnresolved": 224
+    },
+    "ukpga/2014/23": {
+      "noWholeAuthorityLocated": 5398,
+      "extentUnresolved": 1908
+    },
+    "ukpga/2014/24": {
+      "noWholeAuthorityLocated": 264,
+      "extentUnresolved": 8
+    },
+    "ukpga/2014/25": {
+      "noWholeAuthorityLocated": 228,
+      "extentUnresolved": 32
+    },
+    "ukpga/2014/26": {
+      "noWholeAuthorityLocated": 1272
+    },
+    "ukpga/2014/27": {
+      "noWholeAuthorityLocated": 32,
+      "extentUnresolved": 320
+    },
+    "ukpga/2014/28": {
+      "noWholeAuthorityLocated": 3516,
+      "extentUnresolved": 58
+    },
+    "ukpga/2014/29": {
+      "noWholeAuthorityLocated": 1108,
+      "extentUnresolved": 512
+    },
+    "ukpga/2014/30": {
+      "noWholeAuthorityLocated": 1900
+    },
+    "anaw/2015/1": {
+      "noWholeAuthorityLocated": 1120,
+      "extentUnresolved": 400
+    },
+    "anaw/2015/2": {
+      "noWholeAuthorityLocated": 1290,
+      "extentUnresolved": 8
+    },
+    "anaw/2015/3": {
+      "noWholeAuthorityLocated": 82
+    },
+    "anaw/2015/4": {
+      "noWholeAuthorityLocated": 974,
+      "extentUnresolved": 132
+    },
+    "anaw/2015/5": {
+      "noWholeAuthorityLocated": 1550
+    },
+    "anaw/2015/6": {
+      "noWholeAuthorityLocated": 90,
+      "extentUnresolved": 1512
+    },
+    "asp/2015/1": {
+      "noWholeAuthorityLocated": 589
+    },
+    "asp/2015/2": {
+      "extentUnresolved": 36
+    },
+    "asp/2015/4": {
+      "noWholeAuthorityLocated": 50
+    },
+    "asp/2015/5": {
+      "noWholeAuthorityLocated": 81
+    },
+    "asp/2015/6": {
+      "noWholeAuthorityLocated": 1654
+    },
+    "asp/2015/7": {
+      "noWholeAuthorityLocated": 3
+    },
+    "asp/2015/8": {
+      "noWholeAuthorityLocated": 8
+    },
+    "asp/2015/9": {
+      "noWholeAuthorityLocated": 393
+    },
+    "asp/2015/10": {
+      "noWholeAuthorityLocated": 741
+    },
+    "asp/2015/12": {
+      "noWholeAuthorityLocated": 647
+    },
+    "nia/2015/1": {
+      "noWholeAuthorityLocated": 324
+    },
+    "nia/2015/2": {
+      "noWholeAuthorityLocated": 848
+    },
+    "nia/2015/4": {
+      "noWholeAuthorityLocated": 14,
+      "extentUnresolved": 152
+    },
+    "nia/2015/5": {
+      "noWholeAuthorityLocated": 1358,
+      "extentUnresolved": 404
+    },
+    "nia/2015/6": {
+      "noWholeAuthorityLocated": 3,
+      "extentUnresolved": 16
+    },
+    "nia/2015/7": {
+      "noWholeAuthorityLocated": 12,
+      "extentUnresolved": 80
+    },
+    "nia/2015/8": {
+      "noWholeAuthorityLocated": 1328
+    },
+    "nia/2015/9": {
+      "noWholeAuthorityLocated": 1137,
+      "extentUnresolved": 76
+    },
+    "ukcm/2015/1": {
+      "noWholeAuthorityLocated": 19,
+      "extentUnresolved": 116
+    },
+    "ukcm/2015/2": {
+      "noWholeAuthorityLocated": 26
+    },
+    "ukcm/2015/3": {
+      "noWholeAuthorityLocated": 2,
+      "extentUnresolved": 24
+    },
+    "ukpga/2015/1": {
+      "noWholeAuthorityLocated": 324
+    },
+    "ukpga/2015/2": {
+      "noWholeAuthorityLocated": 4366,
+      "extentUnresolved": 1434
+    },
+    "ukpga/2015/3": {
+      "noWholeAuthorityLocated": 8
+    },
+    "ukpga/2015/4": {
+      "noWholeAuthorityLocated": 1084
+    },
+    "ukpga/2015/5": {
+      "noWholeAuthorityLocated": 1120,
+      "extentUnresolved": 16
+    },
+    "ukpga/2015/6": {
+      "noWholeAuthorityLocated": 3929,
+      "extentUnresolved": 60
+    },
+    "ukpga/2015/7": {
+      "noWholeAuthorityLocated": 2623,
+      "extentUnresolved": 1085
+    },
+    "ukpga/2015/8": {
+      "noWholeAuthorityLocated": 1695,
+      "extentUnresolved": 1648
+    },
+    "ukpga/2015/9": {
+      "noWholeAuthorityLocated": 1645,
+      "extentUnresolved": 812
+    },
+    "ukpga/2015/10": {
+      "noWholeAuthorityLocated": 200
+    },
+    "ukpga/2015/11": {
+      "noWholeAuthorityLocated": 1156,
+      "extentUnresolved": 48
+    },
+    "ukpga/2015/13": {
+      "noWholeAuthorityLocated": 156
+    },
+    "ukpga/2015/15": {
+      "noWholeAuthorityLocated": 2160,
+      "extentUnresolved": 26
+    },
+    "ukpga/2015/16": {
+      "noWholeAuthorityLocated": 6
+    },
+    "ukpga/2015/17": {
+      "noWholeAuthorityLocated": 316
+    },
+    "ukpga/2015/18": {
+      "noWholeAuthorityLocated": 52
+    },
+    "ukpga/2015/19": {
+      "noWholeAuthorityLocated": 452
+    },
+    "ukpga/2015/20": {
+      "noWholeAuthorityLocated": 5218,
+      "extentUnresolved": 1951
+    },
+    "ukpga/2015/21": {
+      "noWholeAuthorityLocated": 452,
+      "extentUnresolved": 12
+    },
+    "ukpga/2015/24": {
+      "noWholeAuthorityLocated": 112
+    },
+    "ukpga/2015/25": {
+      "noWholeAuthorityLocated": 4260,
+      "extentUnresolved": 44
+    },
+    "ukpga/2015/26": {
+      "noWholeAuthorityLocated": 5869,
+      "extentUnresolved": 1931
+    },
+    "ukpga/2015/28": {
+      "noWholeAuthorityLocated": 215
+    },
+    "ukpga/2015/30": {
+      "noWholeAuthorityLocated": 1518,
+      "extentUnresolved": 330
+    },
+    "ukpga/2015/31": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2015/33": {
+      "noWholeAuthorityLocated": 3562
+    },
+    "ukpga/2015/36": {
+      "noWholeAuthorityLocated": 3172
+    },
+    "ukpga/2015/37": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "anaw/2016/1": {
+      "noWholeAuthorityLocated": 6608,
+      "extentUnresolved": 184
+    },
+    "anaw/2016/2": {
+      "noWholeAuthorityLocated": 4250,
+      "extentUnresolved": 100
+    },
+    "anaw/2016/3": {
+      "noWholeAuthorityLocated": 1372
+    },
+    "anaw/2016/4": {
+      "noWholeAuthorityLocated": 88,
+      "extentUnresolved": 1140
+    },
+    "anaw/2016/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "anaw/2016/6": {
+      "noWholeAuthorityLocated": 4114,
+      "extentUnresolved": 128
+    },
+    "asp/2016/1": {
+      "noWholeAuthorityLocated": 1081,
+      "extentUnresolved": 188
+    },
+    "asp/2016/2": {
+      "noWholeAuthorityLocated": 431,
+      "extentUnresolved": 8
+    },
+    "asp/2016/3": {
+      "noWholeAuthorityLocated": 91
+    },
+    "asp/2016/4": {
+      "noWholeAuthorityLocated": 22
+    },
+    "asp/2016/5": {
+      "noWholeAuthorityLocated": 32
+    },
+    "asp/2016/7": {
+      "noWholeAuthorityLocated": 223
+    },
+    "asp/2016/8": {
+      "noWholeAuthorityLocated": 394
+    },
+    "asp/2016/9": {
+      "noWholeAuthorityLocated": 408
+    },
+    "asp/2016/10": {
+      "noWholeAuthorityLocated": 569
+    },
+    "asp/2016/11": {
+      "noWholeAuthorityLocated": 22
+    },
+    "asp/2016/12": {
+      "extentUnresolved": 36
+    },
+    "asp/2016/13": {
+      "extentUnresolved": 8
+    },
+    "asp/2016/14": {
+      "noWholeAuthorityLocated": 282,
+      "extentUnresolved": 64
+    },
+    "asp/2016/15": {
+      "noWholeAuthorityLocated": 141
+    },
+    "asp/2016/16": {
+      "noWholeAuthorityLocated": 530
+    },
+    "asp/2016/17": {
+      "noWholeAuthorityLocated": 216
+    },
+    "asp/2016/18": {
+      "noWholeAuthorityLocated": 1347
+    },
+    "asp/2016/19": {
+      "noWholeAuthorityLocated": 1500,
+      "extentUnresolved": 296
+    },
+    "asp/2016/20": {
+      "noWholeAuthorityLocated": 1255
+    },
+    "asp/2016/21": {
+      "noWholeAuthorityLocated": 4264,
+      "extentUnresolved": 188
+    },
+    "asp/2016/22": {
+      "noWholeAuthorityLocated": 506
+    },
+    "nia/2016/1": {
+      "noWholeAuthorityLocated": 185,
+      "extentUnresolved": 1140
+    },
+    "nia/2016/2": {
+      "noWholeAuthorityLocated": 158,
+      "extentUnresolved": 28
+    },
+    "nia/2016/3": {
+      "noWholeAuthorityLocated": 229
+    },
+    "nia/2016/4": {
+      "noWholeAuthorityLocated": 734,
+      "extentUnresolved": 8
+    },
+    "nia/2016/5": {
+      "noWholeAuthorityLocated": 16
+    },
+    "nia/2016/6": {
+      "noWholeAuthorityLocated": 11
+    },
+    "nia/2016/7": {
+      "noWholeAuthorityLocated": 164
+    },
+    "nia/2016/8": {
+      "noWholeAuthorityLocated": 212
+    },
+    "nia/2016/9": {
+      "noWholeAuthorityLocated": 13,
+      "extentUnresolved": 144
+    },
+    "nia/2016/10": {
+      "noWholeAuthorityLocated": 59
+    },
+    "nia/2016/11": {
+      "noWholeAuthorityLocated": 234
+    },
+    "nia/2016/12": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2016/13": {
+      "noWholeAuthorityLocated": 316
+    },
+    "nia/2016/14": {
+      "noWholeAuthorityLocated": 686
+    },
+    "nia/2016/15": {
+      "noWholeAuthorityLocated": 47
+    },
+    "nia/2016/16": {
+      "noWholeAuthorityLocated": 196
+    },
+    "nia/2016/17": {
+      "noWholeAuthorityLocated": 68
+    },
+    "nia/2016/18": {
+      "noWholeAuthorityLocated": 4590
+    },
+    "nia/2016/19": {
+      "noWholeAuthorityLocated": 30
+    },
+    "nia/2016/21": {
+      "noWholeAuthorityLocated": 1010
+    },
+    "nia/2016/22": {
+      "noWholeAuthorityLocated": 1499
+    },
+    "nia/2016/23": {
+      "extentUnresolved": 8
+    },
+    "nia/2016/25": {
+      "noWholeAuthorityLocated": 53
+    },
+    "nia/2016/26": {
+      "noWholeAuthorityLocated": 127,
+      "extentUnresolved": 156
+    },
+    "nia/2016/27": {
+      "noWholeAuthorityLocated": 15
+    },
+    "nia/2016/29": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2016/30": {
+      "extentUnresolved": 80
+    },
+    "ukcm/2016/1": {
+      "noWholeAuthorityLocated": 102,
+      "extentUnresolved": 24
+    },
+    "ukla/2016/1": {
+      "extentUnresolved": 196
+    },
+    "ukla/2016/2": {
+      "extentUnresolved": 80
+    },
+    "ukpga/2016/1": {
+      "noWholeAuthorityLocated": 672
+    },
+    "ukpga/2016/2": {
+      "noWholeAuthorityLocated": 4096,
+      "extentUnresolved": 80
+    },
+    "ukpga/2016/3": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2016/4": {
+      "noWholeAuthorityLocated": 100
+    },
+    "ukpga/2016/5": {
+      "noWholeAuthorityLocated": 2
+    },
+    "ukpga/2016/6": {
+      "noWholeAuthorityLocated": 28,
+      "extentUnresolved": 12
+    },
+    "ukpga/2016/7": {
+      "noWholeAuthorityLocated": 1244,
+      "extentUnresolved": 44
+    },
+    "ukpga/2016/8": {
+      "noWholeAuthorityLocated": 316,
+      "extentUnresolved": 4
+    },
+    "ukpga/2016/9": {
+      "noWholeAuthorityLocated": 74
+    },
+    "ukpga/2016/10": {
+      "noWholeAuthorityLocated": 162,
+      "extentUnresolved": 96
+    },
+    "ukpga/2016/11": {
+      "noWholeAuthorityLocated": 3344,
+      "extentUnresolved": 20
+    },
+    "ukpga/2016/12": {
+      "noWholeAuthorityLocated": 1440,
+      "extentUnresolved": 444
+    },
+    "ukpga/2016/13": {
+      "noWholeAuthorityLocated": 348,
+      "extentUnresolved": 36
+    },
+    "ukpga/2016/14": {
+      "noWholeAuthorityLocated": 1764,
+      "extentUnresolved": 883
+    },
+    "ukpga/2016/15": {
+      "noWholeAuthorityLocated": 509,
+      "extentUnresolved": 219
+    },
+    "ukpga/2016/16": {
+      "noWholeAuthorityLocated": 135
+    },
+    "ukpga/2016/19": {
+      "noWholeAuthorityLocated": 2780,
+      "extentUnresolved": 4139
+    },
+    "ukpga/2016/20": {
+      "noWholeAuthorityLocated": 1852,
+      "extentUnresolved": 1540
+    },
+    "ukpga/2016/21": {
+      "noWholeAuthorityLocated": 708,
+      "extentUnresolved": 8
+    },
+    "ukpga/2016/22": {
+      "noWholeAuthorityLocated": 3142,
+      "extentUnresolved": 646
+    },
+    "ukpga/2016/23": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2016/24": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2016/25": {
+      "noWholeAuthorityLocated": 4692,
+      "extentUnresolved": 930
+    },
+    "anaw/2017/1": {
+      "noWholeAuthorityLocated": 8102,
+      "extentUnresolved": 64
+    },
+    "anaw/2017/2": {
+      "noWholeAuthorityLocated": 1654
+    },
+    "anaw/2017/3": {
+      "noWholeAuthorityLocated": 2082
+    },
+    "anaw/2017/4": {
+      "noWholeAuthorityLocated": 4,
+      "extentUnresolved": 24
+    },
+    "asp/2017/1": {
+      "extentUnresolved": 36
+    },
+    "asp/2017/2": {
+      "noWholeAuthorityLocated": 270
+    },
+    "asp/2017/4": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2017/5": {
+      "noWholeAuthorityLocated": 99
+    },
+    "asp/2017/6": {
+      "noWholeAuthorityLocated": 231,
+      "extentUnresolved": 4
+    },
+    "asp/2017/7": {
+      "noWholeAuthorityLocated": 15
+    },
+    "ukla/2017/1": {
+      "extentUnresolved": 556
+    },
+    "ukla/2017/2": {
+      "extentUnresolved": 280
+    },
+    "ukpga/2017/1": {
+      "noWholeAuthorityLocated": 176
+    },
+    "ukpga/2017/2": {
+      "noWholeAuthorityLocated": 2072
+    },
+    "ukpga/2017/3": {
+      "noWholeAuthorityLocated": 6153,
+      "extentUnresolved": 500
+    },
+    "ukpga/2017/4": {
+      "noWholeAuthorityLocated": 3248,
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/6": {
+      "noWholeAuthorityLocated": 2860,
+      "extentUnresolved": 1676
+    },
+    "ukpga/2017/8": {
+      "noWholeAuthorityLocated": 304
+    },
+    "ukpga/2017/9": {
+      "noWholeAuthorityLocated": 16
+    },
+    "ukpga/2017/10": {
+      "noWholeAuthorityLocated": 3892
+    },
+    "ukpga/2017/12": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2017/14": {
+      "noWholeAuthorityLocated": 192,
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/15": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2017/16": {
+      "noWholeAuthorityLocated": 320,
+      "extentUnresolved": 439
+    },
+    "ukpga/2017/17": {
+      "noWholeAuthorityLocated": 2175
+    },
+    "ukpga/2017/18": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2017/19": {
+      "noWholeAuthorityLocated": 56,
+      "extentUnresolved": 302
+    },
+    "ukpga/2017/20": {
+      "noWholeAuthorityLocated": 502
+    },
+    "ukpga/2017/21": {
+      "noWholeAuthorityLocated": 472,
+      "extentUnresolved": 12
+    },
+    "ukpga/2017/22": {
+      "noWholeAuthorityLocated": 1917,
+      "extentUnresolved": 115
+    },
+    "ukpga/2017/23": {
+      "noWholeAuthorityLocated": 312
+    },
+    "ukpga/2017/24": {
+      "extentUnresolved": 20
+    },
+    "ukpga/2017/27": {
+      "noWholeAuthorityLocated": 548
+    },
+    "ukpga/2017/28": {
+      "noWholeAuthorityLocated": 54
+    },
+    "ukpga/2017/29": {
+      "noWholeAuthorityLocated": 4470,
+      "extentUnresolved": 116
+    },
+    "ukpga/2017/30": {
+      "noWholeAuthorityLocated": 4531,
+      "extentUnresolved": 1444
+    },
+    "ukpga/2017/31": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2017/32": {
+      "noWholeAuthorityLocated": 384,
+      "extentUnresolved": 736
+    },
+    "ukpga/2017/33": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2017/34": {
+      "noWholeAuthorityLocated": 40,
+      "extentUnresolved": 108
+    },
+    "ukpga/2017/35": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 40
+    },
+    "anaw/2018/1": {
+      "extentUnresolved": 192
+    },
+    "anaw/2018/2": {
+      "noWholeAuthorityLocated": 2626,
+      "extentUnresolved": 52
+    },
+    "anaw/2018/3": {
+      "extentUnresolved": 1292
+    },
+    "anaw/2018/4": {
+      "noWholeAuthorityLocated": 42
+    },
+    "anaw/2018/5": {
+      "noWholeAuthorityLocated": 18
+    },
+    "asp/2018/1": {
+      "noWholeAuthorityLocated": 10
+    },
+    "asp/2018/4": {
+      "noWholeAuthorityLocated": 77
+    },
+    "asp/2018/5": {
+      "noWholeAuthorityLocated": 238
+    },
+    "asp/2018/6": {
+      "extentUnresolved": 36
+    },
+    "asp/2018/8": {
+      "noWholeAuthorityLocated": 699
+    },
+    "asp/2018/9": {
+      "noWholeAuthorityLocated": 1668,
+      "extentUnresolved": 344
+    },
+    "asp/2018/10": {
+      "noWholeAuthorityLocated": 64
+    },
+    "asp/2018/12": {
+      "noWholeAuthorityLocated": 155
+    },
+    "asp/2018/13": {
+      "noWholeAuthorityLocated": 38
+    },
+    "asp/2018/15": {
+      "noWholeAuthorityLocated": 61
+    },
+    "ukcm/2018/1": {
+      "noWholeAuthorityLocated": 2
+    },
+    "ukcm/2018/2": {
+      "noWholeAuthorityLocated": 23,
+      "extentUnresolved": 128
+    },
+    "ukcm/2018/3": {
+      "noWholeAuthorityLocated": 1470,
+      "extentUnresolved": 44
+    },
+    "ukcm/2018/4": {
+      "noWholeAuthorityLocated": 28,
+      "extentUnresolved": 12
+    },
+    "ukcm/2018/5": {
+      "extentUnresolved": 48
+    },
+    "ukcm/2018/7": {
+      "noWholeAuthorityLocated": 39
+    },
+    "ukcm/2018/8": {
+      "noWholeAuthorityLocated": 708
+    },
+    "ukcm/2018/9": {
+      "noWholeAuthorityLocated": 763,
+      "extentUnresolved": 76
+    },
+    "ukla/2018/1": {
+      "extentUnresolved": 656
+    },
+    "ukla/2018/2": {
+      "extentUnresolved": 1076
+    },
+    "ukla/2018/3": {
+      "extentUnresolved": 84
+    },
+    "ukpga/2018/1": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 224
+    },
+    "ukpga/2018/3": {
+      "noWholeAuthorityLocated": 1376
+    },
+    "ukpga/2018/4": {
+      "noWholeAuthorityLocated": 212
+    },
+    "ukpga/2018/5": {
+      "noWholeAuthorityLocated": 5327,
+      "extentUnresolved": 28
+    },
+    "ukpga/2018/6": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2018/7": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 64
+    },
+    "ukpga/2018/8": {
+      "noWholeAuthorityLocated": 52,
+      "extentUnresolved": 140
+    },
+    "ukpga/2018/9": {
+      "noWholeAuthorityLocated": 84
+    },
+    "ukpga/2018/10": {
+      "noWholeAuthorityLocated": 739
+    },
+    "ukpga/2018/11": {
+      "noWholeAuthorityLocated": 8
+    },
+    "ukpga/2018/12": {
+      "noWholeAuthorityLocated": 5241,
+      "extentUnresolved": 93
+    },
+    "ukpga/2018/13": {
+      "noWholeAuthorityLocated": 1064,
+      "extentUnresolved": 432
+    },
+    "ukpga/2018/14": {
+      "noWholeAuthorityLocated": 390,
+      "extentUnresolved": 32
+    },
+    "ukpga/2018/15": {
+      "noWholeAuthorityLocated": 144,
+      "extentUnresolved": 32
+    },
+    "ukpga/2018/16": {
+      "noWholeAuthorityLocated": 7280,
+      "extentUnresolved": 1448
+    },
+    "ukpga/2018/17": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2018/18": {
+      "noWholeAuthorityLocated": 332
+    },
+    "ukpga/2018/19": {
+      "noWholeAuthorityLocated": 971
+    },
+    "ukpga/2018/20": {
+      "noWholeAuthorityLocated": 40,
+      "extentUnresolved": 100
+    },
+    "ukpga/2018/21": {
+      "noWholeAuthorityLocated": 57,
+      "extentUnresolved": 44
+    },
+    "ukpga/2018/22": {
+      "noWholeAuthorityLocated": 40,
+      "extentUnresolved": 80
+    },
+    "ukpga/2018/23": {
+      "extentUnresolved": 92
+    },
+    "ukpga/2018/24": {
+      "noWholeAuthorityLocated": 464
+    },
+    "ukpga/2018/25": {
+      "noWholeAuthorityLocated": 30
+    },
+    "ukpga/2018/26": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2018/27": {
+      "noWholeAuthorityLocated": 116
+    },
+    "ukpga/2018/28": {
+      "noWholeAuthorityLocated": 44,
+      "extentUnresolved": 228
+    },
+    "ukpga/2018/29": {
+      "noWholeAuthorityLocated": 260
+    },
+    "ukpga/2018/30": {
+      "noWholeAuthorityLocated": 1556
+    },
+    "ukpga/2018/32": {
+      "noWholeAuthorityLocated": 78
+    },
+    "ukpga/2018/33": {
+      "noWholeAuthorityLocated": 336,
+      "extentUnresolved": 92
+    },
+    "anaw/2019/1": {
+      "noWholeAuthorityLocated": 138
+    },
+    "anaw/2019/2": {
+      "noWholeAuthorityLocated": 208,
+      "extentUnresolved": 76
+    },
+    "anaw/2019/3": {
+      "noWholeAuthorityLocated": 44
+    },
+    "anaw/2019/4": {
+      "noWholeAuthorityLocated": 902,
+      "extentUnresolved": 60
+    },
+    "asp/2019/1": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2019/2": {
+      "noWholeAuthorityLocated": 337
+    },
+    "asp/2019/3": {
+      "extentUnresolved": 36
+    },
+    "asp/2019/4": {
+      "noWholeAuthorityLocated": 39
+    },
+    "asp/2019/5": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2019/6": {
+      "noWholeAuthorityLocated": 235
+    },
+    "asp/2019/7": {
+      "noWholeAuthorityLocated": 953,
+      "extentUnresolved": 88
+    },
+    "asp/2019/8": {
+      "noWholeAuthorityLocated": 64
+    },
+    "asp/2019/9": {
+      "noWholeAuthorityLocated": 246
+    },
+    "asp/2019/10": {
+      "noWholeAuthorityLocated": 259,
+      "extentUnresolved": 8
+    },
+    "asp/2019/11": {
+      "noWholeAuthorityLocated": 149
+    },
+    "asp/2019/12": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asp/2019/13": {
+      "noWholeAuthorityLocated": 647
+    },
+    "asp/2019/14": {
+      "noWholeAuthorityLocated": 478
+    },
+    "asp/2019/16": {
+      "noWholeAuthorityLocated": 1
+    },
+    "asp/2019/17": {
+      "noWholeAuthorityLocated": 862
+    },
+    "ukcm/2019/1": {
+      "noWholeAuthorityLocated": 99
+    },
+    "ukpga/2019/1": {
+      "noWholeAuthorityLocated": 2500,
+      "extentUnresolved": 280
+    },
+    "ukpga/2019/3": {
+      "noWholeAuthorityLocated": 4984,
+      "extentUnresolved": 76
+    },
+    "ukpga/2019/4": {
+      "noWholeAuthorityLocated": 292,
+      "extentUnresolved": 48
+    },
+    "ukpga/2019/5": {
+      "noWholeAuthorityLocated": 1060
+    },
+    "ukpga/2019/6": {
+      "noWholeAuthorityLocated": 220
+    },
+    "ukpga/2019/7": {
+      "noWholeAuthorityLocated": 30
+    },
+    "ukpga/2019/8": {
+      "noWholeAuthorityLocated": 72
+    },
+    "ukpga/2019/9": {
+      "noWholeAuthorityLocated": 310
+    },
+    "ukpga/2019/11": {
+      "noWholeAuthorityLocated": 13,
+      "extentUnresolved": 132
+    },
+    "ukpga/2019/13": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2019/14": {
+      "noWholeAuthorityLocated": 364,
+      "extentUnresolved": 48
+    },
+    "ukpga/2019/16": {
+      "noWholeAuthorityLocated": 12,
+      "extentUnresolved": 44
+    },
+    "ukpga/2019/17": {
+      "noWholeAuthorityLocated": 1865,
+      "extentUnresolved": 212
+    },
+    "ukpga/2019/18": {
+      "noWholeAuthorityLocated": 144
+    },
+    "ukpga/2019/19": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2019/21": {
+      "noWholeAuthorityLocated": 228
+    },
+    "ukpga/2019/22": {
+      "extentUnresolved": 200
+    },
+    "ukpga/2019/23": {
+      "noWholeAuthorityLocated": 68
+    },
+    "ukpga/2019/26": {
+      "noWholeAuthorityLocated": 24,
+      "extentUnresolved": 128
+    },
+    "ukpga/2019/27": {
+      "noWholeAuthorityLocated": 2356
+    },
+    "ukpga/2019/29": {
+      "noWholeAuthorityLocated": 8,
+      "extentUnresolved": 32
+    },
+    "ukpga/2019/30": {
+      "noWholeAuthorityLocated": 36,
+      "extentUnresolved": 100
+    },
+    "ukpga/2019/31": {
+      "noWholeAuthorityLocated": 420
+    },
+    "anaw/2020/1": {
+      "noWholeAuthorityLocated": 432,
+      "extentUnresolved": 80
+    },
+    "anaw/2020/3": {
+      "noWholeAuthorityLocated": 48
+    },
+    "asc/2020/1": {
+      "noWholeAuthorityLocated": 200
+    },
+    "asp/2020/1": {
+      "noWholeAuthorityLocated": 37,
+      "extentUnresolved": 944
+    },
+    "asp/2020/2": {
+      "noWholeAuthorityLocated": 8
+    },
+    "asp/2020/4": {
+      "noWholeAuthorityLocated": 296
+    },
+    "asp/2020/5": {
+      "extentUnresolved": 36
+    },
+    "asp/2020/6": {
+      "noWholeAuthorityLocated": 17
+    },
+    "asp/2020/7": {
+      "noWholeAuthorityLocated": 202,
+      "extentUnresolved": 3060
+    },
+    "asp/2020/8": {
+      "noWholeAuthorityLocated": 405
+    },
+    "asp/2020/9": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2020/10": {
+      "extentUnresolved": 1204
+    },
+    "asp/2020/12": {
+      "noWholeAuthorityLocated": 145
+    },
+    "asp/2020/13": {
+      "noWholeAuthorityLocated": 1756,
+      "extentUnresolved": 24
+    },
+    "asp/2020/14": {
+      "noWholeAuthorityLocated": 2
+    },
+    "asp/2020/15": {
+      "noWholeAuthorityLocated": 259
+    },
+    "asp/2020/16": {
+      "noWholeAuthorityLocated": 149
+    },
+    "asp/2020/17": {
+      "noWholeAuthorityLocated": 46,
+      "extentUnresolved": 52
+    },
+    "asp/2020/18": {
+      "noWholeAuthorityLocated": 4
+    },
+    "nia/2020/1": {
+      "extentUnresolved": 180
+    },
+    "nia/2020/2": {
+      "noWholeAuthorityLocated": 40
+    },
+    "nia/2020/3": {
+      "extentUnresolved": 80
+    },
+    "nia/2020/4": {
+      "extentUnresolved": 28
+    },
+    "nia/2020/5": {
+      "extentUnresolved": 280
+    },
+    "nia/2020/6": {
+      "noWholeAuthorityLocated": 45
+    },
+    "ukcm/2020/1": {
+      "noWholeAuthorityLocated": 131
+    },
+    "ukcm/2020/2": {
+      "noWholeAuthorityLocated": 11
+    },
+    "ukcm/2020/3": {
+      "noWholeAuthorityLocated": 38,
+      "extentUnresolved": 12
+    },
+    "ukpga/2020/1": {
+      "noWholeAuthorityLocated": 3796,
+      "extentUnresolved": 120
+    },
+    "ukpga/2020/2": {
+      "noWholeAuthorityLocated": 780,
+      "extentUnresolved": 32
+    },
+    "ukpga/2020/3": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2020/4": {
+      "noWholeAuthorityLocated": 140
+    },
+    "ukpga/2020/6": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2020/7": {
+      "noWholeAuthorityLocated": 646,
+      "extentUnresolved": 1051
+    },
+    "ukpga/2020/9": {
+      "noWholeAuthorityLocated": 595,
+      "extentUnresolved": 2272
+    },
+    "ukpga/2020/10": {
+      "noWholeAuthorityLocated": 1704
+    },
+    "ukpga/2020/11": {
+      "noWholeAuthorityLocated": 1140
+    },
+    "ukpga/2020/12": {
+      "noWholeAuthorityLocated": 4663,
+      "extentUnresolved": 1008
+    },
+    "ukpga/2020/13": {
+      "noWholeAuthorityLocated": 232
+    },
+    "ukpga/2020/14": {
+      "noWholeAuthorityLocated": 2000,
+      "extentUnresolved": 92
+    },
+    "ukpga/2020/15": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2020/16": {
+      "noWholeAuthorityLocated": 186,
+      "extentUnresolved": 68
+    },
+    "ukpga/2020/17": {
+      "noWholeAuthorityLocated": 5237,
+      "extentUnresolved": 4248
+    },
+    "ukpga/2020/18": {
+      "noWholeAuthorityLocated": 292,
+      "extentUnresolved": 12
+    },
+    "ukpga/2020/20": {
+      "noWholeAuthorityLocated": 188,
+      "extentUnresolved": 44
+    },
+    "ukpga/2020/21": {
+      "noWholeAuthorityLocated": 3438,
+      "extentUnresolved": 1172
+    },
+    "ukpga/2020/22": {
+      "noWholeAuthorityLocated": 8178,
+      "extentUnresolved": 94
+    },
+    "ukpga/2020/24": {
+      "noWholeAuthorityLocated": 428,
+      "extentUnresolved": 12
+    },
+    "ukpga/2020/25": {
+      "noWholeAuthorityLocated": 412
+    },
+    "ukpga/2020/26": {
+      "noWholeAuthorityLocated": 1060,
+      "extentUnresolved": 20
+    },
+    "ukpga/2020/27": {
+      "noWholeAuthorityLocated": 3836
+    },
+    "ukpga/2020/28": {
+      "extentUnresolved": 240
+    },
+    "ukpga/2020/29": {
+      "noWholeAuthorityLocated": 4165,
+      "extentUnresolved": 80
+    },
+    "asc/2021/1": {
+      "noWholeAuthorityLocated": 5352,
+      "extentUnresolved": 376
+    },
+    "asc/2021/2": {
+      "noWholeAuthorityLocated": 38,
+      "extentUnresolved": 644
+    },
+    "asc/2021/3": {
+      "noWholeAuthorityLocated": 458
+    },
+    "asc/2021/4": {
+      "noWholeAuthorityLocated": 1706
+    },
+    "asp/2021/3": {
+      "noWholeAuthorityLocated": 268
+    },
+    "asp/2021/4": {
+      "noWholeAuthorityLocated": 731
+    },
+    "asp/2021/5": {
+      "noWholeAuthorityLocated": 89
+    },
+    "asp/2021/6": {
+      "noWholeAuthorityLocated": 62
+    },
+    "asp/2021/8": {
+      "extentUnresolved": 36
+    },
+    "asp/2021/9": {
+      "noWholeAuthorityLocated": 1198,
+      "extentUnresolved": 8
+    },
+    "asp/2021/10": {
+      "noWholeAuthorityLocated": 401
+    },
+    "asp/2021/12": {
+      "noWholeAuthorityLocated": 15
+    },
+    "asp/2021/14": {
+      "noWholeAuthorityLocated": 291
+    },
+    "asp/2021/15": {
+      "noWholeAuthorityLocated": 1028
+    },
+    "asp/2021/16": {
+      "noWholeAuthorityLocated": 315
+    },
+    "asp/2021/17": {
+      "noWholeAuthorityLocated": 184,
+      "extentUnresolved": 32
+    },
+    "asp/2021/18": {
+      "noWholeAuthorityLocated": 45
+    },
+    "asp/2021/19": {
+      "noWholeAuthorityLocated": 127
+    },
+    "asp/2021/20": {
+      "noWholeAuthorityLocated": 3
+    },
+    "nia/2021/2": {
+      "noWholeAuthorityLocated": 5
+    },
+    "nia/2021/3": {
+      "extentUnresolved": 556
+    },
+    "nia/2021/5": {
+      "extentUnresolved": 108
+    },
+    "nia/2021/6": {
+      "noWholeAuthorityLocated": 712
+    },
+    "nia/2021/7": {
+      "noWholeAuthorityLocated": 341
+    },
+    "ukcm/2021/1": {
+      "noWholeAuthorityLocated": 408,
+      "extentUnresolved": 8
+    },
+    "ukcm/2021/2": {
+      "noWholeAuthorityLocated": 719
+    },
+    "ukpga/2021/1": {
+      "noWholeAuthorityLocated": 5197,
+      "extentUnresolved": 214
+    },
+    "ukpga/2021/3": {
+      "noWholeAuthorityLocated": 2620
+    },
+    "ukpga/2021/4": {
+      "noWholeAuthorityLocated": 436,
+      "extentUnresolved": 8
+    },
+    "ukpga/2021/7": {
+      "noWholeAuthorityLocated": 192
+    },
+    "ukpga/2021/8": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2021/10": {
+      "noWholeAuthorityLocated": 140,
+      "extentUnresolved": 80
+    },
+    "ukpga/2021/11": {
+      "noWholeAuthorityLocated": 3058,
+      "extentUnresolved": 540
+    },
+    "ukpga/2021/12": {
+      "noWholeAuthorityLocated": 1348,
+      "extentUnresolved": 64
+    },
+    "ukpga/2021/13": {
+      "extentUnresolved": 68
+    },
+    "ukpga/2021/14": {
+      "noWholeAuthorityLocated": 244
+    },
+    "ukpga/2021/17": {
+      "noWholeAuthorityLocated": 1990,
+      "extentUnresolved": 289
+    },
+    "ukpga/2021/18": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2021/22": {
+      "noWholeAuthorityLocated": 2476
+    },
+    "ukpga/2021/23": {
+      "noWholeAuthorityLocated": 636
+    },
+    "ukpga/2021/25": {
+      "noWholeAuthorityLocated": 3388,
+      "extentUnresolved": 4
+    },
+    "ukpga/2021/26": {
+      "noWholeAuthorityLocated": 3584,
+      "extentUnresolved": 24
+    },
+    "ukpga/2021/28": {
+      "extentUnresolved": 332
+    },
+    "ukpga/2021/30": {
+      "noWholeAuthorityLocated": 2134,
+      "extentUnresolved": 908
+    },
+    "ukpga/2021/31": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2021/34": {
+      "noWholeAuthorityLocated": 176
+    },
+    "ukpga/2021/35": {
+      "noWholeAuthorityLocated": 2006,
+      "extentUnresolved": 8
+    },
+    "asc/2022/1": {
+      "noWholeAuthorityLocated": 1522
+    },
+    "asp/2022/4": {
+      "noWholeAuthorityLocated": 4,
+      "extentUnresolved": 52
+    },
+    "asp/2022/5": {
+      "noWholeAuthorityLocated": 302
+    },
+    "asp/2022/6": {
+      "noWholeAuthorityLocated": 1
+    },
+    "asp/2022/8": {
+      "noWholeAuthorityLocated": 844,
+      "extentUnresolved": 220
+    },
+    "asp/2022/9": {
+      "noWholeAuthorityLocated": 723
+    },
+    "asp/2022/10": {
+      "extentUnresolved": 804
+    },
+    "nia/2022/1": {
+      "noWholeAuthorityLocated": 1
+    },
+    "nia/2022/3": {
+      "noWholeAuthorityLocated": 1201
+    },
+    "nia/2022/4": {
+      "noWholeAuthorityLocated": 83
+    },
+    "nia/2022/5": {
+      "noWholeAuthorityLocated": 91,
+      "extentUnresolved": 4
+    },
+    "nia/2022/6": {
+      "noWholeAuthorityLocated": 30,
+      "extentUnresolved": 60
+    },
+    "nia/2022/11": {
+      "noWholeAuthorityLocated": 47
+    },
+    "nia/2022/13": {
+      "noWholeAuthorityLocated": 10
+    },
+    "nia/2022/14": {
+      "noWholeAuthorityLocated": 87
+    },
+    "nia/2022/17": {
+      "noWholeAuthorityLocated": 140
+    },
+    "nia/2022/18": {
+      "noWholeAuthorityLocated": 1902
+    },
+    "nia/2022/19": {
+      "noWholeAuthorityLocated": 221
+    },
+    "nia/2022/20": {
+      "noWholeAuthorityLocated": 145
+    },
+    "nia/2022/23": {
+      "noWholeAuthorityLocated": 16
+    },
+    "nia/2022/25": {
+      "noWholeAuthorityLocated": 43
+    },
+    "nia/2022/27": {
+      "noWholeAuthorityLocated": 25
+    },
+    "ukla/2022/2": {
+      "noWholeAuthorityLocated": 440
+    },
+    "ukpga/2022/1": {
+      "noWholeAuthorityLocated": 596
+    },
+    "ukpga/2022/3": {
+      "noWholeAuthorityLocated": 1272
+    },
+    "ukpga/2022/4": {
+      "noWholeAuthorityLocated": 1024
+    },
+    "ukpga/2022/5": {
+      "noWholeAuthorityLocated": 1932
+    },
+    "ukpga/2022/6": {
+      "noWholeAuthorityLocated": 666
+    },
+    "ukpga/2022/7": {
+      "noWholeAuthorityLocated": 7348,
+      "extentUnresolved": 237
+    },
+    "ukpga/2022/8": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukpga/2022/9": {
+      "noWholeAuthorityLocated": 556,
+      "extentUnresolved": 8
+    },
+    "ukpga/2022/10": {
+      "noWholeAuthorityLocated": 4256,
+      "extentUnresolved": 518
+    },
+    "ukpga/2022/11": {
+      "extentUnresolved": 386
+    },
+    "ukpga/2022/12": {
+      "noWholeAuthorityLocated": 1369
+    },
+    "ukpga/2022/14": {
+      "noWholeAuthorityLocated": 124
+    },
+    "ukpga/2022/15": {
+      "noWholeAuthorityLocated": 132
+    },
+    "ukpga/2022/16": {
+      "noWholeAuthorityLocated": 140
+    },
+    "ukpga/2022/18": {
+      "noWholeAuthorityLocated": 118
+    },
+    "ukpga/2022/19": {
+      "noWholeAuthorityLocated": 6
+    },
+    "ukpga/2022/20": {
+      "noWholeAuthorityLocated": 252
+    },
+    "ukpga/2022/21": {
+      "noWholeAuthorityLocated": 375,
+      "extentUnresolved": 48
+    },
+    "ukpga/2022/23": {
+      "noWholeAuthorityLocated": 3804
+    },
+    "ukpga/2022/26": {
+      "noWholeAuthorityLocated": 174
+    },
+    "ukpga/2022/30": {
+      "noWholeAuthorityLocated": 3591,
+      "extentUnresolved": 56
+    },
+    "ukpga/2022/31": {
+      "noWholeAuthorityLocated": 5418,
+      "extentUnresolved": 170
+    },
+    "ukpga/2022/32": {
+      "noWholeAuthorityLocated": 4830,
+      "extentUnresolved": 2460
+    },
+    "ukpga/2022/33": {
+      "noWholeAuthorityLocated": 170
+    },
+    "ukpga/2022/34": {
+      "noWholeAuthorityLocated": 180
+    },
+    "ukpga/2022/35": {
+      "noWholeAuthorityLocated": 2868,
+      "extentUnresolved": 426
+    },
+    "ukpga/2022/36": {
+      "noWholeAuthorityLocated": 3356,
+      "extentUnresolved": 564
+    },
+    "ukpga/2022/37": {
+      "noWholeAuthorityLocated": 736,
+      "extentUnresolved": 2419
+    },
+    "ukpga/2022/39": {
+      "noWholeAuthorityLocated": 244
+    },
+    "ukpga/2022/40": {
+      "noWholeAuthorityLocated": 1432,
+      "extentUnresolved": 136
+    },
+    "ukpga/2022/41": {
+      "noWholeAuthorityLocated": 92
+    },
+    "ukpga/2022/43": {
+      "noWholeAuthorityLocated": 352
+    },
+    "ukpga/2022/44": {
+      "noWholeAuthorityLocated": 2211
+    },
+    "ukpga/2022/45": {
+      "noWholeAuthorityLocated": 41
+    },
+    "ukpga/2022/46": {
+      "noWholeAuthorityLocated": 296,
+      "extentUnresolved": 388
+    },
+    "ukpga/2022/48": {
+      "noWholeAuthorityLocated": 379,
+      "extentUnresolved": 20
+    },
+    "asc/2023/1": {
+      "noWholeAuthorityLocated": 88,
+      "extentUnresolved": 12
+    },
+    "asc/2023/2": {
+      "noWholeAuthorityLocated": 4
+    },
+    "asc/2023/3": {
+      "noWholeAuthorityLocated": 2068,
+      "extentUnresolved": 8
+    },
+    "asc/2023/4": {
+      "noWholeAuthorityLocated": 866
+    },
+    "asp/2023/1": {
+      "noWholeAuthorityLocated": 527
+    },
+    "asp/2023/2": {
+      "extentUnresolved": 36
+    },
+    "asp/2023/3": {
+      "noWholeAuthorityLocated": 1352
+    },
+    "asp/2023/4": {
+      "noWholeAuthorityLocated": 53
+    },
+    "asp/2023/5": {
+      "noWholeAuthorityLocated": 281
+    },
+    "asp/2023/6": {
+      "noWholeAuthorityLocated": 373
+    },
+    "nia/2023/1": {
+      "noWholeAuthorityLocated": 61
+    },
+    "ukpga/2023/1": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/2": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2023/3": {
+      "extentUnresolved": 8
+    },
+    "ukpga/2023/6": {
+      "noWholeAuthorityLocated": 1192
+    },
+    "ukpga/2023/8": {
+      "noWholeAuthorityLocated": 1504,
+      "extentUnresolved": 36
+    },
+    "ukpga/2023/9": {
+      "noWholeAuthorityLocated": 76,
+      "extentUnresolved": 448
+    },
+    "ukpga/2023/13": {
+      "noWholeAuthorityLocated": 90
+    },
+    "ukpga/2023/14": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2023/15": {
+      "noWholeAuthorityLocated": 386,
+      "extentUnresolved": 34
+    },
+    "ukpga/2023/16": {
+      "noWholeAuthorityLocated": 182,
+      "extentUnresolved": 62
+    },
+    "ukpga/2023/18": {
+      "noWholeAuthorityLocated": 120
+    },
+    "ukpga/2023/20": {
+      "noWholeAuthorityLocated": 528
+    },
+    "ukpga/2023/22": {
+      "noWholeAuthorityLocated": 388
+    },
+    "ukpga/2023/24": {
+      "noWholeAuthorityLocated": 128
+    },
+    "ukpga/2023/28": {
+      "noWholeAuthorityLocated": 984,
+      "extentUnresolved": 1101
+    },
+    "ukpga/2023/29": {
+      "noWholeAuthorityLocated": 484,
+      "extentUnresolved": 8
+    },
+    "ukpga/2023/32": {
+      "noWholeAuthorityLocated": 484,
+      "extentUnresolved": 429
+    },
+    "ukpga/2023/35": {
+      "noWholeAuthorityLocated": 21
+    },
+    "ukpga/2023/36": {
+      "noWholeAuthorityLocated": 966,
+      "extentUnresolved": 72
+    },
+    "ukpga/2023/37": {
+      "noWholeAuthorityLocated": 588,
+      "extentUnresolved": 3508
+    },
+    "ukpga/2023/39": {
+      "noWholeAuthorityLocated": 51,
+      "extentUnresolved": 88
+    },
+    "ukpga/2023/40": {
+      "noWholeAuthorityLocated": 74
+    },
+    "ukpga/2023/41": {
+      "noWholeAuthorityLocated": 5126,
+      "extentUnresolved": 18
+    },
+    "ukpga/2023/42": {
+      "noWholeAuthorityLocated": 126
+    },
+    "ukpga/2023/43": {
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/44": {
+      "noWholeAuthorityLocated": 32
+    },
+    "ukpga/2023/46": {
+      "noWholeAuthorityLocated": 81,
+      "extentUnresolved": 156
+    },
+    "ukpga/2023/48": {
+      "noWholeAuthorityLocated": 108
+    },
+    "ukpga/2023/50": {
+      "noWholeAuthorityLocated": 2048,
+      "extentUnresolved": 16
+    },
+    "ukpga/2023/52": {
+      "noWholeAuthorityLocated": 378,
+      "extentUnresolved": 850
+    },
+    "ukpga/2023/53": {
+      "noWholeAuthorityLocated": 458,
+      "extentUnresolved": 124
+    },
+    "ukpga/2023/54": {
+      "noWholeAuthorityLocated": 1742
+    },
+    "ukpga/2023/55": {
+      "noWholeAuthorityLocated": 9556,
+      "extentUnresolved": 1458
+    },
+    "ukpga/2023/56": {
+      "noWholeAuthorityLocated": 3347,
+      "extentUnresolved": 2948
+    },
+    "ukpga/2023/57": {
+      "noWholeAuthorityLocated": 268,
+      "extentUnresolved": 36
+    },
+    "asc/2024/3": {
+      "noWholeAuthorityLocated": 1700
+    },
+    "asc/2024/4": {
+      "noWholeAuthorityLocated": 364
+    },
+    "asc/2024/5": {
+      "noWholeAuthorityLocated": 676
+    },
+    "asc/2024/6": {
+      "noWholeAuthorityLocated": 748,
+      "extentUnresolved": 4
+    },
+    "asp/2024/1": {
+      "noWholeAuthorityLocated": 157
+    },
+    "asp/2024/2": {
+      "noWholeAuthorityLocated": 357
+    },
+    "asp/2024/3": {
+      "extentUnresolved": 36
+    },
+    "asp/2024/4": {
+      "noWholeAuthorityLocated": 446
+    },
+    "asp/2024/5": {
+      "noWholeAuthorityLocated": 298
+    },
+    "asp/2024/7": {
+      "noWholeAuthorityLocated": 384
+    },
+    "asp/2024/8": {
+      "noWholeAuthorityLocated": 166
+    },
+    "asp/2024/9": {
+      "noWholeAuthorityLocated": 93
+    },
+    "asp/2024/10": {
+      "noWholeAuthorityLocated": 136
+    },
+    "asp/2024/11": {
+      "noWholeAuthorityLocated": 623
+    },
+    "asp/2024/13": {
+      "noWholeAuthorityLocated": 76,
+      "extentUnresolved": 28
+    },
+    "asp/2024/14": {
+      "noWholeAuthorityLocated": 150
+    },
+    "nia/2024/1": {
+      "extentUnresolved": 8
+    },
+    "nia/2024/4": {
+      "extentUnresolved": 16
+    },
+    "ukcm/2024/1": {
+      "noWholeAuthorityLocated": 224
+    },
+    "ukla/2024/1": {
+      "extentUnresolved": 328
+    },
+    "ukpga/2024/3": {
+      "noWholeAuthorityLocated": 1000
+    },
+    "ukpga/2024/6": {
+      "noWholeAuthorityLocated": 24
+    },
+    "ukpga/2024/8": {
+      "extentUnresolved": 20
+    },
+    "ukpga/2024/9": {
+      "noWholeAuthorityLocated": 28,
+      "extentUnresolved": 1066
+    },
+    "ukpga/2024/10": {
+      "noWholeAuthorityLocated": 4184
+    },
+    "ukpga/2024/11": {
+      "noWholeAuthorityLocated": 237
+    },
+    "ukpga/2024/12": {
+      "noWholeAuthorityLocated": 152,
+      "extentUnresolved": 8
+    },
+    "ukpga/2024/13": {
+      "noWholeAuthorityLocated": 3018
+    },
+    "ukpga/2024/15": {
+      "noWholeAuthorityLocated": 1676,
+      "extentUnresolved": 1738
+    },
+    "ukpga/2024/16": {
+      "noWholeAuthorityLocated": 175
+    },
+    "ukpga/2024/21": {
+      "noWholeAuthorityLocated": 1912
+    },
+    "ukpga/2024/22": {
+      "noWholeAuthorityLocated": 5224
+    },
+    "ukpga/2024/24": {
+      "noWholeAuthorityLocated": 20
+    },
+    "asc/2025/1": {
+      "noWholeAuthorityLocated": 556
+    },
+    "asc/2025/2": {
+      "noWholeAuthorityLocated": 882
+    },
+    "asc/2025/3": {
+      "noWholeAuthorityLocated": 14
+    },
+    "asc/2025/5": {
+      "noWholeAuthorityLocated": 1110
+    },
+    "asp/2025/1": {
+      "noWholeAuthorityLocated": 69
+    },
+    "asp/2025/2": {
+      "noWholeAuthorityLocated": 192
+    },
+    "asp/2025/3": {
+      "noWholeAuthorityLocated": 683
+    },
+    "asp/2025/5": {
+      "noWholeAuthorityLocated": 53
+    },
+    "asp/2025/7": {
+      "extentUnresolved": 36
+    },
+    "asp/2025/8": {
+      "noWholeAuthorityLocated": 1829
+    },
+    "asp/2025/9": {
+      "noWholeAuthorityLocated": 315
+    },
+    "asp/2025/10": {
+      "noWholeAuthorityLocated": 371
+    },
+    "asp/2025/11": {
+      "noWholeAuthorityLocated": 21
+    },
+    "asp/2025/12": {
+      "noWholeAuthorityLocated": 1097
+    },
+    "asp/2025/13": {
+      "noWholeAuthorityLocated": 251
+    },
+    "asp/2025/14": {
+      "noWholeAuthorityLocated": 516
+    },
+    "asp/2025/15": {
+      "noWholeAuthorityLocated": 1513
+    },
+    "nia/2025/1": {
+      "extentUnresolved": 8
+    },
+    "nia/2025/2": {
+      "noWholeAuthorityLocated": 9
+    },
+    "nia/2025/3": {
+      "noWholeAuthorityLocated": 17
+    },
+    "nia/2025/4": {
+      "extentUnresolved": 16
+    },
+    "ukcm/2025/1": {
+      "noWholeAuthorityLocated": 45
+    },
+    "ukcm/2025/4": {
+      "noWholeAuthorityLocated": 390
+    },
+    "ukla/2025/1": {
+      "extentUnresolved": 328
+    },
+    "ukla/2025/2": {
+      "extentUnresolved": 848
+    },
+    "ukpga/2025/4": {
+      "noWholeAuthorityLocated": 252,
+      "extentUnresolved": 6
+    },
+    "ukpga/2025/5": {
+      "noWholeAuthorityLocated": 18
+    },
+    "ukpga/2025/8": {
+      "noWholeAuthorityLocated": 1604
+    },
+    "ukpga/2025/10": {
+      "noWholeAuthorityLocated": 3007
+    },
+    "ukpga/2025/11": {
+      "noWholeAuthorityLocated": 76
+    },
+    "ukpga/2025/12": {
+      "noWholeAuthorityLocated": 88
+    },
+    "ukpga/2025/15": {
+      "noWholeAuthorityLocated": 20
+    },
+    "ukpga/2025/18": {
+      "noWholeAuthorityLocated": 2139,
+      "extentUnresolved": 288
+    },
+    "ukpga/2025/20": {
+      "noWholeAuthorityLocated": 12
+    },
+    "ukpga/2025/21": {
+      "noWholeAuthorityLocated": 3670,
+      "extentUnresolved": 16
+    },
+    "ukpga/2025/22": {
+      "noWholeAuthorityLocated": 672
+    },
+    "ukpga/2025/23": {
+      "noWholeAuthorityLocated": 4,
+      "extentUnresolved": 539
+    },
+    "ukpga/2025/24": {
+      "noWholeAuthorityLocated": 80
+    },
+    "ukpga/2025/26": {
+      "noWholeAuthorityLocated": 3590,
+      "extentUnresolved": 165
+    },
+    "ukpga/2025/27": {
+      "noWholeAuthorityLocated": 4
+    },
+    "ukpga/2025/28": {
+      "noWholeAuthorityLocated": 583,
+      "extentUnresolved": 231
+    },
+    "ukpga/2025/30": {
+      "noWholeAuthorityLocated": 556
+    },
+    "ukpga/2025/31": {
+      "noWholeAuthorityLocated": 1396,
+      "extentUnresolved": 568
+    },
+    "ukpga/2025/33": {
+      "noWholeAuthorityLocated": 2244,
+      "extentUnresolved": 136
+    },
+    "ukpga/2025/34": {
+      "noWholeAuthorityLocated": 2138,
+      "extentUnresolved": 612
+    },
+    "ukpga/2025/36": {
+      "noWholeAuthorityLocated": 8123,
+      "extentUnresolved": 1187
+    },
+    "ukpga/2010/11": {
+      "extentUnresolved": 20
+    },
+    "ukpga/2011/14": {
+      "extentUnresolved": 156
+    },
+    "ukpga/2011/3": {
+      "extentUnresolved": 44
+    },
+    "ukpga/2011/6": {
+      "extentUnresolved": 24
+    },
+    "ukpga/2012/4": {
+      "extentUnresolved": 30
+    },
+    "ukpga/2013/2": {
+      "extentUnresolved": 44
+    },
+    "ukpga/2013/21": {
+      "extentUnresolved": 9
+    },
+    "ukpga/2017/26": {
+      "extentUnresolved": 4
+    },
+    "ukpga/2022/28": {
+      "extentUnresolved": 34
+    },
+    "ukpga/2023/47": {
+      "extentUnresolved": 6
+    },
+    "ukpga/2023/49": {
+      "extentUnresolved": 15
+    },
+    "ukpga/2025/14": {
+      "extentUnresolved": 336
+    }
+  },
+  "territories": [
+    "england",
+    "wales",
+    "scotland",
+    "northernIreland"
+  ],
+  "territory_counts": {
+    "england": {
+      "outsidePublishedExtent": 171962,
+      "extentUnresolved": 47260,
+      "noWholeAuthorityLocated": 201918,
+      "wholeStarted": 211269,
+      "fullyStartedBy": 52931,
+      "remainderScheduled": 385,
+      "wholeStartScheduled": 1385
+    },
+    "wales": {
+      "outsidePublishedExtent": 180009,
+      "extentUnresolved": 47184,
+      "noWholeAuthorityLocated": 191526,
+      "wholeStarted": 213323,
+      "fullyStartedBy": 53298,
+      "remainderScheduled": 385,
+      "wholeStartScheduled": 1385
+    },
+    "scotland": {
+      "noWholeAuthorityLocated": 172529,
+      "wholeStarted": 193050,
+      "fullyStartedBy": 54942,
+      "extentUnresolved": 35917,
+      "outsidePublishedExtent": 229002,
+      "wholeStartScheduled": 1105,
+      "remainderScheduled": 565
+    },
+    "northernIreland": {
+      "outsidePublishedExtent": 325865,
+      "extentUnresolved": 33354,
+      "fullyStartedBy": 41715,
+      "wholeStarted": 166258,
+      "noWholeAuthorityLocated": 119740,
+      "remainderScheduled": 178
+    }
+  },
+  "provenance": {
+    "annual": 2263107,
+    "reopened": 86952,
+    "first": 45310,
+    "second": 228341,
+    "localism": 1,
+    "conflict": 34,
+    "enterprise": 11661,
+    "powers": 10088,
+    "finance": 10128,
+    "rail": 11508,
+    "trade": 14596,
+    "waste": 198,
+    "water": 165,
+    "bags": 1,
+    "markets": 12965,
+    "security": 9608,
+    "safety": 7404,
+    "energy": 16315,
+    "digital": 20058
+  },
+  "ordinary": {
+    "outsidePublishedExtent": 906838,
+    "startNeedsReview": 850941,
+    "laterEffectNeedsReview": 840436,
+    "startedWithNoApplicableEndingLocated": 144235,
+    "endedUnderReviewedRule": 2147,
+    "wholeStartScheduled": 3843
+  },
+  "addresses_by_unresolved_territories": [
+    337498,
+    110543,
+    99224,
+    18943,
+    120902
+  ],
+  "addresses_by_finding": {
+    "positive": 340483,
+    "positive_resolved": 334300,
+    "positive_pending": 6183,
+    "only_pending_or_outside": 343429,
+    "only_future_or_outside": 3198,
+    "different_readings": 1197,
+    "different_days": 1197,
+    "different_starts_required": 1010
+  },
+  "addresses_with_open_territories": {
+    "anaw/2012/2": 269,
+    "anaw/2013/1": 1588,
+    "anaw/2013/2": 241,
+    "anaw/2013/3": 984,
+    "anaw/2013/4": 637,
+    "anaw/2013/5": 210,
+    "anaw/2013/6": 1267,
+    "anaw/2013/7": 126,
+    "anaw/2014/1": 22,
+    "anaw/2014/4": 3262,
+    "anaw/2014/5": 588,
+    "anaw/2014/6": 151,
+    "anaw/2014/7": 1643,
+    "anaw/2015/1": 660,
+    "anaw/2015/2": 647,
+    "anaw/2015/3": 41,
+    "anaw/2015/4": 520,
+    "anaw/2015/5": 775,
+    "anaw/2015/6": 423,
+    "anaw/2016/1": 3350,
+    "anaw/2016/2": 2149,
+    "anaw/2016/3": 686,
+    "anaw/2016/4": 329,
+    "anaw/2016/5": 8,
+    "anaw/2016/6": 2089,
+    "anaw/2017/1": 4067,
+    "anaw/2017/2": 827,
+    "anaw/2017/3": 1041,
+    "anaw/2017/4": 8,
+    "anaw/2018/1": 48,
+    "anaw/2018/2": 1326,
+    "anaw/2018/3": 323,
+    "anaw/2018/4": 21,
+    "anaw/2018/5": 9,
+    "anaw/2019/1": 69,
+    "anaw/2019/2": 123,
+    "anaw/2019/3": 22,
+    "anaw/2019/4": 466,
+    "anaw/2020/1": 236,
+    "anaw/2020/3": 24,
+    "asc/2020/1": 100,
+    "asc/2021/1": 2770,
+    "asc/2021/2": 180,
+    "asc/2021/3": 229,
+    "asc/2021/4": 853,
+    "asc/2022/1": 761,
+    "asc/2023/1": 47,
+    "asc/2023/2": 2,
+    "asc/2023/3": 1036,
+    "asc/2023/4": 433,
+    "asc/2024/3": 850,
+    "asc/2024/4": 182,
+    "asc/2024/5": 338,
+    "asc/2024/6": 375,
+    "asc/2025/1": 278,
+    "asc/2025/2": 441,
+    "asc/2025/3": 7,
+    "asc/2025/5": 555,
+    "asp/2010/1": 863,
+    "asp/2010/10": 30,
+    "asp/2010/11": 297,
+    "asp/2010/13": 1603,
+    "asp/2010/14": 2,
+    "asp/2010/16": 379,
+    "asp/2010/17": 203,
+    "asp/2010/18": 15,
+    "asp/2010/2": 228,
+    "asp/2010/3": 214,
+    "asp/2010/5": 363,
+    "asp/2010/8": 239,
+    "asp/2010/9": 16,
+    "asp/2011/1": 250,
+    "asp/2011/10": 184,
+    "asp/2011/11": 4,
+    "asp/2011/14": 167,
+    "asp/2011/15": 1,
+    "asp/2011/2": 23,
+    "asp/2011/3": 4,
+    "asp/2011/4": 9,
+    "asp/2011/5": 9,
+    "asp/2011/6": 4,
+    "asp/2011/8": 90,
+    "asp/2011/9": 148,
+    "asp/2012/1": 4,
+    "asp/2012/5": 293,
+    "asp/2012/8": 325,
+    "asp/2012/9": 886,
+    "asp/2013/1": 180,
+    "asp/2013/11": 569,
+    "asp/2013/13": 97,
+    "asp/2013/14": 11,
+    "asp/2013/3": 52,
+    "asp/2013/4": 9,
+    "asp/2013/5": 623,
+    "asp/2014/1": 455,
+    "asp/2014/10": 1350,
+    "asp/2014/11": 344,
+    "asp/2014/12": 379,
+    "asp/2014/13": 15,
+    "asp/2014/14": 937,
+    "asp/2014/16": 2908,
+    "asp/2014/17": 13,
+    "asp/2014/18": 1784,
+    "asp/2014/19": 711,
+    "asp/2014/2": 481,
+    "asp/2014/3": 1312,
+    "asp/2014/4": 10,
+    "asp/2014/5": 432,
+    "asp/2014/6": 9,
+    "asp/2014/8": 1028,
+    "asp/2014/9": 730,
+    "asp/2015/1": 589,
+    "asp/2015/10": 741,
+    "asp/2015/12": 647,
+    "asp/2015/2": 9,
+    "asp/2015/4": 50,
+    "asp/2015/5": 81,
+    "asp/2015/6": 1654,
+    "asp/2015/7": 3,
+    "asp/2015/8": 8,
+    "asp/2015/9": 393,
+    "asp/2016/1": 1128,
+    "asp/2016/10": 569,
+    "asp/2016/11": 22,
+    "asp/2016/12": 9,
+    "asp/2016/13": 2,
+    "asp/2016/14": 298,
+    "asp/2016/15": 141,
+    "asp/2016/16": 530,
+    "asp/2016/17": 216,
+    "asp/2016/18": 1347,
+    "asp/2016/19": 1574,
+    "asp/2016/2": 433,
+    "asp/2016/20": 1255,
+    "asp/2016/21": 4311,
+    "asp/2016/22": 506,
+    "asp/2016/3": 91,
+    "asp/2016/4": 22,
+    "asp/2016/5": 32,
+    "asp/2016/7": 223,
+    "asp/2016/8": 394,
+    "asp/2016/9": 408,
+    "asp/2017/1": 9,
+    "asp/2017/2": 270,
+    "asp/2017/4": 39,
+    "asp/2017/5": 99,
+    "asp/2017/6": 232,
+    "asp/2017/7": 15,
+    "asp/2018/1": 10,
+    "asp/2018/10": 64,
+    "asp/2018/12": 155,
+    "asp/2018/13": 38,
+    "asp/2018/15": 61,
+    "asp/2018/4": 77,
+    "asp/2018/5": 238,
+    "asp/2018/6": 9,
+    "asp/2018/8": 699,
+    "asp/2018/9": 1754,
+    "asp/2019/1": 39,
+    "asp/2019/10": 261,
+    "asp/2019/11": 149,
+    "asp/2019/12": 4,
+    "asp/2019/13": 647,
+    "asp/2019/14": 478,
+    "asp/2019/16": 1,
+    "asp/2019/17": 862,
+    "asp/2019/2": 337,
+    "asp/2019/3": 9,
+    "asp/2019/4": 39,
+    "asp/2019/5": 15,
+    "asp/2019/6": 235,
+    "asp/2019/7": 975,
+    "asp/2019/8": 64,
+    "asp/2019/9": 246,
+    "asp/2020/1": 273,
+    "asp/2020/10": 301,
+    "asp/2020/12": 145,
+    "asp/2020/13": 1762,
+    "asp/2020/14": 2,
+    "asp/2020/15": 259,
+    "asp/2020/16": 149,
+    "asp/2020/17": 59,
+    "asp/2020/18": 4,
+    "asp/2020/2": 8,
+    "asp/2020/4": 296,
+    "asp/2020/5": 9,
+    "asp/2020/6": 17,
+    "asp/2020/7": 967,
+    "asp/2020/8": 405,
+    "asp/2020/9": 15,
+    "asp/2021/10": 401,
+    "asp/2021/12": 15,
+    "asp/2021/14": 291,
+    "asp/2021/15": 1028,
+    "asp/2021/16": 315,
+    "asp/2021/17": 192,
+    "asp/2021/18": 45,
+    "asp/2021/19": 127,
+    "asp/2021/20": 3,
+    "asp/2021/3": 268,
+    "asp/2021/4": 731,
+    "asp/2021/5": 89,
+    "asp/2021/6": 62,
+    "asp/2021/8": 9,
+    "asp/2021/9": 1200,
+    "asp/2022/10": 201,
+    "asp/2022/4": 17,
+    "asp/2022/5": 302,
+    "asp/2022/6": 1,
+    "asp/2022/8": 899,
+    "asp/2022/9": 723,
+    "asp/2023/1": 527,
+    "asp/2023/2": 9,
+    "asp/2023/3": 1352,
+    "asp/2023/4": 53,
+    "asp/2023/5": 281,
+    "asp/2023/6": 373,
+    "asp/2024/1": 157,
+    "asp/2024/10": 136,
+    "asp/2024/11": 623,
+    "asp/2024/13": 83,
+    "asp/2024/14": 150,
+    "asp/2024/2": 357,
+    "asp/2024/3": 9,
+    "asp/2024/4": 446,
+    "asp/2024/5": 298,
+    "asp/2024/7": 384,
+    "asp/2024/8": 166,
+    "asp/2024/9": 93,
+    "asp/2025/1": 69,
+    "asp/2025/10": 371,
+    "asp/2025/11": 21,
+    "asp/2025/12": 1097,
+    "asp/2025/13": 251,
+    "asp/2025/14": 516,
+    "asp/2025/15": 1513,
+    "asp/2025/2": 192,
+    "asp/2025/3": 683,
+    "asp/2025/5": 53,
+    "asp/2025/7": 9,
+    "asp/2025/8": 1829,
+    "asp/2025/9": 315,
+    "mwa/2010/1": 734,
+    "mwa/2010/2": 166,
+    "mwa/2010/3": 220,
+    "mwa/2010/4": 1,
+    "mwa/2010/5": 64,
+    "mwa/2010/7": 373,
+    "mwa/2010/8": 78,
+    "mwa/2011/1": 54,
+    "mwa/2011/2": 209,
+    "mwa/2011/3": 135,
+    "mwa/2011/4": 445,
+    "mwa/2011/5": 399,
+    "mwa/2011/7": 225,
+    "nia/2010/10": 41,
+    "nia/2010/13": 178,
+    "nia/2010/14": 6,
+    "nia/2010/16": 2,
+    "nia/2010/2": 87,
+    "nia/2010/3": 1,
+    "nia/2010/7": 3,
+    "nia/2011/10": 11,
+    "nia/2011/11": 1,
+    "nia/2011/13": 19,
+    "nia/2011/15": 1,
+    "nia/2011/16": 27,
+    "nia/2011/17": 31,
+    "nia/2011/18": 6,
+    "nia/2011/19": 40,
+    "nia/2011/20": 5,
+    "nia/2011/21": 2,
+    "nia/2011/22": 1,
+    "nia/2011/24": 247,
+    "nia/2011/25": 465,
+    "nia/2011/27": 56,
+    "nia/2011/28": 13,
+    "nia/2011/3": 4,
+    "nia/2011/5": 41,
+    "nia/2011/6": 38,
+    "nia/2011/7": 8,
+    "nia/2012/3": 70,
+    "nia/2013/10": 4,
+    "nia/2013/3": 6,
+    "nia/2013/4": 33,
+    "nia/2013/7": 47,
+    "nia/2013/8": 40,
+    "nia/2013/9": 16,
+    "nia/2014/1": 7,
+    "nia/2014/10": 26,
+    "nia/2014/11": 222,
+    "nia/2014/12": 422,
+    "nia/2014/2": 643,
+    "nia/2014/3": 44,
+    "nia/2014/4": 412,
+    "nia/2014/5": 33,
+    "nia/2014/6": 40,
+    "nia/2014/7": 57,
+    "nia/2014/8": 1692,
+    "nia/2014/9": 377,
+    "nia/2015/1": 324,
+    "nia/2015/2": 848,
+    "nia/2015/4": 52,
+    "nia/2015/5": 1459,
+    "nia/2015/6": 7,
+    "nia/2015/7": 32,
+    "nia/2015/8": 1328,
+    "nia/2015/9": 1156,
+    "nia/2016/1": 470,
+    "nia/2016/10": 59,
+    "nia/2016/11": 234,
+    "nia/2016/12": 1,
+    "nia/2016/13": 316,
+    "nia/2016/14": 686,
+    "nia/2016/15": 47,
+    "nia/2016/16": 196,
+    "nia/2016/17": 68,
+    "nia/2016/18": 4590,
+    "nia/2016/19": 30,
+    "nia/2016/2": 165,
+    "nia/2016/21": 1010,
+    "nia/2016/22": 1499,
+    "nia/2016/23": 2,
+    "nia/2016/25": 53,
+    "nia/2016/26": 166,
+    "nia/2016/27": 15,
+    "nia/2016/29": 5,
+    "nia/2016/3": 229,
+    "nia/2016/30": 20,
+    "nia/2016/4": 736,
+    "nia/2016/5": 16,
+    "nia/2016/6": 11,
+    "nia/2016/7": 164,
+    "nia/2016/8": 212,
+    "nia/2016/9": 49,
+    "nia/2020/1": 45,
+    "nia/2020/2": 40,
+    "nia/2020/3": 20,
+    "nia/2020/4": 7,
+    "nia/2020/5": 70,
+    "nia/2020/6": 45,
+    "nia/2021/2": 5,
+    "nia/2021/3": 139,
+    "nia/2021/5": 27,
+    "nia/2021/6": 712,
+    "nia/2021/7": 341,
+    "nia/2022/1": 1,
+    "nia/2022/11": 47,
+    "nia/2022/13": 10,
+    "nia/2022/14": 87,
+    "nia/2022/17": 140,
+    "nia/2022/18": 1902,
+    "nia/2022/19": 221,
+    "nia/2022/20": 145,
+    "nia/2022/23": 16,
+    "nia/2022/25": 43,
+    "nia/2022/27": 25,
+    "nia/2022/3": 1201,
+    "nia/2022/4": 83,
+    "nia/2022/5": 92,
+    "nia/2022/6": 45,
+    "nia/2023/1": 61,
+    "nia/2024/1": 2,
+    "nia/2024/4": 4,
+    "nia/2025/1": 2,
+    "nia/2025/2": 9,
+    "nia/2025/3": 17,
+    "nia/2025/4": 4,
+    "ukcm/2010/1": 72,
+    "ukcm/2010/2": 22,
+    "ukcm/2010/3": 9,
+    "ukcm/2011/1": 381,
+    "ukcm/2011/2": 49,
+    "ukcm/2011/3": 1413,
+    "ukcm/2012/1": 5,
+    "ukcm/2013/1": 11,
+    "ukcm/2013/2": 87,
+    "ukcm/2014/1": 205,
+    "ukcm/2014/2": 13,
+    "ukcm/2015/1": 48,
+    "ukcm/2015/2": 26,
+    "ukcm/2015/3": 8,
+    "ukcm/2016/1": 108,
+    "ukcm/2018/1": 2,
+    "ukcm/2018/2": 55,
+    "ukcm/2018/3": 1481,
+    "ukcm/2018/4": 31,
+    "ukcm/2018/5": 12,
+    "ukcm/2018/7": 39,
+    "ukcm/2018/8": 708,
+    "ukcm/2018/9": 782,
+    "ukcm/2019/1": 99,
+    "ukcm/2020/1": 131,
+    "ukcm/2020/2": 11,
+    "ukcm/2020/3": 41,
+    "ukcm/2021/1": 410,
+    "ukcm/2021/2": 719,
+    "ukcm/2024/1": 224,
+    "ukcm/2025/1": 45,
+    "ukcm/2025/4": 390,
+    "ukla/2010/1": 13,
+    "ukla/2010/2": 74,
+    "ukla/2010/3": 74,
+    "ukla/2010/4": 27,
+    "ukla/2010/5": 60,
+    "ukla/2012/1": 27,
+    "ukla/2012/2": 194,
+    "ukla/2013/1": 91,
+    "ukla/2013/2": 82,
+    "ukla/2013/3": 85,
+    "ukla/2013/4": 107,
+    "ukla/2013/5": 192,
+    "ukla/2013/6": 94,
+    "ukla/2013/7": 34,
+    "ukla/2014/1": 33,
+    "ukla/2014/2": 33,
+    "ukla/2016/1": 49,
+    "ukla/2016/2": 20,
+    "ukla/2017/1": 139,
+    "ukla/2017/2": 70,
+    "ukla/2018/1": 164,
+    "ukla/2018/2": 269,
+    "ukla/2018/3": 21,
+    "ukla/2022/2": 110,
+    "ukla/2024/1": 82,
+    "ukla/2025/1": 82,
+    "ukla/2025/2": 212,
+    "ukpga/2010/10": 94,
+    "ukpga/2010/11": 5,
+    "ukpga/2010/13": 254,
+    "ukpga/2010/15": 1571,
+    "ukpga/2010/17": 298,
+    "ukpga/2010/18": 16,
+    "ukpga/2010/19": 1,
+    "ukpga/2010/2": 30,
+    "ukpga/2010/23": 29,
+    "ukpga/2010/24": 23,
+    "ukpga/2010/25": 308,
+    "ukpga/2010/26": 217,
+    "ukpga/2010/27": 40,
+    "ukpga/2010/28": 18,
+    "ukpga/2010/29": 549,
+    "ukpga/2010/32": 371,
+    "ukpga/2010/33": 181,
+    "ukpga/2010/36": 6,
+    "ukpga/2010/38": 30,
+    "ukpga/2010/4": 5642,
+    "ukpga/2010/40": 67,
+    "ukpga/2010/5": 4,
+    "ukpga/2010/7": 14,
+    "ukpga/2010/8": 1896,
+    "ukpga/2010/9": 52,
+    "ukpga/2011/1": 168,
+    "ukpga/2011/11": 1008,
+    "ukpga/2011/13": 1980,
+    "ukpga/2011/14": 39,
+    "ukpga/2011/16": 380,
+    "ukpga/2011/18": 13,
+    "ukpga/2011/19": 470,
+    "ukpga/2011/2": 4,
+    "ukpga/2011/20": 3279,
+    "ukpga/2011/21": 1205,
+    "ukpga/2011/23": 142,
+    "ukpga/2011/24": 10,
+    "ukpga/2011/25": 948,
+    "ukpga/2011/3": 11,
+    "ukpga/2011/4": 233,
+    "ukpga/2011/5": 541,
+    "ukpga/2011/6": 12,
+    "ukpga/2012/10": 2316,
+    "ukpga/2012/11": 254,
+    "ukpga/2012/14": 1927,
+    "ukpga/2012/17": 4,
+    "ukpga/2012/19": 99,
+    "ukpga/2012/20": 1,
+    "ukpga/2012/21": 114,
+    "ukpga/2012/23": 24,
+    "ukpga/2012/3": 9,
+    "ukpga/2012/4": 15,
+    "ukpga/2012/5": 1672,
+    "ukpga/2012/7": 3652,
+    "ukpga/2012/9": 1388,
+    "ukpga/2013/10": 14,
+    "ukpga/2013/13": 2,
+    "ukpga/2013/15": 230,
+    "ukpga/2013/16": 24,
+    "ukpga/2013/17": 36,
+    "ukpga/2013/18": 17,
+    "ukpga/2013/2": 11,
+    "ukpga/2013/21": 9,
+    "ukpga/2013/22": 4447,
+    "ukpga/2013/23": 52,
+    "ukpga/2013/24": 401,
+    "ukpga/2013/25": 765,
+    "ukpga/2013/26": 26,
+    "ukpga/2013/27": 202,
+    "ukpga/2013/29": 64,
+    "ukpga/2013/3": 70,
+    "ukpga/2013/30": 381,
+    "ukpga/2013/32": 2208,
+    "ukpga/2013/33": 2266,
+    "ukpga/2013/5": 55,
+    "ukpga/2013/6": 401,
+    "ukpga/2013/7": 49,
+    "ukpga/2013/8": 48,
+    "ukpga/2013/9": 8,
+    "ukpga/2014/1": 86,
+    "ukpga/2014/10": 5,
+    "ukpga/2014/11": 332,
+    "ukpga/2014/12": 2439,
+    "ukpga/2014/13": 239,
+    "ukpga/2014/14": 2176,
+    "ukpga/2014/16": 101,
+    "ukpga/2014/17": 32,
+    "ukpga/2014/18": 197,
+    "ukpga/2014/19": 1566,
+    "ukpga/2014/2": 2483,
+    "ukpga/2014/20": 561,
+    "ukpga/2014/21": 1826,
+    "ukpga/2014/22": 1738,
+    "ukpga/2014/23": 2674,
+    "ukpga/2014/24": 68,
+    "ukpga/2014/25": 65,
+    "ukpga/2014/26": 318,
+    "ukpga/2014/27": 88,
+    "ukpga/2014/28": 894,
+    "ukpga/2014/29": 405,
+    "ukpga/2014/3": 10,
+    "ukpga/2014/30": 475,
+    "ukpga/2014/4": 289,
+    "ukpga/2014/5": 103,
+    "ukpga/2014/6": 2941,
+    "ukpga/2014/7": 175,
+    "ukpga/2014/8": 2,
+    "ukpga/2014/9": 10,
+    "ukpga/2015/1": 81,
+    "ukpga/2015/10": 50,
+    "ukpga/2015/11": 301,
+    "ukpga/2015/13": 39,
+    "ukpga/2015/15": 623,
+    "ukpga/2015/16": 3,
+    "ukpga/2015/17": 158,
+    "ukpga/2015/18": 13,
+    "ukpga/2015/19": 113,
+    "ukpga/2015/2": 1625,
+    "ukpga/2015/20": 2536,
+    "ukpga/2015/21": 116,
+    "ukpga/2015/24": 28,
+    "ukpga/2015/25": 1076,
+    "ukpga/2015/26": 2149,
+    "ukpga/2015/28": 55,
+    "ukpga/2015/3": 4,
+    "ukpga/2015/30": 569,
+    "ukpga/2015/31": 57,
+    "ukpga/2015/33": 995,
+    "ukpga/2015/36": 793,
+    "ukpga/2015/37": 10,
+    "ukpga/2015/4": 271,
+    "ukpga/2015/5": 284,
+    "ukpga/2015/6": 1042,
+    "ukpga/2015/7": 1497,
+    "ukpga/2015/8": 1015,
+    "ukpga/2015/9": 689,
+    "ukpga/2016/1": 336,
+    "ukpga/2016/10": 105,
+    "ukpga/2016/11": 841,
+    "ukpga/2016/12": 475,
+    "ukpga/2016/13": 96,
+    "ukpga/2016/14": 662,
+    "ukpga/2016/15": 182,
+    "ukpga/2016/16": 39,
+    "ukpga/2016/19": 1774,
+    "ukpga/2016/2": 1044,
+    "ukpga/2016/20": 848,
+    "ukpga/2016/21": 179,
+    "ukpga/2016/22": 1755,
+    "ukpga/2016/23": 57,
+    "ukpga/2016/24": 18,
+    "ukpga/2016/25": 1412,
+    "ukpga/2016/3": 56,
+    "ukpga/2016/4": 50,
+    "ukpga/2016/5": 1,
+    "ukpga/2016/6": 17,
+    "ukpga/2016/7": 481,
+    "ukpga/2016/8": 159,
+    "ukpga/2016/9": 37,
+    "ukpga/2017/1": 44,
+    "ukpga/2017/10": 973,
+    "ukpga/2017/12": 1,
+    "ukpga/2017/14": 53,
+    "ukpga/2017/15": 6,
+    "ukpga/2017/16": 365,
+    "ukpga/2017/17": 725,
+    "ukpga/2017/18": 20,
+    "ukpga/2017/19": 144,
+    "ukpga/2017/2": 518,
+    "ukpga/2017/20": 251,
+    "ukpga/2017/21": 239,
+    "ukpga/2017/22": 529,
+    "ukpga/2017/23": 79,
+    "ukpga/2017/24": 5,
+    "ukpga/2017/26": 1,
+    "ukpga/2017/27": 274,
+    "ukpga/2017/28": 18,
+    "ukpga/2017/29": 1639,
+    "ukpga/2017/3": 2635,
+    "ukpga/2017/30": 1661,
+    "ukpga/2017/31": 57,
+    "ukpga/2017/32": 280,
+    "ukpga/2017/33": 20,
+    "ukpga/2017/34": 37,
+    "ukpga/2017/35": 12,
+    "ukpga/2017/4": 817,
+    "ukpga/2017/6": 1134,
+    "ukpga/2017/8": 76,
+    "ukpga/2017/9": 4,
+    "ukpga/2018/1": 71,
+    "ukpga/2018/10": 201,
+    "ukpga/2018/11": 4,
+    "ukpga/2018/12": 1337,
+    "ukpga/2018/13": 374,
+    "ukpga/2018/14": 138,
+    "ukpga/2018/15": 44,
+    "ukpga/2018/16": 2182,
+    "ukpga/2018/17": 57,
+    "ukpga/2018/18": 83,
+    "ukpga/2018/19": 255,
+    "ukpga/2018/20": 35,
+    "ukpga/2018/21": 30,
+    "ukpga/2018/22": 30,
+    "ukpga/2018/23": 23,
+    "ukpga/2018/24": 116,
+    "ukpga/2018/25": 15,
+    "ukpga/2018/26": 9,
+    "ukpga/2018/27": 58,
+    "ukpga/2018/28": 68,
+    "ukpga/2018/29": 130,
+    "ukpga/2018/3": 344,
+    "ukpga/2018/30": 389,
+    "ukpga/2018/32": 26,
+    "ukpga/2018/33": 113,
+    "ukpga/2018/4": 53,
+    "ukpga/2018/5": 1353,
+    "ukpga/2018/6": 18,
+    "ukpga/2018/7": 18,
+    "ukpga/2018/8": 48,
+    "ukpga/2018/9": 21,
+    "ukpga/2019/1": 695,
+    "ukpga/2019/11": 46,
+    "ukpga/2019/13": 20,
+    "ukpga/2019/14": 103,
+    "ukpga/2019/16": 14,
+    "ukpga/2019/17": 707,
+    "ukpga/2019/18": 72,
+    "ukpga/2019/19": 9,
+    "ukpga/2019/21": 57,
+    "ukpga/2019/22": 50,
+    "ukpga/2019/23": 34,
+    "ukpga/2019/26": 38,
+    "ukpga/2019/27": 589,
+    "ukpga/2019/29": 10,
+    "ukpga/2019/3": 1297,
+    "ukpga/2019/30": 34,
+    "ukpga/2019/31": 420,
+    "ukpga/2019/4": 135,
+    "ukpga/2019/5": 265,
+    "ukpga/2019/6": 55,
+    "ukpga/2019/7": 10,
+    "ukpga/2019/8": 24,
+    "ukpga/2019/9": 155,
+    "ukpga/2020/1": 979,
+    "ukpga/2020/10": 527,
+    "ukpga/2020/11": 301,
+    "ukpga/2020/12": 2038,
+    "ukpga/2020/13": 58,
+    "ukpga/2020/14": 523,
+    "ukpga/2020/15": 30,
+    "ukpga/2020/16": 109,
+    "ukpga/2020/17": 4157,
+    "ukpga/2020/18": 76,
+    "ukpga/2020/2": 203,
+    "ukpga/2020/20": 58,
+    "ukpga/2020/21": 1623,
+    "ukpga/2020/22": 2248,
+    "ukpga/2020/24": 110,
+    "ukpga/2020/25": 103,
+    "ukpga/2020/26": 270,
+    "ukpga/2020/27": 959,
+    "ukpga/2020/28": 60,
+    "ukpga/2020/29": 1062,
+    "ukpga/2020/3": 4,
+    "ukpga/2020/4": 35,
+    "ukpga/2020/6": 5,
+    "ukpga/2020/7": 725,
+    "ukpga/2020/9": 852,
+    "ukpga/2021/1": 2543,
+    "ukpga/2021/10": 55,
+    "ukpga/2021/11": 906,
+    "ukpga/2021/12": 353,
+    "ukpga/2021/13": 17,
+    "ukpga/2021/14": 122,
+    "ukpga/2021/17": 756,
+    "ukpga/2021/18": 54,
+    "ukpga/2021/22": 619,
+    "ukpga/2021/23": 196,
+    "ukpga/2021/25": 848,
+    "ukpga/2021/26": 902,
+    "ukpga/2021/28": 83,
+    "ukpga/2021/3": 655,
+    "ukpga/2021/30": 1077,
+    "ukpga/2021/31": 56,
+    "ukpga/2021/34": 44,
+    "ukpga/2021/35": 504,
+    "ukpga/2021/4": 111,
+    "ukpga/2021/7": 48,
+    "ukpga/2021/8": 2,
+    "ukpga/2022/1": 298,
+    "ukpga/2022/10": 1250,
+    "ukpga/2022/11": 98,
+    "ukpga/2022/12": 520,
+    "ukpga/2022/14": 62,
+    "ukpga/2022/15": 33,
+    "ukpga/2022/16": 35,
+    "ukpga/2022/18": 59,
+    "ukpga/2022/19": 3,
+    "ukpga/2022/20": 63,
+    "ukpga/2022/21": 179,
+    "ukpga/2022/23": 951,
+    "ukpga/2022/26": 87,
+    "ukpga/2022/28": 17,
+    "ukpga/2022/3": 318,
+    "ukpga/2022/30": 1587,
+    "ukpga/2022/31": 2578,
+    "ukpga/2022/32": 2833,
+    "ukpga/2022/33": 84,
+    "ukpga/2022/34": 60,
+    "ukpga/2022/35": 850,
+    "ukpga/2022/36": 980,
+    "ukpga/2022/37": 844,
+    "ukpga/2022/39": 61,
+    "ukpga/2022/4": 256,
+    "ukpga/2022/40": 392,
+    "ukpga/2022/41": 23,
+    "ukpga/2022/43": 88,
+    "ukpga/2022/44": 743,
+    "ukpga/2022/45": 41,
+    "ukpga/2022/46": 171,
+    "ukpga/2022/48": 108,
+    "ukpga/2022/5": 483,
+    "ukpga/2022/6": 333,
+    "ukpga/2022/7": 1907,
+    "ukpga/2022/8": 56,
+    "ukpga/2022/9": 141,
+    "ukpga/2023/1": 4,
+    "ukpga/2023/13": 30,
+    "ukpga/2023/14": 1,
+    "ukpga/2023/15": 210,
+    "ukpga/2023/16": 121,
+    "ukpga/2023/18": 30,
+    "ukpga/2023/2": 3,
+    "ukpga/2023/20": 132,
+    "ukpga/2023/22": 97,
+    "ukpga/2023/24": 32,
+    "ukpga/2023/28": 540,
+    "ukpga/2023/29": 123,
+    "ukpga/2023/3": 2,
+    "ukpga/2023/32": 236,
+    "ukpga/2023/35": 7,
+    "ukpga/2023/36": 512,
+    "ukpga/2023/37": 1026,
+    "ukpga/2023/39": 39,
+    "ukpga/2023/40": 37,
+    "ukpga/2023/41": 1385,
+    "ukpga/2023/42": 40,
+    "ukpga/2023/43": 4,
+    "ukpga/2023/44": 8,
+    "ukpga/2023/46": 66,
+    "ukpga/2023/47": 3,
+    "ukpga/2023/48": 27,
+    "ukpga/2023/49": 5,
+    "ukpga/2023/50": 516,
+    "ukpga/2023/52": 387,
+    "ukpga/2023/53": 260,
+    "ukpga/2023/54": 440,
+    "ukpga/2023/55": 4031,
+    "ukpga/2023/56": 1615,
+    "ukpga/2023/57": 76,
+    "ukpga/2023/6": 550,
+    "ukpga/2023/8": 385,
+    "ukpga/2023/9": 131,
+    "ukpga/2024/10": 1391,
+    "ukpga/2024/11": 79,
+    "ukpga/2024/12": 40,
+    "ukpga/2024/13": 758,
+    "ukpga/2024/15": 854,
+    "ukpga/2024/16": 59,
+    "ukpga/2024/21": 750,
+    "ukpga/2024/22": 2603,
+    "ukpga/2024/24": 5,
+    "ukpga/2024/3": 250,
+    "ukpga/2024/6": 6,
+    "ukpga/2024/8": 5,
+    "ukpga/2024/9": 275,
+    "ukpga/2025/10": 765,
+    "ukpga/2025/11": 19,
+    "ukpga/2025/12": 44,
+    "ukpga/2025/14": 161,
+    "ukpga/2025/15": 5,
+    "ukpga/2025/18": 647,
+    "ukpga/2025/20": 3,
+    "ukpga/2025/21": 1843,
+    "ukpga/2025/22": 168,
+    "ukpga/2025/23": 138,
+    "ukpga/2025/24": 43,
+    "ukpga/2025/26": 1881,
+    "ukpga/2025/27": 1,
+    "ukpga/2025/28": 331,
+    "ukpga/2025/30": 148,
+    "ukpga/2025/31": 491,
+    "ukpga/2025/33": 606,
+    "ukpga/2025/34": 1356,
+    "ukpga/2025/36": 2597,
+    "ukpga/2025/4": 86,
+    "ukpga/2025/5": 9,
+    "ukpga/2025/8": 401
+  },
+  "dependencies": {
+    "audit/territory_reopenings.json": "7dc13b3f93ec98a17c88c4a544c7581b9fb30e2e10c183a1e7fc7081a6a8bc59",
+    "audit/territory_reopenings.py": "bbcd8b47aa6f0cb5fc7adc964d988194374332557d33da99b1e896faa1101a29",
+    "audit/amendment_extent_rules.json": "33083c6a3c7010cc746cb3dee035267bc21fd5a82af4e61c9311f5ebfe6b479c",
+    "audit/amendment_targets.py": "aead5ae2b02a2b4fd21619d79bf310983e66731d82c5b815672fc72813d92e7a",
+    "audit/investigatory_powers_2016.py": "dd782164923323abe5e25e95a082b0a83942b29bf63e74675b9a71a89d8be25b",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/enactment_names.json": "30ced998c4a630a8a8fd1af29fc34a1b2067239da51b2e05db7f4e812b486b39",
+    "audit/amendment_target_sources.json": "de41f7b652d95641fae3adbe0b9e83d755bea9cdb5fbb3a4619a62b7e50468bf",
+    "results/2026-12-11/territory-reviews/coverage.json": "829734b75900b4d7750f766a613d21d961a071df88333c90ace345710e2652dd",
+    "results/2026-12-11/territory-reviews/Checked.lean": "2fff093691d3af55a28cea5cc13af65c334f382f1b1665c40d8b2a53771e8e8b",
+    "results/2026-12-11/territory-reviews/REPORT.md": "165fcb7c7979a0595cc10aca314151a7b1ec565f3db06a2317a3f9251697b800",
+    "results/2026-12-11/territory-reviews/index.html": "ef6322aae23892449f0667f878817ffeea3476659ad415a62c829401d7e7ad77",
+    "results/2026-12-11/territory-reviews/profiles.json.gz": "d189cc4e45d70dc570ec1777c3867d6eccfc3d21a17bfed0a6aab871a20f4179",
+    "results/2026-12-11/primary-2010/provision-assessment/lifecycle.jsonl.gz": "6b0143ef647d3dafc6c77419a5d0fb3b15c34cc8e374680dd58a66fde780f208",
+    "results/2026-12-11/primary-2011/provision-assessment/lifecycle.jsonl.gz": "c36941f1685bafbb83dc4d54688d2b3717b86ecd4daec9b96f4b11771c7c4889",
+    "results/2026-12-11/primary-2012/provision-assessment/lifecycle.jsonl.gz": "a872d98afe2f01a43ef9c82aef63c90cc133d4814dad519ea33e0eadbcb453a1",
+    "results/2026-12-11/primary-2013/provision-assessment/lifecycle.jsonl.gz": "8a1ba806df830c4ea29fd41fd8eb1d18304512f63f3798c610d1d5a537614f0d",
+    "results/2026-12-11/primary-2014/provision-assessment/lifecycle.jsonl.gz": "89fc7a0686992f4a179758d4449d28e8fcbed4ab7eedd82dd0b2c7efcb6dd6fb",
+    "results/2026-12-11/primary-2015/provision-assessment/lifecycle.jsonl.gz": "f732c2453c60d5636655e9746458c8687cef2b50d665cc54e6eeebd74d0ef33a",
+    "results/2026-12-11/primary-2016/provision-assessment/lifecycle.jsonl.gz": "78ebac0125513432565c77522074ab78bc8acf18ce8baec135c1d8f12aea62f8",
+    "results/2026-12-11/primary-2017/lifecycle.jsonl.gz": "8819acfb312ac0ebd8250a89cfb6c27ca898ad1cc9c4439f449627b8ba617b15",
+    "results/2026-12-11/primary-2018/lifecycle.jsonl.gz": "4f079396ace0ef658695c13e82dd148b13484cc596d5bd393966138af79311a0",
+    "results/2026-12-11/primary-2019/lifecycle.jsonl.gz": "eea60958feaa8b849d4ad0ace84d47fa273b27594687d1167f35629c98ca01c3",
+    "results/2026-12-11/primary-2020/lifecycle.jsonl.gz": "856f3ae282b9a3f96d2c4340e58f08ed93e2d13e692b14bd66607b110d038fc1",
+    "results/2026-12-11/primary-2021/lifecycle.jsonl.gz": "3cfc2ff104a34090e9b9d8f57ca8521fa8e83c2f16c94ccb1216e51f8b0f245a",
+    "results/2026-12-11/primary-2022/lifecycle.jsonl.gz": "265ec154a59c2db6591e38f379661c50371822fb9cf64517e197a29cf4f19e0d",
+    "results/2026-12-11/primary-2023/lifecycle.jsonl.gz": "144046c57d11dbaa29c23e8cb12907e2790efa2d974f7bb42d080eef2ffb9db0",
+    "results/2026-12-11/primary-2024/lifecycle.jsonl.gz": "7813d37113b8b80cf2eec076049ca74962743584ede9540e793c0d07fdf911c0",
+    "results/2026-12-11/primary-2025/lifecycle.jsonl.gz": "8b8a8f130958be4bed9e4ae94a5a5eeab353e351dea647c883d3a9a0c601cf3e"
+  },
+  "reopened": 86952,
+  "reopened_addresses": 29470,
+  "reopened_ordinary": {
+    "laterEffectNeedsReview": 78393,
+    "startedWithNoApplicableEndingLocated": 8399,
+    "endedUnderReviewedRule": 160
+  },
+  "held_addresses": 74525,
+  "reopened_by_act": {
+    "mwa/2011/1": 48,
+    "ukpga/2010/10": 105,
+    "ukpga/2010/11": 20,
+    "ukpga/2010/23": 78,
+    "ukpga/2010/25": 1138,
+    "ukpga/2010/26": 12,
+    "ukpga/2010/32": 64,
+    "ukpga/2010/4": 6397,
+    "ukpga/2010/40": 245,
+    "ukpga/2010/8": 2394,
+    "ukpga/2011/1": 367,
+    "ukpga/2011/13": 2930,
+    "ukpga/2011/14": 156,
+    "ukpga/2011/16": 767,
+    "ukpga/2011/19": 1592,
+    "ukpga/2011/20": 3472,
+    "ukpga/2011/21": 2385,
+    "ukpga/2011/24": 18,
+    "ukpga/2011/25": 518,
+    "ukpga/2011/3": 44,
+    "ukpga/2011/4": 100,
+    "ukpga/2011/5": 1955,
+    "ukpga/2011/6": 24,
+    "ukpga/2012/10": 2409,
+    "ukpga/2012/19": 264,
+    "ukpga/2012/4": 30,
+    "ukpga/2012/5": 388,
+    "ukpga/2012/7": 5057,
+    "ukpga/2012/9": 628,
+    "ukpga/2013/2": 44,
+    "ukpga/2013/21": 9,
+    "ukpga/2013/22": 9535,
+    "ukpga/2013/23": 152,
+    "ukpga/2013/24": 803,
+    "ukpga/2013/25": 84,
+    "ukpga/2013/27": 164,
+    "ukpga/2013/3": 88,
+    "ukpga/2013/30": 82,
+    "ukpga/2013/33": 22,
+    "ukpga/2013/6": 251,
+    "ukpga/2013/8": 64,
+    "ukpga/2014/1": 188,
+    "ukpga/2014/11": 704,
+    "ukpga/2014/12": 34,
+    "ukpga/2014/13": 224,
+    "ukpga/2014/19": 154,
+    "ukpga/2014/2": 70,
+    "ukpga/2014/20": 224,
+    "ukpga/2014/21": 286,
+    "ukpga/2014/22": 188,
+    "ukpga/2014/23": 296,
+    "ukpga/2014/28": 58,
+    "ukpga/2014/29": 44,
+    "ukpga/2014/4": 156,
+    "ukpga/2014/6": 284,
+    "ukpga/2014/7": 36,
+    "ukpga/2015/15": 26,
+    "ukpga/2015/2": 330,
+    "ukpga/2015/20": 1867,
+    "ukpga/2015/25": 36,
+    "ukpga/2015/26": 1251,
+    "ukpga/2015/30": 66,
+    "ukpga/2015/5": 16,
+    "ukpga/2015/7": 853,
+    "ukpga/2015/8": 208,
+    "ukpga/2015/9": 620,
+    "ukpga/2016/12": 340,
+    "ukpga/2016/14": 859,
+    "ukpga/2016/15": 79,
+    "ukpga/2016/19": 2679,
+    "ukpga/2016/2": 28,
+    "ukpga/2016/20": 1540,
+    "ukpga/2016/22": 334,
+    "ukpga/2016/25": 730,
+    "ukpga/2017/16": 439,
+    "ukpga/2017/19": 190,
+    "ukpga/2017/22": 115,
+    "ukpga/2017/26": 4,
+    "ukpga/2017/29": 28,
+    "ukpga/2018/12": 45,
+    "ukpga/2018/15": 32,
+    "ukpga/2018/33": 92,
+    "ukpga/2018/5": 28,
+    "ukpga/2020/1": 96,
+    "ukpga/2020/12": 4,
+    "ukpga/2020/17": 3468,
+    "ukpga/2020/18": 12,
+    "ukpga/2020/22": 94,
+    "ukpga/2020/29": 80,
+    "ukpga/2021/1": 190,
+    "ukpga/2021/10": 80,
+    "ukpga/2021/11": 532,
+    "ukpga/2021/17": 77,
+    "ukpga/2021/25": 4,
+    "ukpga/2021/30": 864,
+    "ukpga/2021/4": 8,
+    "ukpga/2022/10": 270,
+    "ukpga/2022/11": 366,
+    "ukpga/2022/28": 34,
+    "ukpga/2022/31": 170,
+    "ukpga/2022/32": 2444,
+    "ukpga/2022/35": 426,
+    "ukpga/2022/36": 556,
+    "ukpga/2022/37": 2395,
+    "ukpga/2022/46": 388,
+    "ukpga/2022/7": 237,
+    "ukpga/2023/15": 34,
+    "ukpga/2023/16": 62,
+    "ukpga/2023/28": 1093,
+    "ukpga/2023/32": 429,
+    "ukpga/2023/36": 72,
+    "ukpga/2023/37": 160,
+    "ukpga/2023/41": 18,
+    "ukpga/2023/47": 6,
+    "ukpga/2023/49": 15,
+    "ukpga/2023/52": 850,
+    "ukpga/2023/55": 1206,
+    "ukpga/2023/56": 2644,
+    "ukpga/2024/15": 1738,
+    "ukpga/2024/8": 4,
+    "ukpga/2024/9": 1066,
+    "ukpga/2025/14": 336,
+    "ukpga/2025/18": 288,
+    "ukpga/2025/21": 16,
+    "ukpga/2025/23": 539,
+    "ukpga/2025/26": 165,
+    "ukpga/2025/28": 231,
+    "ukpga/2025/31": 568,
+    "ukpga/2025/33": 136,
+    "ukpga/2025/34": 612,
+    "ukpga/2025/36": 1179,
+    "ukpga/2025/4": 6
+  },
+  "rule_acts": 162,
+  "review_dated_held": {
+    "conflict": 4,
+    "digital": 4820,
+    "energy": 2270,
+    "enterprise": 9685,
+    "first": 1405,
+    "localism": 1,
+    "second": 1654,
+    "security": 40
+  },
+  "enacted_captures": {
+    "mwa/2011/1": "f4143fc52662ee763a38aea26ae23fbe0f30438c51dd44ea1faf3f74b36ee5df",
+    "ukcm/2021/2": "cb37485045993846e9adf231e9aee230870556390532690db2e981cb4a793ec5",
+    "ukpga/2010/10": "1eaf44c700ce2a432475353a715c9feb3822822e0854329f1c4908ec7d8ee020",
+    "ukpga/2010/11": "fef936180f521d704537c0223d2cde13eb97616c25ca5d7bbd275503f922936a",
+    "ukpga/2010/23": "630115cc38b4f2af75538276d58af6550eac0d7dfac93cca7e91eb360e4351a0",
+    "ukpga/2010/25": "11376b17b3ebd74728cf299f03661a7e84f32c652475000b6520cee6a1e5a7d9",
+    "ukpga/2010/26": "a4aa38b82a49170ffb8e4d387f87af1593441db0548d446c667a3d066fffc465",
+    "ukpga/2010/29": "4d6b7cde5121f86879028484d6dcf4adc79bbb0422b5c99a5becbd3a00d07a5c",
+    "ukpga/2010/32": "a1c56e549186e0943e45ef7267d8a7a08295966f08f8a6a71e68e6241e6f3550",
+    "ukpga/2010/4": "a1a2faba7ab14fef7f1350c6d07c1ca992c29703356c484bc2977f24be84a7b7",
+    "ukpga/2010/40": "0cef7dae948dcbfc86ea7a0ea82fae93827c42f38d4194342960e359835002b9",
+    "ukpga/2010/8": "cf8d0fb8fcbe83d2b424aaa0027be123bfae9fa4ae2b1032111a13fd054494fb",
+    "ukpga/2011/1": "f0abee8b01f5ae97b1c7af36c66484a65480e9cc80ea5d7c98afcb261e5ab3d3",
+    "ukpga/2011/13": "3f37050c743ee0a95a59f57d03729432dafeb8c94a8c9f14bc73af478e9eadba",
+    "ukpga/2011/14": "71d1e799a34ff96e067b0ffd3211a2cc1efe5fdf2114ca93b0702c60ff4b1d25",
+    "ukpga/2011/16": "f528a8b74d410a0e9f6d024c238eaeaf8b184988933a0064b2490fc272706df5",
+    "ukpga/2011/19": "2e4a902ba3aa5da2e854e5f5536d5b7b2224060726dd29f5354a19a088e49986",
+    "ukpga/2011/20": "068a18a1995ec031f62b8765e5b1a02c80f48d59c16a45b174e3b0acd24382d9",
+    "ukpga/2011/21": "08bf75039101a7bfb23116a770fa09b9f09d5cbe8be91a474a2ef9748f85c06d",
+    "ukpga/2011/24": "e6fdbd8474c495bdb744284850762416ed91c3948132e013d4a1c0d9820c12b5",
+    "ukpga/2011/25": "d4552043e5cf3500c20e68d0d522a343b5ce677979b4c3b17fadf6cb5936a8e1",
+    "ukpga/2011/3": "0483e00c0d9e35ef0d6c747be03c7cf59ee08ec5be4b3af5e7ed00c63b6d1fa0",
+    "ukpga/2011/4": "3413c9eac222b11761cdec0a5b740549b0ed8e279bfa449f8182a4eafc904646",
+    "ukpga/2011/5": "f8a6d91f9c393af219c69246227ca8154e0ffa9f65f3229f23bd2b49ca467dde",
+    "ukpga/2011/6": "b471937d5165fda1d15381ed356c7375a99d23626d9dee485acc9ed9c596d26c",
+    "ukpga/2012/10": "f7df0726b231d61484ec4b8057fed9da7a8daec38549b6fbe91191f7828e1f84",
+    "ukpga/2012/19": "55708bf29f74be431eb6513a2d57757ec29086f5faa0a83381761cbe86de6444",
+    "ukpga/2012/4": "c9856f5cf326be9366bbd2ccb51d9aebc4c89d320e8812cb76daef4f68f7a43e",
+    "ukpga/2012/5": "6f9812be4dc18b236694ff300eba782626266d739a9c1ad27bbe0d20ccdf7bdf",
+    "ukpga/2012/7": "8c53be865243369a194035886c68fb67b0264e447d821793f2786aed29cdb89b",
+    "ukpga/2012/9": "2faceba1c80a61d773f32dbbe2eb06e28b65578df5452847e3087c8dd0f753a6",
+    "ukpga/2013/2": "2fa8b55c9bac330dc8deb1f54e1a725a1c42737604865b42e8b5f58833b888a5",
+    "ukpga/2013/21": "90204c9d46e9133d5cce7e2e8d4c87812cd7dcfe8c24d0fe33e792c1a06397f9",
+    "ukpga/2013/22": "cbc2e3aa92cea8660c45f921f7add3ffa9c8083af2b4000dca1a6c59405d2643",
+    "ukpga/2013/23": "089e292caa9b9be33f157e931946433664006975eb4227d85cf6116b4cdf0b9c",
+    "ukpga/2013/24": "04551daf38cbaa042ea84c92ce05f61c0201290a4f45a818868270f5a10ea3c9",
+    "ukpga/2013/25": "d7b9ee66ce94016b811a7888a7db1056f860b190cdcb1429f55f4bd4fe09fe63",
+    "ukpga/2013/27": "7ede3e3c5ebae22473b715b53c7e457c88d35e0742c6c73ba064b88405f0059f",
+    "ukpga/2013/3": "b0487547072884978b7a3acb6d4e363eb4b7589bce6626cf1e4a6d6e5299b5ca",
+    "ukpga/2013/30": "ebf9e39baf8e543c3548e5e0b2e1b698d19de7d34251db48599108f403a8ef89",
+    "ukpga/2013/32": "4bb805062fa7db87c26318b6723f4392014c80181ca0a1a7a03767983c607945",
+    "ukpga/2013/33": "d692bedd4ad87323a6e28ee47c206e63d5280454bb234c61a5ad8ba6f2e6a0c8",
+    "ukpga/2013/6": "108b0f940443d9616417788893044a462d1c98c6a2e4d3b84b8ca3a9925aa287",
+    "ukpga/2013/7": "fa4bd30a363927cca9a4a3dcb39e05fb27df79fa59e02b6c072d044591b1fe54",
+    "ukpga/2013/8": "767480d2bffb16a1e58b5b76461ee714e227ea604e29eef2d6fffbd032bd3f9e",
+    "ukpga/2014/1": "df8bd0f5e324292af5cce4da68a7354998444d2c7b83c669c9118e8f3c686fa8",
+    "ukpga/2014/11": "82f1541e80c23477f09286b31c3957870d2837b01f24ad9ee63108550a94a8f3",
+    "ukpga/2014/12": "94bbec29249dd42484c5bc3dd77315f94f8d4c505fcec4b903b6ac3567b4f40c",
+    "ukpga/2014/13": "401167c50e742a3a130d64d050a4d802437590cf6ca822471643fac6ce102360",
+    "ukpga/2014/14": "0d3e0a636dd21601d6a15ee1b3f34701c64c937a8068cefb794b435d3b2737b6",
+    "ukpga/2014/18": "88c5c33622721c3c699b4ee37016db289600ccfbbfb62d6b63cb99c485a54aef",
+    "ukpga/2014/19": "fcfdea47e6ac82787a49a1064aefa132d297b76f334b0142adb194e958a9286e",
+    "ukpga/2014/2": "6352e97b2cc226fac302097dd348663d74c5016494c62708d023b01ff310bb36",
+    "ukpga/2014/20": "eab2ad4f2b9fa9c2a6d61dedf3ad3dd9cbaaf8d7c207ec02b9a63efa0d4d910d",
+    "ukpga/2014/21": "212bb1814489abcd7fdb5df58988b0e2cd21f5befef69bb86bd382c0c43209ca",
+    "ukpga/2014/22": "55b8ff51a9f40522f62ab622336a5905171a1fdbca1337dfcef95f7c3bba5359",
+    "ukpga/2014/23": "7e7bafc7904494617de1037035a663392ee2387894394554abfeaf432897c6d9",
+    "ukpga/2014/28": "7a4e46dfaebe88cceb336f5ce4e3531eae8d62673dc833ebe014d27c62f802a1",
+    "ukpga/2014/29": "3f070204f43ff1fe33c5a6861eb72479d64b12dca45130f5345bfc97e77ca554",
+    "ukpga/2014/4": "f182561f3f3d7217e6929c1af0f277575c46151cbb9598311d3658798db3a561",
+    "ukpga/2014/6": "1f1299faaf728573ae8a4d6732ae817f38348ab6354b7a3577cba22da9e49b32",
+    "ukpga/2014/7": "7264593629fbf5c0d02f8d8734119f0e0e40ae998047c7b8e0cf6eeb92f7ffb9",
+    "ukpga/2015/15": "55dc94ec724427fc68008f140df052c5986277417d51ebbe49d70c5f649db991",
+    "ukpga/2015/19": "de856ebae2f4b1d61744d8a63e25e5000d0d35332167fabeff07adddb29edb2c",
+    "ukpga/2015/2": "27dd4668624692ae8c8bdc96ab72e32bb1ccb23e9531b51ce1f3a7f6bc6a1288",
+    "ukpga/2015/20": "489d0442721b5cfeff2d25ca79db5819d6b6d2a1a265fb5dbd81591088f910dd",
+    "ukpga/2015/25": "31cb07c95ac27b767537b0e9e91becafeae57d891efa1a821697e951caf6afa0",
+    "ukpga/2015/26": "da5239a6c2a81667e681f4ab01a6ada344bc1fcc891652823a61d3af87b60600",
+    "ukpga/2015/30": "88031dd753c40f999de49e74df3ab8d11966d06837a2e1bc404fc88b47742e7c",
+    "ukpga/2015/5": "06fbdb39c4c8a0a49f2f98817e8c99d015dc20384d74c6225fb6bd20aa5e356c",
+    "ukpga/2015/7": "cdfaf68fdf1a68482a84101cffc658c645b710163725a2bf3388a05ebf6458ba",
+    "ukpga/2015/8": "db6d9d1093fe8010ae5c2dba1ed05fa5d2f04e98013d0ce877688dc3a6459aa9",
+    "ukpga/2015/9": "940d2c94e05dfaeab60a2bb722351da91a9ea38a2ac6989e1c25e743dd7a671c",
+    "ukpga/2016/12": "d0fa520efe250f664e21f6145be08daf83cf9ec1ab33b996f2ee8e1ba9ec2804",
+    "ukpga/2016/14": "bd1dd318006b1601bec61608d9d423af101aa26452a221d980bf980da4796ea7",
+    "ukpga/2016/15": "7c0aeab62442cf5954e842cb99e8f3330c3b501dcf58244a237ad2fa1214e884",
+    "ukpga/2016/19": "84af2e4c208b3eca92b5bbda4b80bab7b8837f8c17142d0ce74a3ecef052bac0",
+    "ukpga/2016/2": "90686c0a6b386ef585a1c3fd5ecc7f5a9db1bd2452f2e5e921f1d1c24525665e",
+    "ukpga/2016/20": "0b531a6f5d5048ba4998beca13f3d8907c2d8634cde3836339c81a5864925e6c",
+    "ukpga/2016/21": "41de40209127d361621ca5ffb20f066e8eb6b3dd5edbac240c5bbfeb1566660e",
+    "ukpga/2016/22": "03af916bdbcf46410f64cbb6604bdc6cb9802380cfb122f7583d5e3ceb1d01a0",
+    "ukpga/2016/25": "63cc4ff596c47b686655fc7b85b765c4a2684808cc1893015dec583d573fe96a",
+    "ukpga/2017/15": "aa60f6cd1837eae96eda92fe1455fb203a3d97b5812a9cfbdf20f9482fd45658",
+    "ukpga/2017/16": "e4ee0986f9b19351148d27d2ea3a9da5880e4854a23b84b63c9f95799a5d5c14",
+    "ukpga/2017/19": "a30a839d4ce6776a0bc803d54019a0515d845ca9b9b8151f2963885c6fda7bbe",
+    "ukpga/2017/22": "9b581a5ff93c9d4035830fb45e87162ad6cc88354b9c57487e0b92fb31f4eda0",
+    "ukpga/2017/26": "aaae1d2a3165f836176f630331af33310c1dfdaa71a4160ff038663391f59634",
+    "ukpga/2017/29": "24551905ab4d3a321e2942ee4dd836796f92beae07e5b442601f64ecdb5a4290",
+    "ukpga/2018/12": "1027f16f371d7b09733f471f6e6b5ac454dcd548e6ba9e447275788ec1c3b5dd",
+    "ukpga/2018/15": "178e2ea1ead622d736dee8fb7dc6c524b9709051046aebd14078cb6212ad983f",
+    "ukpga/2018/16": "3c6f32d69c691209163855a54444d1655e1c3e80cde0e165672994b3c302163c",
+    "ukpga/2018/18": "3cfae9a0a0c280c5694d2aef5755c917980b289c8d6891c7bfbd18ea05c891a1",
+    "ukpga/2018/19": "2d1708e362f2c39b32bc58af61c2a7a1d3b3349c05b697a909a233821bb735ab",
+    "ukpga/2018/24": "555b9cdfa95736489515d9da5248c5735fdaa231c271154d26cfc745a027fb85",
+    "ukpga/2018/33": "e471185fc3c22bb1567f231a9c027c043008879502e1e2fe74f3306739b50979",
+    "ukpga/2018/5": "e94aae4a299ab0ba5faab557dbf9a1a5db46eb27c7daf435fcf0b92b4a78d060",
+    "ukpga/2019/3": "fa1825f5ae3a1030aa4de93369bd4da2b017050c642a44c67e9af90258aa13e2",
+    "ukpga/2020/1": "936b29cfdbc1761029f32545d0894ace21658687514f5201f0a79e6f1e9911c0",
+    "ukpga/2020/11": "6022e353509c22ddce22a1d0f6bfea3f7f760ed476a1b9abc8057044fc13c5c5",
+    "ukpga/2020/12": "8fa4f540b757b4c56952f46bfb54a1b2fc48c666e0641d8f23371b238a6c0911",
+    "ukpga/2020/17": "353d713e577b7e8b2eb612756e0ece0759a3dad08c47f90b3fdaeb39e7d62b58",
+    "ukpga/2020/18": "378c4af8cf0253a7dd9745d3857cff07006cd1695681c0a07fdfceb32f913888",
+    "ukpga/2020/22": "da3b202520435886915f2b32afcc1717c01a7540e82db88746c13123492ee8d8",
+    "ukpga/2020/29": "499e0a42848dc3bc6e1a100b7dc006354baac8b3dca8fe40e2d791f92fdcc7aa",
+    "ukpga/2020/9": "6be1a8d67738a6c19f5ed6f08acd832dafc89f7adf7b3255a1a532b527d703f5",
+    "ukpga/2021/1": "72cd50e45949453cbae858f90b13c4489070227b3c11d72f03d16331ef3899f0",
+    "ukpga/2021/10": "3b3e8c10dfb83b3a4332cd1cea9c52def4ecb800eded90e1ca6dca2fd79ceb4f",
+    "ukpga/2021/11": "a6cedfd74ebccf498a9ee305ac3e622978163fdb494d270173efa82c83197498",
+    "ukpga/2021/14": "51f0c228febfca93089bcc48d854ea4673049f12bb45030687e32a26517c31c9",
+    "ukpga/2021/17": "6ba68033279fc0fd7567953a40fdd39b51bb98667a76350fcec357fe9a729e48",
+    "ukpga/2021/25": "a1415cdae1d6477fa5d180cb48b3094b1bef36b733551f40e82afdcce78c61bb",
+    "ukpga/2021/30": "57c285fea3444e676c960097360b8250b1a288e15af8553c87395699e2202e6a",
+    "ukpga/2021/34": "2daf3c281c2164c8733ceecbd4f369ba7f2ab812277f34c6fd6f1cd517d04b60",
+    "ukpga/2021/35": "15cbdc10c4cdeb40ea942f8caf24159a9bd38e1d42524f8f7356ac8bce48830c",
+    "ukpga/2021/4": "7d792047b14fd8ffce307eb0a4601b385418a9deeb62d3f7a7e1eb4b08e7fd00",
+    "ukpga/2022/10": "5469416726e2c49bc93ad072bf08402b1e03cec1d3ca2e18b5117c23c4af1007",
+    "ukpga/2022/11": "e1b731d87a6f66d0cea5fb769f4b5a02c3d56ef3377980b6b0ad6f1961630f1c",
+    "ukpga/2022/28": "48c662046400c90d633c57ea55cf59357df6037d555812fb28a2d6742a920033",
+    "ukpga/2022/30": "15c4ccb01fae6036580bd65db5cc4e8a216ee74b784fa18e59bfec92f7804729",
+    "ukpga/2022/31": "aa11a93d00eba783efff8951476feb8ad0bd074eb8d45c1b885577bb3f739673",
+    "ukpga/2022/32": "9022bb721cada8d2365b4fcfecd3d77804efe8beda7619cff57e47aa074371da",
+    "ukpga/2022/35": "eac15dd8fbbdfbdc68fa998d2af821e352bed0b6d287ec12cdc7f20aa479ce94",
+    "ukpga/2022/36": "676ad00a802a60c4a9dda64f91febe54bbe88e79d1f29bc51105e25a07306693",
+    "ukpga/2022/37": "d56e5999501d7bf4033efdd2e7f1a76db2bf2be70d8ba8f8a13e1b3b1870ede7",
+    "ukpga/2022/4": "a501f8ada30808d04e0dea6c5ab6ae66436097c501d88c56b99f8afcb5643ce5",
+    "ukpga/2022/44": "fbd7729cfc83e380475ee1258b1d13fd1add6373a12fa9a13c24febae5c4cf48",
+    "ukpga/2022/46": "d786e2ce61a8572d1e0457497f169167b911b74c09b64d5a9894d9327177e9c8",
+    "ukpga/2022/7": "e15bedf915e3d979b43a75203c4a8cf166ec7aa5602df9d17510623a1b1c7c7d",
+    "ukpga/2023/15": "9be990438207f5f93349af3a3f32c483f38012fce9cb4439fdcbc65400e86703",
+    "ukpga/2023/16": "a0fd8b1878515f20d05b584b0c7b572629938c6adec346153872809930ac45ea",
+    "ukpga/2023/18": "3790a3d7b997059d36ff15f3346976f66e95f7c24fbd62594253c110c3fd37f6",
+    "ukpga/2023/20": "a73c77e7919f28ff147bf7ba82f02d464e14c26e97541fa166312508ac6897bd",
+    "ukpga/2023/24": "e3b34491f979ea8ca89b642fadc6b384a5ecdffa0d57c46ab53fc4bc5938bb2c",
+    "ukpga/2023/28": "a91f614def8b40a3d1647c92b91712d066ac332fb2016a2d4a60530671b0d152",
+    "ukpga/2023/32": "6c93972cd23af60603a35f834d182365fdd4ca357128d9bf8f0204f9b757ee28",
+    "ukpga/2023/36": "63665e4745f20aa0dce0bc4e6cf0c869963adad1e585c8d46caed30a7ba6941e",
+    "ukpga/2023/37": "0be595301a7a879f02cdf3b7918ce0f48a5fee0fff4fc23024c7d1812c48405b",
+    "ukpga/2023/41": "f2e2c8cb01005e3416d91d69b93bc8fa480a03bd4a5e3eaa4e7b7fca993f3b92",
+    "ukpga/2023/47": "c8315dfae60feb4c4fcc87db11e99e156239b392130d3e342da64542b8e94434",
+    "ukpga/2023/48": "f418e4e91abae31847eb6ee1c7435b587bd57d0f8e912c2195a8085521598feb",
+    "ukpga/2023/49": "309e909b702370debb8e9bcc3a2b110180eadcff81d720f7ccb7aad16f580998",
+    "ukpga/2023/50": "b2d8aa21289e55b6dd7452d81dfac8d5bb90c29f832a39a1822a8df688a0de29",
+    "ukpga/2023/52": "0505bc8bd267c07392cec6e369ca585ea3a88d16c2089e7ee1ed97f65738fa2f",
+    "ukpga/2023/55": "ad95ea49104bd5d4e38e91baaa2fcd3884dee4b6212d7012a14c5f9427c53999",
+    "ukpga/2023/56": "efdec5c7fef06b48c7ca0d268878839af342cefbd956db339e01ec09cdcb4370",
+    "ukpga/2024/10": "237e41f7aaa09e0ee4aeb98ceb7aa1990b207295d1874e5d652783b9be6c5fe5",
+    "ukpga/2024/11": "cdb951ac148d6a1d9f94042d6bedd1acf1e881468a7f3cf83d8cb5e6449734cb",
+    "ukpga/2024/13": "9bbe9915bce9f71fee2315a7b46177bea95e84d1818d271a078944e5cca5d4eb",
+    "ukpga/2024/15": "61baa8887380a7d0cf46fa58f8bea1fc7d5969b536802e9dde8ff3a4cf541684",
+    "ukpga/2024/8": "93a96791e76ab436e62655b34721b013079375707b8fbe4419ffe0420a3b390a",
+    "ukpga/2024/9": "1177331a597c0944f3e38ba498f0793331ba906ad1a4f7dae4075ab7d9f7451d",
+    "ukpga/2025/14": "ce0b4f5510fe5dab1a8358d24d825597f9da7f1a948d5ce6285064d7691f88f2",
+    "ukpga/2025/18": "1549378b8f727389592a08aebe5c690427bf14164f063bf88b705e3a55325e34",
+    "ukpga/2025/21": "d30066f3eb78142247c28fa6d27dc86a933e50e134052458ea1fa216f1a82d77",
+    "ukpga/2025/23": "8a05303d90bfbaa2f02202faf75466b0777703f82bdd1131636a00e62bd74f99",
+    "ukpga/2025/26": "f7180e31b6c3465f3a6b42a0d61bde11efcb6f3080ae50fc98d8e9996b1eef00",
+    "ukpga/2025/28": "f99ada84c97033d14f2c808abc6aaca35e1c81e040835274643058c28a29e061",
+    "ukpga/2025/31": "7c1ddb73fe0f7605eb8810fa00060034b69b4986b21b28072f1e61ada3c0c31f",
+    "ukpga/2025/33": "05063b815eba72e883b688837bcaa83d464404a8c48b4d7407d389422ba70e16",
+    "ukpga/2025/34": "862aae353dd3d74738a6e9f77dfbaa70beba16905ad679944be896efde6e9951",
+    "ukpga/2025/36": "fb64f0f0b0696f7acdc3f39cf314487827d579f22a5b83e8b6411f4c3cbf196f",
+    "ukpga/2025/4": "3a51d28cee2a9deae8ea310da230be70bc105fece81d4ca2a1ff9eeb91a15941"
+  },
+  "resolved": 0,
+  "earlier_resolved": 398228,
+  "basis": "audit/amendment_extent_rules.json",
+  "confirmed": 8325,
+  "confirmed_addresses": 4382,
+  "reopened_reasons": {
+    "amendedProvisionElsewhere": 2937,
+    "amendedProvisionNotVerified": 84015
+  },
+  "held_readings": {
+    "blockNamesAnother": 839,
+    "earlierNamesAnother": 1201,
+    "extentNotPublished": 37301,
+    "headingUnknown": 7916,
+    "namedUnknown": 3938,
+    "namedUnknownAbove": 1529,
+    "noAmendingWords": 527,
+    "noContext": 372,
+    "noSingleText": 2,
+    "resolved": 9922,
+    "siblingNamesAnother": 4616,
+    "statedException": 6362
+  },
+  "target_listings": {
+    "anaw/2013/3": "93577239650386860c5af31d7589900f00f68594c04098f19fa4505d04ed08fb",
+    "anaw/2014/4": "ff929302c24fba6171e11f738ac591790cef7bb264e3321cae00d3aeada97fcf",
+    "anaw/2014/7": "34193934fc6663c67706b974079348883422a47f3409c006e9ce57576c0eecc0",
+    "anaw/2016/1": "23bb58e8009fa0fe5cdf172dacd2495f121474a22c7a937b1e77c1f5c88562d4",
+    "anaw/2016/2": "6228a7ede1b1ffcd0a7c82a0d7ed5169ab2def9e600b1ecdbcd9a7975cea5743",
+    "anaw/2016/3": "f7b0926a30a5ae61074d5f454ba342c25d28785292055dbbf1045e738922c4a0",
+    "anaw/2017/1": "c7386140cec5c012d6eef8799a1f6f52a3466078e619051df2b659ed62cdabb1",
+    "anaw/2017/3": "dcf0d2cef54f95c3fa9c1ba2cc6a50b9c40722ed2d22de7a5ba6beb4403af440",
+    "anaw/2017/4": "ecb876cc311628eaec010f38efb6d417fa58945b2c4b7d3b674f1e8bfef540d4",
+    "anaw/2018/2": "5929ce93a37b0fcd9db0e23480f09356490bf359a35d91a1d1466afe92d028b0",
+    "anaw/2019/2": "6b563fbcf6f1db585393d27ab44e6100dfdee95ba5f2c4340b4e47b33f6d3598",
+    "anaw/2019/3": "86dae45d50fb7e833ae4f78893a7cbfee0d19fde76de534171d7432128f386cb",
+    "anaw/2019/4": "61ca6f6105584db8d9d9b1412acc1f4b5a67c43f5acf3af485c47800baa28d4b",
+    "apni/1954/23": "07ae07c3cd73957fb5522fcea4915d8e7c1ca84d3c51654a892c5b75db47015f",
+    "apni/1954/33": "c95d681f080ec50464dd93410b3358da0804480afc7ddf45369e125adbc4b144",
+    "apni/1959/15": "6f95626e83a183cb8e8138a88089f201b0e5a8834dbab122ca0af664a941a452",
+    "apni/1959/25": "3c7722a1da00c772fbacc90d402d6b8ebcd67b93480ab248c3e0d0cf69040a73",
+    "apni/1960/2": "18421732bbfe51c44fc4c2b57a83889049f9b0a2fef7296ae33b14dd4b2c733a",
+    "apni/1962/14": "0c37fbd55b96e25e7539a949031a51b0d9ba9dff0f2a80ec273c5c3891e9452d",
+    "apni/1968/29": "a1c1597a559cff47224e909d14bf0783afb82078de5259f4493374f1163b4581",
+    "apni/1970/18": "aa78bfddcaa316f946997e0654226bb880da2eb84f4cff54a4a09a4ec30ea46c",
+    "apni/1970/32": "374b3bb608600d58812447368451aeea2ad62d24ce7343c29efc0c7cc1020275",
+    "apni/1972/9": "6f08f5fdfd03762e79e6ef7b692821887f9171f8dcc01599ccc5c342cbd19bec",
+    "asp/2000/1": "66caa271b2c8ec1e08fecae9b7cdc17526f08f23e7085039b4aae23349919f8e",
+    "asp/2000/11": "102900da14674d0bc88145a741db173e1102834f95f881a00902039ce2d5172c",
+    "asp/2001/10": "e2e860ab3a8d1271287e7755999355fcf8e7a115bba7298f3ee08fdac638f94a",
+    "asp/2001/13": "21db58ce512b5f6ae79cdf5e34141fd592edf42b3d190793af9ce5753b2a8902",
+    "asp/2002/11": "27fc78109a31cf95a0e77365ccde124edc31e0adcf84e8a56cc2b716a14071e1",
+    "asp/2002/13": "e5a4e696ea8c15dbfdf6a716738ff55d43cb41b3cb989686e8ee8b7703d120f1",
+    "asp/2002/3": "3df64bef3e6489c02f69baaece5e3a43b391de3f5e5db9cc0c6556e130c942c7",
+    "asp/2002/5": "d58923a7cf650bef064bd2aaaa07903b2e4794b1d29d7f413d6ccfd2ec36d6a0",
+    "asp/2003/10": "a427934cd4033515b548a5905256bd29433bc1eb782a7a27270ed467c97e1160",
+    "asp/2003/13": "74440eb7f2d7d64ada511b0901bfd9b73afdd815d76f3f5b5555fd794ebe5a69",
+    "asp/2003/4": "a3093eaf5d2448e961cda8c7bf7b6f2d8990cb2153feb86a0033fad0b9fcbea5",
+    "asp/2003/7": "289fc6f87c49afd74f63edfb9fac980d3421008d11963556d219d85df05575e4",
+    "asp/2005/10": "d6d1726c73c7667317245e1f575f1aa6f15f431d6d3b95f0c5c1865cd93c8ce2",
+    "asp/2005/3": "8ad42f6d42e06e7e6ae90c061da61c4c0291790ce26277e053870bd2b79679f1",
+    "asp/2005/5": "71842451395027e7dcc6304c7b9f06be61f8c4cd125e8f3c3c40a4b38a6f98e6",
+    "asp/2005/9": "f3477157e9f22d1c46c2d78e9460aec1f5d10f0eb2e58f3bced359203b776e69",
+    "asp/2006/10": "ff99ec0cb57f03130b6704a5590f31f36d3f4f270e8cb513ccc24cf8b68733c5",
+    "asp/2006/4": "1ee45c135ef52642c1eb1a0da1d0168980aa39126b453f07afadd8f1c3a24b15",
+    "asp/2007/14": "cad12e0a5e9c957ece541ae44028eff06aec18eacb070ebbdf397071116796cf",
+    "asp/2007/17": "f421be6f31663ab50100100c6f1c3b87262b928cea8282e538ee37ffd32e5c60",
+    "asp/2007/3": "ac8e08a8d3f50e27336f53395daf8cb2687ad6b5665f21bf952af26aa9b713f5",
+    "asp/2007/4": "bcb87a85bae59e27de0682f25093a9a61abd5a081a78cfd513140ada6747f938",
+    "asp/2008/5": "9eef455209b74ccca758e6da167971c48184000407d3249b05992f0185d99554",
+    "asp/2008/6": "6ad58956b224005c1318a0d68ade6a4b01770c52c6c309c64ea5ca882cbd1782",
+    "asp/2009/1": "75374c170cc07c5a5987e98cd57b732302b066125d6ceeb3104fd3e614547092",
+    "asp/2009/9": "4eda2d0674cbce29bd29c1e5bedfcf6e88d87cf9899b5383bc2d89e3231fc4ad",
+    "asp/2010/10": "aecc71fd327bac6acb02a6d0f45f7e1f8ac646288ad911a210e93e34a64b3a10",
+    "asp/2010/13": "e5f5f1d3539f0c237ac68bb0f286c306cc9772ff96dfafe07907608885c49385",
+    "asp/2010/16": "125b896a5ef3be719d0e0610365db1d6c1d45b71917029b6db660de756aec018",
+    "asp/2010/17": "9de3ceedce6f198d9d6b7b06892de71359dfc392d46b1ceba87289fdb231f5d6",
+    "asp/2010/5": "c8bb25dcf7dd43ea9aa9393597e3cb09d6e6f0c0d4daac2a5ef44a9ec0942297",
+    "asp/2012/5": "840fb6e45c3ba4f9af6882192a25bd48ebfd907a2e84a23a5085247d5b2483e9",
+    "asp/2012/8": "71d6278dc5f1dadca10c5614ed25ce1e95b93840457a22a295e116ed3418033a",
+    "asp/2013/11": "11a55a1fb566f11ae01581feb9d6c256614ce0769c213bc354e633e853fb9a01",
+    "asp/2014/10": "b38e9c373cd6be428b99b86d60f6c1aade095b8791eeffc96b902233eb7f41e6",
+    "asp/2014/18": "f6ed50b4fc124ec58b8dd9cb5713d61849bb51f9ff1e5502eb68f8e871f5c9a4",
+    "asp/2015/12": "c8266343f775038fd296f339c8981f013f8b696fa2b6d39bcfbbd6c951642785",
+    "asp/2016/1": "5a4cb1fc83cb3b27d2232dfe667ab49a944245971efbe0b595f31591b70477e8",
+    "asp/2016/19": "0a92d0033387b04a91731d149e71bd23ccec8171fe273c301a91b69a7a0f0494",
+    "asp/2016/2": "51fc902f0028527a55c1c6909f4c703ef1e61d644688a6da2b62ac8932098a0d",
+    "asp/2016/21": "cbcd6ec8d8c64663df5f972f740d2931e4de6f617780f4f6c65a1da9e92e0965",
+    "asp/2016/22": "c6b7326a9dfbcc6b2445acf4523dfdd48e3191c7b38c3890e85be58bb4bc4895",
+    "asp/2020/2": "ddf6b66bc654af8415609913519c21ba416890fabb62c4f34d1e88c7016cc8f7",
+    "asp/2021/9": "8ac5c7f275f536bac82f639f6d2080f9051353b8962d2de2f7ff89aa02ab4dc0",
+    "mwa/2009/2": "d25586649369681752f0e7f5b90e8227831bb112f842c29298e89865ec022d58",
+    "mwa/2010/1": "5c91e2e3ebf7f060782f22bfd300ef1abcd045da1f26df9b5b257b8b399257c7",
+    "mwa/2011/1": "614e7adafcd780da8709994b6af7bbf5b8f8d4cc031e62c01870fdb77e868332",
+    "mwa/2011/4": "65b3d8e720dcb099c1a8a831809f34268f830a4f7d868f410948dadded524bfe",
+    "nia/2001/14": "86361716ae65ef709472a8480339abc5ca6909dcc527d77e0a5d497e6e6288f6",
+    "nia/2001/17": "39f006c2fe8cebb6ecb82b0f178e40d766ec3b6663860a4ae8131e17d9b76270",
+    "nia/2008/12": "dcab2e1e48a0c8311e3153035c2f754d26e52b04dce368e32fc9e5bdd7c5724e",
+    "nia/2008/13": "9f13ea195325f57d1a7b5816e7696b9fe2dade1181d09ab01c52457df2104ee7",
+    "nia/2009/1": "e8a62a9bcf258adbb440ababc7b1268a335428d2007dfcd25ca411720ab6ef8b",
+    "nia/2010/16": "69593da080385ad65c307d94b40cb1fc003499cc5639c34df3eb927c0dad35ad",
+    "nia/2010/2": "d6284940a108f490735a13f8667861f2d6d0a164961b841dbadb29b035fb51ee",
+    "nia/2011/7": "0713362799f0148bb48e767e7ca4fce06586315bc34a314ccefeab75badbd5e2",
+    "nia/2012/3": "66f689ba01d5f8367ab816705c9fa66d10932224e80ef052326321f9675b3523",
+    "nia/2013/10": "fbbbd206647b9f2836ae66910cb9b596c2316421692ce25a4bb3bbc801678826",
+    "nia/2013/7": "30cdeafa3e69ff2d64fc5816f138066ce20d20eb248c2589bb7fa39bdf51a43f",
+    "nia/2014/12": "51163922ddd2b6cc8d26524ae4d8e0b4bd7e7f570417a6f0d7752d867b4bae0a",
+    "nia/2015/2": "3f6c5b4305e425443cf930124338b7b94ad8a5f3a8b6802aabfc3857e6f1dc7c",
+    "nia/2015/5": "a2e7992dfb634430eb5c85f499e26f41d6d6670e40cd97d76a4a71e11d524640",
+    "nia/2015/9": "b09eece084983af34f1f8f520a85937a7399f895f66c65c00b4e6ae4cdd7900b",
+    "nia/2016/1": "b27c07ae9003ef8d07bb17f1868ce847d2ca76f08e989921910557376f244836",
+    "nia/2016/12": "6546f95769ad80556f2906e4a7f973a6beebbe258cb74d15874a63fd7621e753",
+    "nia/2016/18": "e50741c887e30c5ca24ffc53a3a8c1e8351fa59ac174aecb5e809b59302dce66",
+    "nia/2016/21": "ffc5d7c0cfb14fd9ec8f1e9f3fcfd805d845d7b15567616e8d1cacc99174e6fd",
+    "nisi/1972/1265": "36497e25b0dc126d9908f62839400052da6b21887af84c5e312fd800f8a842a3",
+    "nisi/1976/1042": "8b737a72e1d5d2024bb2599edebde3d1cad1eaf49c6e31281d216870f6cb5cd6",
+    "nisi/1981/154": "813b693ab9b47a243b2a8dcce3c7b3a529ad3c4cfa2b06a56142558e20fb194b",
+    "nisi/1986/595": "640c377a94d7de97ce2ac4bbe53b48fefa50b922194340b58c75c3e405aa790c",
+    "nisi/1989/1341": "510a00354390367df41cd3f14037ec4ae412070b399e36eefb930b5a7ede9b29",
+    "nisi/1989/2405": "d20054149029488a3e6a8e9e8755d6010d54d1c2810cfe895975b1cc696324cc",
+    "nisi/1991/194": "4d4d57345a10eaa4fced6182b89dfc19b0e54915e46532cd4b6741dc32f59853",
+    "nisi/1991/2628": "c1d6b09e8cdc13673eade9dbdca61ef7a9da1677e6215717b4e54594bbc2571c",
+    "nisi/1992/1725": "c7b48f304feee33d188e64ea68fad5875a3f6b2b60664e1ed4eb9d9938710263",
+    "nisi/1994/426": "8d11e5e6fd639ae8fd234cee40a7b18ad7e772cd9644a221f5b44d7a5eeb90ad",
+    "nisi/1995/3213": "16629054649a9e384930e87b43fb7a937939cf338f5501cb60fb28ce10ae9582",
+    "nisi/1996/1320": "198e04b3d85818dfdae363120dc963437a9b8a7f94a99faa8ba6ee63024df53d",
+    "nisi/1997/276": "8da7c97f6e32ff17952693ade33a3a7fc36e3a028e0fc93c01f38debc5462f52",
+    "nisi/1997/2778": "31f196669c02d3e67c784d0c399fd34488f2addb0f67d1878c64413e8995e935",
+    "nisi/1997/869": "76abf05425c36f00c72de634f413a900fca6fb128b61c71a73cef52f762bcd7d",
+    "nisi/1999/3147": "ec7c9fce6e2cccd6988886543ec9cff4c337baaeeadf0cff934db6b7b59e66e4",
+    "nisi/2002/3150": "c7825542b3f2a6e016078e8c68717fe222fc002792df39238ac165e5cd1dcfc4",
+    "nisi/2003/412": "b50b2aafa653ea329d3f7590083f15b4a490be30165569a93d868e2fd32fc2c1",
+    "nisi/2005/255": "5066aab69095510dfabf4b3e2390558ccf770954d4161132f9aab081d1152f68",
+    "nisi/2015/2006": "e4580146602f0e8fc51d1bc4b4d93f4717323c0cf80cb8a4938a02f630c0f033",
+    "ukcm/1999/1": "50c0178acab0a358d0edd80f877ba7ea312755f18700f762cd6535e1aa630740",
+    "ukcm/2009/1": "1fa81d10ccc3edb9657428bf493bb2f86d2baed4c3358ebfcc8cf065ee88abbb",
+    "ukcm/2014/1": "bb61be48b0a0a4d0e1293b5d7259649d4bd305cf5ca7ceb0cc929eb609b68067",
+    "ukcm/2016/1": "586fb6c9694a1b729c15871b34074ce1f7eaae4ea43a794df3530e2aa5e8758b",
+    "ukcm/2018/7": "405a273e83bbb32f109e55b750c3c805b6c125450ad54558a08db680e6102048",
+    "ukla/2007/2": "531e2df3b5cf50e3f7d115096e6672dcb61637e4775d4625b4535104dbe89a0e",
+    "ukla/2009/1": "e9678d2a0930b35842688644baba221445bfbd153228f133c577af63225a54d6",
+    "ukpga/1963/18": "e6f5999eb77cd6f7fc953babd537482b9d33f786d5727d0a472476bf988fd3b2",
+    "ukpga/1963/2": "25fd0f609290830698980f75d36221a7b41ebc4bf618bd6d8393308d037c128d",
+    "ukpga/1963/41": "e2711baf22d3d039f6a0a201164b39f4cbc3a480d7e4847e6d9ac6c5e5d04c03",
+    "ukpga/1964/29": "59548eeb82cdc54a30470332eb9d83331c443d9524400f8ad84db60856cf8367",
+    "ukpga/1964/40": "18dc86665091c7f5dd98d754234b7c22dcfb8e44fcc3eb221d170d77467eff40",
+    "ukpga/1964/84": "a21493eb4c99e9fdcd9f398d7dd9d39b8a94adbe977561c7a342a060dc07ae54",
+    "ukpga/1965/12": "f68a99861a92b0e9f0f79d2ad0bddb67d7e37fa1c4c76bda8fb4348932eb5af9",
+    "ukpga/1965/22": "c5983e33597fb02a75228219e9609c74a3ba878ffbed47c7d337e0051809d0d4",
+    "ukpga/1965/4": "caa21d0dbb8d4e325d9c746c3316436455d5f60081e2d3ae43e62178d275ab93",
+    "ukpga/1965/56": "51550c912de65c56ee81541ebda93d375123f9fca1a216671f7532336c689613",
+    "ukpga/1965/57": "fbf068a905d410b9d4443d368c1955109d7420f9c91dd2d66cfeb9c5969c3bf1",
+    "ukpga/1966/36": "d4ec27d154cf04494c46feb3ff406ef19621e3a2e226e23465707d959cf99002",
+    "ukpga/1966/42": "b8e9084fbeae06abb7fe11ee57b17d2f526bd38d94cb397b886873159fb8e6d5",
+    "ukpga/1967/10": "32a942161199a7044c63b0f628c1d88d1b47c6bf7a6b1ea34968e451c1d12d19",
+    "ukpga/1967/13": "999b674d2518e50e8a92ea211ce24ce19ff1db45e15e8486eae2c6b96bed4512",
+    "ukpga/1967/22": "2c4c7b17b2eee2b72c9c133f11156e80b406d48258af429a5ab536c659ec3678",
+    "ukpga/1967/7": "3fc1cffefe0a5520f2fc17f236c84cd03213e2455701ed329896cb33b607c67b",
+    "ukpga/1967/80": "f0798b5a64e8139a7d89550242e741c80284b54dc4adf4b1ae4723c126a299f1",
+    "ukpga/1967/87": "34603660fddaef68488413574adb3374ebfce13bf45419483dd76e437fd57888",
+    "ukpga/1967/88": "1233c622e0ddb8a0243956021a284bac9e698c0a5add2c79e8078176f36b83fb",
+    "ukpga/1968/19": "0efa0a51cf7551634ded3ddf680edc8da311527310a68529a9311a3f56620f21",
+    "ukpga/1968/20": "5e15c069aa196874904084a6601124b0638460faf96e63a2858f3fbee0628283",
+    "ukpga/1968/27": "6ac1e4a2748c4453b67a49b79c9a58c7e1269fa40c81be30f34017cf73022646",
+    "ukpga/1968/29": "6924bc5fd31c585f8196900490edc1eb4a03ca90629055c4fa274ca2bdc9c8c2",
+    "ukpga/1968/34": "7d80f06c77953ef75d59c1b40ccc132e885bff7b5849018cc5667cf14ca45681",
+    "ukpga/1968/46": "925c9ef0646e0163d9ba241b823e11755bd038adb26be29d1eab80543b507f3f",
+    "ukpga/1968/49": "2db20da9a74d7136a0844581b67b242d8335bb76185ffa90d47611c6b991a461",
+    "ukpga/1968/52": "5ae2f31ab6f4637493a3ccd035cfe71410b89a166651317597761c632e643fc4",
+    "ukpga/1968/60": "aa8d7082f2c58bf92d1bc2995ddb2de977ef33fa78005604cfcff4adf265455f",
+    "ukpga/1968/63": "b7b822782475ae07a7d8ab0796c7f2db07eea9d3b9d71ac9f814285bec8a160c",
+    "ukpga/1968/64": "f3f872b26e17ff1a88ac4aa19d3270c3c9912bbeb87a6d773ac6de263a33e1ef",
+    "ukpga/1968/67": "cba6656fcf2a82fbc3372f55b759c91ffc63fc7839d23fe2f1fdc213d771aa7a",
+    "ukpga/1968/73": "1059853ced4804ebe7b034bd4694db7c05af95f55ed464319cb85d03b3235c9d",
+    "ukpga/1969/2": "a2af7656144e20953c8e58e9e461d30bfc56fdbbe29f7698898c6ac334970536",
+    "ukpga/1969/48": "ccc35641e2aa6604fe0acce854e185bb74f21a7e085d3fd3ca91d4cd80d2075b",
+    "ukpga/1969/54": "d978e53e0ef31eac4ef6a5e2fa36251fbc740fe4a6e667eef89fb9166c674bd2",
+    "ukpga/1969/57": "0678be5f4c9d3780583638a08d2bc65e4d711bd2d60c42ebb66792550671a4d6",
+    "ukpga/1970/30": "c54887c6a5da431885c3ce3fa46288677862cfb53088de2eec35a9a8176567c2",
+    "ukpga/1970/31": "f2552f22fecb5b003b132dc64df68248296a38828858611e9ff383eb886e6b4a",
+    "ukpga/1970/34": "08b78fb49dbf2f2d69e5f845ff14746d7ad43d5f028097725394db098383f4b7",
+    "ukpga/1970/39": "544e0014b1c10d7e177c0bbe5d19976057e9efaf6f24ed4c9e3df28d3a39d23f",
+    "ukpga/1970/42": "6db88a90726deb06ebde86dc65cd010604898a040f84276ba385522813d8a0f8",
+    "ukpga/1970/44": "5066817391ab1330c48accf9bb0688ba9079abfe60182d150a3ce26476e53bf3",
+    "ukpga/1970/45": "e0189a164572a22553473bec619c4115d917ee664f3630c5f29c429935102a1d",
+    "ukpga/1970/9": "12377d3f019d3bdd4f3cc3fd70e9cd13f713c34531b59ff4c8befdf4255975e7",
+    "ukpga/1971/23": "b434832cd8af66b3b9bd1ddf68a32a088672d75f83e8a92f919ff52f7a831e51",
+    "ukpga/1971/29": "7a45eb798c684fe5ad3c752197babe3c6b500142f79494a19dc481ee7a60cc5d",
+    "ukpga/1971/32": "ccc9f97ae1f3c78bec950695d07a95a78ded63b0adf1774a20f3549db7074b93",
+    "ukpga/1971/38": "093b4d4c1a3575af56e8828fad3d561605636b395708bd27d6ea7850bf723d7c",
+    "ukpga/1971/48": "31ee8f46b5f7df6994a1c578fab5122388cd828a66eca5a2f396f221b3cda22f",
+    "ukpga/1971/56": "41c5bf7fc81c8f7de88c1090b1ea2b3d89ea05eae3d9ecf94c8e884aaed80cc2",
+    "ukpga/1971/77": "2051b5de5b3c4cc449bb7640d770451f78b98e16b592422a983a4f6a7a562f29",
+    "ukpga/1972/11": "a33ebaa06f956702f3cfafed3ac688c2e176d48e3085cb6603cafe10c16f1e4b",
+    "ukpga/1972/18": "205261d08d3ec48203c6ba07650a7e74f0649c88e2ec1368a01d04241cdf58d4",
+    "ukpga/1972/48": "27a03aa62558ed635ed0c2dd70b932062c399b04b3077a78e923bccfb9a6393a",
+    "ukpga/1972/61": "a6336887171a2cd8907602cc09d90a3caab43bfa85d0facc880f736bb11c76e3",
+    "ukpga/1972/68": "eb61d1004b1c78e41a09a634618ad772ed5debca5c2d070d7e413ce609880711",
+    "ukpga/1972/70": "0f04a4c02049d981ddeed6f8cedc935f348db50ec228d9dca64f42f58de374a2",
+    "ukpga/1972/71": "044d6f74a1378b47e4d9d9a421cbe0a7afe0fc1d80b74202f51b43ffcaf0fce1",
+    "ukpga/1973/13": "fa8c2ea24793cbf699eaa8143e02a8d0f5c4144d2525723894383a73f82a290e",
+    "ukpga/1973/15": "6e5e1f5ada3417dc10a1a19a161c5b3b222d97ac2b08010cdade2fd8dc422811",
+    "ukpga/1973/18": "ecb423f9e2238bf62464f9ded20fd84acfd540edb232b210da5bc73ab9b2eb4f",
+    "ukpga/1973/26": "f75d38583393bb6158605855168433364f5a574c499f51ebc4dca65e8d774449",
+    "ukpga/1973/35": "8b792600ef55446dafd9dc9a7f938e953eb4bc3690030a2512f3d5dd4545c106",
+    "ukpga/1973/43": "f82626a0b0e2e688833d1601f7eb5dd811781995adc848387661e69654d447ea",
+    "ukpga/1973/45": "8b4757b5f4301c14655b76513ae624ea8daf545f4977f4c5cce17e93f896597b",
+    "ukpga/1973/51": "706b07730a51dd0962fd42401e14c97b528cafa54371f9d83924119f31b85f28",
+    "ukpga/1973/52": "9d334b4b3041fa7dd1b580aceab2142d636f817e2f744792d1e4d252c8835fe1",
+    "ukpga/1974/23": "81763d44ef0767849e6103aa046876413e65efff0b97e13cc8dd5792e78b6baf",
+    "ukpga/1974/24": "7517096026a7c341cecb72e5039b5986b485c65c65148909803d8f501addfe12",
+    "ukpga/1974/37": "4bdefcf97c5b9af593eeee05fb700992f0dc6ddb64f977ddaf21e0455a3e37df",
+    "ukpga/1974/39": "fd104d86d937ca6a93cfcfab96c23ce3229b46f4883b879dbdf61d946604d5e7",
+    "ukpga/1974/40": "8a507ecd9385e94c7e2d2c502bdba6b225a09f08b0b15a9aeb3d942778020dbc",
+    "ukpga/1974/46": "12db547db0e23f838f3a10c904ac48a17e1a5ccaa968730b5970eecd3b3537a8",
+    "ukpga/1974/47": "fc03207de856ac6cb9d4b2036a87e4b83e9cbc2427639980481c76cf5358d9e9",
+    "ukpga/1974/53": "a23fc596ba0d96f8ee9e068323ed8584a781509eb551e25342828a131552d10b",
+    "ukpga/1974/7": "6bf0fa67b0b1b13d7969fb1b6387b8889246554798267c6f83baf868d4868e0d",
+    "ukpga/1975/22": "73c08dbd059456d0c6b8cf717f0d3c99b7a51a6ae5ed3cb4c500f593966e52f5",
+    "ukpga/1975/24": "eccea2d63930f850ed3878104c838ee4dfe29a4ffd048eb75ae29eae3a84cd73",
+    "ukpga/1975/25": "e8b1639450ded79e7afe156542fc2ae9b784f66a29b410ad0a871080a2781897",
+    "ukpga/1975/26": "d437ba04b936841a2b617a123c988a31c1338c15be83d2319a08059fa71332eb",
+    "ukpga/1975/27": "d30d2ee36ceb7bbfd2d3794c1959e5732f468eba27735d015ac5bb7af8395a0b",
+    "ukpga/1975/46": "dd3d24952e1c4f601736ca2dfb0a862aa0ecbb09bcfc46295e30194324e8ca18",
+    "ukpga/1975/47": "09cf6c334f7092c258cd18e833e491bdbb9056babd436a4bbd3c6d75e4a2ded0",
+    "ukpga/1975/52": "cc3084755e4e49e237001c6f04f1c4df5c9ea7fff67d69834b419be6443cb1d7",
+    "ukpga/1975/63": "fda6f06ec99d74462371c0e29e2c0e11e171ec9a72b0d828e7e7d4e3945d87c6",
+    "ukpga/1975/68": "030b985d21d631df30fccdceac038f87274aa6ffafdc959f70cc30ad4ed6e9ce",
+    "ukpga/1975/70": "a59b3b57e6bd567cd4974aefb1b69335cdecb78e1f9b28de7c3f2e97f55f7d59",
+    "ukpga/1975/71": "0933967715b0a28c8630b5c51cd833d8ad3aed2e98472669c89c36baa1a1ccc6",
+    "ukpga/1975/76": "56f8a35211bcb08104e7160119fedab4b5ccc3f515444e05c6146d1d6243c665",
+    "ukpga/1976/35": "b7636c92a095a32c5b02606c76b9a5277aca217d42e7cd29a27d421d4f669508",
+    "ukpga/1976/55": "5b864643870c4aa661660636b72bf34ed46d674a50730c7e7a3455f1fb00bc55",
+    "ukpga/1976/57": "4fc9d4a403d89e55ab8918e948bf5e0b56fd66026d5e4748d0de2c7cc9b1bc11",
+    "ukpga/1976/63": "da9dbdf6538f7d5e43a86408f2678fa65c466db2c9fc035ee11cc18ede97a5bb",
+    "ukpga/1976/74": "b01a65587149fdcaf9ce2c8bc140f53385d35c01e400374bda835dc558f9edd6",
+    "ukpga/1976/76": "3daf67935de5d56781a693089fcaf8cfd00194f8f799f38e5a3ca02d239b1b41",
+    "ukpga/1976/78": "2b7764796909cfb3ae17955e5187c9edba64931e36867206f22456f9d1b7855a",
+    "ukpga/1976/80": "0038a426934169f3300ce0d5b1ab712915e9127ca68c2dea74cd8034f7944259",
+    "ukpga/1977/32": "e49c77992260bf4f43664104e4b3b5ca2a72121dc8c82ad1015f1c331847fbc4",
+    "ukpga/1977/37": "f5570332eff28e74ac37c8f851527971f166fb5aa82a91997b32a2351c643894",
+    "ukpga/1977/42": "35fc089446c91f5a009d136ba3064c2c695d2b43c209118d8722fc97778ecbb8",
+    "ukpga/1977/43": "6f638eb703704bbb5c1786323e347c0e2ca11e19bec6393a9f600f12153c4882",
+    "ukpga/1977/45": "b8b3c296930dd30ce51ab2e890051793d66d5777c74fbc9fff30a3c41ebe6792",
+    "ukpga/1977/50": "89834554c2b658f79487a422bda724716260e48ac8e59935aeb30cbf58ea9bc7",
+    "ukpga/1978/22": "ae935d10ae2a808f57315380e4b6c102df8dfdade48f215876d203a57c1b3b1c",
+    "ukpga/1978/23": "cdca07d4aa5c4d42d6148d461492312993c8b20979cc44068f68714c7809b0a0",
+    "ukpga/1978/25": "2ace790a32c8ee7e76aa3d210b59a0346b6bb291c6814d3e7985a25a288929f8",
+    "ukpga/1978/29": "d7ad7492b45fdec55645eff76451e152f1f2c30252082e5af2931536d7c3c46b",
+    "ukpga/1978/30": "8cc488988481dfaec39506b3ee9e78f33d6442a41ddbd11376543aad4e6333ee",
+    "ukpga/1978/36": "11c8118bdd07006d4acdc5183a210d8119ad4e88bce15f6f430d4bfc9041ed7f",
+    "ukpga/1979/17": "5301db4d83f4ed7725e79012e259945ebf9c7cad767809cbed2f8bb6a5e1e050",
+    "ukpga/1979/2": "432250126bd6a734675d37aec424c0937a4387d0c5a1dbb9c10985e74e574b7f",
+    "ukpga/1979/34": "5a464d4eec450f854e8492118071ef3db7af543c294fa8f3272c80ca9e8d1c29",
+    "ukpga/1979/38": "65cece9f679ac85c6d8d915cc482eda417167a1ac7f5ce5116d448070709255a",
+    "ukpga/1979/4": "6e74544cf64d240548ba4d0ca148862e887c8a35d5a66402a8588e6143fc04a4",
+    "ukpga/1979/46": "000a82c920e08496de05a6cb1d07a0231754f44bb8edfc68466a1fc25b68591f",
+    "ukpga/1979/50": "3c172476bb31068c527ae6093fe21773af3fd3f5073ea32afbafc59845140e73",
+    "ukpga/1979/53": "ff1362f786bc7582eacc9e50baf9dc6d6bc04880d2cad704d16427c173482c36",
+    "ukpga/1979/54": "928c38529fa26a857f9114b4aeca497bab2ca887213b65b7fb38c0e1be72e449",
+    "ukpga/1980/21": "ee5bb5df72373a10a02dcd016552d7899142382cf66157a270b105585b5ebea0",
+    "ukpga/1980/43": "435198188f200b778aefe1cb6eb8d3c8303121da3cf631cd30d7ecc32761250d",
+    "ukpga/1980/46": "13e3e12afb83adc6a7e70d10dd66dec8d20dd44f0bdd2ae7ac5bc3be5e9ca81d",
+    "ukpga/1980/47": "90e3614be54d4eb438637cd6dc5b435e54f6de019652c7a0903cdd4817a20f10",
+    "ukpga/1980/48": "1897371deafea5c30c99ccef818cd43079ab3bf696023c45be693cb2e52c4c35",
+    "ukpga/1980/51": "03d29bc04584b64a23e8d03697aa7544dbd21a00dfe2949cd60a9fe3ec5eaa9e",
+    "ukpga/1980/55": "055d20149666d05b91c65f9bffb1051edc550606e07f67324466290031a96367",
+    "ukpga/1980/58": "8f64b1ab57450d7aacb2f467a3d780e5693145a5fe90e052c119558c52aec90c",
+    "ukpga/1980/65": "5048161b27d96124fe1b2fe761381b9407595a68e17256815bdab24885556af1",
+    "ukpga/1980/66": "e5a4beaa11e195974c301911b141529a96bed47dac5af27e0300080c02a4d8e7",
+    "ukpga/1981/14": "ddbf798defa220571a77e927ab435c67bc97098c69a7ac908f83299d6b318b40",
+    "ukpga/1981/18": "cc04cfabfb943939483d81663199720167a14f71f532eced7accbd3533c85f58",
+    "ukpga/1981/20": "aaf6911c9f60925672d893b61611e20cbf24ee7e6506d2dab1d3b73c278a3af2",
+    "ukpga/1981/22": "ec9e6d41eac4b571d4e15a137f0fe8ab91073dfa3752969947c0cf135071f7c7",
+    "ukpga/1981/29": "25161aa3461fc5601984d97daec7ad1b2fbbf6990bb9c366d8ed2e1750ef8222",
+    "ukpga/1981/35": "96210d481ae802fb06cab008bd8eb0419641fc6d7791b3eee5541b67f2cc1f8d",
+    "ukpga/1981/49": "aef7daa6de7f366955a725cf88058053c6f49c51eb93d477e4cd01e2413506d8",
+    "ukpga/1981/54": "87c50ad238318ea2961d48ef1a41375b8354c816b2b363697022ef5f4e9df68b",
+    "ukpga/1981/61": "b58051069211a55b8d2afe226ccfab26b95d547fae82a2989b880fc54484b4f9",
+    "ukpga/1981/63": "fcac72a73bdddb43583167979d77ead2b51f1f7ba96244fa5cc26c85f4de0a63",
+    "ukpga/1981/64": "725cd4b231907b4fa1bb93ee55232fdf97e9a568bfed3c66f745c6b25c46c1c7",
+    "ukpga/1981/66": "6eb377ac96c4149dae89011130751d16f3800027277f8032cf7a94ec2ac087ee",
+    "ukpga/1981/67": "3b421d43d9e7f3b892a66869410b6f76480d669d6791f3e73d2f3e129c5b483e",
+    "ukpga/1981/69": "979acabd0660dcadec7caf8c6a3c8f0944dafa1970d9154e269de3ae07df234f",
+    "ukpga/1981/7": "e1126ef3d82f98130860a9e607e2247da179a8f6fc6781f09e8e53158f8629b1",
+    "ukpga/1982/16": "2825ed35330c7637180f36d556710ac35ddba689a8a6ba8930be793b68036923",
+    "ukpga/1982/27": "cce3e74aff554b46e8ecdac8d57181a11b7b56a7d43a33f5577ac77c2978dc11",
+    "ukpga/1982/29": "a7a3c7dd422940a3ca503ae73a56c0ffd3a9690f1340583c0bf2a8ff3a70ef26",
+    "ukpga/1982/30": "cc34511956571bbd2bf7d56e69c35dd27909ff1761df102f26e6cd67e882fc69",
+    "ukpga/1982/34": "cd8b869858b6395b175eb7d9af52181fe4fabd2dff17c775f22194cfa6ea63f4",
+    "ukpga/1982/36": "be04e2b6074d0f575d08188c9c210bd5306b30ec91562f4de388282b3a76972c",
+    "ukpga/1982/39": "991f4be8ae6f52160ac4da2262b01c3800f7cda3780b529caf28e8d05f05cf74",
+    "ukpga/1982/41": "a6d3c68c707993e3e0bf0ff4bf24882e30a1d11bfea8b6422987e3f7e9ef0e90",
+    "ukpga/1982/45": "7a6f6fe18e96ead1b253f691e3aa14a8097b781f796c8081630d1ad0647407c0",
+    "ukpga/1982/48": "901e1298e7f9ba01bc292cd8ffa00ce3febdea83ab449be9ef73f29378401fbd",
+    "ukpga/1982/52": "297b2db8c1d42c17b8d690070533ff197fa0cc09ced32c2b9b14d1f00f59d910",
+    "ukpga/1982/53": "b1a448883e7d3009486c190660619d4ef1635773284cc80f2ec21ca48d5dc84b",
+    "ukpga/1983/2": "79dee4022f94ebd3bfd30e1ada5d23bbdff06d256afd342a81a710ff00f3a72c",
+    "ukpga/1983/20": "182e03b1355187a88c891f046698fb5ef34caf795e29b2a0aa0473c866d03db0",
+    "ukpga/1983/28": "5b5ca6504b870daf7a7d4664ddce4a07490452b934b045e2cf2a3c9dfeeb90ae",
+    "ukpga/1983/34": "e983562833d4fe981b80d3276947a9f749a0ce851ba091a6ff2c665deff3e9e7",
+    "ukpga/1983/40": "b07c421526b99a78745006e46932a63264e520519b55e86a2a05ee004a52198b",
+    "ukpga/1983/44": "04484e81dcf4a94e6741f28d2053381e6aa18676155ba5bbef7e2779d25c5543",
+    "ukpga/1983/47": "ca11edfb9ba76850153b48796ab8c621e6fe0f6bd6c8bb79abc3628c6204472a",
+    "ukpga/1983/54": "566ebb6a5315a48fe5e52be48b8bc478ce23e5a23ba0f623863276054c35b4ed",
+    "ukpga/1983/56": "bb3d4da312aed05bc6b4452a94afb34fb172377ca26f5912b4eec197733baef9",
+    "ukpga/1984/12": "a0bf0a38c15f23964805266fa280c2e04f09968b8c3ca7d9fd702c7afa27a101",
+    "ukpga/1984/22": "3338b2fa20956970bb56365fe4e4b2f8d083d1cfb423bb73cc84a49496828827",
+    "ukpga/1984/24": "31d164a566dbc42dbde04053047c0885324fdbb4549d580d924548227eb59a61",
+    "ukpga/1984/27": "ff0ea231d6f319cb02b3ea8cae5414778abfed1e16b9d66aa19a70e9df5de063",
+    "ukpga/1984/28": "230acf793b14c94c15cab90c1cd2fa88d8a838172ab914ace6fc8bb4d0e23c0e",
+    "ukpga/1984/37": "471d8c7fad6aa866bc77df2b3848fc2491517ba2eb955c167a1062db25c7e25b",
+    "ukpga/1984/39": "99bd834556ad45a2b9e387aa4da8582a931b847a3e964a811d60e48a76827671",
+    "ukpga/1984/42": "647708f4ef017553428c028238b3d88082c6ee5ab2b0a29a7b8894b11d4760f9",
+    "ukpga/1984/43": "912f4129f666eb3748a252a79eeba0c8b3271f3084e77359e68c763e02eb85d5",
+    "ukpga/1984/47": "b79cbdd7dbc0090043c393fc75bdc466a3ab04ea3bdfe46bb18c4ec5be8ef0ef",
+    "ukpga/1984/51": "61a5527c0eb4b4ebcee7e894aca9d5a2e841cdae53775003ad5d5b2ac59983e3",
+    "ukpga/1984/55": "2923b5dfc4cb52a0b39823facdc67096cf3ec609e8db1f33b62c613ac6f5f3a9",
+    "ukpga/1984/58": "f9ef51564fbfb5bb827437194cf6538e1517593f8d2e1a1c32f87c874a524522",
+    "ukpga/1984/60": "026c59d0ff93aed986858f53d1e9920887e5ab63e02353ecd64e0976999002db",
+    "ukpga/1985/17": "eae284c9d16fa4c11e585bf97d7bf1cebe1a1fde69a2102b0ad8e2e3e7ee78de",
+    "ukpga/1985/23": "6462817f4650282c437a1cd1178ad08eb5347edbd611ef88c3f7f0072149d9e0",
+    "ukpga/1985/37": "183adfde6c4a407710513173a043f8adb134d574b1837c849d7194a57a345246",
+    "ukpga/1985/47": "312f289f8560f4a0abbd9dfd2da75dc850b555174d2b74712d575e83db6879e0",
+    "ukpga/1985/50": "d69fc6bc0d0c942a8ab511cb009ed2a4fde3b7a9acb21e1dec54022ad6d3882d",
+    "ukpga/1985/51": "d2db2a70de3310b9df63c773941168b9e6e5bbaf8678be0551eb1e1c7bd900ab",
+    "ukpga/1985/54": "b71a099c9f253807fc308f253de0a985b06bbc290b1abe167926775f76d6680b",
+    "ukpga/1985/6": "44a5d69e3169a24f4f4d787ab0d982ddc0b108cd7b08c05df5e0e6bd890d8343",
+    "ukpga/1985/60": "c8a1fc833834e1f9b7347b68a3f47c0855500b18a8471ee0a46beba8c9966a5e",
+    "ukpga/1985/61": "ae646ffdb7245af7a848bc31ac59360a609710f6c019f22fd89bc5e2390bb7ad",
+    "ukpga/1985/65": "25f52ebaa0171f6b1902725542bf22cd5be623cb1c4695de8a461645a21f0819",
+    "ukpga/1985/66": "6cd9fc35d616151099f0a7324898ea318797517cf414bdf9ae713c6aeb9d4585",
+    "ukpga/1985/67": "b8a7814ef6069b88f57bc4848fb63d6fa3fb53491ed5e34f164a6ab49359939f",
+    "ukpga/1985/68": "012ac997e701a5bb63145af938be483c1d6a7a4c77d462a592b153d6d4821c27",
+    "ukpga/1985/69": "26194a402a48578ec1ae28451042087d1e8e10a237a4dac44ce9dca5735cc07b",
+    "ukpga/1985/70": "aec052fb5d715d431d568b7566d101791d38af78027a1696addbeea4e65a0557",
+    "ukpga/1985/72": "250b7d40e027df6914c32150117265f1dd0ab93ac9520cd5533a47caabaaf199",
+    "ukpga/1986/10": "2932718834c9f9538bfb639ae99ef4cc5cbb2da3ae1cd79f42b028f51d6abac5",
+    "ukpga/1986/31": "fe48eafaea211a25a3389c4a7d81c57dfcd961f6d5d0cec685f18fb0e998f0de",
+    "ukpga/1986/33": "ce6b6a3b4ef518e7e1b1c3ad6b5dcf8ae19184b32c6f60fec6f51e261bf3283c",
+    "ukpga/1986/35": "f4c583adcce75c5b7a9bbdbda86c7bf294731f5921c583dbc634baab3f32c314",
+    "ukpga/1986/38": "e7a72c0103bc464c591aa5748654cc8bb6e34d4ecefebb78802234eea4cc7b2c",
+    "ukpga/1986/41": "e57933e4420105f6845ed5071e465579f58a20d34f264177e25a2e63b8597839",
+    "ukpga/1986/44": "06e3eb116e625f49bca817cda9bab7f80030a4f08f92f5d93328a66e94651557",
+    "ukpga/1986/45": "5cd43affacd96257023837f38e821625e877b13d90d25df34990da8f38e8755d",
+    "ukpga/1986/46": "71562a0b4792c6a66bf2f8560da8ba451af98440e3a9022f1d5a8271c161f46e",
+    "ukpga/1986/47": "48352f03536f9e6663598b6e5835e2ad4e1d10edd4cba9d6ab82672fae7975e0",
+    "ukpga/1986/5": "0b60905fdb8bca0087027bca1dc1469f4eafbc829acbb1e39e668d591b1ed909",
+    "ukpga/1986/53": "26d94e389083a0b68061017d957d858904175df96bc87ad96bd0e181853dd9e5",
+    "ukpga/1986/55": "629ea5e59a4ba2de9a9c3d0a1a741ae55668ca393bdd7aed610d1077d09e7ba5",
+    "ukpga/1986/56": "27e9a124a9eb2ca09d69191a0c68762970f06481d95d2a0162c6bca2c43bf450",
+    "ukpga/1986/64": "61af9b27a514afb606217ee63fd6f1e3b02fc9819733b53a59c842c167b2da9f",
+    "ukpga/1987/16": "9ebfd915187426b370b42db541f14bbe5bb1ce43b3eee0fbed31db84bc339ca1",
+    "ukpga/1987/21": "22b0c46a870670ce93afa521be51fff964be77bb3ba6b54a9819773b2a3c72b9",
+    "ukpga/1987/26": "10d134f17ad27927c36d6109397fdc59c5d65e6159b307d8fefe267ad1797cc0",
+    "ukpga/1987/31": "29783b93c9248362e2eaec2e8ee69160c928fd84bf18a117ef813245f7cee513",
+    "ukpga/1987/38": "ec3cdbb1c8f31aa99206d05d114b4bec90176c7b8ebaa2c0baaeb6993fae6f5c",
+    "ukpga/1987/4": "57e5c1c126abe0931233d637b93e314172639c5a4f05dff91de19021a8110949",
+    "ukpga/1987/43": "efd01c580641600ebdb5dd7415b97f9f7bacf3d817025218f1d39cff7e39988d",
+    "ukpga/1987/45": "91c434dbf17b3c517010227ad2cbf4010e2d1e8ca923f915390f1e28fc4edcc0",
+    "ukpga/1988/1": "11705bd830ab9258f8c415c3d990375f05e24e4782b8cdfcae6e20db979ecf53",
+    "ukpga/1988/19": "eb9e6e74522e86ecac21014b3f084421e10fcf85fe0d94a6164733ad4ac48222",
+    "ukpga/1988/20": "e086b86142523f0a6e9769d93c9d00e9665255cd449e7ec26377ec8ef858fa5d",
+    "ukpga/1988/28": "f9040574f71a63320438f00131145f4f6bf3b955fa4438fc38920ac08a8115ae",
+    "ukpga/1988/33": "15967ee093d1463f44e03af13c803fb353734126dfc96e4caf2272ac6d26cf23",
+    "ukpga/1988/36": "c0b032d97022a17723b3297d8fd33298b4e98369eb95d497ac0fbf2948bb1afb",
+    "ukpga/1988/4": "5f0d693f46cfbc51f9815abbdd59d57883b611a745266d50663faf7f6dea6610",
+    "ukpga/1988/40": "1b6d077d0004491f403774615174486882507d8eaffec207b22d9cef5bdd441b",
+    "ukpga/1988/41": "2dba8682c71da5a49d9762929e9203eef2da8ceed71deb8191d4e5d981731baa",
+    "ukpga/1988/43": "b699aecc923073cf7a4944fd4872c454d841250e18d70aa7b5c8beb6624dde48",
+    "ukpga/1988/48": "ec9c8f101e4427889fbde4cf65806da701c6a0a3a5b39b5f761cd66277f4161f",
+    "ukpga/1988/49": "21481004bd47c90e8c71667f806896a27ce0f7ad47b16112671be6316ce0b7f2",
+    "ukpga/1988/50": "76a45651e67a6e2d1c6b66047c154c967d90cf2c3c608ab7702a1641b7d1a6b2",
+    "ukpga/1988/52": "dda00daf9fa52a3cb1693e4516ff0cb123d5b8f03e34c8a8008bd246a90b66f7",
+    "ukpga/1988/53": "5a23a8e29f661218a88e6660528f1f7d8890729ff654aa54eaabc49ca85f9139",
+    "ukpga/1988/9": "6bf0d32944b5cb08dda1ec31a5d2f5d0b880826babcc561a86326814c88842c0",
+    "ukpga/1989/15": "26c3384b578f84c22aef48e5f1bdcdc779d06901889a4b4a63719a160cb7901e",
+    "ukpga/1989/24": "36d69b1d4874601cc63630eaca6dc9c148eeeeabecd3dad83ec5680e9a0eb4b5",
+    "ukpga/1989/26": "23159e2bae1c66baaa7e10a1094d3dfc111523db2629dd7e9a181a1216bcffae",
+    "ukpga/1989/29": "0a11896f2382d49de137f48ac304c80fd384274e4fa1262ac25be3c5da47e1d7",
+    "ukpga/1989/3": "2a3c61885bd99c95cdd9fafa9e20ba22568d21fb7f5a19463dce07abd4e04f08",
+    "ukpga/1989/37": "e8b263afe9d3e8300146675c39507148fb53ad9cc7635847cc06f02f6c7cb34d",
+    "ukpga/1989/38": "04b3fe0bf11ebccd0ac7495fed8499e171f126257f9ddaabeb4b9d8dafbf622f",
+    "ukpga/1989/41": "8e992096b4860e23517d283b95f3fc5f2b1cbe105eb530954e1cdc3e9697e9be",
+    "ukpga/1989/42": "c0751b423b912f054742dc19973405b989f668dd5cf95185b9b3f6dfccfd4c2a",
+    "ukpga/1989/44": "03c3ad094904cae9f7df7d5600614bcb11f1f6062dec473f4ad62d5b9c676b73",
+    "ukpga/1989/45": "df6327c3450cdaf24a2d2055d36a7d7645fc2c9b26d49ea0c6d14402b564affe",
+    "ukpga/1989/5": "1faffef01b2b1f9666d84dcd0abf50b8385eea8dc76cae4c82f9ef6e66663ddb",
+    "ukpga/1989/6": "dfbc8068370cd4a2bf37ecce4b5c3fe17c72a9596c82c6d93922a68bab90c34b",
+    "ukpga/1990/10": "d9f5127edb7ad4eea16fd0d76492b3da8e847b2c054c7d9f3ba280c301d3cd58",
+    "ukpga/1990/16": "12d586e582ca953f1801ddccb0def391fba262d43b4286f2fa4b7d23a5e5900b",
+    "ukpga/1990/18": "1716d6dd76c20a2455189f6662332edc747419f914cc133d501cbb68a6ccb0fd",
+    "ukpga/1990/19": "7dbe73e02e514fa1b5065ef151338009f10dd412dcc514695cd4bd0d2cca1645",
+    "ukpga/1990/23": "16eea6aa12e0627af6acf2b87cc85ee022b6331007d31d971e8d270137816cb6",
+    "ukpga/1990/31": "6bf17134213dc041a6d8fd34bd829327b0e272d86c0c0330f012421b04177dd8",
+    "ukpga/1990/35": "4f8645ba0ee37daa902f3c9692db6afcbe7c237e539a1a014556688722f7d07c",
+    "ukpga/1990/37": "a4c89cf731ad323b66840dbe0178f921f418735770bc67061268c7eac790873d",
+    "ukpga/1990/40": "121dea7234b5f4f6ce4945e0ddd24f77868daed367069377eab85a1d9a9d90ca",
+    "ukpga/1990/41": "34d2b4e477f587d20d1218880dcf282ff9bd337b325bb95e7ee6a813ec8d8eed",
+    "ukpga/1990/42": "4eb859d938276a00ab8c54c74c49d5a55f441c974b1f1de03b7e2d13d36bfff8",
+    "ukpga/1990/43": "f2c2e9d09934f6a78551e4878638f104d1ba75e5c981b8819adfc81f6b78dfcb",
+    "ukpga/1990/8": "f7629f3b060e79cc0f23496c8c86f96d58d674c9db4d1e43d41f773f86b36edd",
+    "ukpga/1990/9": "5cc156cce72dfe891c0812a6ae8a0cb8a1cb61dcbc555ddf5bc228127d2671d5",
+    "ukpga/1991/17": "1d2074c15401b594c4f6969f74b6b61721e52834f97148b3b4f36e215689b33f",
+    "ukpga/1991/22": "3d5d7b6a377cc3cda3b2ee9919abc5e7986949c424654094788e43987bd99f4a",
+    "ukpga/1991/23": "3a68c7edce83ce0c26fd0581b59178f4367b68057fd9252e322909d41a147c88",
+    "ukpga/1991/27": "d6b5e77bd6b31da00e414e4be8b34e220fbe4ad12b0c7785a5c8a971211cc0a4",
+    "ukpga/1991/31": "4be3b3c4f6726d28883b1b039b145e35ce63a5824d81cee0d50c6fd74c401a36",
+    "ukpga/1991/34": "9e6cc539c821545836318d0ed55563215e32d5bd95e8e8f91173424081a49847",
+    "ukpga/1991/45": "a888047c27e0085c63488fc3b489b3acd102c5ffd4c5b2cbaf6760cb0d40eede",
+    "ukpga/1991/48": "bb76222e35f9dfdaad466789ca9ab33442c13893bec8cae8bf13c9aa0dc69c8f",
+    "ukpga/1991/5": "9b70edde8d29b4db7a14ebb582cadbe3d7ab6536dedd9646880acc83c546ab91",
+    "ukpga/1991/53": "297da11b0b51dcd3f61c55f6df8f684d9b4f9550415d927f77b6fff95dd0d805",
+    "ukpga/1991/56": "c9ec3b105cd43b31e00ab42db7066299723e2b221d90e03e369c79b314d1cea0",
+    "ukpga/1991/57": "9b867eeee5f45e7bc68bd26df4e1419c6cfa8d7f5973b6254c1e71ac9cff3e78",
+    "ukpga/1991/59": "062cd52be78eda4e538d76c90b6eca33f43862b7c8431f801c0e6552b207e619",
+    "ukpga/1991/62": "fe6c9398e44e720e7dbbdda5fd08d9b7f484552339d4e04dd1260a229e6cec0f",
+    "ukpga/1992/12": "d37289467bc420348df54ae2844f85c95fa4ed12e8c4d9ad5f20c1857dd8d20c",
+    "ukpga/1992/13": "99eb563c9ada032de3d934a9d4036ad2041066873adb58afe28eadde6b837d7c",
+    "ukpga/1992/14": "363c1efe934a8e60c86e30339fbf12eea4b1a22b1724b7818401d91f0b6b7839",
+    "ukpga/1992/4": "b8abae46f1d4e7b1745f8f241faff1ea92b38f352dddcd955559b9b4d9cf26ef",
+    "ukpga/1992/40": "1dd04ea4269452d7bf17c50fbfeb46e6da346928bb4154b338711c337b9509ff",
+    "ukpga/1992/42": "5ae0cd7d4f56a1cfee5b23d59586705df335616ae243cbfde984bcf0e4fa50c2",
+    "ukpga/1992/48": "911d0cdd1c68ef11900657b2ad9e27c6739ef36500a736ffb2d9bb7c51930abf",
+    "ukpga/1992/5": "c2e0d5e2b5eff151409cc28a8c7cc9a6a24d1a1068de893433e85dfa9288e734",
+    "ukpga/1992/52": "9dc009b23a4f8ca9408ab2441f72365246307d7046e482aef837eb0c5e510f34",
+    "ukpga/1992/53": "dea3a090ed5f196d6862307ff30c79b3eb9ed41acb6124f36f5fc21cf8ae5e83",
+    "ukpga/1992/61": "12809d3443297bbde650c784a198cafd6714693d702c8e56776158a9198f8bc4",
+    "ukpga/1992/7": "61272fe74bf2cedcb05e3c9b14c70618ed0331b1945230876f88d5cd2967b9c6",
+    "ukpga/1992/8": "5d79bee49876b7ba82533fcbee0c4ffe732e3e488c952c482435698ee457dd5c",
+    "ukpga/1993/10": "97b87bf215fe36c34d0a72efda477be46c80df3772e66c7439a94de98a42e713",
+    "ukpga/1993/11": "f47cd83d4a0a3329a9c32aa3ff49046a8f5ff40ce2cf232a4ebb38b8fdec013f",
+    "ukpga/1993/12": "8d0be872931cfe56518b0c28b0a038f02f33198d32458435263ce3889ed25bad",
+    "ukpga/1993/25": "4b8277d65a408b6b921a9b64d20fe30673f993d7af422eee5f80b6a401037ee0",
+    "ukpga/1993/26": "a367a22a61f05bd9326d466107d82416f8a0f4bea5429a230c59cb310c10883d",
+    "ukpga/1993/28": "5251ee6de6128a31cefb8dcfb3e2672dacf05ada033959e5ecca88aaf32b78ee",
+    "ukpga/1993/3": "dd2a58796c8f5724545aa6b4aa52977de5d18cd1eef95debfc2d302b0aba211a",
+    "ukpga/1993/34": "8d9e7c1d29bb0ff1007c9fa8bd924646d7b9018ddecde4de0751c52c967ce97c",
+    "ukpga/1993/36": "d17d97a892f2e1886501b914be14f3661e6fc5b9f8e0bdec6ba48c01419ed6bf",
+    "ukpga/1993/38": "825382e2763b3f4c556dbc061b1baf1e7a3d49ad07e5538df62e6b91217019f9",
+    "ukpga/1993/39": "e052a05fb2ade37b96aa7172296a6451922d98ea41ad208f5b42b80086e3d38e",
+    "ukpga/1993/43": "29debda6507af9a11e47c7f8ff623eb89f58df86ec010a115a1205cbbaf5c9d1",
+    "ukpga/1993/45": "ef4b9e418090c42e9054b5205a5bf152b809d7655bb306f79af3a416a4bd6737",
+    "ukpga/1993/46": "d5a4e225584bb2ac7f2f252e4cb2cab9833909021e3527b6443b3f0a33d2d727",
+    "ukpga/1993/48": "5f2fe8753cf08136e2ee4a209a761f70fbaeb414ddfd5e854d21349fdda3f28d",
+    "ukpga/1993/49": "cb92b71c7ae36c56184b1699edf4543c110ef57b45e9a6219a31cddeeba9301c",
+    "ukpga/1993/8": "1120b9fcc07914b6d80e5af9d4f4df5035ace9928a576890f96ccc197f37ce75",
+    "ukpga/1993/9": "2706e76b91e3c9991c673d458e20077836cc1defa279ca5808198ec9208c9e7b",
+    "ukpga/1994/13": "1777d40dc335e8cf9a735ee5e95ee885ec1b2f798cf586b415d041ba0c1b1cff",
+    "ukpga/1994/18": "791f4b64c5505f811d89eb5f1021b2f3922622b54e490c231aa9def505e4f202",
+    "ukpga/1994/19": "044c2425ea4b7e25fde936a34e92cf5cb2586d4f4bccc3b8df5fb1be7fd19661",
+    "ukpga/1994/20": "38dfd4fab9ccba6d2be104b3426bd2fbfd33aeff83665d708e0e6f7c43d10d8c",
+    "ukpga/1994/21": "921eabbcf2f7263b5800d33d853c3c4e2a15a0796616258cd828cb3b307dcbae",
+    "ukpga/1994/22": "7b3a5e49849e9ed1fc0ab34bca5dd99dfcb00af55606ffdecbafe1bc2baa82a7",
+    "ukpga/1994/23": "0af9993ac4a8e49c6cad849ce6016fb4b56bf03b999d7042286380bd38db1192",
+    "ukpga/1994/26": "70cc41fef9520dbf05292f093d24ab29362814aac09eb65f4947b33defdc569a",
+    "ukpga/1994/33": "6207f440685d60ad7000d7e3d126111f2125c7b6b762c33d5528f0ee3be80795",
+    "ukpga/1994/37": "6785c29e74f23ceb59395cd623e6036a979c757e453d95584b38a8ef37647fc2",
+    "ukpga/1994/40": "8c0fc90675368a2752fd66f9cba55b243f5a0c03fe73ebf5c9dcc8a75af6ed2e",
+    "ukpga/1994/9": "9722660bb202e548a1f3f5f4c9b3c3332911b853fa8df139860bd24b09f849ae",
+    "ukpga/1995/13": "faf2be92a1d6ce70c45bed2706b2ed3491b3862ca70598a40912179d5c9cfbf0",
+    "ukpga/1995/17": "80b03b96f5820198559f8118a387fb833e40cb16d1cdeff337ea26fe17839f92",
+    "ukpga/1995/18": "b44f88a8716980c2bb9b136165e34310434bbb7c33adfbcc74dfc5724d8e4940",
+    "ukpga/1995/21": "2ade0f736bedbb5f09f00fd9a6c2630be53f21f7004d8b2d81c9b8495061bea3",
+    "ukpga/1995/23": "04ad139529025b4a1a5e8db92d117de0d26203fbfe58e2c47e961d637098e8e0",
+    "ukpga/1995/25": "ba92adcc2574d3d48708d3833bcfead28dcb51424f9c7f654e94db40c136278e",
+    "ukpga/1995/26": "b072b853d8fcb7f4eef7d6e901ed6180e5d6652df5372e6df9d705b9bb81d33c",
+    "ukpga/1995/32": "b75640b69ac4e9fe363cb6a4b32600884db90be82c6269a06d423d94764befce",
+    "ukpga/1995/35": "0654f501b424f07f2d48212684e43454ffc4717d3d5babf739eb2737e09392aa",
+    "ukpga/1995/39": "c89e5bfedebe3ae2478c61d55f3d073aa8549a9f65c665fa7b1db669241566b3",
+    "ukpga/1995/4": "2c6d6a5eebf9a6791beff3d8d510168f86ed01d5406fa01e25edcdb310f29752",
+    "ukpga/1995/45": "9cefba258e0fb230c26d143765147972151133cd70cbf0f6a254a55879eb7040",
+    "ukpga/1995/46": "38854a1b1a589dd19d2f819ca171c93e81c22942d2e127a970bfea05e1d4b3b6",
+    "ukpga/1996/14": "bfe83e3a93c3bd7345aa736cf3f36cf0fb62dbbb8ae73e9615b05b8b3d243d9e",
+    "ukpga/1996/16": "f432ea7796329d8ef6f53c917bf5d622c67348b58a5e544c39af79c5a7a09bc9",
+    "ukpga/1996/17": "3acd42f4d882fb5472b3f84d53b3add2660232924018535e14b15c268ec77307",
+    "ukpga/1996/18": "b97a532dc980a25a2e115c90f3ce24e90f109a426aa417a58ef0a46fc83f1113",
+    "ukpga/1996/19": "72d39656bb4ea5a1ea670b3c22375d197d08c674191379ce16f257cb9d28a55d",
+    "ukpga/1996/23": "8f8f395ab7fa0de254f5208e0c8583948d167de41f16622afc6222746547d116",
+    "ukpga/1996/25": "bbfcadd15539f0617a1071862e5788cc41c3fa29499134eabc921687b73ace81",
+    "ukpga/1996/27": "4b909ccb3c41fb32624434703117e7a6db7b215dde923cd50d72b68d3d083ce4",
+    "ukpga/1996/37": "33bb43d48df0a254715db46b778c6eb514516216606a148dad8f935232f65085",
+    "ukpga/1996/52": "d02dc457cb61bc9876d8182f63df830016b17a1dc27ab3915585c38fbc0f3d63",
+    "ukpga/1996/53": "6d2d51d9dc5243a7e28af00bc57fb131d3c94657f0a0bbd718009362a6d29a8d",
+    "ukpga/1996/55": "4591dcf0d3a731d05088193b9e520edb99f7d215aa40bade244deff645db6914",
+    "ukpga/1996/56": "f856d7994a5fe24dadd6e37be5c386291bbda13b1278b7c596890463ec52d7b0",
+    "ukpga/1996/61": "a7ec07af698bbb273b64edf92f7c9fd356d694c8b7d880e643b3fd83c1eff3a1",
+    "ukpga/1996/8": "e416df86c9a4963e0c43c4607476f99458134b7e3ff2d38f8c89b86f657206f7",
+    "ukpga/1997/12": "10ef547215b60fe65bbacc39b3e384c76341d8dc9f37ec192d4a05771c684835",
+    "ukpga/1997/16": "9cdb712340c9c4b811287aee151cca961d63884cfec701deaf7eb9a5b60c9a44",
+    "ukpga/1997/22": "3c5b0b97f42d646c4e8f2c33a97a9929a2cb77d593b7f8abac0d4358a2b7ea57",
+    "ukpga/1997/27": "579a9114f654de35affae03f3c6f880cf3c743489b8eb860a311e5b24c1e3674",
+    "ukpga/1997/29": "c07583ec8eb6e8904837c11ba3d0de0db8393e2f55b3048c4759f874fa7952cf",
+    "ukpga/1997/40": "3dacefbcfe1f35ef8eb7d55ed2b6822795ea2d961fcfe46021104fb547c97fcd",
+    "ukpga/1997/43": "a3d1f08c547c1bd2bbda07f8e06ece628e5ebea3f69593a5554b120807be0e1d",
+    "ukpga/1997/44": "8aeff69785f70febe80d394affea466cef298eb85c4d9c6a482fe3af55a2ac57",
+    "ukpga/1997/50": "696b958063ddbaad481db22b35d584687b6fd6b5aa63c5d3229ac693c686d240",
+    "ukpga/1997/58": "be22e632cdc2ab2671256049c955413a79bd40e83e308b88ffb535cbc5ab26af",
+    "ukpga/1997/65": "35e95735378e46f26f00dea6ec9eecce418024635c690a87653c17e80082dffe",
+    "ukpga/1997/66": "c1d01cd48db4ddd823a86895925a8bfcd0f8442aa95825a59b4879fc3fbb0a82",
+    "ukpga/1997/68": "ced3f1a2368e54231317995f872ea61e24a8ddddddda1c7bfaafd56b8fdfafae",
+    "ukpga/1997/8": "e4b54a868f4270e7322e66b53aff5dc0fcd294cd903adf6557ad4f8828e13905",
+    "ukpga/1997/9": "cbdb1e6393093cbe6d0caaff4c0839cc987966432710fbb1741872e361e082cb",
+    "ukpga/1998/11": "68838db77a68b44dfd0d8171ee4789aa9d439145eacfa6a1182adb3d9a87f07a",
+    "ukpga/1998/14": "74dcae0a3ced8a9b14d355cfd4446cad5b7d92f50187998a4ec69f00153c31aa",
+    "ukpga/1998/17": "39b43561866511190f798a4decb510c5c760d32a8a74abb7c12bd560dc95753a",
+    "ukpga/1998/18": "705f8a95f369220994c3c1ed6a26fad9286027348941cd5be7b750b2dfac64b1",
+    "ukpga/1998/29": "111cdef66d1c3fa5fc1c9e1195d459a5251c6597f0aca9b76c5d76bac6b7838b",
+    "ukpga/1998/30": "b504a493745ac2c0a591845959af39fc62b7952a8e13dc70933bce303b47ac3f",
+    "ukpga/1998/31": "0adbacd847a6e3ac57dd445a1ba088cfc395303c3a201a34417b8494188187c8",
+    "ukpga/1998/32": "9e6a5430c7c139cee9d2452a33b01ea4d72aa50901bc6e4765927ac90f25a338",
+    "ukpga/1998/34": "bb71aae752cc8515f7fe3dead506dca543d43e72ec245a6d0fbf9d99af3183aa",
+    "ukpga/1998/36": "c1c84576ef560ac5d932658eb91ecef78ee4dad29d429e9eb00bfdce892b3e94",
+    "ukpga/1998/37": "6c805566b682a261f6451b97475923ac0e32c1f2fe77f0631a493751dc4147c8",
+    "ukpga/1998/38": "3c0d4fffb155ba9db84382e524a8054c72f483342a702f727e58481e8e3cfe37",
+    "ukpga/1998/39": "c9bf893d9b187c693c35d3af27187f7679d481618bc86ab1461b182c11cd3138",
+    "ukpga/1998/41": "35b1a82b2d54560bb04340d680a103b0ab35809cd9ab8fb9c06311972bb16349",
+    "ukpga/1998/42": "ea5ac4ab8ef9fcfd1f4a22c399d92d1011e9a165ffb3dd6fa61b872183183461",
+    "ukpga/1998/45": "47e5069fcab2359f1131e4fad38a89ff62cfc9f981bed2296aa039f0e0a5d59d",
+    "ukpga/1998/46": "74e327e83d49c0a0806456166217365f763073f6edc6e89f4bf86c7000e91def",
+    "ukpga/1998/47": "4993ced98ad3937d0f1e1e45a8b822e8c1f3743960faad0ba68183690cff9c48",
+    "ukpga/1999/14": "8a5a3ac4b8151b3690b9324f30fc72651285927f9050ff859fd7e903e04f3ad4",
+    "ukpga/1999/16": "6de8b95cd6789201d8f4f1af52a29b8b9a72fba979b7bf77f6a8942e7971b12e",
+    "ukpga/1999/2": "387df948345192200f4ba73254d0398f0a905dbc2bd0e0ecdbe72333b9c5504b",
+    "ukpga/1999/20": "bb6aca5bf7e5991aa870eaf4d2492782756345f72938701f5da4544622f5a4c0",
+    "ukpga/1999/22": "b3f543e0c1219bf8d385293ef709cbcef95b183587651502f245198c225eb614",
+    "ukpga/1999/23": "b011b5a5681f2786a7434daee8e495fdb820e1b9143b317e6ed35ab1232daf2b",
+    "ukpga/1999/24": "4c65eb0c88dc83424a135201611998741977bae085b7e26e331fe03b9c6d9ce3",
+    "ukpga/1999/26": "e4032f2433b13bba5909cdbb30af5488bcbabc0db4f586511cb1cc71aba4c6d8",
+    "ukpga/1999/27": "9e6b8445ee85b44285dc31f795633483451ab66f779336fcbb0a9e1e2022f141",
+    "ukpga/1999/28": "7dfeb1c347771506d5549d78535b9fb27d48da7a1d358ddc2bec5c3ead4b7868",
+    "ukpga/1999/29": "b6ca6b162370441f94852222f2cbba4c8b9796ef457b3669366f13c9ea5584fe",
+    "ukpga/1999/30": "c7dcdc0dee368042238b7c116beea6640de9afbdf730682c84d3ee44cb2ab13a",
+    "ukpga/1999/33": "fcab0cc77230f5997ffdd13ef81784518fef655b60713aa943caba4556bc9993",
+    "ukpga/1999/8": "35b91fd0332f45dd7922d42d64c97132b2868f58ed13420c747127d8d2123a85",
+    "ukpga/2000/10": "340d4fb43477dbd42befeb60e9e83e6105ab480555760f41ce4f4d7101955f3c",
+    "ukpga/2000/11": "bb627a2f459a902a8a93ee78b68b0fef097cde1c6a403f5fb4f75230cf99d72a",
+    "ukpga/2000/12": "661b2cfff38fffb01f1cec493f6bda29addd2df2b636203307f23449e43e39d9",
+    "ukpga/2000/14": "52312bbc8a733a66b83a85088089d338fb5bb35d48c7bdbed680bc16297c8599",
+    "ukpga/2000/17": "fb4b00e83172cc6bb8e3fed11255f79b69a2e074d86de3da5bb30d76a9acdc93",
+    "ukpga/2000/19": "1f2b02e0a32054bcfa83dcf7de9b9b9c80d6c424022ffe995186003e351f9669",
+    "ukpga/2000/2": "7ec77c3c444c1f1f543a99c533f14da15c20aae5f01d30f53f2ecae7335c6042",
+    "ukpga/2000/20": "4b74405c42a0c7180e56eb6a0c2928407247bd2e2def18825a43aa3b927e3603",
+    "ukpga/2000/21": "b814f22d6cb952347104a58fc37614dd0724ef8ee05e33c7c8944e68acf45785",
+    "ukpga/2000/22": "a2e3923c5ce89b42e7b07e075f0bc3797b3efbb93a198880a9731ae020f683f8",
+    "ukpga/2000/23": "0141ffd97a3aa87f020793958b1787e064e89997b113817c0cdc7ea821a1fc4d",
+    "ukpga/2000/26": "62867521673d45e2305cc72eeb9b6ed55199160d349f3ba648ecc6b230606400",
+    "ukpga/2000/27": "c59867f9a356f9f566bef7c8bbd4190da9eab962af942501514a837e7aff2525",
+    "ukpga/2000/29": "4591af55a9503982be643728f80ce3d18cbb767050b46dd399430884d6dc6a92",
+    "ukpga/2000/36": "31482bbe486b7e4911a01bec0c5c1e9efface1385114701d7a0ec0b3e199cf1e",
+    "ukpga/2000/37": "cba29df1941cf22a95b287a744daccf709deaed74fe1e5ff25329d576edfe7d9",
+    "ukpga/2000/38": "a3b03c1e541faa0b4bf068ab4c59da90f7a68a58934d3fd38484f8db3bf2d9a5",
+    "ukpga/2000/39": "73a17984d5bab4455b9312a1d7e0620aa039a8cc2485871f5b4878dbf4650575",
+    "ukpga/2000/41": "f1981e42cab2478d9c20ade99546e9b9e415325f64b521056da35be4a146cd0b",
+    "ukpga/2000/43": "2a3ac69e457b312f7d6fcfa46d3d8a7937f0c388b9f31f41ffbe07d27bf35e10",
+    "ukpga/2000/5": "d0a8fd74ecd20e6d12a698f59e0872364984a31137363cec49cb3cd9a7a2c9d0",
+    "ukpga/2000/6": "7745552709d092de0b2971a5f54c780fb411f4588c93a4ad0e845cff304daefc",
+    "ukpga/2000/8": "ca2045c454d65ff8faba8cd0ca356cb380d786adff784f2fd5499358987ceedf",
+    "ukpga/2001/10": "343eea503dc23f087826ced0ea0812a048cf5c620de9cf5f5ed6d83a83594876",
+    "ukpga/2001/11": "94fbbf72e799a29c8c4c169b4e1e0495aa32dcca3ee6aa674630588daeecbf5d",
+    "ukpga/2001/12": "ea1fdc747e784bdea9141d325b7efc66b7b6c67b74d20ef029db94982f1b6882",
+    "ukpga/2001/16": "23f3645327bbfaccc6cdc586a7127f87c86d16c76efc2c35ec7288bc9a6ac558",
+    "ukpga/2001/17": "69df93e9da5b5196ba0ba3cfd269320d98ebefc43b2c3c6627718526f545242a",
+    "ukpga/2001/2": "b511a322a07cafa9bbb532b5df0db1c1a7473b1ec82fff96776100b1f22bae99",
+    "ukpga/2001/24": "4e051e4085c0f0b92534b071373736fbfa6b58a8b38047e4c4c03ecab9a2b1f1",
+    "ukpga/2001/3": "9175ef63953667f7b66f6aa90f996f4a49cfdf066792d88880c1c561aac62247",
+    "ukpga/2001/9": "f6dfaa71fd6486d0a8d2a9796ecca1a57a1c4868928ba246060efea602099751",
+    "ukpga/2002/1": "2bb40db0bbcb2f592bb6e21a01a8dcb21d433905fff94d3166dc90dddc6973cb",
+    "ukpga/2002/11": "5776162078d0bd8cadf79b72ae0d129f4935a9f438bee2e125b13893e0d6118c",
+    "ukpga/2002/16": "2466b34811c88848be133ce725ad9a2e60ffd6873d5d5012a8293799c27e90a4",
+    "ukpga/2002/17": "306d66d45b7416fd43608db5dd71565a16294745521893f36e356bc1e5fc5ba7",
+    "ukpga/2002/21": "ce490316b9ebfbb653dfbe50488980eb6898fa444cbe4a334d35bfe422be10ec",
+    "ukpga/2002/22": "9e6f541d1ed78a054b4172cdeaba58f6822adc03ae0ef3c0453aa5c6245f7dbb",
+    "ukpga/2002/23": "3a6a3c3bf639fbb0263181feb985e9c96ba9d5476ff1a5dfe38f9179f62833c0",
+    "ukpga/2002/26": "5034824731f64dda2ed9bd6a9f2617d951828a4bf41adf1368ed8eb7bc8db288",
+    "ukpga/2002/30": "8e7ccd6e0e579914209c9a71e41cfde543af9578cf5e38c8f3c4d00210647078",
+    "ukpga/2002/32": "e9279c6d103c3d78cedfbc490860d24ee1254f429accf272a1f3c417e44d3e0a",
+    "ukpga/2002/36": "a476172178e695e7e02893eec84a6d107b7a46350b59b6863a601d10f9648458",
+    "ukpga/2002/38": "f5c07a556377e68da82596a670479ff553746ecd9c9fbb2701efae2b9c0164a0",
+    "ukpga/2002/40": "c3d6d29ca5ecbc26780b662e5180ec38382afb2896e2dbc7e66dd388ffcfde30",
+    "ukpga/2002/41": "f57606f4d33930f6ab4803216c45f8d6df0787362c7b1d6d4483e80bceffc8b1",
+    "ukpga/2002/7": "e2983c77dfcbee399c855111ffbb112a80a0e2e214abf5e64cf0c036b786e51b",
+    "ukpga/2002/9": "6b8b7b9a20d1e954c366c343f42e9ff1b6f59ee9497b68d34f0817395d429fe8",
+    "ukpga/2003/1": "7931f30f28026c187a19a6ed03ad75e777befd0302180ec3f65b67dc43e5020c",
+    "ukpga/2003/14": "541665966ea15d7b7e0d126b0cd88f1ebe7654d679e661eed494b325eac30f5c",
+    "ukpga/2003/17": "6479a11c3cc56244baaf7c263d564a6396cc648382e06ec1e4f517303ea76afe",
+    "ukpga/2003/20": "cbaa3489a7fca9b3bda3a8bb58e7e29afd91c624d67f912b391c57c82c96b35d",
+    "ukpga/2003/21": "ac40c81eb73677142ebcefbf8237a288426c648a4e33b3fbd586b47b4b1ed52a",
+    "ukpga/2003/22": "22ce4ff9b6665520c45a79e5e651bbcc78e7e0b78b1dd267856619afb89e2d37",
+    "ukpga/2003/26": "0d48a1992f63e74712dfe50f3e31f6849573e83ac05b399d72e4944a08d3e018",
+    "ukpga/2003/30": "8ad06a1c6124ebaadebe8e1ed89b7eccc55be642af4119255e7b8b9783e83247",
+    "ukpga/2003/31": "186caa160944db2effb29c9ecb5bf518e1b6f62eaaf883c106eafd67adf5e8c7",
+    "ukpga/2003/32": "488018a33c242de4dc55db9787e54b69c5f22fa8ceccd79fc5cbab96848c013d",
+    "ukpga/2003/37": "be7e25897c6d1fd914b743dad25e88f3335442477d8ce81c5028a661a174674a",
+    "ukpga/2003/38": "ccd77439cbda7b6ff8480dbd8e5e44f6a6edf6e7457434911a802d0cb17029e7",
+    "ukpga/2003/39": "16aaa8a584c620c5f77aaec6510ca4232adf7f5a8fc8930220d6b1516e669928",
+    "ukpga/2003/41": "02f519d8ee8cb3faacb7723180c59a8dc0b0a7744e9a50d8d7fc78d67a7dbf96",
+    "ukpga/2003/42": "211ca17fa026671cb412f27a7c2fff89a06af78be678b12bf9936de8e1c3711f",
+    "ukpga/2003/43": "4341569e92316bd119301d8584885d7c8e9232d77cb79915ca0ab8909a990bb2",
+    "ukpga/2003/44": "0fccfd2166b1c8e75689e3dbeb640cb7cc8d7b08d4fc7b1fccdc0da234e4e963",
+    "ukpga/2003/5": "fde41f90f8e4d59a76e63d134fa102139a11a0f8f27180104f5b7cfda7fda0fd",
+    "ukpga/2003/6": "875d8c65d005e474edfcc0997e312273504f4f4721f8fe04c74efbb8fd664421",
+    "ukpga/2004/11": "92bad57c966e398bc93318550c7217a82b7c9b4b313b565a6ebec18e2c4cf300",
+    "ukpga/2004/12": "08573dd8c457380a3200586f716785495c392f08c9dfb741441e9947b5cf3b5c",
+    "ukpga/2004/15": "167dd76ab9ff50fb9f2b35ad0a5f676bdd6ad883e944e7ecf55628aa53dd86e8",
+    "ukpga/2004/18": "90d785d319bfdc3b5874c0f9416428d87fba76781560a3b5cd0053501f7220f0",
+    "ukpga/2004/19": "eab71c99bf588e8a588bef05d33969e6a5b5b38db6c80807fd3877423ac38f80",
+    "ukpga/2004/20": "6e839ca55b214218665d436e4fe13b411580edbc77884ab4aa5bdfa9457ef9af",
+    "ukpga/2004/21": "768c1ac65401de95410e610dca000a85952cae4826b4abe11179466b0530630c",
+    "ukpga/2004/23": "7fc4494c7fe2d32c70e48eec0a853079250f6cc2e58fc48dd333cb4519846bd3",
+    "ukpga/2004/24": "d174771d1950d1d609bd7821d647d607882d50b7a87202c24766fa6d53d06760",
+    "ukpga/2004/27": "4478728e9a4736367a06f694305e4733fc41989a357a5b1126838f6522d66d3d",
+    "ukpga/2004/28": "cefead1c1ee665648354f5564560f69957486bc86253e036a809db2eb400cab2",
+    "ukpga/2004/31": "98911543eba602a1c70d2636a3b67be950c9efc2de913d21a0929560367d5f88",
+    "ukpga/2004/33": "b49d456c4ba2302e045a6a6e471ae708e32285ec74ca71620fbbc82df687cddb",
+    "ukpga/2004/34": "d5b199a896c6930f0d15bb5430d7c5aab3a05751e99633be40fbd7fc963b7d80",
+    "ukpga/2004/35": "e88f7ba17ded6e99b48d67a63dbe3aaf15bd8d4d37220905bfb039944f21ff49",
+    "ukpga/2004/36": "b73c95bedfbaeb9b464faa9bbec0b9d97a3a7845b78b0017f75917cec65130d6",
+    "ukpga/2004/5": "895b9fabe1bb2852cd578a6d3b45d149c13ca218ebc4c45093879d6bf709bc6d",
+    "ukpga/2004/7": "3afc040ecf32f0558a8b6650cc474d3a8098723789b77101336869ab81bf628e",
+    "ukpga/2004/8": "9dda979afcb4db66668b3aeca1b39b6f7c3ef100f49b98a6dae3c208c1707217",
+    "ukpga/2005/10": "036c6d56fc5e9b1f791c6c7bbb71659720a672193658c97965544b79ae9834a5",
+    "ukpga/2005/11": "fb4c0a3e958dc1683c7aecf4a37b6a4220c530ca98f01e7ba94f79894787e6c1",
+    "ukpga/2005/14": "47100e4f34a87e5fac69431a45db4dd8813a606fe77b336f16aee991ef8c9409",
+    "ukpga/2005/15": "492ea40d9b91ca7bedf92b008a1a3fd6c7115eee79af2ef98bde65dd0c5f00cd",
+    "ukpga/2005/16": "2bebbecdaf360cffe6f0eb3fd68297fb90982df6f2d3cacf0f0f4dc03f422f55",
+    "ukpga/2005/17": "5b2f5d84792e35861500b53ef0d301ce3f465de2627c1febb01c7d8997f9e460",
+    "ukpga/2005/18": "a4ad5af1beaab25182d2db0de0279ce371fb3d2c2b483024d400a946877bc7a5",
+    "ukpga/2005/19": "c24bee60e4749f105f9f19d07dfbf0c7b84ad3a8ce4fcdebf206e59b5684d337",
+    "ukpga/2005/22": "1c1f79bf28e0fe6983d256cab562ab309ad6b7c1d6e50e438ab49aefc4942b42",
+    "ukpga/2005/4": "03631da9c7c6f98c7960b317c2f3ac26a421f53518c48bafafdeeb6ebc17acf8",
+    "ukpga/2005/5": "4794bd3641c3fdc90cafcbfba7c168557c2b91dfa606639f7343fde4d4657285",
+    "ukpga/2005/7": "25b5545ddb8271446a6776b755dc6ec1581b4512dc39ab6263c56bc3e41760bb",
+    "ukpga/2005/9": "07c3f28f68cd2a23f9eb4937e1eb0acc2c7cb3a8d891edfdd31e5ca0aa617901",
+    "ukpga/2006/11": "bb9bbaa06ad44acce6214bf32713c91384d452cc69d9fb170e636cb3db1a74a6",
+    "ukpga/2006/12": "c1b412fe99083fa1a6c205fc48d5954383864270c7d05748fe14205f333520a4",
+    "ukpga/2006/13": "63d560bdc8e86a7a18b988840a8962d586ed85f00239db78355cc2396569be2d",
+    "ukpga/2006/15": "9749e9505df3602ac44c66544d5645fa3b2bb9bf4bc0b3fdbaca5e594ec78df9",
+    "ukpga/2006/16": "0c38ecbbd1276df9eb028c7b1b7b592c09dbd22960ada88eaaf716371e7156bc",
+    "ukpga/2006/18": "a0c8170c75efbd05ac4349ad3de91056b5e74f768749105ba42e754d057a43cd",
+    "ukpga/2006/21": "63c7de006b939b12bc966f4e19438393becfa9e4b9dbae860f102e9a1c52140f",
+    "ukpga/2006/22": "873cfe829fd828ed6fc1d4e2401c3d75b34db33c670cf90cde275cbd621d3c49",
+    "ukpga/2006/25": "b2ae478643526adc51981ace1ce4daf15b16d5d83af5e878f33cc3322aab8dd3",
+    "ukpga/2006/26": "4c5cc51f0fc4597252da9fc2cf1362e363af2ee9e441b104ac474cec2be696fa",
+    "ukpga/2006/28": "978a960fe8d1a1d9571ed881ec1091398ddeae6eecfe737f009be487c45b9bed",
+    "ukpga/2006/29": "7094948836fa4c3675595a750ec7bd6547fcfd258717bae8edfd36dd416ca45f",
+    "ukpga/2006/3": "ea7e2b98d71dbbcaef01fa67da632bcd3e9ab94abb0d2c5505f203e9260201a8",
+    "ukpga/2006/30": "70307e9999b8125b467081dc9ec79ff96cfacfd384b846abc07242a74bb99708",
+    "ukpga/2006/32": "6dab2fac98a9073811aa90e58aced81828ef8b354026d356894c22c9450a4bf6",
+    "ukpga/2006/36": "25aba706ffa4942f4b43474044fc711c9769f4f5abd4435ecc14fa8c0a284d1c",
+    "ukpga/2006/38": "55346b3ccab3fce23b2e661bfac5e56772d2588785e147f99901aa23bf9a5fb9",
+    "ukpga/2006/39": "a5e83ae081a04c1c488cbe11b9b12f0aa1d4e9455ee335ab337afdcba14e7033",
+    "ukpga/2006/40": "63c21e6e307caefeddba6a81c9e353e1da225b98513836364f97729510614fcc",
+    "ukpga/2006/41": "5102eae592fa079d38cdbe13e9090fca6473cd297615eae65fa3c67a72126eb7",
+    "ukpga/2006/42": "bb555bdc96f9dbc9e2d9f4baacfc7bd256613b534397bed2a28ac7791ab614ff",
+    "ukpga/2006/43": "ee9d07084e3cbc24a4220005ff0300053a21ca723bf83b6a3e36f42ad689dfba",
+    "ukpga/2006/44": "b6bb657b84dd80557a1e259ec21c7f69ac7942f1a3917ec609424d6636d21a98",
+    "ukpga/2006/46": "0e8ce3580c6c4d8f27c09454717e8ce616b661566a8b4a9dadfa1f371bd5e272",
+    "ukpga/2006/47": "f71ad522e91c5e3b84ba02b0f7cc6b546c6faf3c6c8f1e158090db5a0dadf592",
+    "ukpga/2006/48": "c0e1d11f1fc65fd155df182a32150ad3fc88ffbeb17b59dbc65967bece703c09",
+    "ukpga/2006/49": "fdaadcf5ed6e1feb83f2eebf7e07903bbd4af297e84d22abe6237ce253a779c1",
+    "ukpga/2006/50": "0d1ccf251097b5e48b9f118c1ced5623d106b4db0bb742f74cd0f225ff0a14b2",
+    "ukpga/2006/51": "3541a78803d2a9e2f0a5c763090c6dc554c0846eeb57c9772747fa6a19864078",
+    "ukpga/2006/52": "ac2e652537645882369ffb01c090548f48785bcbffc8c9679042795a8a401f23",
+    "ukpga/2006/9": "3b4ded9937a6725fa5e455ae56236e3b0d22b174c78466c09dc8ea86e54bfe7b",
+    "ukpga/2007/11": "55e809b4dfaeb3365a8fa843e6149d6a9e2414cea18b8f87b2c3a49a2ac080a1",
+    "ukpga/2007/12": "5e3941926da263eaa297dad6c8d292ca9ad34ae37b2bee20c0cf3f08caf5b573",
+    "ukpga/2007/13": "251e6b9ed37095ce0e2ea67bed67225dd1d3023e59883f8f7fa871eb6cb63042",
+    "ukpga/2007/15": "eac8e564a1b6c2bc7a1b8533acaf080f672cc28ec2b5eac9beac56df0adad447",
+    "ukpga/2007/16": "207d3cb1a0a8915dec4e810894349fe02ec9abef0d362ad2b5dea11655148930",
+    "ukpga/2007/17": "aa8abe5a6c2d016182c875f6115d193085dd53fed269e67e9f387fcc4d8bea5c",
+    "ukpga/2007/18": "22632c60494f27d057fca8be1d1f350cbad8cc367cca49553f6aed85fc48ffab",
+    "ukpga/2007/19": "9ef9410bfabb4f787da8ee9193e545e1911aa1cd4920964a4c615f7595abcce4",
+    "ukpga/2007/21": "8adfe238d079f45ee0918fe310ca7d350e2638d477365b06909535ac051f32f5",
+    "ukpga/2007/22": "a75cebc23a870b5723938e790af0b90174d8c0b5809cfbbe48266c4e3169ecbb",
+    "ukpga/2007/23": "5d91a7ebae9aef2de368375de4f90efebbf417d5dbdebfd2e7569c92b9fc76d6",
+    "ukpga/2007/26": "7757dcf6eaa8554286a38dec4afae57d835cde4481c3242392a1e1952413b637",
+    "ukpga/2007/27": "a1977e50a4865dbc2e0fea843b7783d9153f517034837b25e8633a5df0933f22",
+    "ukpga/2007/28": "6cb80c708feec62047106338c4b769dcb3dec5d224c037b51e98b22f7107fd94",
+    "ukpga/2007/29": "590d49bfb7c74fa1853ed8b751775cdd548542368c2a51f955e79c50d09b6c3b",
+    "ukpga/2007/3": "3ecb370f1d93f2c57aa5726b3f7dc28196175cb2dd2a9c45b8d096512b34b0ba",
+    "ukpga/2007/30": "565e4aec5ba17b26757b31fcdabfee57e1ac7df92c82d247ef2599a3a4259768",
+    "ukpga/2007/5": "703706c5644eff10be24e5ece8aa2d55ea5f25edbb5dc0defef3b8330d36602f",
+    "ukpga/2008/13": "0c0538a2d42ef5511a056183d839fe195a32ed677aadc43140120e8dd45099b8",
+    "ukpga/2008/14": "bf5370c2ad2e6fc99ac9a3fe216d92aaeb14ca691cc00e83c0ea04821a2e30a2",
+    "ukpga/2008/17": "a5a32e8b15761d1ef0c564c7b738843fa647763e2e7ff244b051dac7467ac452",
+    "ukpga/2008/18": "2946dfcd080647c36fd9bd97fcf4c6fe3b46ad67613a61474d7d39228414330f",
+    "ukpga/2008/21": "78a281b4d54d7c04f8dead20b344c1f38ec15977b8b4d5b4e325fc38dd6d83da",
+    "ukpga/2008/22": "ec8250fa5534c9b7035b80111cc2785a604edfecfd6e7a57288727b9d88e0bab",
+    "ukpga/2008/23": "1a2a9ffeb3371381231e0f2980bf86393556db58e1a6eb9464de03503c1746bf",
+    "ukpga/2008/24": "951e3c491e7a00d08dd90e017912932974e80f485e5bd416596ba8b7b88c1785",
+    "ukpga/2008/25": "71d2b835f6d91da6c89d00ce404706fb2e363a3b04de14dbdd6a18b66611d731",
+    "ukpga/2008/26": "78ec38ccb08a60b3fc0d6c8b7b530f5c79d1c20617e9395b31d37cbc7e50277c",
+    "ukpga/2008/27": "0ce84e2bddbdabfd6ddf6138e0fec77d54de6750912e1089f0b1e62da891fca7",
+    "ukpga/2008/28": "d720532a61f3a42e00764ce38e872187e565e7cc2cf5b526c05429cb57bcb78d",
+    "ukpga/2008/29": "30137de2f21717fe060db30915978c4417da3d6eabd356c1e1b9a9c3e0aca2d3",
+    "ukpga/2008/30": "f16b16f1cf9b05457f6567825fd10fe8cf73ea7759b870206dd484206d9a5034",
+    "ukpga/2008/32": "413b571bfec524c8fcf1f1f87446e9ea619f4f576e942d2db4ef536b13029c9d",
+    "ukpga/2008/4": "f67774037773b9b6cbcff5e334ab346a3db54bd11ee272f905b1f2bfdbd866b4",
+    "ukpga/2008/6": "388ba42a31d0961e0d4b89ad235634bf50a5f71649664da18baf2dfb3cc98c4e",
+    "ukpga/2008/9": "4287e7e4c9aa8213395bc3fa3cf0c77580ad18d5736b56f05830ad3bb9528f73",
+    "ukpga/2009/1": "66dc4b0b90d3977b748566d88b47791a59ca8e613e6a79c059a64b3cddec9651",
+    "ukpga/2009/10": "fc2aea3c6b11d28b70f16f334d521b3619a71e3d8ddd63c4c1ae81f266e0b915",
+    "ukpga/2009/11": "5d4697090c8f0f9400d18321d490ab16bf54789588f6cb68e134c7db3bbdfaa8",
+    "ukpga/2009/12": "b8a1ccc4b58b8587b4c47fa528006e9ef9ee1ed4e05ec1ec8532a6a15a487dc2",
+    "ukpga/2009/13": "118921061f67e84d6b0a47085c248b9132e26ffb96bf7e50a3cf6670b5a96ef6",
+    "ukpga/2009/15": "4690a9e4b592dc4d1aeb7cbe83a27100ffa540dec29f776623cf40a0a16b5ef4",
+    "ukpga/2009/20": "be03e075625739f9876f06898e796aa98be97b294fb536857a3dfa3e5fa400ac",
+    "ukpga/2009/21": "d3502a50294b59aaab616508a4e77b7137c6df9b9c7db6f053757c782e49aedd",
+    "ukpga/2009/22": "13e4f49167bc14a36cdbf716a77f0159bc1f4eea2d81453e4c04e12dc0678976",
+    "ukpga/2009/23": "e324ddfa6a9ddc51844c23c15778a9b854ee2204088bc25851a114b428929dc2",
+    "ukpga/2009/24": "3eb452f11085862fb3cf6a451c64255b7625c89a722d65bb375310edf3efaee5",
+    "ukpga/2009/25": "003ef7fae736e9d1b0960e9ee37e355f578009c3cb58504cedeeef200d9509c2",
+    "ukpga/2009/26": "99bb3d0c30b154c76eb8b2ec88430f571d1c2572f941070d2cf8047c9fcc9271",
+    "ukpga/2009/4": "7decf7ee25e6d127a8ac66aabc79a1b718113ed079175ae4aaded04280bdffb8",
+    "ukpga/2009/7": "608d0dd72c75c888e6215dd7f1c90d1d3e8c728fc0216c295e592041fc40e7d8",
+    "ukpga/2010/13": "ec6d503acb60b9e8af695a1ee34b95516a0b7ae1ef0027649ec7d5dc47c9a21b",
+    "ukpga/2010/15": "ffab63eef92039772020f8414d055f01bb828cf7615f8bb756e5f19da5fc7747",
+    "ukpga/2010/17": "18d7509b7c52fe8cecae9e85877971fd25941621bdb304d5830ebba6e135ea73",
+    "ukpga/2010/25": "4bc761878a5910247dec7a615446e36edf0bc0ef13f50676258e3edaa44fc111",
+    "ukpga/2010/26": "66f0d3ff16b46abc517d2678dda185092ce86717c60d3eb4b947d71e2abc414e",
+    "ukpga/2010/29": "ae27ddb801bab0f48d3fb544674619e7dbd6221d5c303616a0e41fad8e5258f1",
+    "ukpga/2010/32": "6e38fd4c961f100d73515daaa3b4b7c8c41c2f611d5f0950757cc2a0b5383537",
+    "ukpga/2010/38": "b511c230d3c533cf4f6b0fdc005d80bc1ebbd426972abadd803aea375b8ef3f1",
+    "ukpga/2010/4": "b9ac9e1769e321fec04e9d366b9f00632a85321e0885dcc10ea0138fe01e21f3",
+    "ukpga/2010/8": "bf4e8e1aea2f3113067feb807015698cbc908b96458c24dfa6c682683b800d07",
+    "ukpga/2010/9": "b218ceda1543bf090586e0a8f885baac6b23cadf35e89ea4419c1679d681356b",
+    "ukpga/2011/1": "b42be827ba449b373e95d539a64c5966ff2267c3c73f8fc9b14c5ff83aef19ec",
+    "ukpga/2011/11": "1f0d3903b3b9082cd06fe208015605a28844e9ac5f262d05aa8b36be0e2c1dba",
+    "ukpga/2011/13": "852b716d8c1f6a2f07e694c32f08a180b2acb524dfd54a70c9a8f4c509f61cfb",
+    "ukpga/2011/16": "d49ecf41f72ef0175b9905334bc0e2b5b83ad76401b3d9d92c221be63b8555eb",
+    "ukpga/2011/18": "901550daf461c9cd3f47b376e32c41c3f92dbbd299741ae66d9b46fd9dfa95b9",
+    "ukpga/2011/19": "c1b1d06c3accb2f1b7de0664ee30648b0059d672a8419eea3705ffe85afe8ac5",
+    "ukpga/2011/20": "3826d29a03c7bf13d25afc2dee8ed803a6d7e65525a82ca66ae735ac657ed6ef",
+    "ukpga/2011/21": "ea420f3674528823664794c2150bc971958b378b425063464b3974f2fcf3e1cd",
+    "ukpga/2011/23": "7870c452a7dcbeb30876ff0ca5e810994be3ca00de5afecae195c13d092cdca7",
+    "ukpga/2011/24": "0cbf2c40560503316a08c98766c77a68170008b5c52077ed84bbb519d6bbdf28",
+    "ukpga/2011/25": "5be19470f115e9ecbabc050a28bb2fa41bf77410c732736ec1e0bfc6b35f84e8",
+    "ukpga/2011/5": "fffefccbae2f31f838871d415731eab9fa45c6477e41a9c424b8a168e3ecbf24",
+    "ukpga/2012/10": "afd0ee00e1f3238eb61be5577a381bd8e9d4ad3268717d5a940f40a83d317242",
+    "ukpga/2012/14": "8d5c1f5fdd0c1371587206f57240488917230837667aff8b87c6a7bbbbefd19d",
+    "ukpga/2012/20": "714125135162f8e7a17ab261260191d5018b249b0ae35ee49a2f9a43ccc43c49",
+    "ukpga/2012/21": "e9717263ed315fabd2a7e289fdbc3dee80d0e7a6567b9b3cf4c57f4641eea574",
+    "ukpga/2012/5": "33e00b943cc2c6e3e9f6b9dd94c50392940c54be445ac8f2c0bf9e4f159ec91d",
+    "ukpga/2012/7": "9e4b32a94fea158464ab4943520ebd89acf8fd8c07d9d5f0870719b3eab88718",
+    "ukpga/2012/9": "ec95a83050e0d85b06513a9363f047e872cefb2403b7ec0ffc8ebeaadd2e3c71",
+    "ukpga/2013/22": "af0938f9ff9e26ac3454f7761602a0f16bb32a578043eefb228d0bbd14ddc99e",
+    "ukpga/2013/24": "0d10cd2a957f16a88a24675502f9ccf64f32aeb9460c3ae047b62e8780ff9035",
+    "ukpga/2013/25": "5885a1e6e9b926180921a2b63b7bab6c24099ca274fbd2675df9cd8e539b7658",
+    "ukpga/2013/3": "40266f94e7a552cabdaf80cafcda3dc730d0f81c44647e31e6a1d31aa4306a81",
+    "ukpga/2013/30": "0d47b1e4f27c45554c809609ab730adfe74bf851ca765687c977af1c31b80f7d",
+    "ukpga/2013/32": "ad6df0c94aea29d32cdf6b2e8c552c9f7195a4833218c03bbf828a58e922bf35",
+    "ukpga/2013/33": "b607c05f0ea96f1c47ae4f3bcbf996c285bbb38b30f64c56bee6abd8ff1c02ef",
+    "ukpga/2013/6": "d37d3cae654f96d40387751e6abdf0b99461117c91d15230a26a31550cc7eae5",
+    "ukpga/2013/7": "8e03d407df56d5fc62c3b54f80c1439b355e05177950e14443fd629abcbab961",
+    "ukpga/2014/12": "17edb7ff127608b1709f75274f3c261d549cff2a6f7427d172ec56033b5d1978",
+    "ukpga/2014/14": "1ebc54346e84e65b0ce295a55b92f6b851267368709c0c09b338f2d4267205a8",
+    "ukpga/2014/19": "aea635a8f0b48dd0d53ae27d1ae1853c32cd4a4477cfd3256f912532f0e8284c",
+    "ukpga/2014/2": "9c15a46fbbb568259d791969936f38ed1daedcd22cb2236f59a32d65d36e633a",
+    "ukpga/2014/22": "3b031c168e07062c412512665bfc200a290db3cb0f8cc42cb3f73f792eba9a8f",
+    "ukpga/2014/23": "cba0cd5c4226872f03c43b874c7b97046516b86f37cc2d4912aa71f1799b7352",
+    "ukpga/2014/29": "8dc3fd939f2d6bc3c2dbec895a1192ecfe4d4fd1cf9d5f155ba575e6792d5f5e",
+    "ukpga/2014/6": "e388920f52435b24b8838e450b3e96b426126e86a057cf21375a4904f91d908e",
+    "ukpga/2015/15": "1c98d87dcc21c72c32a7e6b74639a2bef6b01bafd421f4090797b6593000580d",
+    "ukpga/2015/2": "4fd2d597963ffd205b2c6a8ddaad17540ec89e5538f6ebb500f7021ee883e349",
+    "ukpga/2015/20": "d3e1666a7ef5afb9bf1fcf659f0e70337e5cec6a8ea0174f0f47d1b6f0de489d",
+    "ukpga/2015/25": "6928e33f2c3583399e7a2ccbfa4c4d51fee51d1cdec205be2f371107ad9d8556",
+    "ukpga/2015/26": "cef7143e1f9f7bed72644cb175ddb0b511087fd59fb3efb9d6535f1501e8d578",
+    "ukpga/2015/30": "c3190196a44081b7836409c6964d6a0921c1269ce1b65d5a2d15af918b6399d6",
+    "ukpga/2015/6": "5498790d54bc031aecd785413de13ecdbfdc5694d911a98e1bdbe364ea3272a2",
+    "ukpga/2015/7": "44ff4feb2877ca9c4f6d9e1ba84397eef603f654216cf67016835ab813ea2ecd",
+    "ukpga/2015/8": "e4770d10ff36b2804a9824f36a05e5e3ac2623a5a2f2728c15aed4d1d65e1caa",
+    "ukpga/2015/9": "97301b326fa231abcdcf9b9d3cd812ec986e052db8014c09bd7c8be3fd978caf",
+    "ukpga/2016/1": "b1650646e03843d7287e5934d6f95563e288c67e26dcba2f06476faf7098260d",
+    "ukpga/2016/12": "30dda65fd3d49b20a7538524c5f7ed739f1d0648b30d4f382be7425a23de1b86",
+    "ukpga/2016/15": "100a39cbf90cc3f723afb5919ea6d85cc90992d38e505928db49519b06699521",
+    "ukpga/2016/19": "4696a6e348a759c460c6780dbead6cc2d544aedd1db5c7e01efa574e68af259c",
+    "ukpga/2016/2": "fa2e7d8f41507ebdafd20738e1b23e42509fe57292e7453a90f4bc0567c3e807",
+    "ukpga/2016/22": "8827b9ee96887b8328ad359bcbf3137e0e2d45790a494aa639168dc6e838bf03",
+    "ukpga/2016/25": "784b2d217c1eda93e6a99b833b6178f402d4520f38b5b5307ce593a432afe6f8",
+    "ukpga/2017/17": "005d3d3929fea9412bc2871c463912e5b7368b76bad1562b3ae2009abba54a9b",
+    "ukpga/2017/19": "9d4f40f368e9ee869270f7bf2b780747751d186a761d915b2f67e7b4c4fb6978",
+    "ukpga/2017/20": "7bae0917daf060fe8482dc6ee0d8a6597fdf0bbe6219bd4205b39acdb0e3faf4",
+    "ukpga/2017/21": "56f65236fd4231ab150c6cc8f6617b597cde0de12edb7a8210f26eeb0485ad9c",
+    "ukpga/2017/29": "fe126f0b48bb149f12c1b611604e02e5892b43c75bf04f7e419891929d2a9af4",
+    "ukpga/2017/3": "761d4a508af25c752ffc25a75ea84cdaf0875e531f38173e286446b98fa96000",
+    "ukpga/2017/30": "bfdf4d23458d6fa5209eb635722ccf2f1f00a174dcd44ec65992b041ca065eab",
+    "ukpga/2017/4": "60651d864ddb55eb23a823d7cb03827aeb1ef64bbfe2e4e0d08aa7f4b4f0dba2",
+    "ukpga/2018/12": "c610065dc3a85335feb0bfaf9b5c11c7b371ddcf37e27a28b6c5ad18734e4398",
+    "ukpga/2018/16": "46d04109fb9830530f60e773f649a70bcdec822223495931f58920a091781e28",
+    "ukpga/2018/23": "4f93eaffcd310c0c18686af260dfebbfd7f7032a03e0fa6ca9b10f4ed6c7bd10",
+    "ukpga/2019/17": "385a63980d0fac5cab8261e44e3d0cfaa85e8be40052cb44346c950d9b26a192",
+    "ukpga/2019/29": "256b4e2563d906318a1d60eb60db561fa881c485aabbdcaf912fa8f964432515",
+    "ukpga/2019/3": "f272779fb11463119c8c9570cb5eaf672cd96c5cd2b134862778ba7918be762d",
+    "ukpga/2019/4": "35f0c34606f118026179e2e6833eea97f4e05aa3bb95c91371969aff844d7edf",
+    "ukpga/2019/5": "e759d8e5c60faf4b52bf479c02f7b1053393e1b516b2d8541903e3d2c9bea2b7",
+    "ukpga/2020/1": "13ae893074a166d65e3c3b5a486a5be490f327379ed0af2f4145ee39b254bfbd",
+    "ukpga/2020/17": "88930f3f8cfc8ba76dd31f41d5b5fe8acf310d2606872ef9add4af718964e94a",
+    "ukpga/2020/2": "cd7b2fa9aa322727741451f0d862798cf85241bef20e18b1184606aac8d01293",
+    "ukpga/2020/21": "cc3e309fe92159bff89748473e33b3dab22bfe9001f13dba1ae4737e192d5233",
+    "ukpga/2020/29": "4cd9322ca0a5addf6bbe1b7b75212054b4e07934773b4cc82a5353d21fc00d84",
+    "ukpga/2020/3": "7f718662c6789f9e39e07aa8209843dba8f644c57bb1880f0bd00f8e51f38a42",
+    "ukpga/2020/7": "7a4862af87c027e97f54f369621e3e78898c686c6724a45d6b1faa46f5277024",
+    "ukpga/2021/11": "fd783e77b75b21ffa069eb4a6aff8a3635102f28cc4fdaaeba71398484e31fbd",
+    "ukpga/2021/22": "df6373e827a58b82289fa95726f2942141a512bfc07b023ac766bf234a7f80a7",
+    "ukpga/2021/23": "025309f4a18d2367bb11f9fe5c9bea6c9e80a19360d327f3342a551e432978eb",
+    "ukpga/2021/30": "2e2b062764135805defc186148e746da92067cc2da57c686ff1979ed512a5d98",
+    "ukpga/2022/10": "af9095924cb99be8d563dfd4e854b38b264f8b23e47fc660f546cef8c01acc7d",
+    "ukpga/2022/20": "1df7a6b60190ee2609c13d30ee8988e0fd19a0fe58bd0836046c09a29f50fc8d",
+    "ukpga/2022/21": "2a21c0e3092235564ee296f822a00c7aedc5a0ceaaaaa7ec1e1833f8580881a8",
+    "ukpga/2022/23": "b239d54c532bd835de008f67e6c8893c7a90efd990d7ba7b1b0000a916e2b9ab",
+    "ukpga/2022/30": "8ce519090d6d3739067fb621c7d3359d6ba5eec94bb179d947656ac5a9feb02c",
+    "ukpga/2022/31": "a81b2f66be2fa8352e41dc1964a940dba7cf1ef472a92235dca4866dbb5262b1",
+    "ukpga/2022/36": "654b3e355195685483d343255d6f19535e70430c07d901e8ea052c66b114073b",
+    "ukpga/2022/37": "631f79f4d69b43baa577209fb3d9b8b5f58caf97403a2a7067f8889c77c964a9",
+    "ukpga/2022/7": "1cc21ba40020cfae23d7530034bca93c0c2dcaac18548b2b74dd6b6eb53fc979",
+    "ukpga/2023/50": "12090b6bbe23ed83ede76eccdd225c2da1ad56dfb9174140c18fdb92ac53e921",
+    "ukpga/2023/55": "c2d57600a5a5d9319c779df1fd74410debfd40271b11a0a2194fa2ef2503eef7",
+    "uksi/1998/1833": "43bd6601b968f2f0c14e7ed27e40f706367693be06194a4883c669e7af869ab7",
+    "uksi/2000/1551": "c95adf03fc09e35a605e7cb3d01bcdb115d93a312973b4ecd504a7827246afbd",
+    "uksi/2001/341": "ae4eebcc850161c4afad6968eb973f38f1fc9874e7214da364936c16ac596d2b",
+    "uksi/2001/497": "ecacc2cf20552661acf5c26b078b85ee204359d7bfa7539a04029a9a166f64cc",
+    "uksi/2007/236": "1703499cc9ed324d407a33eeedc027cefd766020aeae59e44606cc3d38e5c36c",
+    "uksi/2008/1277": "996957dab3dc7a9d30c3b108d943e879a9db97dfb0e148a3bfb46c58456dc0fa",
+    "uksi/2008/3229": "a8aec02c87c23f45375fced4c248d3c14577586a590c43457352b9a645da9539",
+    "uksi/2012/1916": "af2c4e818f5810656354e83aa3a032be51f71d0cf9bc7d576b527f302543c792",
+    "uksi/2013/3134": "c33079705a793d70a74219034a3986dfa0f39ffe2d290e53be783fb499b2067f",
+    "uksi/2015/102": "8e03960857ca88ae9114ab0aecd9dbf0299d67fe770e07876a42d2d103232e0a"
+  },
+  "outputs": {
+    "Checked.lean": "853372c0653accb0eef4707d550b1277329633fb99a78ed6b2ec560f83da5364",
+    "REPORT.md": "0aebe3700059b011e9862522ee01c9ffcd5e008cc80a1424f9e53f6e828bea4e",
+    "confirmations.jsonl.gz": "4bab978ff6633077603b93c69bb37f22734a2515de5e2c6203bc38346333319b",
+    "index.html": "8dc85739d2e476f27ad7846ab2124b55025300f7d824871503eaf14daf5a3a32",
+    "profiles.json.gz": "bf03c10c51fdca07b80a6e1f35fe55c89f6db7e14da0adc297ea548ecdd01e81",
+    "reopenings.jsonl.gz": "697a2a8bf63ea07948bd797b7ed62e0f430ca903f61af9af8e3df48ed4656580"
+  }
+}

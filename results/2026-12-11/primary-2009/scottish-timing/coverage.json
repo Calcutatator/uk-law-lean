@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-11",
+  "year": 2009,
+  "scope": "Scottish Acts, original commencement directions",
+  "in_force_denominator": null,
+  "summary": {
+    "acts": 12,
+    "sections": 341,
+    "units": 353,
+    "units_by_route": {
+      "mixed": 2,
+      "dated": 36,
+      "default": 31,
+      "order": 275,
+      "event": 9
+    },
+    "clauses": 20,
+    "acts_using_default": 7,
+    "commencement_orders": 13,
+    "other_instruments": 2,
+    "coming_into_force_records": 374,
+    "index_labels": {
+      "whole": 367,
+      "qualified": 6,
+      "remainder": 1
+    },
+    "directions": {
+      "named": 172,
+      "pilotOnly": 3,
+      "untraced": 13,
+      "staged": 5,
+      "remainder": 81,
+      "purposeOnly": 1
+    }
+  },
+  "kernel_checks": 177,
+  "inputs": {
+    "results/2026-12-11/primary-2009/originals/sources.json": "7e200e7aedcb5d7badb2627e1b52f9ae0c0f8d962b69455af5132aea13b8792c",
+    "results/2026-12-11/primary-2009/effects/coverage.json": "92c3b8c38b750e9b94244a17dc8b7df0142eb2ca704f0354fc477191995df282",
+    "results/2026-12-11/primary-2009/editions/dated-sources.json": "e1bb0ad7a7ed5d71102feaa39e37d1960646a3ce73a63d883bbc40a0f077db48",
+    "results/2026-12-11/primary-2009/scottish-timing/orders.json": "f363b55ed5d0d9a6bcfa268416528b5e055d4c5233872f6e3ef33f01db069b8b"
+  },
+  "source_count": 72,
+  "code": {
+    "UKLaw/Interpretation/ScottishTiming2009.lean": "9a5180ebb8bd8429af1ad8a16f5a0aea821f697ec655fc995cc06d125e2e8ecb",
+    "audit/scottish_timing_2009.py": "8da3f0e29442459c50376208cba8fd8ee30f4e90f6c50b2fb4c63044c13e78a4",
+    "audit/scottish_timing_2010.py": "19079a9c1fda6341a3d5e206195d5f5ab708f957b90cca8d636e97abc671f007",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "UKLaw/Interpretation/ScottishTiming2010.lean": "878eb3513a7b6e848dff1d77d67630211c63db477c4e1f48c4228a216e9f6aa8"
+  },
+  "outputs": {
+    "orders.json": "f363b55ed5d0d9a6bcfa268416528b5e055d4c5233872f6e3ef33f01db069b8b",
+    "sources.json": "e50a5b80ada100d21cb632a2528f5cf82222eec55aac992290eb8de2eda71df9",
+    "Checked.lean": "db33a87a24227e58f03c07c7be02abee2d53c0bbf873d99ed4c82bd940580dda",
+    "README.md": "fe4b4c5255d90854a74ca69d4ccd47f05e2bf9496191173daba3cfd074f57ba8"
+  }
+}

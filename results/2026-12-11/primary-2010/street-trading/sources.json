@@ -1,0 +1,85 @@
+{
+  "acts": {
+    "ukla/2010/2": {
+      "assent": "2010-04-08",
+      "council": "Bournemouth Borough Council",
+      "condition": "This Act applies so long as any resolution by the council under section 3 of the 1982 Act remains in force.",
+      "indexed_effects": 0,
+      "specified_schedule_day": null,
+      "resolution_text_captured": false,
+      "resolution_in_force_at_review": "unverified"
+    },
+    "ukla/2010/3": {
+      "assent": "2010-04-08",
+      "council": "Manchester City Council",
+      "condition": "This Act applies so long as any resolution by the council under section 3 of the 1982 Act remains in force.",
+      "indexed_effects": 0,
+      "specified_schedule_day": null,
+      "resolution_text_captured": false,
+      "resolution_in_force_at_review": "unverified"
+    }
+  },
+  "national": {
+    "default": "where no provision is made for its coming into force, at the beginning of the day on which the Act receives the Royal Assent.",
+    "adoption": "A district council may resolve that Schedule 4 to this Act shall apply to their district and, if a council so resolve, that Schedule shall come into force in their district on such day as may be specified in the resolution.",
+    "editorial_links": {
+      "ukla/2010/2": [
+        "Sch. 4 applied (with modifications) (8.4.2010) by Bournemouth Borough Council Act 2010 (c. ii), s. 4"
+      ],
+      "ukla/2010/3": [
+        "Sch. 4 applied (with modifications) (8.4.2010) by Manchester City Council Act 2010 (c. iii), ss. 4, 5"
+      ]
+    }
+  },
+  "transfer": {
+    "order_made": "2018-05-25",
+    "order_start": "2018-05-26",
+    "change": "2019-04-01",
+    "regulations_start": "2008-11-28",
+    "indexed_regulation_effects": 126,
+    "regulation_3_passages_matched": 13,
+    "planning_saving": "key-250bcb7e0c8e33593d30e5784f9eaf66",
+    "area_preserved": "former Bournemouth only, subject to proof"
+  },
+  "dates": {
+    "assent": "2010-04-08",
+    "reorganisation": "2019-04-01",
+    "reviewed": "2026-12-11"
+  },
+  "source_hashes": {
+    "https://www.legislation.gov.uk/changes/affected/ukla/2010/2/data.feed?results-count=100": "fc61c59cc72d0d63736d9342611795cd15b6f0aa4d5632b8b1dc8507f317ec34",
+    "https://www.legislation.gov.uk/changes/affected/ukla/2010/3/data.feed?results-count=100": "22b0f791d7b20b0f982e7095aa0bff8d3f7c1b4d7350cdac217a8184243af907",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2008/2867/data.feed?results-count=100": "caaabee28ebe44be5db7c1c65ceb76b62f099dee7e3663d542764699047efc4e",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2008/2867/data.feed?results-count=100&sort=modified&page=2": "12a6e7a3e4e274282992286e78a1dcf8f0b9a513ace03af690699f56b2c252ef",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2018/648/data.feed?results-count=100": "32ec10718be08f32565f96517988f522c9a3c155762dc0166957229fc41d2894",
+    "https://www.legislation.gov.uk/ukla/2010/2/enacted/data.xml": "ddd52444f059dbe7ef5f2cb044108e15872515eefd94508e1e11bbdeceb06123",
+    "https://www.legislation.gov.uk/ukla/2010/3/enacted/data.xml": "15ee26610bf292c88bd56ae21c416919594db7280e27703a1a03dc8948d62f1d",
+    "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2010-04-08/data.xml": "a13fcb58797d5b5836b72f4f4fb503b112a23ec3137bccd854f77a70808040ad",
+    "https://www.legislation.gov.uk/ukpga/1982/30/schedule/4/2010-04-08/data.xml": "71940e9f5bed84e7b46b85c8721465ba3697d58515ab05bf343382d252e8b87e",
+    "https://www.legislation.gov.uk/ukpga/1982/30/section/3/2010-04-08/data.xml": "88b28f614e0b4203fe9fbb9b0a89386d84d21b317bafc6dbe522bf7d6d89f460",
+    "https://www.legislation.gov.uk/ukpga/1982/30/section/3/2026-12-11/data.xml": "cc23f39fb45827ab46bb9b1d5701e4f48edf198561e23bcb786318deaec26168",
+    "https://www.legislation.gov.uk/uksi/2008/2867/2019-04-01/data.xml": "a7e408dce618dba0c3687150faf27b09fcf991708698d0267e267f4d43e76aba",
+    "https://www.legislation.gov.uk/uksi/2008/2867/regulation/3/2026-12-11/data.xml": "b78d26d5b1ce050c3c5c2f300da626df6ead11af8651ce4bbb2bf4067b97ee04",
+    "https://www.legislation.gov.uk/uksi/2009/486/made/data.xml": "c0d458ad30098b5c56f9fa04e4e71ae12f373d9b45eb661b953acb312653b4d5",
+    "https://www.legislation.gov.uk/uksi/2018/648/made/data.xml": "6e9b3bfeaf112280900e71fb322bca87c2783449463c52d6e227611cc97422a8",
+    "https://www.legislation.gov.uk/uksi/2026/169/made/data.xml": "0ae93137c3c577602c432bff7da554fdc663405ed56ff57c5075ea469c061ec7"
+  },
+  "capture_sha256": "0fa8c10146388c5b9018053f5f7321d05f5f8b7470ed4cf260de28ea64c8712c",
+  "model_and_parser_hashes": {
+    "UKLaw/Legislation/StreetTrading2010.lean": "e1406ab59878e9048743f3d9c25480cd35fa19739ca7723fbd1a796709de21f1",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "audit/street_trading_2010.py": "f197cfef9a4869b94ad3b2adbc1971fca31303ef890a2cfb95570af470e2a09f",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_scope.py": "bd2ebcdf033a50221a57bb415f96ebcda332f7562b68725dcb8a9d089d734f72",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1"
+  },
+  "proof_sha256": "f297a4cc08d8caf464e1c1c4ce3a131982f711e0c1b219399246d4300786bdab",
+  "checks": 36
+}

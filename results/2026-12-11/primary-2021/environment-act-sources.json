@@ -1,0 +1,875 @@
+{
+  "as_of": "2026-12-11",
+  "environment_2021": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml",
+      "sha256": "57c285fea3444e676c960097360b8250b1a288e15af8553c87395699e2202e6a"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/30/2026-12-11/data.xml",
+      "sha256": "24c44554e7df974befd08d78acc1376764dd9c3a7a3f615e499df46b143cc92e"
+    },
+    "effects": {
+      "path": "/changes/affected/ukpga/2021/30/data.feed",
+      "total_reported": 984,
+      "unique_entries": 984,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100",
+          "sha256": "833544409d1805fcf93ee68f10260adc2300fc39ec4a12f3b5b86cd54a66afb9",
+          "start": 1,
+          "entries": 100,
+          "updated": "2026-12-12T04:11:20.231086Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=2",
+          "sha256": "9e5ff5ad39e72226c14df607a8459b90a36590647da66080056ffa8071245432",
+          "start": 101,
+          "entries": 100,
+          "updated": "2026-12-12T04:11:25.278921Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=3",
+          "sha256": "7d170b3d478b1ad1c5b898ceca04c5b5a8bce3da79a6b1507e7b4e485922bef2",
+          "start": 201,
+          "entries": 100,
+          "updated": "2026-12-12T04:11:30.245997Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=4",
+          "sha256": "8d0a76c0ca17095f782c168cc9fb8a259210116ae0f34669959fa7274b77f42f",
+          "start": 301,
+          "entries": 100,
+          "updated": "2026-12-12T04:11:51.329667Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=5",
+          "sha256": "6df7ebc8949813bf921e5e97fd2c7ebcca54b23008a1c535d0078bee398181d6",
+          "start": 401,
+          "entries": 100,
+          "updated": "2026-12-12T04:11:56.323216Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=6",
+          "sha256": "31b122dd51bb0ac9536dc619c48b5eecf7948c4a7e0516fa308b685b8fcf4dd4",
+          "start": 501,
+          "entries": 100,
+          "updated": "2026-12-12T04:12:01.504734Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=7",
+          "sha256": "a482097be3fcb7854876862256926dfb0f0b523880c2570168722ca7e4c14171",
+          "start": 601,
+          "entries": 100,
+          "updated": "2026-12-12T04:12:06.321115Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=8",
+          "sha256": "2e994ac514513b64cb05261a81bab8b7873ba199ccd37303dfb65f2a50cdd2c7",
+          "start": 701,
+          "entries": 100,
+          "updated": "2026-12-12T04:12:11.338791Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=9",
+          "sha256": "a3513e1d2e324604a7e1825d1c42ed3c52b77950a347374cb92b00fbbd548adc",
+          "start": 801,
+          "entries": 100,
+          "updated": "2026-12-12T04:12:16.368282Z",
+          "effect_entries": 100
+        },
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=10",
+          "sha256": "2e669c4baf769ed6fab8001f4e221afae62d8768d247921fa69d2aa772d9e406",
+          "start": 901,
+          "entries": 84,
+          "updated": "2026-12-12T04:12:21.37093Z",
+          "effect_entries": 84
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "statutory_day": "2022-01-09",
+    "statutory_clauses": {
+      "section/147/1": "The following provisions of this Act come into force on the day on which this Act is passed—",
+      "section/147/1/a": "section 63 (procedure for regulations under the Environmental Protection Act 1990);",
+      "section/147/1/b": "this Part of this Act (miscellaneous and general provisions), except section 140 and Schedule 21 so far as relating to powers of a Northern Ireland department to make regulations under paragraph 2 of that Schedule.",
+      "section/147/2": "The following provisions of this Act come into force at the end of the period of 2 months beginning with the day on which this Act is passed—",
+      "section/147/2/l": "section 89 (water quality), except so far as relating to legislation within section 89(2)(d) to (f) and any regulations modifying that legislation made under or by virtue of the European Union (Withdrawal) Act 2018;",
+      "section/147/6/n": "section 89 (water quality: powers of Secretary of State), so far as relating to legislation within section 89(2)(d) to (f) and any regulations modifying that legislation made under or by virtue of the European Union (Withdrawal) Act 2018;",
+      "section/147/6/p": "section 140 and Schedule 21 (amendment of REACH legislation) so far as relating to powers of a Northern Ireland department to make regulations under paragraph 2 of that Schedule.",
+      "section/147/2/a": "section 51 and Schedule 5 (producer responsibility for disposal costs) so far as relating to England and Wales and Scotland",
+      "section/147/2/b": "section 52 and Schedule 6 (resource efficiency information) so far as relating to England and Wales and Scotland",
+      "section/147/2/c": "section 53 and Schedule 7 (resource efficiency requirements) so far as relating to England and Wales and Scotland",
+      "section/147/2/d": "section 54 and Schedule 8 (deposit schemes) so far as relating to England and Wales",
+      "section/147/2/e": "section 55 and Schedule 9 (charges for single use items) so far as relating to England and Wales",
+      "section/147/2/f": "section 56 (carrier bag charge) so far as relating to England and Wales",
+      "section/147/2/g": "section 58 (electronic waste tracking)",
+      "section/147/2/h": "section 66 and Schedule 10 (enforcement powers)",
+      "section/147/2/i": "section 70 (regulation of polluting activities)",
+      "section/147/2/j": "section 80 (storm overflows) and section 84 (report on elimination of discharges from storm overflows)",
+      "section/147/2/k": "section 88 (water abstraction in England)",
+      "section/147/2/m": "sections 90, 92 and 93 (water quality)",
+      "section/147/2/n": "section 97 (disclosure of HMRC information)"
+    },
+    "northern_ireland": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml",
+        "sha256": "65de5a35fbe3bc899ee1e38203db8b01630eed56f93b88be1d90856a19d46c6a"
+      },
+      "changes": {
+        "path": "/changes/affected/nisr/2022/54/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nisr/2022/54/data.feed?results-count=100",
+            "sha256": "ef99a9421b3abdebf4942e5097299be09b95eefcd2149136be32acc28293fe01",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T04:32:26.695384Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "assembly_approval": {
+        "url": "https://www.niassembly.gov.uk/assembly-business/minutes-of-proceedings/session-20212022/tuesday-22-february-2022/",
+        "file": "NorthernIrelandEnvironmentOrderApproval.html",
+        "sha256": "e13fbd92bc1f16d77d38afb89525b5eca6795ee65f3b54c5c403b7ef16d1939b"
+      },
+      "clauses": {
+        "article/2/1/a": "section 49 and Schedule 3 (the Office for Environmental Protection: Northern Ireland)",
+        "article/2/1/b": "section 50 and schedule 4 (producer responsibility obligations)",
+        "article/2/1/c": "section 51 and Schedule 5 (producer responsibility for disposal costs)",
+        "article/2/1/d": "section 52 and Schedule 6 (resource efficiency information)",
+        "article/2/1/e": "section 53 and Schedule 7 (resource efficiency requirements)",
+        "article/2/1/f": "section 54 and Schedule 8 (deposit schemes)",
+        "article/2/1/g": "section 55 and Schedule 9 (charges for single use items)",
+        "article/2/1/h": "section 56 (charges for carrier bags)",
+        "article/2/1/i": "section 59 (electronic waste tracking: Northern Ireland)",
+        "article/2/1/j": "section 61 (hazardous waste: Northern Ireland)",
+        "article/2/1/k": "section 65 (waste charging: Northern Ireland)",
+        "article/2/1/l": "section 67 (enforcement powers: Northern Ireland)",
+        "article/2/1/m": "section 71 (waste regulation: amendment of Northern Ireland Order)",
+        "article/2/1/n": "section 89 (water quality: powers of Secretary of State), so far as relating to legislation within section 89(2)(d) to (f) and any regulations modifying that legislation made under or by virtue of the European Union (Withdrawal) Act 2018",
+        "article/2/1/o": "section 91 (water quality: powers of Northern Ireland Department)",
+        "article/2/1/p": "section 140 and Schedule 21 (amendment of REACH legislation) so far as relating to powers to make regulations under paragraph 2 of that Schedule",
+        "article/2": "is 28th February 2022.",
+        "article/2/1": "The day appointed for coming into force of —",
+        "article/2/2": "The day appointed for the coming into force of section 48 and Schedule 2 (improving the natural environment: Northern Ireland) except for paragraph 8 is 25th July 2022.",
+        "article/2/3": "Paragraph 8 of Schedule 2 comes into force at the end of the six month period beginning with the day the final policy statement is laid before the Northern Ireland Assembly as required by paragraph 7(5) of that Schedule.",
+        "article/3": "Notwithstanding the coming into force of section 50(6), by virtue of Article 2(1)(b), which repeals the Producer Responsibility Obligations (Northern Ireland) Order 1998, the Producer Responsibility Obligations (Packaging Waste) Regulations (Northern Ireland) 2007 remain in operation and have effect as if made under Schedules 4 and 6."
+      }
+    },
+    "feed_checks": {
+      "two_month_records": 84,
+      "editorial_section_53_whole_start": {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedExtent": "E+W+S+N.I.",
+          "AffectedYear": "2021",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-70bd75eaef83d7435107913fae25477e",
+          "Row": "148",
+          "AffectedNumber": "30",
+          "EffectId": "key-70bd75eaef83d7435107913fae25477e",
+          "AppliedModified": "2022-02-25T19:57:37.640404Z",
+          "AffectingYear": "2021",
+          "AffectingNumber": "30",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2021/30",
+          "Modified": "2024-05-21T20:12:09Z",
+          "AffectedProvisions": "s. 53",
+          "Type": "coming into force",
+          "RequiresApplied": "true",
+          "Applied": "true",
+          "AffectingProvisions": "s. 147(2)(c)",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2021/30",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct"
+        },
+        "id": "key-70bd75eaef83d7435107913fae25477e",
+        "affected_act": "ukpga/2021/30",
+        "affecting_act": "ukpga/2021/30",
+        "affected_label": "s. 53",
+        "affecting_label": "s. 147(2)(c)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 53",
+            "path": "ukpga/2021/30/section/53",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-53",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2021/30/section/53"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 147(2)(c)",
+            "path": "ukpga/2021/30/section/147/2/c",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-147-2-c",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2021/30/section/147/2/c"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2021/30/section/53",
+        "affecting_path": "ukpga/2021/30/section/147/2/c",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2022-01-09",
+              "Qualification": "wholly in force"
+            },
+            "day": "2022-01-09",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "recordedWholeByDay",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      "northern_ireland_section_53_start": {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "Row": "149",
+          "AffectedNumber": "30",
+          "RequiresApplied": "true",
+          "AffectingClass": "NorthernIrelandStatutoryRule",
+          "AffectedExtent": "E+W+S+N.I.",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-7225d14c0d3b586b27e00aa84f1b6539",
+          "AffectedProvisions": "s. 53",
+          "AffectingProvisions": "art. 2(1)(e)",
+          "AffectedYear": "2021",
+          "Modified": "2024-05-21T20:12:09Z",
+          "AffectingYear": "2022",
+          "AppliedModified": "2022-03-10T20:00:04.55594Z",
+          "Applied": "true",
+          "AffectingNumber": "54",
+          "AffectingEffectsExtent": "N.I.",
+          "EffectId": "key-7225d14c0d3b586b27e00aa84f1b6539",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2021/30",
+          "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2022/54",
+          "Type": "coming into force"
+        },
+        "id": "key-7225d14c0d3b586b27e00aa84f1b6539",
+        "affected_act": "ukpga/2021/30",
+        "affecting_act": "nisr/2022/54",
+        "affected_label": "s. 53",
+        "affecting_label": "art. 2(1)(e)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 53",
+            "path": "ukpga/2021/30/section/53",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-53",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2021/30/section/53"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "art. 2(1)(e)",
+            "path": "nisr/2022/54/article/2/1/e",
+            "up_to": "",
+            "attributes": {
+              "Ref": "article-2-1-e",
+              "URI": "http://www.legislation.gov.uk/id/nisr/2022/54/article/2/1/e"
+            }
+          }
+        ],
+        "affected_path": "ukpga/2021/30/section/53",
+        "affecting_path": "nisr/2022/54/article/2/1/e",
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2022-02-28",
+              "Qualification": "for N.I."
+            },
+            "day": "2022-02-28",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": false,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      "editorial_due_regard_start": "2022-07-25",
+      "editorial_due_regard_effect_uri": "http://www.legislation.gov.uk/id/effect/key-178d642f172311f49b38047ee4dea5ac"
+    },
+    "due_regard": {
+      "departmental_sources": {
+        "EnvironmentActPostLegislativeReview.html": {
+          "url": "https://www.gov.uk/government/publications/environment-act-2021-post-legislative-scrutiny-memorandum/environment-act-2021-post-legislative-scrutiny-memorandum",
+          "file": "EnvironmentActPostLegislativeReview.html",
+          "sha256": "9d28acaafb032e69b310a5fa1dfe728badf35fffafbb21b1a00065fdfda2ff9b"
+        },
+        "NorthernIrelandEnvironmentalPrinciplesStart.html": {
+          "url": "https://www.daera-ni.gov.uk/news/northern-ireland-environmental-principles-policy-statement-comes-effect",
+          "file": "NorthernIrelandEnvironmentalPrinciplesStart.html",
+          "sha256": "602815a1c404f23e2be8614f88be4f93e5493b475f1eb6d6f035ed6b5ac35b21"
+        }
+      },
+      "final_statement": {
+        "file": "NorthernIrelandEnvironmentalPrinciples.pdf",
+        "sha256": "67b1e27b8a6444754ea9dbdf0e8b6f952415aa1eea50894d55f48278f586e52d",
+        "printed_day": "2026-03-02",
+        "url": "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Northern%20Ireland%20Environmental%20Principles%20Policy%20Statement%20-%202%203%2026.PDF"
+      },
+      "draft_laid": "2025-11-20",
+      "assembly_scrutiny_end_reported": "2026-03-02",
+      "original_final_laying_record": null,
+      "departmental_duty_start": "2026-09-02",
+      "dated_annotation": "Sch. 2 para. 8 in force at 25.7.2022 coming into force in accordance with art. 2(3) by S.R. 2022/54, Rule",
+      "statutory_clauses": {
+        "schedule/2/paragraph/7/5": "The Department must prepare and lay before the Northern Ireland Assembly the final statement, but not before—",
+        "schedule/2/paragraph/7/6": "The final statement has effect when it is laid before the Northern Ireland Assembly.",
+        "schedule/2/paragraph/7/8": "The “21 day period” is the period of 21 sitting days beginning with the first sitting day after the day on which the draft statement is laid under sub-paragraph (3).",
+        "schedule/2/paragraph/8/1": "A Northern Ireland department must, when making policy, have due regard to the policy statement on environmental principles currently in effect.",
+        "schedule/2/paragraph/8/2": "A Minister of the Crown must, when making policy so far as relating to Northern Ireland, have due regard to the policy statement on environmental principles currently in effect."
+      }
+    },
+    "direct_rules": [
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/1/a",
+          "day": "2021-11-09",
+          "included": [
+            "ukpga/2021/30/section/63"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/1/b",
+          "day": "2021-11-09",
+          "included": [
+            "ukpga/2021/30/section/141",
+            "ukpga/2021/30/section/142",
+            "ukpga/2021/30/section/143",
+            "ukpga/2021/30/section/144",
+            "ukpga/2021/30/section/145",
+            "ukpga/2021/30/section/146",
+            "ukpga/2021/30/section/147",
+            "ukpga/2021/30/section/148",
+            "ukpga/2021/30/section/149"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/a",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/51",
+            "ukpga/2021/30/schedule/5"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales",
+            "scotland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/b",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/52",
+            "ukpga/2021/30/schedule/6"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales",
+            "scotland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/c",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/53",
+            "ukpga/2021/30/schedule/7"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales",
+            "scotland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/d",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/54",
+            "ukpga/2021/30/schedule/8"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/e",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/55",
+            "ukpga/2021/30/schedule/9"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/f",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/56"
+          ],
+          "excluded": [],
+          "territories": [
+            "england",
+            "wales"
+          ],
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/g",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/58"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/h",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/66",
+            "ukpga/2021/30/schedule/10"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/i",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/70"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/j",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/80",
+            "ukpga/2021/30/section/84"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/k",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/88"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/m",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/90",
+            "ukpga/2021/30/section/92",
+            "ukpga/2021/30/section/93"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "ukpga/2021/30/section/147/2/n",
+          "day": "2022-01-09",
+          "included": [
+            "ukpga/2021/30/section/97"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "expressListMember",
+        "source": "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml"
+      }
+    ],
+    "appointed_rules": [
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/a",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/49",
+            "ukpga/2021/30/schedule/3"
+          ],
+          "excluded": [],
+          "territories": null,
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/b",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/50",
+            "ukpga/2021/30/schedule/4"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/c",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/51",
+            "ukpga/2021/30/schedule/5"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/d",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/52",
+            "ukpga/2021/30/schedule/6"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/e",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/53",
+            "ukpga/2021/30/schedule/7"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/f",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/54",
+            "ukpga/2021/30/schedule/8"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/g",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/55",
+            "ukpga/2021/30/schedule/9"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/h",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/56"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/i",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/59"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/j",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/61"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/k",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/65"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/l",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/67"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/m",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/71"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/1/o",
+          "day": "2022-02-28",
+          "included": [
+            "ukpga/2021/30/section/91"
+          ],
+          "excluded": [],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointedWithScopeInEnablingAct",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      },
+      {
+        "authority": {
+          "clause": "nisr/2022/54/article/2/2",
+          "day": "2022-07-25",
+          "included": [
+            "ukpga/2021/30/section/48",
+            "ukpga/2021/30/schedule/2"
+          ],
+          "excluded": [
+            "ukpga/2021/30/schedule/2/paragraph/8",
+            "ukpga/2021/30/schedule/2/part/2"
+          ],
+          "territories": [
+            "northernIreland"
+          ],
+          "quality": "whole"
+        },
+        "basis": "appointmentWithStatutoryEventException",
+        "source": "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml"
+      }
+    ]
+  },
+  "proofs": {
+    "EnvironmentActStatutoryStarts.lean": "eae57438833218db59b7648a552d88b7d4549d044ec6d483dd26130e0ecebbb9",
+    "EnvironmentActCases.lean": "a4754ded01522564bf7184b2ae90e47ab5f0ea4cfbdce5cce0a23774fc3f7b1f"
+  },
+  "models": {
+    "EnvironmentActCommencement.lean": "41215d6b0b4c8f5577218f4109d91b849ee01ff415de05f6827f9819743f39d4",
+    "NorthernIrelandEnvironmentalPrinciples.lean": "8ad3bd162191a08305b98542d04f9b1cd08a70b274f531cddbbe8dabb35b9130"
+  }
+}

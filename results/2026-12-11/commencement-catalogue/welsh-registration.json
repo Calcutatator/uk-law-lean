@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/80/made/data.xml",
+    "sha256": "6ad6713dc8ece75605c16dbd6ae8c1e0f7726840fc94d8def6892a02510292b3"
+  },
+  "revised": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/80/2026-12-11/data.xml",
+    "sha256": "f93a3c40937d7d1dc4b5310d04a22b1a856ed85e3db63a1c97a3c5cd79937817"
+  },
+  "amendment": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/117/made/data.xml",
+    "sha256": "036cdae2a9ef3340926dc80e0a63763ac4b9acb4b3b32c44b8fe977ab766c400"
+  },
+  "trigger_instrument": {
+    "url": "https://www.legislation.gov.uk/wsi/2026/132/made/data.xml",
+    "sha256": "0cac719d4b50c7e7d6c03aac4798e22ef2494ff9ff00e14e70def8c7b010b988"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asc/2024/5/enacted/data.xml",
+    "sha256": "da5342ab816a0496bbbb98c32fed3bb33140dd263bb8fec7542ba4faf201a5ee"
+  },
+  "original_day": "2026-10-01",
+  "amendment_day": "2026-09-17",
+  "trigger_made": "2026-11-04",
+  "trigger_clause": "These Regulations come into force on the day after the day on which these Regulations are made.",
+  "revised_day": "2026-11-05",
+  "amendment_wording": "in article 2 for “1 October 2026” substitute “the day on which the Representation of the People (Electoral Registration​ without Applications) (Electoral Reform) (Wales) Regulations​ 2026 come into force”.",
+  "amendment_effects": [
+    {
+      "target": "art. 2",
+      "type": "words substituted",
+      "day": "2026-09-17",
+      "effect_id": "key-63c74ce20209b44d2c11d615b26d9172",
+      "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/80/data.feed?results-count=100",
+      "sha256": "bf4ceb74214aca111a93c9dbb8c019b75a914f2fc8a5863506dc0a1ded914514"
+    },
+    {
+      "target": "art. 2 heading",
+      "type": "words omitted",
+      "day": "2026-09-17",
+      "effect_id": "key-ade07552387cf2bb446c7a7099ca2495",
+      "url": "https://www.legislation.gov.uk/changes/affected/wsi/2026/80/data.feed?results-count=100",
+      "sha256": "bf4ceb74214aca111a93c9dbb8c019b75a914f2fc8a5863506dc0a1ded914514"
+    }
+  ],
+  "targets": [
+    "section/3",
+    "section/4"
+  ],
+  "dated_target_captures": [
+    {
+      "url": "https://www.legislation.gov.uk/asc/2024/5/section/3/2026-12-11/data.xml",
+      "sha256": "0f5e967c62de892342c9f45e8fc4c7007febc3bb276b493c0ecad29056c2b144",
+      "path": "section/3",
+      "notes": [
+        "S. 3 not in force at Royal Assent, see s. 72(4)",
+        "S. 3 in force at 5.11.2026 by W.S.I. 2026/80, art. 2(a)"
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/asc/2024/5/section/4/2026-12-11/data.xml",
+      "sha256": "29fbb882d5cd6012f6574d98e66d648a69b9d169191ae038050f57fc66de7438",
+      "path": "section/4",
+      "notes": [
+        "S. 4 not in force at Royal Assent, see s. 72(4)",
+        "S. 4 in force at 5.11.2026 by W.S.I. 2026/80, art. 2(b)"
+      ]
+    }
+  ],
+  "stale_explanatory_date": "2026-10-01",
+  "stale_explanatory_wording": "will be brought into force on 1 October 2026 by the Elections and Elected Bodies (Wales) Act 2024",
+  "lean_facts_sha256": "b01c6aa3c9a3201f0c166209128b007f27b64029b21452358d2d440ff3cc4ca3"
+}

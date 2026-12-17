@@ -1,0 +1,40 @@
+{
+  "listing": "results/2026-12-11/published-inventory/secondary-archive/1200-1947/registrations.jsonl.gz",
+  "ledger_sha256": "0543ac4833c303f8786a5aeeeb5031868bd3a38fc12e997a4070b7ff04ceb00f",
+  "samples": [
+    {
+      "act": "uksro/1823/513",
+      "year": 1823,
+      "source": "https://www.legislation.gov.uk/uksro/1823/513/pdfs/uksro_18230513_en.pdf",
+      "sha256": "09151c2d7aafbd3135525cee151cc75a78887b8334bf684c589b5cd2f5531da3",
+      "pages": 4,
+      "first_page_embedded_characters": 1399
+    },
+    {
+      "act": "uksro/1947/2662",
+      "year": 1947,
+      "source": "https://www.legislation.gov.uk/uksro/1947/2662/pdfs/uksro_19472662_en.pdf",
+      "sha256": "46b918e9f8ffa8c76c755d956b3dfec01a509542852054517c75f15566b0e2c4",
+      "pages": 12,
+      "first_page_embedded_characters": 0,
+      "first_page_ocr_characters": 1210,
+      "ocr_text_sha256": "ceb58249654e0795f9d8caca98d49581c019d1e5bc8a3098700b3a579563349b"
+    },
+    {
+      "act": "nisro/1922/1",
+      "year": 1922,
+      "source": "https://www.legislation.gov.uk/nisro/1922/1/pdfs/nisro_19220001_en.pdf",
+      "sha256": "de0a76c230787cfc36ebe01f77052220c7f9e7aae5b19e95d6edcb037dbab7da",
+      "pages": 3,
+      "first_page_embedded_characters": 1319
+    },
+    {
+      "act": "nisro/1947/211",
+      "year": 1947,
+      "source": "https://www.legislation.gov.uk/nisro/1947/211/pdfs/nisro_19470211_en.pdf",
+      "sha256": "76874db6e1aa0f490cb3101bcc4ec049a7c81245b14c7a19fd6cb0aec04fe8c3",
+      "pages": 3,
+      "first_page_embedded_characters": 1695
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "publication_query": "PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT DISTINCT ?id ?issue ?day WHERE {\n  VALUES ?id { \"32019R1871\"^^xsd:string \"32020R2190\"^^xsd:string \"32020R2209\"^^xsd:string }\n  ?work cdm:resource_legal_id_celex ?id ; cdm:resource_legal_published_in_official-journal ?issue .\n  ?issue cdm:work_date_document ?day .\n}\nORDER BY ?id ?day\n",
+  "endpoint": "https://publications.europa.eu/webapi/rdf/sparql",
+  "publication_sha256": "7f333102b38cae3e0541c09ad041d4fc84640b60183ccee38e8d2684e3b19b58",
+  "cases": [
+    {
+      "item": "eur/2020/2190",
+      "dashboard_row": 986,
+      "status": "Unchanged",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/ac58e006-44bf-11eb-b59f-01aa75ed71a1",
+          "day": "2020-12-23"
+        },
+        "offset": 20,
+        "day": "2021-01-12"
+      },
+      "original": {
+        "url": "https://www.legislation.gov.uk/eur/2020/2190/adopted/data.xml",
+        "sha256": "bd753665b7ff5fe703e3492857c313b35b4a70d59fe908452a6f49c3b943155f",
+        "provision": "article-2",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 1 January 2021."
+      },
+      "applications": [
+        {
+          "scope": "Application of the amending regulation",
+          "day": "2021-01-01",
+          "last_day": "",
+          "finding": "ruledOut"
+        }
+      ],
+      "specific_application_authority": null
+    },
+    {
+      "item": "eur/2020/2209",
+      "dashboard_row": 987,
+      "status": "Unchanged",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/915cc0da-48d9-11eb-b59f-01aa75ed71a1",
+          "day": "2020-12-28"
+        },
+        "offset": 3,
+        "day": "2020-12-31"
+      },
+      "original": {
+        "url": "https://www.legislation.gov.uk/eur/2020/2209/adopted/data.xml",
+        "sha256": "429c3d92a291507f0f9912abbb8c41cfb5b30a263e8979538ce75cae6d8a1bd8",
+        "provision": "article-2",
+        "wording": "This Regulation shall enter into force on the third day following that of its publication in the Official Journal of the European Union. It shall apply from 1 January 2021."
+      },
+      "applications": [
+        {
+          "scope": "Application of the amending regulation",
+          "day": "2021-01-01",
+          "last_day": "",
+          "finding": "ruledOut"
+        }
+      ],
+      "specific_application_authority": null
+    },
+    {
+      "item": "eur/2019/1871",
+      "dashboard_row": 743,
+      "status": "Unchanged",
+      "entry": {
+        "publication": {
+          "issue": "http://publications.europa.eu/resource/cellar/aaca83eb-01f7-11ea-8c1f-01aa75ed71a1",
+          "day": "2019-11-08"
+        },
+        "offset": 20,
+        "day": "2019-11-28"
+      },
+      "original": {
+        "url": "https://www.legislation.gov.uk/eur/2019/1871/adopted/data.xml",
+        "sha256": "e8f8dcb83abd51d845f007a2ca8b84cf3ba9d160f4d999b2c4eb28b678c72fc2",
+        "provision": "article-9",
+        "wording": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."
+      },
+      "applications": [
+        {
+          "scope": "New Annex reference points",
+          "day": "2022-11-28",
+          "last_day": "",
+          "finding": "ruledOut"
+        },
+        {
+          "scope": "Transitional reference points from Annex II to Decision 2002/657/EC",
+          "day": "2019-11-28",
+          "last_day": "2022-11-27",
+          "finding": "established"
+        }
+      ],
+      "specific_application_authority": {
+        "url": "https://www.legislation.gov.uk/eur/2019/1871/adopted/data.xml",
+        "sha256": "e8f8dcb83abd51d845f007a2ca8b84cf3ba9d160f4d999b2c4eb28b678c72fc2",
+        "provision": "article-8",
+        "wording": "The reference points for action, set out in the Annex to this Regulation shall apply from 28 November 2022. Until the date laid down in the first paragraph the minimum required performance limits for chloramphenicol, nitrofuran metabolites and the sum of malachite green and leucomalachite green, included in Annex II to Decision 2002/657/EC, shall apply as reference points for action for food of animal origin imported from third countries and for food of animal origin produced in the Union."
+      }
+    }
+  ],
+  "lex_date_discrepancy": {
+    "item": "eur/2009/903",
+    "lex_day": "2099-09-28",
+    "official_day": "2009-09-28",
+    "url": "https://www.legislation.gov.uk/eur/2009/903/adopted/data.xml",
+    "sha256": "db0c10fe1b2e34abeda252c718d8ccf93db49ba3d6d263a9cb0fbb5ef5859a0c"
+  }
+}

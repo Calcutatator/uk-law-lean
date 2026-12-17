@@ -45,6 +45,9 @@ class Link:
     end_target: str
     start: int
     end: int
+    tag: str = ""
+    raw_target: str = ""
+    raw_end: str = ""
 
 
 @dataclass(frozen=True)
@@ -103,7 +106,23 @@ def operative_roots(root: ET.Element):
             yield from (part for part in collection if part.tag in TEXT_PARTS)
 
 
-def render(node: ET.Element, include_act_citations: bool = False) -> tuple[str, tuple[Link, ...]]:
+def provision_location(node: ET.Element, parent: str) -> tuple[str, str, ET.Element | None]:
+    if node.tag not in PROVISIONS | CONTAINERS:
+        return "", parent, None
+    path = identifier(node.get("IdURI", ""))
+    number = node.find(f"{LEG}Pnumber")
+    label = plain("".join(number.itertext())).strip("(). ") if number is not None else ""
+    if node.tag in NESTED_PROVISIONS and parent and re.fullmatch(r"[0-9A-Za-z]+", label):
+        # Legacy IdURIs sometimes drop an ancestor number.
+        parent = f"{parent}/{label}"
+        path = path or parent
+    elif node.tag in PROVISIONS:
+        parent = path
+    return path, parent, number
+
+
+def render(node: ET.Element, include_act_citations: bool = False,
+           retain_unresolved_citations: bool = False) -> tuple[str, tuple[Link, ...]]:
     pieces: list[str] = []
     links: list[Link] = []
     length = 0
@@ -122,13 +141,17 @@ def render(node: ET.Element, include_act_citations: bool = False) -> tuple[str, 
         for child in element:
             visit(child)
             append(child.tail)
-        target = ""
+        target = raw = tag = ""
         if element.tag == f"{LEG}InternalLink":
-            target = element.get("Ref", "")
+            target = raw = element.get("Ref", "")
+            tag = "InternalLink"
         elif element.tag == f"{LEG}CitationSubRef" or include_act_citations and element.tag == f"{LEG}Citation":
-            target = official_path(element.get("URI", ""))
-        if target:
-            links.append(Link(target, official_path(element.get("UpTo", "")), start, length))
+            raw = element.get("URI", "")
+            target = official_path(raw)
+            tag = element.tag.rsplit("}", 1)[-1]
+        if target or (tag and retain_unresolved_citations):
+            end = element.get("UpTo", "")
+            links.append(Link(target, official_path(end), start, length, tag, raw, end))
 
     visit(node)
     return "".join(pieces), tuple(links)
@@ -136,12 +159,14 @@ def render(node: ET.Element, include_act_citations: bool = False) -> tuple[str, 
 
 def read_document(
     capture: Capture, snapshot: str, include_prospective: bool = False, include_act_citations: bool = False,
+    retain_unresolved_citations: bool = False,
 ) -> Document:
     root = capture.root
     status = root.find(f"./{META}Metadata//{META}DocumentStatus")
     edition = status.get("Value", "") if status is not None else ""
     document = Document(identifier(root.attrib["IdURI"]), capture, edition)
-    root_provision = Provision(document.act, "present", root.get("RestrictExtent", ""), "", ())
+    root_provision = Provision(document.act, EDITION.get(root.get("Status", ""), "present"),
+                               root.get("RestrictExtent", ""), "", ())
 
     def visit(node: ET.Element, parent: Provision, heading: str = "", locator: str = "") -> None:
         if node.tag in EXCLUDED or node.tag == f"{META}Metadata":
@@ -159,19 +184,7 @@ def read_document(
         if (title := node.find(f"{LEG}Title")) is not None:
             heading = plain(f"{heading} {' '.join(title.itertext())}")
 
-        path = ""
-        number = None
-        if node.tag in PROVISIONS | CONTAINERS:
-            path = identifier(node.get("IdURI", ""))
-            number = node.find(f"{LEG}Pnumber")
-            label = plain("".join(number.itertext())).strip("(). ") if number is not None else ""
-            if node.tag in NESTED_PROVISIONS and locator and re.fullmatch(r"[0-9A-Za-z]+", label):
-                # Legacy IdURIs sometimes drop an ancestor number.
-                locator = f"{locator}/{label}"
-                path = path or locator
-            elif node.tag in PROVISIONS:
-                locator = path
-
+        path, locator, number = provision_location(node, locator)
         if path:
             if not path.startswith(document.act + "/"):
                 return
@@ -187,7 +200,7 @@ def read_document(
             if current.path != document.act and (
                 current.status == "present" or (include_prospective and current.status == "prospective")
             ):
-                text, links = render(node, include_act_citations)
+                text, links = render(node, include_act_citations, retain_unresolved_citations)
                 if text.strip():
                     document.passages.append(Passage(current, text, links, heading))
             return

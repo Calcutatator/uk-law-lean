@@ -16,7 +16,8 @@ from .sources import lex_directory, lex_manifest, lex_url
 DOMESTIC = frozenset(["aep", "aip", "anaw", "aosp", "apgb", "apni", "asc", "asp", "gbla", "gbppa", "mnia", "mwa", "nia", "nisi", "nisr", "nisro", "ssi", "ukci", "ukcm", "ukla", "ukmd", "ukmo", "ukpga", "ukppa", "uksi", "uksro", "wsi"])
 EU_ORIGIN = frozenset({"eur", "eudn", "eudr"})
 SERIES = DOMESTIC | EU_ORIGIN
-ACT = rf"(?:{'|'.join(sorted(SERIES))})/(?:\d+/|[A-Za-z][A-Za-z0-9._-]*/(?:\d[A-Za-z0-9._-]*/)?)\d+"
+REGNAL = r"[A-Za-z][A-Za-z0-9._-]*(?:(?:&|%26)[A-Za-z0-9._-]+)*"
+ACT = rf"(?:aosp/\d{{4}}/Sess[A-Za-z0-9._-]+/\d+|(?:{'|'.join(sorted(SERIES))})/(?:\d+/|{REGNAL}/(?:\d[A-Za-z0-9._-]*/)?)\d+)"
 ACT_ID = re.compile(ACT)
 URL_HOST = r"^https?://(?:www\.)?legislation\.gov\.uk/(?:id/)?"
 OFFICIAL_PATH = re.compile(URL_HOST + r"([^?#]+)", re.IGNORECASE)

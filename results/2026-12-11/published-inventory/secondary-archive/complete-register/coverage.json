@@ -1,0 +1,359 @@
+{
+  "as_of": "2026-12-11",
+  "cohorts": [
+    {
+      "years": [
+        1200,
+        1947
+      ],
+      "count": 3140,
+      "by_series": {
+        "nisro": 2833,
+        "uksro": 307
+      },
+      "text_evidence": {
+        "no_captured_text": 3047,
+        "screened_item_rows_only": 93
+      },
+      "coverage_sha256": "7366df603dbdf47f9a630ad37ca799e49263b93657dfce414540f7d0bb19d598",
+      "ledger_sha256": "0543ac4833c303f8786a5aeeeb5031868bd3a38fc12e997a4070b7ff04ceb00f",
+      "catalogue_pages": 7
+    },
+    {
+      "years": [
+        1948,
+        1959
+      ],
+      "count": 11884,
+      "by_series": {
+        "nisro": 2251,
+        "uksi": 9633
+      },
+      "text_evidence": {
+        "no_captured_text": 5600,
+        "screened_item_rows_only": 5675,
+        "other_whole_clml": 1,
+        "screened_provision_rows": 608
+      },
+      "coverage_sha256": "d4f106f5fca66405d51cb72a2ef96984f5fb9a26107d7d0ff4ae45650615d974",
+      "ledger_sha256": "004772b42938ea63a764619496631560c4212d36c9e6d367c9b8a683c88d595b",
+      "catalogue_pages": 60
+    },
+    {
+      "years": [
+        1960,
+        1969
+      ],
+      "count": 10562,
+      "by_series": {
+        "nisro": 2318,
+        "uksi": 8244
+      },
+      "text_evidence": {
+        "screened_item_rows_only": 9793,
+        "no_captured_text": 337,
+        "screened_provision_rows": 432
+      },
+      "coverage_sha256": "a518660f579420fb6d7bdad277447fd5dcbfe3a9ddbae2c123c49d783b77a9af",
+      "ledger_sha256": "a1e920f91b497f95c5179c182cfb944f16555e6f959f6840ff00815dd9545bdf",
+      "catalogue_pages": 53
+    },
+    {
+      "years": [
+        1970,
+        1979
+      ],
+      "count": 17158,
+      "by_series": {
+        "nisi": 164,
+        "nisr": 2016,
+        "nisro": 1390,
+        "ukmo": 3,
+        "uksi": 13585
+      },
+      "text_evidence": {
+        "screened_item_rows_only": 15262,
+        "screened_provision_rows": 1424,
+        "no_captured_text": 470,
+        "dated_revised_clml": 1,
+        "other_whole_clml": 1
+      },
+      "coverage_sha256": "30c87605b93fd9f1f854e1b99605d47d61258f7b4b600164444612d88fe6984e",
+      "ledger_sha256": "8db2361edacbd72365d6f2ecabe007efae348e3df62ee07524fe2efc540fad82",
+      "catalogue_pages": 18
+    },
+    {
+      "years": [
+        1980,
+        1989
+      ],
+      "count": 17662,
+      "by_series": {
+        "nisi": 213,
+        "nisr": 3361,
+        "uksi": 14088
+      },
+      "text_evidence": {
+        "screened_item_rows_only": 11398,
+        "screened_provision_rows": 5908,
+        "no_captured_text": 347,
+        "dated_revised_clml": 2,
+        "other_whole_clml": 7
+      },
+      "coverage_sha256": "e6ad2f0d9408ffaf20c2260071b940552f08e472ba88b4a27be712d4870b4ef5",
+      "ledger_sha256": "2a26472d66fb7cc2229200b5160c89fbdca982bd962072eb741fa394589af689",
+      "catalogue_pages": 18
+    },
+    {
+      "years": [
+        1990,
+        1999
+      ],
+      "count": 22886,
+      "by_series": {
+        "nisi": 198,
+        "nisr": 4100,
+        "ssi": 124,
+        "ukci": 14,
+        "ukmo": 1,
+        "uksi": 18421,
+        "wsi": 28
+      },
+      "text_evidence": {
+        "screened_provision_rows": 20382,
+        "other_whole_clml": 5,
+        "screened_item_rows_only": 2187,
+        "no_captured_text": 308,
+        "dated_revised_clml": 4
+      },
+      "coverage_sha256": "1a173e30228b8432af0fd15fe835dddb474b3257e60a1acc2b359c18bff10430",
+      "ledger_sha256": "b3acec415a3bef32f249d95205f1762b020e763807614872eca1a0d168e8d523",
+      "catalogue_pages": 23
+    },
+    {
+      "years": [
+        2000,
+        2004
+      ],
+      "count": 13421,
+      "by_series": {
+        "nisi": 57,
+        "nisr": 1765,
+        "ssi": 1901,
+        "ukci": 7,
+        "uksi": 8709,
+        "wsi": 982
+      },
+      "text_evidence": {
+        "screened_provision_rows": 12263,
+        "other_whole_clml": 13,
+        "no_captured_text": 699,
+        "screened_item_rows_only": 432,
+        "dated_revised_clml": 14
+      },
+      "coverage_sha256": "d767abb1e833516b94e647dd0a8f4978fd90cb7d40e56bd105141e1a8178f8c8",
+      "ledger_sha256": "ee1fb0f3ca87e9fff752d5c874030075af0270ffc90c254c09f37a4420c99e4f",
+      "catalogue_pages": 14
+    },
+    {
+      "years": [
+        2005,
+        2009
+      ],
+      "count": 13585,
+      "by_series": {
+        "nisi": 57,
+        "nisr": 2001,
+        "ssi": 2390,
+        "ukci": 18,
+        "uksi": 8120,
+        "wsi": 999
+      },
+      "text_evidence": {
+        "screened_provision_rows": 11169,
+        "other_whole_clml": 13,
+        "dated_revised_clml": 7,
+        "no_captured_text": 1301,
+        "screened_item_rows_only": 1095
+      },
+      "coverage_sha256": "26bb3211eaa75f79928e3615c44d48a0c6d2a4212626cf57ef279ff85d8d1fc2",
+      "ledger_sha256": "2caa13154ec7c38230288db06cda4ec36c32c58a0f8f80fbd29a56b8f3b5fb67",
+      "catalogue_pages": 14
+    },
+    {
+      "years": [
+        2010,
+        2012
+      ],
+      "count": 12063,
+      "by_series": {
+        "nisr": 1335,
+        "ssi": 1291,
+        "ukci": 12,
+        "uksi": 8611,
+        "wsi": 814
+      },
+      "text_evidence": {
+        "screened_provision_rows": 5097,
+        "screened_item_rows_only": 5758,
+        "no_captured_text": 1194,
+        "dated_revised_clml": 9,
+        "other_whole_clml": 5
+      },
+      "coverage_sha256": "1982c59f3644d54728d73dfbbeaebc642c3874438afdf6453b15183fad809c91",
+      "ledger_sha256": "c60eeef76c4c600ad8e37abf6e220012c63b71c16c7b1b3bb5e5c8a468362528",
+      "catalogue_pages": 25
+    },
+    {
+      "years": [
+        2013,
+        2015
+      ],
+      "count": 11109,
+      "by_series": {
+        "nisi": 1,
+        "nisr": 1056,
+        "ssi": 1188,
+        "ukci": 8,
+        "ukmo": 28,
+        "uksi": 7843,
+        "wsi": 985
+      },
+      "text_evidence": {
+        "screened_provision_rows": 5338,
+        "screened_item_rows_only": 5368,
+        "no_captured_text": 308,
+        "other_whole_clml": 84,
+        "dated_revised_clml": 11
+      },
+      "coverage_sha256": "3731c3a2acab4171bcc84b4d158633f067a5af8171324ff5d7edc803a1b19931",
+      "ledger_sha256": "7c6264649fd76d52a86d518a9ce30d545e5ee63b03fd859c6e40a21dbfc1ae1a",
+      "catalogue_pages": 12
+    },
+    {
+      "years": [
+        2016,
+        2019
+      ],
+      "count": 8261,
+      "by_series": {
+        "nisi": 1,
+        "nisr": 1116,
+        "ssi": 1729,
+        "ukci": 1,
+        "ukmo": 86,
+        "uksi": 4204,
+        "wsi": 1124
+      },
+      "text_evidence": {
+        "screened_provision_rows": 4931,
+        "screened_item_rows_only": 2439,
+        "no_captured_text": 407,
+        "other_whole_clml": 449,
+        "dated_revised_clml": 35
+      },
+      "coverage_sha256": "67034521e9d331bf4657e2596592a59f9e04fc2ffb39198cb0a774d4014c16ad",
+      "ledger_sha256": "ed0aa1fd99f0dee85e5de262f370fd4940543dd9e19816fd31da61f6d844616f",
+      "catalogue_pages": 9
+    },
+    {
+      "years": [
+        2020,
+        2023
+      ],
+      "count": 8820,
+      "by_series": {
+        "nisr": 1205,
+        "ssi": 1746,
+        "ukmd": 1,
+        "ukmo": 5,
+        "uksi": 4605,
+        "wsi": 1258
+      },
+      "text_evidence": {
+        "other_whole_clml": 503,
+        "screened_provision_rows": 5545,
+        "screened_item_rows_only": 2079,
+        "no_captured_text": 684,
+        "dated_revised_clml": 9
+      },
+      "coverage_sha256": "0c2603848d58e6153b7baeff905a58d907a80c4d2287aea4cc9dc199ccf6883f",
+      "ledger_sha256": "c29e9ac94cdc8080e4dea0301a99abf615959d7e45b9a29868328523524dd6b1",
+      "catalogue_pages": 9
+    },
+    {
+      "years": [
+        2024,
+        2025
+      ],
+      "count": 3928,
+      "by_series": {
+        "nisr": 422,
+        "ssi": 800,
+        "uksi": 2247,
+        "wsi": 459
+      },
+      "text_evidence": {
+        "screened_provision_rows": 1875,
+        "screened_item_rows_only": 1614,
+        "no_captured_text": 142,
+        "other_whole_clml": 288,
+        "dated_revised_clml": 9
+      },
+      "coverage_sha256": "9c8ce5a46c016f71882ea9b5ba11fe89513b37fad0f0d97df738a3d2f04247fd",
+      "ledger_sha256": "4401f952a9bb8aab02465955c8951ec477b05b0a3ec39cdc658ee46f027f7f88",
+      "catalogue_pages": 20
+    },
+    {
+      "years": [
+        2026,
+        2026
+      ],
+      "count": 2019,
+      "by_series": {
+        "nisr": 216,
+        "ssi": 368,
+        "ukmo": 2,
+        "uksi": 1290,
+        "wsi": 143
+      },
+      "text_evidence": {
+        "screened_provision_rows": 456,
+        "screened_item_rows_only": 1323,
+        "no_captured_text": 226,
+        "other_whole_clml": 13,
+        "dated_revised_clml": 1
+      },
+      "coverage_sha256": "d38b4d3e9fd40f146805befd093283e41af5f1e6b1ca99b2a30e5b965d6253ed",
+      "ledger_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+      "catalogue_pages": 11
+    }
+  ],
+  "unique_registrations": 156498,
+  "publisher_by_series": {
+    "nisi": 691,
+    "nisr": 18593,
+    "nisro": 8792,
+    "ssi": 11537,
+    "ukci": 60,
+    "ukmd": 1,
+    "ukmo": 125,
+    "uksi": 109600,
+    "uksro": 307,
+    "wsi": 6792
+  },
+  "in_force_denominator": null,
+  "text_evidence_at_catalogue_reconciliation": {
+    "dated_revised_clml": 102,
+    "no_captured_text": 15070,
+    "other_whole_clml": 1382,
+    "screened_item_rows_only": 64516,
+    "screened_provision_rows": 75428
+  },
+  "publisher_source": {
+    "url": "https://www.legislation.gov.uk/secondary/data.feed?results-count=1",
+    "sha256": "f164d328d710008134ea5c0c2e29e4dc80abbdcba451fd011333bf267990fc4c",
+    "updated": "2026-12-11T23:59:59Z"
+  },
+  "proof_sha256": "77a3d9cbed86428b635c5daed0a5bf2d4834d7b6418ccf2eb51883bb3430aab4"
+}

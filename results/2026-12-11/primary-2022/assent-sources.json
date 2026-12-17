@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-11",
+  "assents": {
+    "nia/2022/28": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2022/28/enacted/data.xml",
+        "sha256": "10067f5287752992184cc41c5cf1bbf0d71dc282d1e68d384d7502affbe83f81"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2022/28/2026-12-11/data.xml",
+        "sha256": "b38bb65f7508245afcb299c5a577c47a71e0da2fe8878263b015ec5d36d36400"
+      },
+      "metadata_day": "2022-06-22",
+      "assembly_assent": {
+        "day": "2022-06-06",
+        "row": "NIA 42/17-22 Support for Mortgage Interest etc (Security for Loans) Bill No Completed 6 June 2022 Royal Assent Received"
+      },
+      "print_assent": {
+        "day": "2022-06-06",
+        "url": "https://www.legislation.gov.uk/nia/2022/28/pdfs/nia_20220028_en.pdf",
+        "file": "nia_20220028_en.pdf",
+        "page": 5,
+        "sha256": "ea2aed72d00fe5555e7ed04c4dd24e94384cc05111baaa79a57318f95532d1f4"
+      },
+      "commencement_clause": {
+        "section/2/1": "This Act comes into force on the day after the day on which it receives Royal Assent."
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2022/28/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2022/28/data.feed?results-count=100",
+            "sha256": "fe2b9c92603232ad0c17397ae7a39c7f44969d775be7ce49baeefcaf4d4ea85f",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T02:59:33.046748Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "commencement_day": "2022-06-07",
+      "day_if_metadata_used": "2022-06-23"
+    },
+    "nia/2022/29": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2022/29/enacted/data.xml",
+        "sha256": "c9f9b19a5ceaa99dfc25f927d3aa21ccc5065ad5ae7086bee99cce790cb94c3b"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2022/29/2026-12-11/data.xml",
+        "sha256": "e39918ea0f43ee02855f9a616b2575d178e63969524d0764fe30d41d71b486b1"
+      },
+      "metadata_day": "2022-06-22",
+      "assembly_assent": {
+        "day": "2022-06-06",
+        "row": "NIA 54/17-22 General Teaching Council (Directions) Bill Yes Completed 6 June 2022 Royal Assent Received"
+      },
+      "print_assent": {
+        "day": "2022-06-06",
+        "url": "https://www.legislation.gov.uk/nia/2022/29/pdfs/nia_20220029_en.pdf",
+        "file": "nia_20220029_en.pdf",
+        "page": 5,
+        "sha256": "da95c17933e4f6445beac5b5f551a35762f7989f99712537ad9a0f94b7f30b5c"
+      },
+      "commencement_clause": {
+        "section/2/1": "This Act comes into operation on the day after receiving Royal Assent."
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2022/29/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2022/29/data.feed?results-count=100",
+            "sha256": "dc334ef95ada7ebb38ed9231799d87d787bdd0a9cd47ed946092d6d51b2c3cc0",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T02:59:39.204681Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "commencement_day": "2022-06-07",
+      "day_if_metadata_used": "2022-06-23"
+    }
+  },
+  "assembly": {
+    "url": "https://www.niassembly.gov.uk/assembly-business/legislation/2017-2022-mandate/2017---2022-mandate-acts/",
+    "file": "assembly-mandate-acts.html",
+    "sha256": "245d30066f37515abdf46c6eec8b95f6d5923e65e39cf2b852d1ad519e4c6a29"
+  },
+  "proof_sha256": "ba468a153b17f27ff30bd291d25e07c2338ed51f93427fb00c5b61c2761f8bad"
+}

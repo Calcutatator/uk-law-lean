@@ -1,0 +1,1365 @@
+{
+  "as_of": "2026-12-11",
+  "order": {
+    "url": "https://www.legislation.gov.uk/ssi/2026/323/made/data.xml",
+    "sha256": "5f5a77e3dd8a23e0db5ac8f2090ad2ce369e9cf40171d4ff7e7841521b411568"
+  },
+  "parent": {
+    "url": "https://www.legislation.gov.uk/asp/2024/2/enacted/data.xml",
+    "sha256": "3e37425fb271b745066f42b26de00a3517b130096b4d66b47c39cf45952fafa3"
+  },
+  "earlier_order": {
+    "url": "https://www.legislation.gov.uk/ssi/2024/164/made/data.xml",
+    "sha256": "0be609d7f359c2ca51f93e163bd29a6b661cf9093c302fb5fd4330ff21ac5d2e"
+  },
+  "changes": {
+    "ssi/2024/164": {
+      "path": "/changes/affected/ssi/2024/164/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2024/164/data.feed?results-count=100",
+          "sha256": "23543e616988247a481277b40f2c0b52d766b5abb576c3b022e976662fb47123",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:45:37.124347Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    "ssi/2026/323": {
+      "path": "/changes/affected/ssi/2026/323/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2026/323/data.feed?results-count=100",
+          "sha256": "f031410475e5d1503cdf4c0b13894eb1eb3d3f894b63f27bbe2a920596df87f9",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T18:45:32.644379Z",
+          "effect_entries": 0
+        }
+      ]
+    }
+  },
+  "dated_act": {
+    "url": "https://www.legislation.gov.uk/asp/2024/2/2026-12-11/data.xml",
+    "sha256": "043a686749b133299ed184218905bc93d3f00b04be9151ff6f63b6082d3087fd"
+  },
+  "dated_section46": {
+    "url": "https://www.legislation.gov.uk/asp/2024/2/section/46/2026-12-11/data.xml",
+    "sha256": "439f25aba7b9e34323b3010270683525934ff9c062492f28de107025e9071f9c"
+  },
+  "dated_section69": {
+    "url": "https://www.legislation.gov.uk/asp/2024/2/section/69/2026-12-11/data.xml",
+    "sha256": "e9c86e7feed2c1702412b142e24a9fd0920a3728394dd6b1e83fdd6cf2c162c1"
+  },
+  "printed": {
+    "ssi323.pdf": {
+      "url": "https://www.legislation.gov.uk/ssi/2026/323/pdfs/ssi_20260323_en.pdf",
+      "sha256": "8c242653f9bd7eb3eb81a15abd5a6c50a17e0d2c40fef33b48e20eae360f5b42",
+      "page": 4,
+      "words": "the words “or supervisor” in sections 68(7)(b)(ii) and 69(1)"
+    },
+    "trusts-act.pdf": {
+      "url": "https://www.legislation.gov.uk/asp/2024/2/pdfs/asp_20240002_en.pdf",
+      "sha256": "08e04eea80be017ab48bc546e7bd1d69716702c42eb7c87281759baa4c6966b9",
+      "page": 51,
+      "words": "Trustees, protectors or supervisors under a trust deed"
+    }
+  },
+  "earlier_day": "2024-06-26",
+  "appointed_day": "2026-12-14",
+  "earlier_appointments": [
+    {
+      "clause": "schedule/table/row/1",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 7"
+      ],
+      "included": [
+        "section/7"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of section 8 (removal of certain trustees by court: unfitness)",
+          "holds": true,
+          "clauses": [
+            "regulation/2/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 7",
+        "Removal of trustee by court",
+        "For the purpose of section 8 (removal of certain trustees by court: unfitness)"
+      ]
+    },
+    {
+      "clause": "schedule/table/row/2",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 8"
+      ],
+      "included": [
+        "section/8"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 8",
+        "Removal of certain trustees by court: unfitness",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/3",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 9(2), (3), (4), (7) and (8)(a)"
+      ],
+      "included": [
+        "section/9/2",
+        "section/9/3",
+        "section/9/4",
+        "section/9/7",
+        "section/9/8/a"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 9(2), (3), (4), (7) and (8)(a)",
+        "Removal of trustee by co-trustees",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/4",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 13"
+      ],
+      "included": [
+        "section/13"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of section 9(2), (3), (4), (7) and (8)(a) (removal of professional trustees by co-trustees)",
+          "holds": true,
+          "clauses": [
+            "regulation/2/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 13",
+        "Decisions: preliminary",
+        "For the purpose of section 9(2), (3), (4), (7) and (8)(a) (removal of professional trustees by co-trustees)"
+      ]
+    },
+    {
+      "clause": "schedule/table/row/5",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 14"
+      ],
+      "included": [
+        "section/14"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of section 9(2), (3), (4), (7) and (8)(a)",
+          "holds": true,
+          "clauses": [
+            "regulation/2/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 14",
+        "Making of decision",
+        "For the purpose of section 9(2), (3), (4), (7) and (8)(a)"
+      ]
+    },
+    {
+      "clause": "schedule/table/row/6",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 21(3), (4) and (5)"
+      ],
+      "included": [
+        "section/21/3",
+        "section/21/4",
+        "section/21/5"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 21(3), (4) and (5)",
+        "Charitable trusts: sale of property",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/7",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 23(12) and (13)"
+      ],
+      "included": [
+        "section/23/12",
+        "section/23/13"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 23(12) and (13)",
+        "Appointment of nominees",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/8",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 80"
+      ],
+      "included": [
+        "section/80"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 80",
+        "Amendment of Confirmation of Executors (Scotland) Act 1858",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/9",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 81"
+      ],
+      "included": [
+        "section/81"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 81",
+        "Interpretation",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/10",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 82"
+      ],
+      "included": [
+        "section/82"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 82",
+        "Power to amend jurisdiction in relation to trusts",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/11",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 83"
+      ],
+      "included": [
+        "section/83"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 83",
+        "Meaning of incapable and related expressions",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/12",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2024-06-26",
+      "provision_citations": [
+        "Section 87",
+        "schedule 2"
+      ],
+      "included": [
+        "section/87",
+        "schedule/2"
+      ],
+      "excluded": [],
+      "requirements": [
+        {
+          "fact": "For the purpose of repealing section 3(c) of the Trusts (Scotland) Act 1921 insofar as it relates to decisions taken in pursuance of section 9(2), (3), (4), (7) and (8)(a) of the Act",
+          "holds": true,
+          "clauses": [
+            "regulation/2/2"
+          ]
+        }
+      ],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "26 June 2024 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 87 and schedule 2",
+        "Repeals",
+        "For the purpose of repealing section 3(c) of the Trusts (Scotland) Act 1921 insofar as it relates to decisions taken in pursuance of section 9(2), (3), (4), (7) and (8)(a) of the Act"
+      ]
+    }
+  ],
+  "reviewed_transitional_clauses": [
+    {
+      "clause": "schedule/table/row/41",
+      "wording": [
+        "Chapter 8 of Part 1 (sections 58 to 75) except: (a) the words “a private purpose trust or” where they occur in sections 58(4)(b), 59(9)(b), 60(4)(b), 61(3)(b), 62(6)(b), 63(6)(b), 64(2)(b); (b) 65(9)(h)(ii); (c) the words “or supervisor” in sections 68(7)(b)(ii) and 69(1); and (d) the definition of “supervisor” in section 69(3).",
+        "Powers of the Court",
+        ""
+      ]
+    }
+  ],
+  "checked_appointments": [
+    {
+      "clause": "schedule/table/row/41",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "sections 58 to 75"
+      ],
+      "included": [
+        "section/58",
+        "section/59",
+        "section/60",
+        "section/61",
+        "section/62",
+        "section/63",
+        "section/64",
+        "section/65",
+        "section/66",
+        "section/67",
+        "section/68",
+        "section/69",
+        "section/70",
+        "section/71",
+        "section/72",
+        "section/73",
+        "section/74",
+        "section/75"
+      ],
+      "excluded": [
+        "section/65/9/h/ii"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "textually_limited_provisions": [
+        "section/58/4/b",
+        "section/59/9/b",
+        "section/60/4/b",
+        "section/61/3/b",
+        "section/62/6/b",
+        "section/63/6/b",
+        "section/64/2/b",
+        "section/68/7/b/ii",
+        "section/69/1",
+        "section/69/3"
+      ],
+      "text_exclusions": [
+        {
+          "path": "section/58/4/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/59/9/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/60/4/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/61/3/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/62/6/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/63/6/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/64/2/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/68/7/b/ii",
+          "kind": "words",
+          "quoted": "or supervisor",
+          "source_text": "any protector or supervisor, and",
+          "literal_match": true
+        },
+        {
+          "path": "section/69/1",
+          "kind": "words",
+          "quoted": "or supervisor",
+          "source_text": "Trustees, protectors or supervisors under a trust deed, or any other person with an interest in the trust property, may apply to the Court of Session for a direction on questions relating to—",
+          "literal_match": false
+        },
+        {
+          "path": "section/69/3",
+          "kind": "definition",
+          "quoted": "supervisor",
+          "source_text": "“supervisor” is to be construed in accordance with section 49(1).",
+          "literal_match": true
+        }
+      ],
+      "table_cells": [
+        "Chapter 8 of Part 1 (sections 58 to 75) except: (a) the words “a private purpose trust or” where they occur in sections 58(4)(b), 59(9)(b), 60(4)(b), 61(3)(b), 62(6)(b), 63(6)(b), 64(2)(b); (b) 65(9)(h)(ii); (c) the words “or supervisor” in sections 68(7)(b)(ii) and 69(1); and (d) the definition of “supervisor” in section 69(3).",
+        "Powers of the Court",
+        ""
+      ],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "This regulation is subject to regulation 3.",
+        "regulation/3/3": "Section 69(1) of the Act has effect as if for the words “Trustees, protectors” there were substituted “Trustees or protectors”."
+      }
+    }
+  ],
+  "remaining_flags": [
+    {
+      "clause": "schedule/table/row/41/section/69/1",
+      "reason": "Quoted exclusion does not match the complete words in the enacted provision",
+      "wording": "or supervisor",
+      "enacted_wording": "Trustees, protectors or supervisors under a trust deed, or any other person with an interest in the trust property, may apply to the Court of Session for a direction on questions relating to—"
+    }
+  ],
+  "recovered_scope": [
+    {
+      "clause": "schedule/table/row/10",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "Section 10"
+      ],
+      "included": [
+        "section/10"
+      ],
+      "excluded": [
+        "section/10/4/b"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 10 except (4)(b)",
+        "Removal of trustee by beneficiaries",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/16",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "Section 16"
+      ],
+      "included": [
+        "section/16"
+      ],
+      "excluded": [
+        "section/16/4/a"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 16 except (4)(a)",
+        "Conferring of additional powers by court",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/29",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "Section 29"
+      ],
+      "included": [
+        "section/29"
+      ],
+      "excluded": [
+        "section/29/7/b"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 29 except (7)(b)",
+        "Trustees' duty to provide information other than on request",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/30",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "Section 30"
+      ],
+      "included": [
+        "section/30"
+      ],
+      "excluded": [
+        "section/30/12/h/ii",
+        "section/30/14/b"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Section 30 except (12)(h)(ii) and (14)(b)",
+        "Trustees' duty to provide information on request",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/38",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "sections 38 to 44"
+      ],
+      "included": [
+        "section/38",
+        "section/39",
+        "section/40",
+        "section/41",
+        "section/42",
+        "section/43",
+        "section/44"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Chapter 4 of Part 1 (sections 38 to 44)",
+        "Contractual rights, damages and the validity of certain transactions and documents",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/40",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "sections 53 to 57"
+      ],
+      "included": [
+        "section/53",
+        "section/54",
+        "section/55",
+        "section/56",
+        "section/57"
+      ],
+      "excluded": [],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/2": "Where a purpose is specified in column 3 of the table in the schedule, the corresponding provision in column 1 comes into force in accordance with paragraph (1) only for that purpose."
+      },
+      "table_cells": [
+        "Chapter 7 of Part 1 (sections 53 to 57)",
+        "Protectors",
+        ""
+      ]
+    },
+    {
+      "clause": "schedule/table/row/41",
+      "date_clause": "regulation/2/1",
+      "expression": "namedDay",
+      "day": "2026-12-14",
+      "provision_citations": [
+        "sections 58 to 75"
+      ],
+      "included": [
+        "section/58",
+        "section/59",
+        "section/60",
+        "section/61",
+        "section/62",
+        "section/63",
+        "section/64",
+        "section/65",
+        "section/66",
+        "section/67",
+        "section/68",
+        "section/69",
+        "section/70",
+        "section/71",
+        "section/72",
+        "section/73",
+        "section/74",
+        "section/75"
+      ],
+      "excluded": [
+        "section/65/9/h/ii"
+      ],
+      "requirements": [],
+      "territories": null,
+      "remainder": false,
+      "other_source_clauses": [],
+      "textually_limited_provisions": [
+        "section/58/4/b",
+        "section/59/9/b",
+        "section/60/4/b",
+        "section/61/3/b",
+        "section/62/6/b",
+        "section/63/6/b",
+        "section/64/2/b",
+        "section/68/7/b/ii",
+        "section/69/1",
+        "section/69/3"
+      ],
+      "text_exclusions": [
+        {
+          "path": "section/58/4/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/59/9/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/60/4/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/61/3/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/62/6/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/63/6/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/64/2/b",
+          "kind": "words",
+          "quoted": "a private purpose trust or",
+          "source_text": "does not apply as respects a private purpose trust or a public trust.",
+          "literal_match": true
+        },
+        {
+          "path": "section/68/7/b/ii",
+          "kind": "words",
+          "quoted": "or supervisor",
+          "source_text": "any protector or supervisor, and",
+          "literal_match": true
+        },
+        {
+          "path": "section/69/1",
+          "kind": "words",
+          "quoted": "or supervisor",
+          "source_text": "Trustees, protectors or supervisors under a trust deed, or any other person with an interest in the trust property, may apply to the Court of Session for a direction on questions relating to—",
+          "literal_match": false
+        },
+        {
+          "path": "section/69/3",
+          "kind": "definition",
+          "quoted": "supervisor",
+          "source_text": "“supervisor” is to be construed in accordance with section 49(1).",
+          "literal_match": true
+        }
+      ],
+      "table_cells": [
+        "Chapter 8 of Part 1 (sections 58 to 75) except: (a) the words “a private purpose trust or” where they occur in sections 58(4)(b), 59(9)(b), 60(4)(b), 61(3)(b), 62(6)(b), 63(6)(b), 64(2)(b); (b) 65(9)(h)(ii); (c) the words “or supervisor” in sections 68(7)(b)(ii) and 69(1); and (d) the definition of “supervisor” in section 69(3).",
+        "Powers of the Court",
+        ""
+      ],
+      "wording": {
+        "regulation/2/1": "14 December 2026 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in the schedule of these Regulations (the subject matter of which is described in the corresponding entry in column 2 of that table).",
+        "regulation/2/3": "This regulation is subject to regulation 3.",
+        "regulation/3/3": "Section 69(1) of the Act has effect as if for the words “Trustees, protectors” there were substituted “Trustees or protectors”."
+      }
+    }
+  ],
+  "scope_effects": [
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 10(1)-(3)(4)(a)",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-13",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 16(1)-(3)(4)(b)-(d)(5)-(7)",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-19",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 29(1)-(6)(7)(a)",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-32",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 30(1)-(11)(12)(a)-(g)(h)(i)(13)(14)(a)(15)(16)",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-33",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 38",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-41",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 39",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-42",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 40",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-43",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 41",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-44",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 42",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-45",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 43",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-46",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 44",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-47",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 53",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-49",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 54",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-50",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 55",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-51",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 56",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-52",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 57",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-53",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 58",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 58(4)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-54",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 59",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 59(9)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-55",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 60",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 60(4)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-56",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 61",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 61(3)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-57",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 62",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 62(6)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-58",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 63",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 63(6)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-59",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 64",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “a private purpose trust or” in s. 64(2)(b)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-60",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 65(1)-(8)(9)(a)-(g)(h)(i)(10)-(15)",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-61",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 66",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-62",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 67",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-63",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 68",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “or supervisor” in s. 68(7)(b)(ii)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-64",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 69",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "for specified purposes",
+      "comment": "except the words “or supervisor” in s. 69(1) and the definition of “supervisor” in section 69(3)",
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-65",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 70",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-66",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 71",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-67",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 72",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-68",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 73",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-69",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 74",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-70",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 75",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "wholly in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-71",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    }
+  ],
+  "effects_feed": {
+    "path": "/changes/affected/asp/2024/2/data.feed",
+    "total_reported": 220,
+    "unique_entries": 220,
+    "complete": true,
+    "access_blocked": false,
+    "error": "",
+    "pages": [
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100",
+        "sha256": "c41dbc976a3a0a354ecb56a08aff274a3b1a15fdfa7e68659bdc9bbb09b4743d",
+        "start": 1,
+        "entries": 100,
+        "updated": "2026-12-11T18:45:17.085388Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+        "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273",
+        "start": 101,
+        "entries": 100,
+        "updated": "2026-12-11T18:45:22.093525Z",
+        "effect_entries": 100
+      },
+      {
+        "url": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=3",
+        "sha256": "e29dcd820e162b27ca0a50f223f8b2f7a018b44fc3a2b96ea2dbd12a9bbd924b",
+        "start": 201,
+        "entries": 20,
+        "updated": "2026-12-11T18:45:27.103033Z",
+        "effect_entries": 20
+      }
+    ]
+  },
+  "earlier_repeal": {
+    "actor": "ssi/2024/164",
+    "target": "s. 87",
+    "clause": "reg. 2 sch.",
+    "day": "2024-06-26",
+    "scope": "for specified purposes",
+    "comment": "For the purpose of repealing section 3(c) of the Trusts (Scotland) Act 1921 insofar as it relates to decisions taken in pursuance of section 9(2), (3), (4), (7) and (8)(a) of the Act",
+    "effect": "http://www.legislation.gov.uk/id/effect/ssi-2024-164-ewsb2eu5-16",
+    "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+    "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+  },
+  "remainder_of_repeal": [
+    {
+      "actor": "ssi/2026/323",
+      "target": "s. 87",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "in force in so far as not already in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-98",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=2",
+      "sha256": "cba55911d700f8f5a9081212cc2896de110dc028fb8fc35bf83d628f75695273"
+    },
+    {
+      "actor": "ssi/2026/323",
+      "target": "Sch. 2",
+      "clause": "reg. 2 sch.",
+      "day": "2026-12-14",
+      "scope": "in force in so far as not already in force",
+      "comment": null,
+      "effect": "http://www.legislation.gov.uk/id/effect/ssi-2026-323-drdlpjj6-99",
+      "page": "https://www.legislation.gov.uk/changes/affected/asp/2024/2/data.feed?results-count=100&sort=modified&page=3",
+      "sha256": "e29dcd820e162b27ca0a50f223f8b2f7a018b44fc3a2b96ea2dbd12a9bbd924b"
+    }
+  ],
+  "dated_1921_act": {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/11-12/58/section/3/2026-12-11/data.xml",
+    "sha256": "98d81dc11455267d0b3a9512fe9b2300df90f7f05fcba59e0b4c2715f3110450"
+  },
+  "saving_clauses": "3 1 This regulation applies until section 46(1) of the Act (private purpose trusts: general) is in force for all purposes. 2 Any enactment or rule of the Scots law of trusts repealed by this Act may continue to be applied by any court to any trust which would be a private purpose trust in terms of the definition in section 46(1) (as if that subsection was in force for the purpose of this regulation only). 3 Section 69(1) of the Act has effect as if for the words “Trustees, protectors” there were substituted “Trustees or protectors”.",
+  "cohabitant_old_law": {
+    "url": "https://www.legislation.gov.uk/asp/2006/2/section/29/2026-12-11/data.xml",
+    "sha256": "01049ef3f4a01feab069f8613d71dc0855a62540cecb959e4d68bee44e729086"
+  },
+  "cohabitant_application": {
+    "start_order": {
+      "url": "https://www.legislation.gov.uk/ssi/2006/212/made/data.xml",
+      "sha256": "0eb8265ee7170b30840d880dcaea38df1d92528d47bd80c947a889f67ef5f121"
+    },
+    "start_day": "2006-05-04",
+    "appointment": "Subject to the transitional provisions and savings contained in articles 3 to 13, the provisions of the Act shall come into force on 4th May 2006.",
+    "death_cutoff": "The provisions of section 29 shall not apply where a cohabitant dies before 4th May 2006.",
+    "qualification": {
+      "section/29/1/a": "a cohabitant (the “deceased”) dies intestate; and",
+      "section/29/1/b": "immediately before the death the deceased was—",
+      "section/29/1/b/i": "domiciled in Scotland; and",
+      "section/29/1/b/ii": "cohabiting with another cohabitant (the “survivor”)."
+    },
+    "former_period": "... Any application under this section shall be made before the expiry of the period of 6 months beginning with the day on which the deceased died.",
+    "substitution": "In section 29(6) of the Family Law (Scotland) Act 2006 (application to court by survivor for provision on intestacy), for “6” substitute “12”."
+  },
+  "lean_facts_sha256": "010f6bc35217e3a69c3f5cc9adbf34ec8e93572f91e336c1781b6c434ab4a70d"
+}

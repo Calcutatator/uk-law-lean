@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-11",
+  "original_capture_sha256": "b45d135bde710c7dcfccebdd0b6c6ab0e6f0555bf2e2e3a9b25c9e574217bbdc",
+  "assents": {
+    "nia/2016/5": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/5/enacted/data.xml",
+        "sha256": "24593510869b47cff3171a198e61f9832b01969e92d6f18642ccd103595078bd"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/5/2026-12-11/data.xml",
+        "sha256": "2cad31243616b5d8f822ce39d1d97d394591e7359357f32c402279c1eec5dc06"
+      },
+      "metadata_day": "2016-02-22",
+      "dated_metadata_day": "2016-02-29",
+      "assembly_assent": {
+        "url": "https://www.niassembly.gov.uk/assembly-business/legislation/2011-2016-mandate/primary-legislation-current-bills/departments-bill/",
+        "file": "departments.html",
+        "sha256": "dc499d21db105c956cb1dfa852259b28ad7b5ba0f61af855054d7bb566c0e79e",
+        "day": "2016-02-29",
+        "row": "Royal Assent 29 February 2016 Departments Act"
+      },
+      "print_assent": {
+        "url": "https://www.legislation.gov.uk/nia/2016/5/pdfs/nia_20160005_en.pdf",
+        "file": "nia_20160005_en.pdf",
+        "sha256": "1c8db383503aab3f0fad6c6a52264d916afa18723089811c9c77b273c2ac7950",
+        "page": 5,
+        "day": "2016-02-29"
+      },
+      "appointment": {
+        "url": "https://www.legislation.gov.uk/nisr/2016/89/made/data.xml",
+        "sha256": "0dc7c6391ac746b30d2402d825d232683646900c01773da0b7ecb257dc0a788a",
+        "clauses": {
+          "article/2": "The day appointed for the coming into operation of sections 1 and 2 of, and Schedules 1 and 2 to, the Act is 8th May 2016."
+        },
+        "day": "2016-05-08"
+      },
+      "commencement_clause": {
+        "section/3/2": "Sections 1 and 2 and Schedules 1 and 2 come into operation on such day or days as the First Minister and deputy First Minister, acting jointly, may by order appoint."
+      }
+    },
+    "nia/2016/30": {
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/30/enacted/data.xml",
+        "sha256": "ac484e888667d7740058a6f3e960e0bf5d6673906043dcc19d2c2403747750d6"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/30/2026-12-11/data.xml",
+        "sha256": "f02af1044b442f1dfd33b63b86b2469673a49ef6d56d2f879041b9b9fb22bdbc"
+      },
+      "metadata_day": "2016-07-25",
+      "dated_metadata_day": "2016-07-29",
+      "assembly_assent": {
+        "url": "https://www.niassembly.gov.uk/assembly-business/legislation/2016-2017-mandate/primary-legislation---current-bills/budget-no.-2-bill/",
+        "file": "budget.html",
+        "sha256": "88e3e82b47197095eba1d3be12898b9f86eb0e87b52841f44dd0227c04e1f5c9",
+        "day": "2016-07-29",
+        "row": "Royal Assent 29 July 2016 Budget (No.2) Act"
+      },
+      "print_assent": {
+        "url": "https://www.legislation.gov.uk/nia/2016/30/pdfs/nia_20160030_en.pdf",
+        "file": "nia_20160030_en.pdf",
+        "sha256": "ae29acd77b766879c40b042f19c9599fd7f95c1f048328a06f3cd1a8cc4e7c97",
+        "page": 5,
+        "day": "2016-07-29"
+      },
+      "repeal": {
+        "url": "https://www.legislation.gov.uk/nia/2020/6/enacted/data.xml",
+        "sha256": "695b29c5a182dcba14b542fc427768557981683d9bc9f5d7eb3203ac8e23e788",
+        "clauses": {
+          "section/7": "The statutory provisions mentioned in Schedule 5 are repealed to the extent specified in the second column of that Schedule.",
+          "schedule/5": "The Budget Act (Northern Ireland) 2016 (c. 9) The whole Act. The Budget (No. 2) Act (Northern Ireland) 2016 (c. 30) The whole Act. The Northern Ireland Budget Act 2017 (c. 34) The whole Act."
+        },
+        "day": "2020-11-25"
+      }
+    }
+  },
+  "default": {
+    "clause": "apni/1954/33/section/14/1",
+    "url": "https://www.legislation.gov.uk/apni/1954/33/section/14/2026-12-11/data.xml"
+  },
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2026-12-11/data.xml": "bcce6919370829702a08166deb562c32c8f362efb33ddedede9328e6a913d137",
+    "https://www.legislation.gov.uk/apni/1954/33/section/14/2026-12-11/data.xml": "f5e99631c72a415f3cbd242c9a1d6945ad930fdc1ce2f81eee84cec654f1d256",
+    "https://www.legislation.gov.uk/apni/1954/33/section/13/2026-12-11/data.xml": "581ddd0c42d9ce4277036d7f98d4e275a325a65124366f46e4c1f77881f04fd8",
+    "https://www.legislation.gov.uk/nia/2016/5/enacted/data.xml": "24593510869b47cff3171a198e61f9832b01969e92d6f18642ccd103595078bd",
+    "https://www.legislation.gov.uk/nia/2016/5/2026-12-11/data.xml": "2cad31243616b5d8f822ce39d1d97d394591e7359357f32c402279c1eec5dc06",
+    "https://www.legislation.gov.uk/nia/2016/30/enacted/data.xml": "ac484e888667d7740058a6f3e960e0bf5d6673906043dcc19d2c2403747750d6",
+    "https://www.legislation.gov.uk/nia/2016/30/2026-12-11/data.xml": "f02af1044b442f1dfd33b63b86b2469673a49ef6d56d2f879041b9b9fb22bdbc",
+    "https://www.legislation.gov.uk/nisr/2016/89/made/data.xml": "0dc7c6391ac746b30d2402d825d232683646900c01773da0b7ecb257dc0a788a",
+    "https://www.legislation.gov.uk/nia/2020/6/enacted/data.xml": "695b29c5a182dcba14b542fc427768557981683d9bc9f5d7eb3203ac8e23e788"
+  },
+  "model_sha256": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+  "script_sha256": "15df4a82291b4db213adf9737d09730f2e97d0c07cb5ccb086dc0397ac3ad2ea",
+  "proof": {
+    "file": "NorthernIrelandAssent.lean",
+    "sha256": "08f90c5f3e532137ba8ac5267018bfa1bab25c69de2c29a867f61dc624774b59"
+  }
+}

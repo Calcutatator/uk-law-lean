@@ -1,0 +1,2156 @@
+{
+  "year": 2009,
+  "as_of": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "series": {
+    "ukpga": 27,
+    "ukla": 1,
+    "asp": 12,
+    "nia": 9,
+    "ukcm": 2,
+    "mwa": 5
+  },
+  "registrations": 56,
+  "editions": 61,
+  "extra_variants": 174,
+  "unidentified_provision_elements": 0,
+  "original_english_addresses": 52076,
+  "english_source_identifiers": 52250,
+  "english_entries_without_id": 0,
+  "original_welsh_addresses": 1354,
+  "shared_addresses": 1354,
+  "english_only": 0,
+  "welsh_only": 0,
+  "catalogue_differences": [
+    "mwa/2009/1",
+    "mwa/2009/2",
+    "mwa/2009/3",
+    "mwa/2009/4",
+    "mwa/2009/5"
+  ],
+  "acts": {
+    "asp/2009/1": {
+      "catalogue_date": "2009-02-25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/1/enacted/data.xml",
+        "sha256": "eac1e5fed9c8381624e69bd57177536c593549e8cd0acbbb804a284fce7355c9"
+      },
+      "title": "Scottish Parliamentary Pensions Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-02-25",
+      "address_count": 804,
+      "address_sha256": "952b147098de4309a98b732d283e8e27c2696db6db79b4341a52df4d7441d0b4",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 804,
+      "entries_without_id": 0,
+      "day": "2009-02-25",
+      "printed_dates": [
+        "2009-02-25"
+      ]
+    },
+    "asp/2009/10": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/10/enacted/data.xml",
+        "sha256": "e5d2cd26175da2308f1d2991fb5e2e31fb5d06a5edc2af6c3c0af4874773c9a7"
+      },
+      "title": "Scottish Local Government (Elections) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 23,
+      "address_sha256": "45d86d15895748597e884bf3a1af967c51a9f1c66e8ac661f2c0e47ae983fbb1",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 23,
+      "entries_without_id": 0,
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    },
+    "asp/2009/11": {
+      "catalogue_date": "2009-07-23",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/11/enacted/data.xml",
+        "sha256": "f09f769b3a3bb00fa55da93291377464d7fd4128d9c671d9add23f3c0c8f76c2"
+      },
+      "title": "Convention Rights Proceedings (Amendment) (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-23",
+      "address_count": 7,
+      "address_sha256": "13e23d1d53faa02b39197d945b55d188645ce33e3e0d330740428393f340e6f1",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 7,
+      "entries_without_id": 0,
+      "day": "2009-07-23",
+      "printed_dates": [
+        "2009-07-23"
+      ]
+    },
+    "asp/2009/12": {
+      "catalogue_date": "2009-08-04",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/12/enacted/data.xml",
+        "sha256": "301e8cc10304e01a8df67ebc7024bff4a1dbeac28f09baefcd343e8594c83b39"
+      },
+      "title": "Climate Change (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-08-04",
+      "address_count": 1295,
+      "address_sha256": "5fc714527f93ee2adaa6dee4d22b081d4b0e0429bf3e02a3fce7d29a00a9f8ad",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 1295,
+      "entries_without_id": 0,
+      "day": "2009-08-04",
+      "printed_dates": [
+        "2009-08-04"
+      ]
+    },
+    "asp/2009/2": {
+      "catalogue_date": "2009-03-10",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/2/enacted/data.xml",
+        "sha256": "260ad9fcf4f81a0dbe182fdb8ac02257fc588cedd1589576378cea243c97ebed"
+      },
+      "title": "Budget (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-10",
+      "address_count": 60,
+      "address_sha256": "99f5324398db9895d7c0fa91eb5986cdaca1bc37d657c7cb2af56b081e1153d9",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 60,
+      "entries_without_id": 0,
+      "day": "2009-03-10",
+      "printed_dates": [
+        "2009-03-10"
+      ]
+    },
+    "asp/2009/3": {
+      "catalogue_date": "2009-04-01",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/3/enacted/data.xml",
+        "sha256": "7a62e569f90ef319229ed801b1bfe6ce4f473881aa59912ad3727c896a4c74ff"
+      },
+      "title": "Disabled Persons' Parking Places (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-04-01",
+      "address_count": 176,
+      "address_sha256": "297f473b92748c9fcd7c876e7adb87470ee797206cfd4a55ed1cb38fd2e89c3b",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 176,
+      "entries_without_id": 0,
+      "day": "2009-04-01",
+      "printed_dates": [
+        "2009-04-01"
+      ]
+    },
+    "asp/2009/4": {
+      "catalogue_date": "2009-04-17",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/4/enacted/data.xml",
+        "sha256": "641d5348f22292db27132ab3f67532a4b5d5dc181967fc6c33768736cb0caab6"
+      },
+      "title": "Damages (Asbestos-related Conditions) (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-04-17",
+      "address_count": 29,
+      "address_sha256": "7ab011c0fe509850bc0917144eb435d8189f1fbc93095c186753d08f1dce146c",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 29,
+      "entries_without_id": 0,
+      "day": "2009-04-17",
+      "printed_dates": [
+        "2009-04-17"
+      ]
+    },
+    "asp/2009/5": {
+      "catalogue_date": "2009-04-22",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/5/enacted/data.xml",
+        "sha256": "e3caac49769227e058e7da012268a002dff09a813bb5ebdc20a20e7b36f1180c"
+      },
+      "title": "Health Boards (Membership and Elections) (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-04-22",
+      "address_count": 97,
+      "address_sha256": "cb9c7869beae7f25f3a83b835dab97f7c8bd3dbd69d98d7371a47ab98a5ccc2c",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 97,
+      "entries_without_id": 0,
+      "day": "2009-04-22",
+      "printed_dates": [
+        "2009-04-22"
+      ]
+    },
+    "asp/2009/6": {
+      "catalogue_date": "2009-06-16",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/6/enacted/data.xml",
+        "sha256": "cdd49b431952911b33e3a9fb4d9264c97d8195960e79592c6ecfbc742b6a1c40"
+      },
+      "title": "Flood Risk Management (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-06-16",
+      "address_count": 1241,
+      "address_sha256": "a5c176defa6096dd9b3e4866fa67919474a7283be0c9b439f059c87858ed1a43",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 1241,
+      "entries_without_id": 0,
+      "day": "2009-06-16",
+      "printed_dates": [
+        "2009-06-16"
+      ]
+    },
+    "asp/2009/7": {
+      "catalogue_date": "2009-06-25",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/7/enacted/data.xml",
+        "sha256": "8e77b47ed38810910e3b3427374dec3e2ec96acb5a18a91263ef78af52d928b3"
+      },
+      "title": "Education (Additional Support for Learning) (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-06-25",
+      "address_count": 102,
+      "address_sha256": "852309086a73188fd9edae4beddc3adf930046e619bf38c18959ce6ae6217227",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 102,
+      "entries_without_id": 0,
+      "day": "2009-06-25",
+      "printed_dates": [
+        "2009-06-25"
+      ]
+    },
+    "asp/2009/8": {
+      "catalogue_date": "2009-07-08",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/8/enacted/data.xml",
+        "sha256": "d08871145065b79df16d590a7476141df471c1ee2b3efb916501fd70ca7194e2"
+      },
+      "title": "Offences (Aggravation by Prejudice) (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-08",
+      "address_count": 48,
+      "address_sha256": "91aac19c73f2bfae5374351acb1ed6c4b70e590dbf691f6d71bd94762c0f4a28",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 48,
+      "entries_without_id": 0,
+      "day": "2009-07-08",
+      "printed_dates": [
+        "2009-07-08"
+      ]
+    },
+    "asp/2009/9": {
+      "catalogue_date": "2009-07-14",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2009/9/enacted/data.xml",
+        "sha256": "0233fa50c4d6cb355e1f6bb92dc176714ce08d43673d159a9d07c98af64cbaca"
+      },
+      "title": "Sexual Offences (Scotland) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-14",
+      "address_count": 779,
+      "address_sha256": "0cbfe00f7a13bb41e59c67aaca078c3fef9d3caa073e499ea652f8a19d660c6f",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 779,
+      "entries_without_id": 0,
+      "day": "2009-07-14",
+      "printed_dates": [
+        "2009-07-14"
+      ]
+    },
+    "mwa/2009/1": {
+      "catalogue_date": "2009-06-08",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml",
+        "sha256": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6"
+      },
+      "title": "Learning and Skills (Wales) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-06-08",
+      "address_count": 215,
+      "address_sha256": "d4eed9dad8c18a9a56549ca48645979ef47f4287e838eb408c1db87477d0821a",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 215,
+      "entries_without_id": 0,
+      "clml_number": "2009 nawm 1",
+      "preamble": "This Measure, passed by the National Assembly for Wales on 17 March 2009 and approved by Her Majesty in Council on 13 May 2009, enacts the following provisions:—",
+      "preamble_dates": {
+        "passed": "2009-03-17",
+        "approved_in_council": "2009-05-13"
+      },
+      "day": "2009-05-13",
+      "approval_source": "bilingual_xml",
+      "welsh": {
+        "editions": {
+          "original": {
+            "title": "Learning and Skills (Wales) Measure 2009",
+            "language": "en",
+            "metadata_enactment_date": "2009-06-08",
+            "address_count": 215,
+            "address_sha256": "d4eed9dad8c18a9a56549ca48645979ef47f4287e838eb408c1db87477d0821a",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 215,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 1",
+            "preamble": "This Measure, passed by the National Assembly for Wales on 17 March 2009 and approved by Her Majesty in Council on 13 May 2009, enacts the following provisions:—",
+            "preamble_dates": {
+              "passed": "2009-03-17",
+              "approved_in_council": "2009-05-13"
+            }
+          },
+          "original_cy": {
+            "title": "Mesur Dysgu a Sgiliau (Cymru) 2009",
+            "language": "cy",
+            "metadata_enactment_date": "2009-06-08",
+            "address_count": 215,
+            "address_sha256": "d4eed9dad8c18a9a56549ca48645979ef47f4287e838eb408c1db87477d0821a",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 215,
+            "entries_without_id": 0,
+            "clml_number": "2009 mccc 1",
+            "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 17 Mawrth 2009 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 13 Mai 2009, yn deddfu'r darpariaethau a ganlyn:—",
+            "preamble_dates": {
+              "passed": "2009-03-17",
+              "approved_in_council": "2009-05-13"
+            }
+          }
+        },
+        "both_passage_dates": true,
+        "shared_addresses": 215,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "mwa/2009/2": {
+      "catalogue_date": "2009-07-23",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml",
+        "sha256": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a"
+      },
+      "title": "Local Government (Wales) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-23",
+      "address_count": 683,
+      "address_sha256": "f2838094db7159edf3b64c4c9499cba2810f43a403ce3f406d5945faae2056c5",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 683,
+      "entries_without_id": 0,
+      "clml_number": "2009 nawm 2",
+      "preamble": "This Measure, passed by the National Assembly for Wales on 28 April 2009 and approved by Her Majesty in Council on [10 June 2009]:, enacts the following provisions:–",
+      "preamble_dates": {
+        "passed": "2009-04-28",
+        "approved_in_council": "2009-06-10"
+      },
+      "print": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/2/pdfs/mwa_20090002_en.pdf",
+        "sha256": "ae0de6686b6ac1c099cf72b7a1675cdab4d5ee9b7772ad1c2a3654beffd1535e",
+        "pdf_page": 4,
+        "dates": {
+          "passed": "2009-04-28",
+          "approved_in_council": "2009-06-10"
+        }
+      },
+      "day": "2009-06-10",
+      "approval_source": "bilingual_xml",
+      "welsh": {
+        "editions": {
+          "original": {
+            "title": "Local Government (Wales) Measure 2009",
+            "language": "en",
+            "metadata_enactment_date": "2009-07-23",
+            "address_count": 683,
+            "address_sha256": "f2838094db7159edf3b64c4c9499cba2810f43a403ce3f406d5945faae2056c5",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 683,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 2",
+            "preamble": "This Measure, passed by the National Assembly for Wales on 28 April 2009 and approved by Her Majesty in Council on [10 June 2009]:, enacts the following provisions:–",
+            "preamble_dates": {
+              "passed": "2009-04-28",
+              "approved_in_council": "2009-06-10"
+            },
+            "print": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/2/pdfs/mwa_20090002_en.pdf",
+              "sha256": "ae0de6686b6ac1c099cf72b7a1675cdab4d5ee9b7772ad1c2a3654beffd1535e",
+              "pdf_page": 4,
+              "dates": {
+                "passed": "2009-04-28",
+                "approved_in_council": "2009-06-10"
+              }
+            }
+          },
+          "original_cy": {
+            "title": "Mesur Llywodraeth Leol (Cymru) 2009",
+            "language": "cy",
+            "metadata_enactment_date": "2009-07-23",
+            "address_count": 683,
+            "address_sha256": "f2838094db7159edf3b64c4c9499cba2810f43a403ce3f406d5945faae2056c5",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 683,
+            "entries_without_id": 0,
+            "clml_number": "2009 mccc 2",
+            "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 28 Ebrill 2009 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar [10 Mehefin 2009], yn deddfu'r darpariaethau a ganlyn:–",
+            "preamble_dates": {
+              "passed": "2009-04-28",
+              "approved_in_council": "2009-06-10"
+            }
+          }
+        },
+        "both_passage_dates": true,
+        "shared_addresses": 683,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "mwa/2009/3": {
+      "catalogue_date": "2009-10-28",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml",
+        "sha256": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473"
+      },
+      "title": "Healthy Eating in Schools (Wales) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-10-28",
+      "address_count": 74,
+      "address_sha256": "6f803ee426351be722135c2b00ce53356d1710bb98ebd03d39024b2b79a1251a",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 74,
+      "entries_without_id": 0,
+      "clml_number": "2009 nawm 3",
+      "preamble": "This Measure, passed by the National Assembly for Wales on 8 July 2009 and approved by Her Majesty in Council on 15 October 2009, enacts the following provisions:—",
+      "preamble_dates": {
+        "passed": "2009-07-08",
+        "approved_in_council": "2009-10-15"
+      },
+      "day": "2009-10-15",
+      "approval_source": "bilingual_xml",
+      "welsh": {
+        "editions": {
+          "original": {
+            "title": "Healthy Eating in Schools (Wales) Measure 2009",
+            "language": "en",
+            "metadata_enactment_date": "2009-10-28",
+            "address_count": 74,
+            "address_sha256": "6f803ee426351be722135c2b00ce53356d1710bb98ebd03d39024b2b79a1251a",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 74,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 3",
+            "preamble": "This Measure, passed by the National Assembly for Wales on 8 July 2009 and approved by Her Majesty in Council on 15 October 2009, enacts the following provisions:—",
+            "preamble_dates": {
+              "passed": "2009-07-08",
+              "approved_in_council": "2009-10-15"
+            }
+          },
+          "original_cy": {
+            "title": "Mesur Bwyta'n Iach mewn Ysgolion (Cymru) 2009",
+            "language": "cy",
+            "metadata_enactment_date": "2009-10-28",
+            "address_count": 74,
+            "address_sha256": "6f803ee426351be722135c2b00ce53356d1710bb98ebd03d39024b2b79a1251a",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 74,
+            "entries_without_id": 0,
+            "clml_number": "2009 mccc 3",
+            "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 8 Gorffennaf 2009 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 15 Hydref 2009, yn deddfu'r darpariaethau a ganlyn:—",
+            "preamble_dates": {
+              "passed": "2009-07-08",
+              "approved_in_council": "2009-10-15"
+            }
+          }
+        },
+        "both_passage_dates": true,
+        "shared_addresses": 74,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "mwa/2009/4": {
+      "catalogue_date": "2009-12-15",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml",
+        "sha256": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4"
+      },
+      "title": "National Assembly for Wales Commissioner for Standards Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-12-15",
+      "address_count": 199,
+      "address_sha256": "7653a1107b5888046ea0ad123f9f008d4de4ffc44ae17ec5e278618f95805652",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 199,
+      "entries_without_id": 0,
+      "clml_number": "2009 nawm 4",
+      "preamble": "This Measure, passed by the National Assembly for Wales on 14 October 2009 and approved by Her Majesty in Council on 9 December 2009, enacts the following provisions:—",
+      "preamble_dates": {
+        "passed": "2009-10-14",
+        "approved_in_council": "2009-12-09"
+      },
+      "day": "2009-12-09",
+      "approval_source": "bilingual_xml",
+      "welsh": {
+        "editions": {
+          "original": {
+            "title": "National Assembly for Wales Commissioner for Standards Measure 2009",
+            "language": "en",
+            "metadata_enactment_date": "2009-12-15",
+            "address_count": 199,
+            "address_sha256": "7653a1107b5888046ea0ad123f9f008d4de4ffc44ae17ec5e278618f95805652",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 199,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 4",
+            "preamble": "This Measure, passed by the National Assembly for Wales on 14 October 2009 and approved by Her Majesty in Council on 9 December 2009, enacts the following provisions:—",
+            "preamble_dates": {
+              "passed": "2009-10-14",
+              "approved_in_council": "2009-12-09"
+            }
+          },
+          "original_cy": {
+            "title": "Mesur Comisiynydd Safonau Cynulliad Cenedlaethol Cymru 2009",
+            "language": "cy",
+            "metadata_enactment_date": "2009-12-15",
+            "address_count": 199,
+            "address_sha256": "7653a1107b5888046ea0ad123f9f008d4de4ffc44ae17ec5e278618f95805652",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 199,
+            "entries_without_id": 0,
+            "clml_number": "2009 mccc 4",
+            "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 14 Hydref 2009 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 9 Rhagfyr 2009, yn deddfu'r darpariaethau a ganlyn:—",
+            "preamble_dates": {
+              "passed": "2009-10-14",
+              "approved_in_council": "2009-12-09"
+            }
+          }
+        },
+        "both_passage_dates": true,
+        "shared_addresses": 199,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "mwa/2009/5": {
+      "catalogue_date": "2010-03-08",
+      "original": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml",
+        "sha256": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0"
+      },
+      "title": "Education (Wales) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2010-03-08",
+      "address_count": 183,
+      "address_sha256": "a9b5a8b96332481b666a4e8a113f761bdb8a70f9a14f9f7ce15f76308805ff77",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 183,
+      "entries_without_id": 0,
+      "clml_number": "2009 nawm 5",
+      "preamble": "This Measure, passed by the National Assembly for Wales on 3 November 2009 and approved by Her Majesty in Council on 9 December, enacts the following provisions:—",
+      "preamble_dates": {
+        "passed": "2009-11-03",
+        "approved_in_council": null,
+        "approval_fragment": "9 December",
+        "month_day": [
+          12,
+          9
+        ]
+      },
+      "print": {
+        "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf",
+        "sha256": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+        "pdf_page": 3,
+        "dates": {
+          "passed": "2009-11-03",
+          "approved_in_council": "2009-12-09"
+        }
+      },
+      "day": "2009-12-09",
+      "approval_source": "bilingual_print",
+      "welsh": {
+        "editions": {
+          "original": {
+            "title": "Education (Wales) Measure 2009",
+            "language": "en",
+            "metadata_enactment_date": "2010-03-08",
+            "address_count": 183,
+            "address_sha256": "a9b5a8b96332481b666a4e8a113f761bdb8a70f9a14f9f7ce15f76308805ff77",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 183,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 5",
+            "preamble": "This Measure, passed by the National Assembly for Wales on 3 November 2009 and approved by Her Majesty in Council on 9 December, enacts the following provisions:—",
+            "preamble_dates": {
+              "passed": "2009-11-03",
+              "approved_in_council": null,
+              "approval_fragment": "9 December",
+              "month_day": [
+                12,
+                9
+              ]
+            },
+            "print": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf",
+              "sha256": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+              "pdf_page": 3,
+              "dates": {
+                "passed": "2009-11-03",
+                "approved_in_council": "2009-12-09"
+              }
+            }
+          },
+          "original_cy": {
+            "title": "Mesur Addysg (Cymru) 2009",
+            "language": "cy",
+            "metadata_enactment_date": "2010-03-08",
+            "address_count": 183,
+            "address_sha256": "a9b5a8b96332481b666a4e8a113f761bdb8a70f9a14f9f7ce15f76308805ff77",
+            "extra_variants": 0,
+            "index_diagnostics": {},
+            "repeated_addresses": {},
+            "repeated_address_uris": {},
+            "source_identifier_count": 183,
+            "entries_without_id": 0,
+            "clml_number": "2009 nawm 5",
+            "preamble": "Mae'r Mesur hwn, a basiwyd gan Gynulliad Cenedlaethol Cymru ar 3 Tachwedd 2009 ac a gymeradwywyd gan Ei Mawrhydi yn Ei Chyngor ar 9 Rhagfyr, yn deddfu'r darpariaethau a ganlyn:—",
+            "preamble_dates": {
+              "passed": "2009-11-03",
+              "approved_in_council": null,
+              "approval_fragment": "9 Rhagfyr",
+              "month_day": [
+                12,
+                9
+              ]
+            },
+            "print": {
+              "url": "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_we.pdf",
+              "sha256": "6bb717661a29367ebb4aae78e0ec04907b6092968737d5b35753ca5241c5461d",
+              "pdf_page": 3,
+              "dates": {
+                "passed": "2009-11-03",
+                "approved_in_council": "2009-12-09"
+              }
+            }
+          }
+        },
+        "both_passage_dates": true,
+        "shared_addresses": 183,
+        "english_only": [],
+        "welsh_only": []
+      }
+    },
+    "nia/2009/1": {
+      "catalogue_date": "2009-01-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/1/enacted/data.xml",
+        "sha256": "caabc7a0d9a04c8465c14fd3d206d7958caee8b9502060ad8a7b976f605eba16"
+      },
+      "title": "Health and Social Care (Reform) Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-01-21",
+      "address_count": 1051,
+      "address_sha256": "aebe0a038f57693a4af51039870efc9645ad5d3d18d690243983056d2d97fcc1",
+      "extra_variants": 1,
+      "index_diagnostics": {},
+      "repeated_addresses": {
+        "nia/2009/1/schedule/6/paragraph/3/9": 2
+      },
+      "repeated_address_uris": {
+        "nia/2009/1/schedule/6/paragraph/3/9": [
+          "http://www.legislation.gov.uk/id/nia/2009/1/schedule/6/crossheading/the-order-of-1972/paragraph/3/9n1",
+          "http://www.legislation.gov.uk/id/nia/2009/1/schedule/6/crossheading/the-order-of-1972/paragraph/3/9n2"
+        ]
+      },
+      "source_identifier_count": 1052,
+      "entries_without_id": 0,
+      "print": {
+        "url": "https://www.legislation.gov.uk/nia/2009/1/pdfs/nia_20090001_en.pdf",
+        "sha256": "b475dd02c8b03dbaab8bebab9667eded846964f77cb0d76e56cf1ca0060eb03f",
+        "pdf_page": 48
+      },
+      "duplicate_label": {
+        "address": "nia/2009/1/schedule/6/paragraph/3/9",
+        "entries": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/nia/2009/1/schedule/6/crossheading/the-order-of-1972/paragraph/3/9n1",
+            "label": 9,
+            "opening": "In Article 18 (schemes)"
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/nia/2009/1/schedule/6/crossheading/the-order-of-1972/paragraph/3/9n2",
+            "label": 9,
+            "opening": "Omit Article 19 (joint committees)."
+          }
+        ],
+        "paragraph_labels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "unique_target": null
+      },
+      "day": "2009-01-21",
+      "printed_dates": [
+        "2009-01-21"
+      ]
+    },
+    "nia/2009/2": {
+      "catalogue_date": "2009-02-04",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/2/enacted/data.xml",
+        "sha256": "2ed10c96c4275c22c1e5c2ebedc600035c17b31ec0c3188752381f4ffe9d64aa"
+      },
+      "title": "Financial Assistance Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-02-04",
+      "address_count": 53,
+      "address_sha256": "e2bd187cab4a9b3bb8eea6a4a6e0cc236c52b958d71345b239f50e5f313d4fbf",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 53,
+      "entries_without_id": 0,
+      "day": "2009-02-04",
+      "printed_dates": [
+        "2009-02-04"
+      ]
+    },
+    "nia/2009/3": {
+      "catalogue_date": "2009-02-16",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/3/enacted/data.xml",
+        "sha256": "9ebf4b3f5dd3501992f9aa9d8c9b4fd0986eeca71f4e402d74dddac6db1bc96f"
+      },
+      "title": "Public Authorities (Reform) Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-02-16",
+      "address_count": 185,
+      "address_sha256": "cd278342968172c894d63db85281d86a23c317bc0b9aa99b2101cc2f4375f360",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 185,
+      "entries_without_id": 0,
+      "day": "2009-02-16",
+      "printed_dates": [
+        "2009-02-16"
+      ]
+    },
+    "nia/2009/4": {
+      "catalogue_date": "2009-03-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/4/enacted/data.xml",
+        "sha256": "008f19fad1e09c33c8af9226ecc4acec5bc0870ff6e27d3aaf36ef0b60d99edf"
+      },
+      "title": "Building Regulations (Amendment) Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-02",
+      "address_count": 65,
+      "address_sha256": "4c05fa26c710ee0372b6ee990f3a465107e87f9dfb848f4221f35692704470c0",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 65,
+      "entries_without_id": 0,
+      "day": "2009-03-02",
+      "printed_dates": [
+        "2009-03-02"
+      ]
+    },
+    "nia/2009/5": {
+      "catalogue_date": "2009-03-06",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/5/enacted/data.xml",
+        "sha256": "2b989353cc45c20097ecbbf53756d35e0c15336e06013ef3301eeb20e770fe0f"
+      },
+      "title": "Budget Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-06",
+      "address_count": 42,
+      "address_sha256": "3a5bc88b1b5744a75b6252e3d356f4dbab2f70d1ad57f16319665458a876c74e",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 42,
+      "entries_without_id": 0,
+      "day": "2009-03-06",
+      "printed_dates": [
+        "2009-03-06"
+      ]
+    },
+    "nia/2009/6": {
+      "catalogue_date": "2009-07-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/6/enacted/data.xml",
+        "sha256": "5b2f756645897b94b743053833ae61b2052dc93d9af9d396abcffeba286c3d93"
+      },
+      "title": "Presumption of Death Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-02",
+      "address_count": 202,
+      "address_sha256": "e77e48eb8efd73bc7b8d85e2bbf90a0e939d649b1017668984de554078ac8b55",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 202,
+      "entries_without_id": 0,
+      "day": "2009-07-02",
+      "printed_dates": [
+        "2009-07-02"
+      ]
+    },
+    "nia/2009/7": {
+      "catalogue_date": "2009-07-08",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/7/enacted/data.xml",
+        "sha256": "eccab28fbec528c0000d29c21c25b26e192a30cbc1a0e721d9dac7bda52d5b2f"
+      },
+      "title": "Budget (No. 2) Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-08",
+      "address_count": 25,
+      "address_sha256": "29997e17f3bb073c7c29a10d3fb64f5013442fc98bc6025da9ae49f8b450f174",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 25,
+      "entries_without_id": 0,
+      "day": "2009-07-08",
+      "printed_dates": [
+        "2009-07-08"
+      ]
+    },
+    "nia/2009/8": {
+      "catalogue_date": "2009-11-03",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/8/enacted/data.xml",
+        "sha256": "2ea34004ff1224db00195a8a1b60b1d5b3033dd3e64e951fc16703cc41b653a8"
+      },
+      "title": "Rates (Amendment) Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-03",
+      "address_count": 113,
+      "address_sha256": "a3f6b9d2bb49decb40e223c0ec12e730d54a0265ac4d7f90bd80b62525c6629d",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 113,
+      "entries_without_id": 0,
+      "day": "2009-11-03",
+      "printed_dates": [
+        "2009-11-03"
+      ]
+    },
+    "nia/2009/9": {
+      "catalogue_date": "2009-12-15",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2009/9/enacted/data.xml",
+        "sha256": "e02a11486533d2ce44cf2ad0feaf74955c02278b98144b2041abc780b340fbd9"
+      },
+      "title": "Financial Provisions Act (Northern Ireland) 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-12-15",
+      "address_count": 34,
+      "address_sha256": "ca78717a752373cbde7d1e8f88ef7f4939b2627486b63f1f19ee31970b64d9cc",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 34,
+      "entries_without_id": 0,
+      "day": "2009-12-15",
+      "printed_dates": [
+        "2009-12-15"
+      ]
+    },
+    "ukcm/2009/1": {
+      "catalogue_date": "2009-04-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2009/1/enacted/data.xml",
+        "sha256": "faacf1859b447b5a4ccb4e98650d5c6e02ee04d2f5832a00dcddd8d858291bf9"
+      },
+      "title": "Ecclesiastical Offices (Terms of Service) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-04-02",
+      "address_count": 200,
+      "address_sha256": "d621c4d3560fedef31522a434d2596146a6326def7691364f42875da749e5517",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 200,
+      "entries_without_id": 0,
+      "day": "2009-04-02",
+      "printed_dates": [
+        "2009-04-02"
+      ]
+    },
+    "ukcm/2009/2": {
+      "catalogue_date": "2009-04-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2009/2/enacted/data.xml",
+        "sha256": "5668b8393e82ee24c0388432bf112b638a136998a7fbc7198a344c7a4cd45c19"
+      },
+      "title": "Church of England Pensions (Amendment) Measure 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-04-02",
+      "address_count": 6,
+      "address_sha256": "5a52c6bb3f45b7b1f8d0c05daa40d85ed4abbabef3048253d1ec3c0d7441daaa",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 6,
+      "entries_without_id": 0,
+      "day": "2009-04-02",
+      "printed_dates": [
+        "2009-04-02"
+      ]
+    },
+    "ukla/2009/1": {
+      "catalogue_date": "2009-07-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2009/1/enacted/data.xml",
+        "sha256": "ca4de1d39ed033d8755e68b5ef3402d3c4f7a1b9ae651bc431da0fa5b6e8717f"
+      },
+      "title": "Broads Authority Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-02",
+      "address_count": 568,
+      "address_sha256": "8f9096e1f44e0c575b75b08e6efd06089e785f450c636d2a3b10f80c382f90c9",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 568,
+      "entries_without_id": 0,
+      "day": "2009-07-02",
+      "printed_dates": [
+        "2009-07-02"
+      ]
+    },
+    "ukpga/2009/1": {
+      "catalogue_date": "2009-02-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/1/enacted/data.xml",
+        "sha256": "4e687d47ca04bc653a7c7b34a4327a888c445383cd2d8cca8d4027ffe53ffea1"
+      },
+      "title": "Banking Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-02-12",
+      "address_count": 2646,
+      "address_sha256": "5771a50fd2953c06ecc5968919c1256b2ecfe0ddd9e128bf1b66575cb9c6d778",
+      "extra_variants": 1,
+      "index_diagnostics": {},
+      "repeated_addresses": {
+        "ukpga/2009/1/section/26/3/a": 2
+      },
+      "repeated_address_uris": {
+        "ukpga/2009/1/section/26/3/a": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/1/part/1/crossheading/transfer-of-securities/section/26/3/an1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/1/part/1/crossheading/transfer-of-securities/section/26/3/an2"
+        ]
+      },
+      "source_identifier_count": 2647,
+      "entries_without_id": 0,
+      "print": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/1/pdfs/ukpga_20090001_en.pdf",
+        "sha256": "f2923e830389eec444316d0d6860acfc951a5e9abf30fecde44c13481bf8e367",
+        "pdf_page": 23
+      },
+      "duplicate_label": {
+        "address": "ukpga/2009/1/section/26/3/a",
+        "entries": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/1/part/1/crossheading/transfer-of-securities/section/26/3/an1",
+            "label": "a",
+            "opening": "provides for the transfer"
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/1/part/1/crossheading/transfer-of-securities/section/26/3/an2",
+            "label": "a",
+            "opening": "makes provision of a kind"
+          }
+        ],
+        "paragraph_labels": [
+          "a",
+          "a"
+        ],
+        "unique_target": null
+      },
+      "day": "2009-02-12",
+      "printed_dates": [
+        "2009-02-12"
+      ]
+    },
+    "ukpga/2009/10": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/10/enacted/data.xml",
+        "sha256": "711ccc5face5757a8030b6aea0345f1babf5df7e622f17d018cf53b8f00a74e5"
+      },
+      "title": "Finance Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 5640,
+      "address_sha256": "8510ede85b45c09f0725c2c84182daff701cf7045b1c983ce7cacce463ffeecb",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 5640,
+      "entries_without_id": 0,
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    },
+    "ukpga/2009/11": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/11/enacted/data.xml",
+        "sha256": "c9ceaf15a6132505e6021ff1668990f97670740ee0cd7d1f579eea07af557102"
+      },
+      "title": "Borders, Citizenship and Immigration Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 713,
+      "address_sha256": "3c93cc972d870319700ba783ba224fa5e171e11d41746afb6b2a8e3b1d3677a7",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 713,
+      "entries_without_id": 0,
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    },
+    "ukpga/2009/12": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/12/enacted/data.xml",
+        "sha256": "56c029b1df8abfad153ef001464c166c26776c9a32d704464bd106f110fb2b1a"
+      },
+      "title": "Political Parties and Elections Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 552,
+      "address_sha256": "aa54729bb7fcfde77af22e4c2a8bfd5f746836942ecb1e454a9e0ff3f9b2b3e3",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 552,
+      "entries_without_id": 0,
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    },
+    "ukpga/2009/13": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/13/enacted/data.xml",
+        "sha256": "938f43c110977c99c4a4e1f9a69d0898c383a29e124000345b34d4a00edbde93"
+      },
+      "title": "Parliamentary Standards Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 419,
+      "address_sha256": "38143b36f19638935475a68f99a59a40fa1a480fae548afcb38685038293478d",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 419,
+      "entries_without_id": 0,
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    },
+    "ukpga/2009/14": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/14/enacted/data.xml",
+        "sha256": "2670de3a773c537005197afbfa6a79eb69456da11758ea78f5b9075f19290888"
+      },
+      "title": "Law Commission Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 5,
+      "address_sha256": "4a45847b6e40ba1fd8bf71a327429d9aa1d8eb8999bdee3a76a3c4f53c5545f0",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 5,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/15": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/15/enacted/data.xml",
+        "sha256": "db9c4813205fa1066c4d823d0abe3a7f88ec880eabc9c61ec43f9e7df025694f"
+      },
+      "title": "Autism Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 50,
+      "address_sha256": "9b5720726489fa96cc4e8626087f0b35e8b61e674997eb74d04df1cbb98b124f",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 50,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/16": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/16/enacted/data.xml",
+        "sha256": "aabac3236af786f04b209ae55baecee211db80843c53af678d7463234c311240"
+      },
+      "title": "Holocaust (Return of Cultural Objects) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 27,
+      "address_sha256": "6f19eade08f67b5be03f7c2bf19f23d0c449d81b6e5a40a5d2b4406aa345c954",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 27,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/17": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/17/enacted/data.xml",
+        "sha256": "73a5e511efb93481bd3c2360a4a2ee6f34132251563144a40a584b2c064f0653"
+      },
+      "title": "Driving Instruction (Suspension and Exemption Powers) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 40,
+      "address_sha256": "76310f277f1b3482f18c6b5d3259ce430252c094a1cd14d2259810a18b8e6ccd",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 40,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/18": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/18/enacted/data.xml",
+        "sha256": "b6f01f83b41c4cc9092dd2a41607a1f924a42efca73b72bc5f8ad9b69337e342"
+      },
+      "title": "Perpetuities and Accumulations Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 152,
+      "address_sha256": "623014ca8a183c121dfaa17ef1bd62867fdfb4f1d5e9791e0ee232b24632428f",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 152,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/19": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/19/enacted/data.xml",
+        "sha256": "9c294c333480f8d618a57a8bcc383afdf3b7cfabf810e0f4ce7b75c2618590d6"
+      },
+      "title": "Green Energy (Definition and Promotion) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 46,
+      "address_sha256": "d1a59f18d34a3d8ed3b5ae3db689c669285b9ee370b14e625829f7ff29cdee3a",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 46,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/2": {
+      "catalogue_date": "2009-03-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/2/enacted/data.xml",
+        "sha256": "eec5773bfb4ac73576bf7077d436708278a5400156f5db4407bd1a3f7a2ed770"
+      },
+      "title": "Appropriation Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-12",
+      "address_count": 157,
+      "address_sha256": "b2c372bcaac83d0314e78eef01dbc87144fdc2c65ca975b14318c498568d97a7",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 157,
+      "entries_without_id": 0,
+      "day": "2009-03-12",
+      "printed_dates": [
+        "2009-03-12"
+      ]
+    },
+    "ukpga/2009/20": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/20/enacted/data.xml",
+        "sha256": "eb131d49a588be028f40153c288142e505f7cf7e59f2dda92f90cf374eebbb5f"
+      },
+      "title": "Local Democracy, Economic Development and Construction Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 2397,
+      "address_sha256": "367565a0607bd2086a35ed6d5b2b7b1c12d338854be41dde0be006309d409a51",
+      "extra_variants": 1,
+      "index_diagnostics": {},
+      "repeated_addresses": {
+        "ukpga/2009/20/schedule/4/paragraph/28/3": 2
+      },
+      "repeated_address_uris": {
+        "ukpga/2009/20/schedule/4/paragraph/28/3": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/20/schedule/4/paragraph/28/3n1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/20/schedule/4/paragraph/28/3n2"
+        ]
+      },
+      "source_identifier_count": 2398,
+      "entries_without_id": 0,
+      "xml_only_repeats": {
+        "ukpga/2009/20/schedule/4/paragraph/28/3": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/20/schedule/4/paragraph/28/3n1",
+            "opening": "For paragraphs (a) and (b) substitute",
+            "xml": 3,
+            "print": 3,
+            "pdf_page": 120
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/20/schedule/4/paragraph/28/3n2",
+            "opening": "In the words after paragraph (b)",
+            "xml": 3,
+            "print": 4,
+            "pdf_page": 121
+          }
+        ]
+      },
+      "print": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/20/pdfs/ukpga_20090020_en.pdf",
+        "sha256": "6c2357d44bb089709747258081aa67d58c30a67d7ba15685229972177c4bc94b",
+        "pdf_pages": [
+          120,
+          121
+        ]
+      },
+      "dated_paragraph_28": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/20/schedule/4/paragraph/28/2026-12-11/data.xml",
+        "sha256": "8c8db6c14dfde23f7297abf4dd9077c6bb255bc18b6859781766636b45684a5c",
+        "same_word_and_punctuation_tokens": true,
+        "labels": [
+          3,
+          3
+        ],
+        "commencement_assessed": false
+      },
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/21": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/21/enacted/data.xml",
+        "sha256": "9e0e1839278e705b22b4ab19450114d96745e334ec0fea9937846fa3305ee127"
+      },
+      "title": "Health Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 463,
+      "address_sha256": "f65621e3c03d6beff97b4993fa71ed3fd39107f12d9521c404a7f74a85a078ec",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 463,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/22": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/22/enacted/data.xml",
+        "sha256": "650a28b2f467f4c197348c5d8bc1eaecf1a0e64b3d3f6203e381cb6368e10a36"
+      },
+      "title": "Apprenticeships, Skills, Children and Learning Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 3351,
+      "address_sha256": "be9e2a967cfe2d45869714d1482b693ccfef2280b71dbea3c475b3de275eb4cf",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 3351,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/23": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/23/enacted/data.xml",
+        "sha256": "3cf17bb1b990b316569c047e7c1ef703683ff85beb9f677b21020953ccc867b9"
+      },
+      "title": "Marine and Coastal Access Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 5121,
+      "address_sha256": "03e9b0cbbad5e1873dcfe629e6faa97cf7032945f74314f494153de48aa9a095",
+      "extra_variants": 6,
+      "index_diagnostics": {},
+      "repeated_addresses": {
+        "ukpga/2009/23/schedule/7/paragraph/6/2": 2,
+        "ukpga/2009/23/schedule/7/paragraph/6/2/a": 2,
+        "ukpga/2009/23/schedule/7/paragraph/6/2/b": 2,
+        "ukpga/2009/23/schedule/7/paragraph/6/2/c": 2,
+        "ukpga/2009/23/schedule/7/paragraph/13/5": 2,
+        "ukpga/2009/23/schedule/10/paragraph/9/5": 2
+      },
+      "repeated_address_uris": {
+        "ukpga/2009/23/schedule/7/paragraph/6/2": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2n1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2n2"
+        ],
+        "ukpga/2009/23/schedule/7/paragraph/6/2/a": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/an1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/an2"
+        ],
+        "ukpga/2009/23/schedule/7/paragraph/6/2/b": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/bn1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/bn2"
+        ],
+        "ukpga/2009/23/schedule/7/paragraph/6/2/c": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/cn1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2/cn2"
+        ],
+        "ukpga/2009/23/schedule/7/paragraph/13/5": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/13/5n1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/13/5n2"
+        ],
+        "ukpga/2009/23/schedule/10/paragraph/9/5": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/10/paragraph/9/5n1",
+          "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/10/paragraph/9/5n2"
+        ]
+      },
+      "source_identifier_count": 5127,
+      "entries_without_id": 0,
+      "xml_only_repeats": {
+        "ukpga/2009/23/schedule/7/paragraph/6/2": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2n1",
+            "opening": "In sub-paragraph (1) the references to costs",
+            "xml": 2,
+            "print": 2,
+            "pdf_page": 270
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/6/2n2",
+            "opening": "Provision under this paragraph must secure that, in any case",
+            "xml": 2,
+            "print": 3,
+            "pdf_page": 270
+          }
+        ],
+        "ukpga/2009/23/schedule/7/paragraph/13/5": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/13/5n1",
+            "opening": "Nothing in this paragraph authorises",
+            "xml": 5,
+            "print": 5,
+            "pdf_page": 274
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/7/paragraph/13/5n2",
+            "opening": "This paragraph does not affect a power",
+            "xml": 5,
+            "print": 6,
+            "pdf_page": 274
+          }
+        ],
+        "ukpga/2009/23/schedule/10/paragraph/9/5": [
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/10/paragraph/9/5n1",
+            "opening": "Nothing in this paragraph authorises",
+            "xml": 5,
+            "print": 5,
+            "pdf_page": 289
+          },
+          {
+            "uri": "http://www.legislation.gov.uk/id/ukpga/2009/23/schedule/10/paragraph/9/5n2",
+            "opening": "This paragraph does not affect a power",
+            "xml": 5,
+            "print": 6,
+            "pdf_page": 290
+          }
+        ]
+      },
+      "print": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/23/pdfs/ukpga_20090023_en.pdf",
+        "sha256": "7a73b231e577c5857a5c8327919d333e531955f352dd28182bfeec88ea08a15d",
+        "pdf_pages": [
+          270,
+          274,
+          289,
+          290
+        ]
+      },
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/24": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/24/enacted/data.xml",
+        "sha256": "0dda4a2d933a8d42f273d27772aa8dbe43712efcd27434fbb8467a1b0e601b15"
+      },
+      "title": "Welfare Reform Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 827,
+      "address_sha256": "a78476c94700b606ce2736bfa42bf5d44de50bcb3245d2fdcdaa6eada08e1b97",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 827,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/25": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/25/enacted/data.xml",
+        "sha256": "280ed7efa50d2b2abcb81cd38568c6f6f2cbea4ee0b3c9ba15df0d9f527f1baa"
+      },
+      "title": "Coroners and Justice Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 3320,
+      "address_sha256": "d3c9a283cc826f9a52c4ce0d691e3b408ef6a5f846d444785932718802e73600",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 3320,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/26": {
+      "catalogue_date": "2009-11-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/26/enacted/data.xml",
+        "sha256": "c4593f6b222c988507dc9388df01c9a7624a922a9c2ae8ab7f468353d3c7a443"
+      },
+      "title": "Policing and Crime Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-11-12",
+      "address_count": 1259,
+      "address_sha256": "e557881855832c4ca67b3c2616a30edcd456e1009fc2a5698960b820b57fb1ae",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 1259,
+      "entries_without_id": 0,
+      "day": "2009-11-12",
+      "printed_dates": [
+        "2009-11-12"
+      ]
+    },
+    "ukpga/2009/27": {
+      "catalogue_date": "2009-12-16",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/27/enacted/data.xml",
+        "sha256": "3e72738404e08cc2e2d500a6b3c96cc78013785b1fcf8e9499bb5958247a2496"
+      },
+      "title": "Consolidated Fund Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-12-16",
+      "address_count": 5,
+      "address_sha256": "2e48f7b351e1956eab187088481d1273f4a3b8a65ddf35669398e620de3aa591",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 5,
+      "entries_without_id": 0,
+      "day": "2009-12-16",
+      "printed_dates": [
+        "2009-12-16"
+      ]
+    },
+    "ukpga/2009/3": {
+      "catalogue_date": "2009-03-12",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/3/enacted/data.xml",
+        "sha256": "552f90f7d77ae29fa9af71277f7036f65d4439cbbc9e5edfa4f396efa9530fbf"
+      },
+      "title": "Northern Ireland Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-12",
+      "address_count": 419,
+      "address_sha256": "9cef7e979671a1125dd2584870e59f0551c27622958aedbe42ee2b4a4c071b6c",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 419,
+      "entries_without_id": 0,
+      "day": "2009-03-12",
+      "printed_dates": [
+        "2009-03-12"
+      ]
+    },
+    "ukpga/2009/4": {
+      "catalogue_date": "2009-03-26",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/4/enacted/data.xml",
+        "sha256": "56c4e7d8240d70df9ebd89840c40fd7282b2916cee6bff2f5128f48ffd85ae9f"
+      },
+      "title": "Corporation Tax Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-03-26",
+      "address_count": 14997,
+      "address_sha256": "11552013fdd5309bd9e0c815456bedd5303b154f6f787365544269d06897997a",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 14997,
+      "entries_without_id": 0,
+      "day": "2009-03-26",
+      "printed_dates": [
+        "2009-03-26"
+      ]
+    },
+    "ukpga/2009/5": {
+      "catalogue_date": "2009-05-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/5/enacted/data.xml",
+        "sha256": "d517163d5c906e0a278549058d51acc0fc6cc128651343df84a8503e67c15be9"
+      },
+      "title": "Industry and Exports (Financial Support) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-05-21",
+      "address_count": 10,
+      "address_sha256": "aed25a265ae749d9fbdb58bcea242b2ecf88a4ba3432a2a101081b3db30f2459",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 10,
+      "entries_without_id": 0,
+      "day": "2009-05-21",
+      "printed_dates": [
+        "2009-05-21"
+      ]
+    },
+    "ukpga/2009/6": {
+      "catalogue_date": "2009-07-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/6/enacted/data.xml",
+        "sha256": "20b1f0d4515f0ba3ffe50546f4db48271aaf5d852503e4f5b68e54532dac5d0c"
+      },
+      "title": "Geneva Conventions and United Nations Personnel (Protocols) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-02",
+      "address_count": 26,
+      "address_sha256": "a01a2282b8d1de71f253619a2e21649f9a56f28eeb1dfc0f87cebbe17dd5670e",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 26,
+      "entries_without_id": 0,
+      "day": "2009-07-02",
+      "printed_dates": [
+        "2009-07-02"
+      ]
+    },
+    "ukpga/2009/7": {
+      "catalogue_date": "2009-07-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/7/enacted/data.xml",
+        "sha256": "cfc272e472571a73c1fde036fc14ec610969e9488bbd045802fa6265a802bfab"
+      },
+      "title": "Business Rate Supplements Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-02",
+      "address_count": 576,
+      "address_sha256": "02647d3f31875704d49a404b831e51c26a78af13dcb010644d28cd49bd23d997",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 576,
+      "entries_without_id": 0,
+      "day": "2009-07-02",
+      "printed_dates": [
+        "2009-07-02"
+      ]
+    },
+    "ukpga/2009/8": {
+      "catalogue_date": "2009-07-02",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/8/enacted/data.xml",
+        "sha256": "8b6c19fd2cc59a0e3a95954266c7742b8bb46a8ad828b61bf80aba23e1b178c3"
+      },
+      "title": "Saving Gateway Accounts Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-02",
+      "address_count": 278,
+      "address_sha256": "c8a77abffde0826fb1ee166ae1cf1ca6787853d1a34e39ee32d78ac298dc539e",
+      "extra_variants": 0,
+      "index_diagnostics": {},
+      "repeated_addresses": {},
+      "repeated_address_uris": {},
+      "source_identifier_count": 278,
+      "entries_without_id": 0,
+      "day": "2009-07-02",
+      "printed_dates": [
+        "2009-07-02"
+      ]
+    },
+    "ukpga/2009/9": {
+      "catalogue_date": "2009-07-21",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2009/9/enacted/data.xml",
+        "sha256": "6aff156731c032743ecbc6c29c4ed36ef952248d60ef4db93dd34387d80f3933"
+      },
+      "title": "Appropriation (No. 2) Act 2009",
+      "language": "en",
+      "metadata_enactment_date": "2009-07-21",
+      "address_count": 21,
+      "address_sha256": "0d84dc4e30c45118fcc3d6f1eb226c6957a2988e79ed898f0086bab0e3008570",
+      "extra_variants": 165,
+      "index_diagnostics": {},
+      "repeated_addresses": {
+        "ukpga/2009/9/schedule/2/a": 56,
+        "ukpga/2009/9/schedule/2/b": 56,
+        "ukpga/2009/9/schedule/2/c": 56
+      },
+      "repeated_address_uris": {
+        "ukpga/2009/9/schedule/2/a": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/1/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/2/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/3/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/4/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/5/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/6/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/7/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/8/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/9/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/10/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/11/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/12/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/13/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/14/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/15/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/16/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/17/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/18/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/19/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/20/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/21/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/22/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/23/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/24/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/25/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/26/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/27/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/28/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/29/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/30/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/31/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/32/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/33/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/34/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/35/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/36/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/37/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/38/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/39/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/40/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/41/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/42/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/43/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/44/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/45/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/46/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/47/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/48/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/49/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/50/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/51/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/52/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/53/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/54/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/56/paragraph/a",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/57/paragraph/a"
+        ],
+        "ukpga/2009/9/schedule/2/b": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/1/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/2/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/3/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/4/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/5/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/6/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/7/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/8/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/9/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/10/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/11/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/12/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/13/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/14/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/15/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/16/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/17/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/18/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/19/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/20/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/21/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/22/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/23/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/24/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/25/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/26/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/27/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/28/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/29/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/30/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/31/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/32/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/33/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/34/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/35/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/36/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/37/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/38/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/39/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/40/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/41/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/42/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/43/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/44/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/45/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/46/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/47/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/48/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/49/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/50/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/51/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/52/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/53/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/54/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/56/paragraph/b",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/57/paragraph/b"
+        ],
+        "ukpga/2009/9/schedule/2/c": [
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/1/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/2/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/3/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/4/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/5/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/6/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/7/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/8/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/9/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/10/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/11/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/12/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/13/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/14/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/15/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/16/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/17/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/18/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/19/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/20/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/21/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/22/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/23/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/24/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/25/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/26/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/27/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/28/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/29/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/30/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/31/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/32/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/33/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/34/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/35/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/36/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/37/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/38/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/39/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/40/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/41/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/42/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/43/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/44/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/45/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/46/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/47/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/48/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/49/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/50/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/51/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/52/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/53/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/54/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/56/paragraph/c",
+          "http://www.legislation.gov.uk/id/ukpga/2009/9/schedule/2/part/57/paragraph/c"
+        ]
+      },
+      "source_identifier_count": 186,
+      "entries_without_id": 0,
+      "parts_with_repeated_letters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        56,
+        57
+      ],
+      "day": "2009-07-21",
+      "printed_dates": [
+        "2009-07-21"
+      ]
+    }
+  },
+  "in_force_denominator": null,
+  "proof_sha256": "ad9262b6c51653a8c81c51cd5624bb72b43e67c1d317a92acda7a3f868b772ab",
+  "source_sha256": "7e200e7aedcb5d7badb2627e1b52f9ae0c0f8d962b69455af5132aea13b8792c",
+  "official_source_hashes": {
+    "https://www.legislation.gov.uk/asp/2009/1/enacted/data.xml": "eac1e5fed9c8381624e69bd57177536c593549e8cd0acbbb804a284fce7355c9",
+    "https://www.legislation.gov.uk/asp/2009/10/enacted/data.xml": "e5d2cd26175da2308f1d2991fb5e2e31fb5d06a5edc2af6c3c0af4874773c9a7",
+    "https://www.legislation.gov.uk/asp/2009/11/enacted/data.xml": "f09f769b3a3bb00fa55da93291377464d7fd4128d9c671d9add23f3c0c8f76c2",
+    "https://www.legislation.gov.uk/asp/2009/12/enacted/data.xml": "301e8cc10304e01a8df67ebc7024bff4a1dbeac28f09baefcd343e8594c83b39",
+    "https://www.legislation.gov.uk/asp/2009/2/enacted/data.xml": "260ad9fcf4f81a0dbe182fdb8ac02257fc588cedd1589576378cea243c97ebed",
+    "https://www.legislation.gov.uk/asp/2009/3/enacted/data.xml": "7a62e569f90ef319229ed801b1bfe6ce4f473881aa59912ad3727c896a4c74ff",
+    "https://www.legislation.gov.uk/asp/2009/4/enacted/data.xml": "641d5348f22292db27132ab3f67532a4b5d5dc181967fc6c33768736cb0caab6",
+    "https://www.legislation.gov.uk/asp/2009/5/enacted/data.xml": "e3caac49769227e058e7da012268a002dff09a813bb5ebdc20a20e7b36f1180c",
+    "https://www.legislation.gov.uk/asp/2009/6/enacted/data.xml": "cdd49b431952911b33e3a9fb4d9264c97d8195960e79592c6ecfbc742b6a1c40",
+    "https://www.legislation.gov.uk/asp/2009/7/enacted/data.xml": "8e77b47ed38810910e3b3427374dec3e2ec96acb5a18a91263ef78af52d928b3",
+    "https://www.legislation.gov.uk/asp/2009/8/enacted/data.xml": "d08871145065b79df16d590a7476141df471c1ee2b3efb916501fd70ca7194e2",
+    "https://www.legislation.gov.uk/asp/2009/9/enacted/data.xml": "0233fa50c4d6cb355e1f6bb92dc176714ce08d43673d159a9d07c98af64cbaca",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/data.xml": "3adb46d42b313ab9bae894d3f640ff1c9c15730540cb63c4d56172fba0eec4f6",
+    "https://www.legislation.gov.uk/mwa/2009/1/enacted/welsh/data.xml": "bf4a23f84c9616f8afc7de1a52fd0460f09b2acd2b8b1ddfd97b99f1e91ab954",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/data.xml": "3b3925a883b1c6a7a616a04d93f020e5ee5847d859508ec8d5f2e5b32668373a",
+    "https://www.legislation.gov.uk/mwa/2009/2/enacted/welsh/data.xml": "40dfe909bc65df746a44b01dc8c621f6d11c0b04a0d40ae94b47b896943bc770",
+    "https://www.legislation.gov.uk/mwa/2009/2/pdfs/mwa_20090002_en.pdf": "ae0de6686b6ac1c099cf72b7a1675cdab4d5ee9b7772ad1c2a3654beffd1535e",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/data.xml": "1afa527be9b9ef81ddf24710bfde73686a288c065b9dace7b1a9cad182407473",
+    "https://www.legislation.gov.uk/mwa/2009/3/enacted/welsh/data.xml": "8a122e90cc74e963d44dae9bb1e3e04e577b0cf2bea8d71d9381cdfec5fd8aae",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/data.xml": "8e4cee115c9f6f53cd4e03e60a4608d18f8e781498e41aecffdeae46d1f46ba4",
+    "https://www.legislation.gov.uk/mwa/2009/4/enacted/welsh/data.xml": "ad9303c92f448f9b5b0a8e7824232c81b1873f08cc1e3cabb210b2a8bd8e2462",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/data.xml": "a4500f26813f3ff36200cf423c9e5f0c4bfec33c30432a245e45ca8fc3f15fc0",
+    "https://www.legislation.gov.uk/mwa/2009/5/enacted/welsh/data.xml": "a710e08909b6effdf263d0ee6dc2a099039575a7d81c8e0246a0a90d31a7d66c",
+    "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_en.pdf": "f16935d1e21f68aa0495ef6624b134dd411e72d8445b8b0c1a8ba17555bc00a4",
+    "https://www.legislation.gov.uk/mwa/2009/5/pdfs/mwa_20090005_we.pdf": "6bb717661a29367ebb4aae78e0ec04907b6092968737d5b35753ca5241c5461d",
+    "https://www.legislation.gov.uk/nia/2009/1/enacted/data.xml": "caabc7a0d9a04c8465c14fd3d206d7958caee8b9502060ad8a7b976f605eba16",
+    "https://www.legislation.gov.uk/nia/2009/1/pdfs/nia_20090001_en.pdf": "b475dd02c8b03dbaab8bebab9667eded846964f77cb0d76e56cf1ca0060eb03f",
+    "https://www.legislation.gov.uk/nia/2009/2/enacted/data.xml": "2ed10c96c4275c22c1e5c2ebedc600035c17b31ec0c3188752381f4ffe9d64aa",
+    "https://www.legislation.gov.uk/nia/2009/3/enacted/data.xml": "9ebf4b3f5dd3501992f9aa9d8c9b4fd0986eeca71f4e402d74dddac6db1bc96f",
+    "https://www.legislation.gov.uk/nia/2009/4/enacted/data.xml": "008f19fad1e09c33c8af9226ecc4acec5bc0870ff6e27d3aaf36ef0b60d99edf",
+    "https://www.legislation.gov.uk/nia/2009/5/enacted/data.xml": "2b989353cc45c20097ecbbf53756d35e0c15336e06013ef3301eeb20e770fe0f",
+    "https://www.legislation.gov.uk/nia/2009/6/enacted/data.xml": "5b2f756645897b94b743053833ae61b2052dc93d9af9d396abcffeba286c3d93",
+    "https://www.legislation.gov.uk/nia/2009/7/enacted/data.xml": "eccab28fbec528c0000d29c21c25b26e192a30cbc1a0e721d9dac7bda52d5b2f",
+    "https://www.legislation.gov.uk/nia/2009/8/enacted/data.xml": "2ea34004ff1224db00195a8a1b60b1d5b3033dd3e64e951fc16703cc41b653a8",
+    "https://www.legislation.gov.uk/nia/2009/9/enacted/data.xml": "e02a11486533d2ce44cf2ad0feaf74955c02278b98144b2041abc780b340fbd9",
+    "https://www.legislation.gov.uk/primary/2009/data.feed?results-count=200": "c86a9010c829298a5f27b477a81c876c7d886443afb6eaabb6cbace711571eb0",
+    "https://www.legislation.gov.uk/ukcm/2009/1/enacted/data.xml": "faacf1859b447b5a4ccb4e98650d5c6e02ee04d2f5832a00dcddd8d858291bf9",
+    "https://www.legislation.gov.uk/ukcm/2009/2/enacted/data.xml": "5668b8393e82ee24c0388432bf112b638a136998a7fbc7198a344c7a4cd45c19",
+    "https://www.legislation.gov.uk/ukla/2009/1/enacted/data.xml": "ca4de1d39ed033d8755e68b5ef3402d3c4f7a1b9ae651bc431da0fa5b6e8717f",
+    "https://www.legislation.gov.uk/ukpga/2009/1/enacted/data.xml": "4e687d47ca04bc653a7c7b34a4327a888c445383cd2d8cca8d4027ffe53ffea1",
+    "https://www.legislation.gov.uk/ukpga/2009/1/pdfs/ukpga_20090001_en.pdf": "f2923e830389eec444316d0d6860acfc951a5e9abf30fecde44c13481bf8e367",
+    "https://www.legislation.gov.uk/ukpga/2009/10/enacted/data.xml": "711ccc5face5757a8030b6aea0345f1babf5df7e622f17d018cf53b8f00a74e5",
+    "https://www.legislation.gov.uk/ukpga/2009/11/enacted/data.xml": "c9ceaf15a6132505e6021ff1668990f97670740ee0cd7d1f579eea07af557102",
+    "https://www.legislation.gov.uk/ukpga/2009/12/enacted/data.xml": "56c029b1df8abfad153ef001464c166c26776c9a32d704464bd106f110fb2b1a",
+    "https://www.legislation.gov.uk/ukpga/2009/13/enacted/data.xml": "938f43c110977c99c4a4e1f9a69d0898c383a29e124000345b34d4a00edbde93",
+    "https://www.legislation.gov.uk/ukpga/2009/14/enacted/data.xml": "2670de3a773c537005197afbfa6a79eb69456da11758ea78f5b9075f19290888",
+    "https://www.legislation.gov.uk/ukpga/2009/15/enacted/data.xml": "db9c4813205fa1066c4d823d0abe3a7f88ec880eabc9c61ec43f9e7df025694f",
+    "https://www.legislation.gov.uk/ukpga/2009/16/enacted/data.xml": "aabac3236af786f04b209ae55baecee211db80843c53af678d7463234c311240",
+    "https://www.legislation.gov.uk/ukpga/2009/17/enacted/data.xml": "73a5e511efb93481bd3c2360a4a2ee6f34132251563144a40a584b2c064f0653",
+    "https://www.legislation.gov.uk/ukpga/2009/18/enacted/data.xml": "b6f01f83b41c4cc9092dd2a41607a1f924a42efca73b72bc5f8ad9b69337e342",
+    "https://www.legislation.gov.uk/ukpga/2009/19/enacted/data.xml": "9c294c333480f8d618a57a8bcc383afdf3b7cfabf810e0f4ce7b75c2618590d6",
+    "https://www.legislation.gov.uk/ukpga/2009/2/enacted/data.xml": "eec5773bfb4ac73576bf7077d436708278a5400156f5db4407bd1a3f7a2ed770",
+    "https://www.legislation.gov.uk/ukpga/2009/20/enacted/data.xml": "eb131d49a588be028f40153c288142e505f7cf7e59f2dda92f90cf374eebbb5f",
+    "https://www.legislation.gov.uk/ukpga/2009/20/pdfs/ukpga_20090020_en.pdf": "6c2357d44bb089709747258081aa67d58c30a67d7ba15685229972177c4bc94b",
+    "https://www.legislation.gov.uk/ukpga/2009/20/schedule/4/paragraph/28/2026-12-11/data.xml": "8c8db6c14dfde23f7297abf4dd9077c6bb255bc18b6859781766636b45684a5c",
+    "https://www.legislation.gov.uk/ukpga/2009/21/enacted/data.xml": "9e0e1839278e705b22b4ab19450114d96745e334ec0fea9937846fa3305ee127",
+    "https://www.legislation.gov.uk/ukpga/2009/22/enacted/data.xml": "650a28b2f467f4c197348c5d8bc1eaecf1a0e64b3d3f6203e381cb6368e10a36",
+    "https://www.legislation.gov.uk/ukpga/2009/23/enacted/data.xml": "3cf17bb1b990b316569c047e7c1ef703683ff85beb9f677b21020953ccc867b9",
+    "https://www.legislation.gov.uk/ukpga/2009/23/pdfs/ukpga_20090023_en.pdf": "7a73b231e577c5857a5c8327919d333e531955f352dd28182bfeec88ea08a15d",
+    "https://www.legislation.gov.uk/ukpga/2009/24/enacted/data.xml": "0dda4a2d933a8d42f273d27772aa8dbe43712efcd27434fbb8467a1b0e601b15",
+    "https://www.legislation.gov.uk/ukpga/2009/25/enacted/data.xml": "280ed7efa50d2b2abcb81cd38568c6f6f2cbea4ee0b3c9ba15df0d9f527f1baa",
+    "https://www.legislation.gov.uk/ukpga/2009/26/enacted/data.xml": "c4593f6b222c988507dc9388df01c9a7624a922a9c2ae8ab7f468353d3c7a443",
+    "https://www.legislation.gov.uk/ukpga/2009/27/enacted/data.xml": "3e72738404e08cc2e2d500a6b3c96cc78013785b1fcf8e9499bb5958247a2496",
+    "https://www.legislation.gov.uk/ukpga/2009/3/enacted/data.xml": "552f90f7d77ae29fa9af71277f7036f65d4439cbbc9e5edfa4f396efa9530fbf",
+    "https://www.legislation.gov.uk/ukpga/2009/4/enacted/data.xml": "56c4e7d8240d70df9ebd89840c40fd7282b2916cee6bff2f5128f48ffd85ae9f",
+    "https://www.legislation.gov.uk/ukpga/2009/5/enacted/data.xml": "d517163d5c906e0a278549058d51acc0fc6cc128651343df84a8503e67c15be9",
+    "https://www.legislation.gov.uk/ukpga/2009/6/enacted/data.xml": "20b1f0d4515f0ba3ffe50546f4db48271aaf5d852503e4f5b68e54532dac5d0c",
+    "https://www.legislation.gov.uk/ukpga/2009/7/enacted/data.xml": "cfc272e472571a73c1fde036fc14ec610969e9488bbd045802fa6265a802bfab",
+    "https://www.legislation.gov.uk/ukpga/2009/8/enacted/data.xml": "8b6c19fd2cc59a0e3a95954266c7742b8bb46a8ad828b61bf80aba23e1b178c3",
+    "https://www.legislation.gov.uk/ukpga/2009/9/enacted/data.xml": "6aff156731c032743ecbc6c29c4ed36ef952248d60ef4db93dd34387d80f3933"
+  },
+  "dependencies": {
+    "audit/welsh_measures.py": "16f011c13aade390c2013ef010001c2888ae32d92a425192b72bc43e9cf3e3fe",
+    "audit/published_inventory.py": "ad0fc65839028cdd722b037ce9459e1efc2a4a8947996cb649deb477c23e0c58",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "UKLaw/Interpretation/Scope.lean": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/SourceDates.lean": "3d66d38579037dcf454801f8e811bbb453b46f87395b17fec448f3f6bfee9829",
+    "audit/originals_2009.py": "33041aa3a60cfa15f9960d4669c2711d11272658cbdadde62f492f7884fdecfd",
+    "audit/local_act_prints.py": "6449b032c9a85798efbbd0e57d443de08955c51cac0afb31c81bb64372bbe4dd",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f"
+  }
+}

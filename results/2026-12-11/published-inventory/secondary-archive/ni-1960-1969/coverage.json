@@ -1,0 +1,202 @@
+{
+  "requested_years": [
+    1960,
+    1969
+  ],
+  "table_years": [
+    1960,
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969
+  ],
+  "sources": [
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/38",
+      "sha256": "e9b9fe605d5f8f56961bf43bc3b4c8525fe33380f6ecb5140ae1bebf6dcec7ae",
+      "years": [
+        1960
+      ],
+      "keys": 216,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/39",
+      "sha256": "ef0064ceac0b9a848f0fdb07ae8ed2c0d46110506e81779adab5a0654157c2ab",
+      "years": [
+        1961
+      ],
+      "keys": 258,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/40",
+      "sha256": "5dd4c10513388e785fc6b731b1b4f9bac15822868c119c3de74bc34aba9d0e44",
+      "years": [
+        1962
+      ],
+      "keys": 254,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/41",
+      "sha256": "6edbb5294b6dbb50d1bb6b1867a12f79609af766b414a8cf04ac35c66d4b0c47",
+      "years": [
+        1963
+      ],
+      "keys": 252,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/42",
+      "sha256": "698b45854c96dd78c0c009bcf39679288fb9a3d3c03e282b20734ea82784240a",
+      "years": [
+        1964
+      ],
+      "keys": 218,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/43",
+      "sha256": "25abb608db0826b34ae574564a86fb221a93aae67a920fd26b12f9745b677b36",
+      "years": [
+        1965
+      ],
+      "keys": 289,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/44",
+      "sha256": "feb0f475c86021b0ea4e81ac70baadc45901fc80c51a1ff366a9d5608afed30c",
+      "years": [
+        1966
+      ],
+      "keys": 319,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/45",
+      "sha256": "f6e83fcc64bcf93fea0bedb85dd4e394d02451c2f77c72b6989d55a1f34f5fb7",
+      "years": [
+        1967
+      ],
+      "keys": 349,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/46",
+      "sha256": "8820cbd676466ba05234211ca8acd400d158a84dddada89be086d0c1343c575a",
+      "years": [
+        1968
+      ],
+      "keys": 283,
+      "unaddressed_blocks": []
+    },
+    {
+      "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/47",
+      "sha256": "cf025acd20edb1e15c83bc1082071499aed01d1dee6bd85291da2ee0d4057647",
+      "years": [
+        1969
+      ],
+      "keys": 361,
+      "unaddressed_blocks": []
+    }
+  ],
+  "publisher_cutoff": "2023-12-31",
+  "publisher_contents": {
+    "url": "https://www.legislation.gov.uk/changes/chron-tables/ni",
+    "sha256": "23af0f92e42ebf21cc216602bd5ea27f2cf44c779d9d5d80ca584db0080fe000",
+    "annual_parts": 101
+  },
+  "publisher_introduction": {
+    "url": "https://www.legislation.gov.uk/changes/chron-tables/ni/intro",
+    "sha256": "8a57fd6b6ec1283c6a82adf93fa5d05f0a1fdfbcfd359dd9c42276568369f1a4"
+  },
+  "missing_listed_years": [],
+  "catalogue_ledgers": {
+    "results/2026-12-11/published-inventory/secondary-archive/1960-1969/registrations.jsonl.gz": "a1e920f91b497f95c5179c182cfb944f16555e6f959f6840ff00815dd9545bdf"
+  },
+  "model_sha256": "9edb082fc03be11579f23f271884c9762feaa59fccf862fcfad01215803d9426",
+  "reconciler_sha256": "4595f61b7a74848733fd86eee99af674608f0e32dc6fbca833c488ebb4d623b6",
+  "table_notes_sha256": "6bf72474d258742e982f16e2064f2f8404c090e698317ee2efd9799572ce9add",
+  "candidate_registrations": 2318,
+  "annotation_counts": {
+    "expired": 56,
+    "italic_without_classified_ending": 29,
+    "local": 1,
+    "no_classified_ending": 393,
+    "revocation_recorded": 1422,
+    "spent": 415,
+    "unmatched_number": 2
+  },
+  "lean_proofs": {
+    "Table1960.lean": "878293b1e76858a335834d83cd6aed1ffc907279941ee7028888c00ff3f88dab",
+    "Table1960_01.lean": "eed61bc136162dc29effbaa2739dda642c6dcccd5b1ee0f66b42840064325ea1",
+    "Table1960_02.lean": "d3144bd0477bdc89087d2c3ab4394d28ff82db3d8413baee449f0a7c55892a98",
+    "Table1960_03.lean": "f5a44689586e8286a68e13e0bc6513feea6f542de083bb6db267607ee461ffaf",
+    "Table1960_04.lean": "1e1783344f47b50bc2c07f5661dd3cf50beab41d98a79ca382eb8bba522bdd5a",
+    "Table1961.lean": "f3e4895e7198985a9de938feff5db27e7c2b8b9ee8d5116ee1ef2a3288bc19d0",
+    "Table1961_01.lean": "9ddd8fe819a0d36fd812fb37062b657dda0ec04a9da5f7c4af3858ca584c7860",
+    "Table1961_02.lean": "1b82353b539190faa32994e24d5ec13ede6748063739421398b55cfdb75db386",
+    "Table1961_03.lean": "d83719faaf6462b9b712ba7c18710e86caf2ab1a30c67ac742665b60f7facfba",
+    "Table1961_04.lean": "65ed6e2f14edf59340d7be8cce43ccc81c350516a99742770998b7c039611f02",
+    "Table1961_05.lean": "fba24bd919a0fd4b96e7d7504c3a14d8695855eb178d05118e7ba4b68ecbeb26",
+    "Table1962.lean": "80ef2872d2fe60c2e4565b1c9f00540187eb1bd235ea6b2a6f0094802bf39688",
+    "Table1962_01.lean": "5b6f5e9f2a03cfd23c2b2f2fedbee9fdbddfca59ef5206a8e63a645ba7d25b11",
+    "Table1962_02.lean": "73cd8a76ed059411112ea47e50ad1ee4800b86bec0638380edde7908b023285a",
+    "Table1962_03.lean": "73288841373afbd239874995acace57f59d592a174e064110e9bc4ee82145402",
+    "Table1962_04.lean": "8214e1280b0af1dce53a27917220e47e787333b3a16c7d50c32808b2b2806ac0",
+    "Table1962_05.lean": "10eac26d30527b0a7f2132b16b8ddfd3c10a47844494b4806c34dc1e635e058d",
+    "Table1963.lean": "b8393b17b34493a9ffa7dfc2ee22c89271b5d2c2a310e043e3b127a2381e633d",
+    "Table1963_01.lean": "e3e74f315e1f2b544d1e147b095d3d1001e7439f6db959c4d171c708c9407fed",
+    "Table1963_02.lean": "623dc99d2f1f198d22e5e0074b6668a957ad4be0db31f5e3ff967088f68a5e25",
+    "Table1963_03.lean": "083347f325d2449da4de2b93ac65d87731875bd4c9acc6ee9fe18ae48212e2f2",
+    "Table1963_04.lean": "95988d7b335da3e3400196afa8e74527207fe9d25ea81579705893d974b29fc0",
+    "Table1963_05.lean": "fda1ee0f58efe910bec226f0af0387e482ac3fb9cd10955362e73a38e7d3db2d",
+    "Table1964.lean": "1661973864064a1f716aebf31de4cfb544242e31f1b78b54759a82ea38925f63",
+    "Table1964_01.lean": "afd69f3308420f81894f4e10572db566855654a9393b5342db6db5b7e14019e4",
+    "Table1964_02.lean": "1885ebcdf07825f734bf5e0770dc78e064738a31f8f798285223ed8a939d4203",
+    "Table1964_03.lean": "349a47ea4e9317ad21a15699279b27dca115441ed49122771c751b892698ca83",
+    "Table1964_04.lean": "b71ee1b4a8f97b93b6ec65ff6793af36f404da41a6a0f7b972bb642fa0c2ccf5",
+    "Table1965.lean": "51645349b0fd4b264f6a1a6be8b6c29fd7c7c3d9ebee8b3443ff6f1e9855dd3f",
+    "Table1965_01.lean": "c3a299bb476b695c6b0104de3500f8031a1d7b173ba53f173ad6c5d7530617a9",
+    "Table1965_02.lean": "dff9414b43b2015e9ada8589c9dd51beacc8a182fbeedd4db58f899c10983c6c",
+    "Table1965_03.lean": "d390e991815015104326d48b96b10d5a37da7fa8749d315edbaf42688d209d8a",
+    "Table1965_04.lean": "95a964bb36fe442a8893a9965478623567b1e01533e6b83f620f5631362f74b7",
+    "Table1965_05.lean": "1a98bc84327c5b8357c0cb298c1c2ba34fa0d9429312c07375536a855d2ff3d7",
+    "Table1966.lean": "e9c7792ce8bbe607f739c2570f790230509ba19cd72561937f9d827a146cdcd3",
+    "Table1966_01.lean": "3a64b883bc0b1d7bba113e08c0a6e11871a056e0d6548225b2ad4c6ad2244f75",
+    "Table1966_02.lean": "c43ca5c164e07f59c0c46c967e23723b9da4fa0f9371e6500fc6d30a87cfea87",
+    "Table1966_03.lean": "bfd5804cf85955b6e87330c601f05231ca61387bf2db7ad5125d22ad5a5175c5",
+    "Table1966_04.lean": "b8acf01c824640d46edbc124aeb95307c2172af138f8488386269576d8be7843",
+    "Table1966_05.lean": "c735ecc26fedc6b0c09b58daf3b16d3f6133b3f3bc9e1c87212879dc4e9305d3",
+    "Table1966_06.lean": "5a2540ff2b160736275007a1fd340ae5054f2eee852f7591bd362d5071431b3f",
+    "Table1967.lean": "9aaa0b93f14f7c75c70c14bd0051d0c4c1cc66a1760186b89c0669efc709ed50",
+    "Table1967_01.lean": "2defd0aa82fa5908e3024e642281e212192d5d819e9641c4c151b5c930a3c9f7",
+    "Table1967_02.lean": "c5b23ddbf716a0f31a23fd5d29197ed740ae3ad310cecd464e0139a1d0b88fbb",
+    "Table1967_03.lean": "b5c2ef369830901ac4b72e530098338261b4493adc86f3f688cc1729e243b2e6",
+    "Table1967_04.lean": "880e280a84ad1d9a586314af2b6edc89282ae83b371ffd25c5d07b74abb28865",
+    "Table1967_05.lean": "0087ab1ad951e5be5b3631f5e25d506b898160e6d23aa8a24449a71f7cf78474",
+    "Table1967_06.lean": "bf3e0ce30de8fa76484eb90e4d77f546830b50ea940790396a53a8b63a3465da",
+    "Table1967_07.lean": "c5835f19862616acd1fa86e7e7bcbb2cfe118a592bae26e0c0ccc4ff9bb55b6f",
+    "Table1968.lean": "e6cad57b3ab64ffb8fc63addbbbb94cea2b064f3d555fdf4868e1a447ade7665",
+    "Table1968_01.lean": "b1c25609c739f9f833b015eb5a4add248395615630c7c094544f6016e06c984d",
+    "Table1968_02.lean": "2f00bfd13f55fcc87786b582b1eb8722ab161370acf2fb4d15ea11421ad60f03",
+    "Table1968_03.lean": "ab0ae2fb10ed3e19d80f1e06aa3be37258d95189910ac5469537b7ff0d7fa49d",
+    "Table1968_04.lean": "4abca73c62711cefa4b56b2787c50128042c4cc3e6536e22d28ebfe3f6da322c",
+    "Table1968_05.lean": "2958ab87fff9fdbef0b4c64735c8259655dec88bf20dff060300acada5a92475",
+    "Table1969.lean": "fb30ea257498a31f9e02292172786dc4e06311f253292d6a9dfc22e920ece0d3",
+    "Table1969_01.lean": "2620d65d475042ed86e34c39b0bdace28b14b8d670978104ad754969c8cdcc5a",
+    "Table1969_02.lean": "c1bbc36d45ae4f7eb4cf3e470c8112361b40e1eeaebf8ce788011ad27c84bc89",
+    "Table1969_03.lean": "02defe9da0b24aefbaf2d625eb9066b690416fca4abbd47e5ec144d416e0c29d",
+    "Table1969_04.lean": "ab783e5f15670639eb3765fa4dd90dc359e0962f9caad3e1cf036aec82bea699",
+    "Table1969_05.lean": "7e72fa7a40ca9d588adf0f258bac73fcd3a4f247e3b3b189dee9b5d402cd8736",
+    "Table1969_06.lean": "b71c4baf1c7fab92595db3c208ab6cc8c96d7ce3eba2920416bfd4bfddf8ba35",
+    "Table1969_07.lean": "8683d8a1714a31d118952aee227dd6925d8751d4ab43b5dcd76a18ead525a6c6"
+  }
+}

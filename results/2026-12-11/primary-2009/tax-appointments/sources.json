@@ -1,0 +1,1280 @@
+{
+  "act": "ukpga/2009/10",
+  "as_of": "2026-12-11",
+  "business": {
+    "aggregate_threshold_pence": 10000000000,
+    "ceiling_exclusive": "2025-01-29",
+    "extension_start": "2023-01-05",
+    "filing_period_days": 30,
+    "made": "2022-12-13",
+    "old_end_exclusive": "2023-01-28",
+    "payment_gap_days": 15,
+    "rate_percent": 75,
+    "reduction_percent": 10,
+    "strict": true,
+    "window_end_exclusive": "2024-04-30",
+    "window_first": "2022-01-28"
+  },
+  "business_wording": {
+    "address": "ukpga/2022/3/schedule/10/paragraph/37",
+    "correction_linked_in_xml": false,
+    "dated": "In calculating profits, losses or gains for income tax, capitals gains tax or corporation tax purposes, no deduction is allowed in respect of public interest business protection tax.",
+    "default_start": "2022-02-24",
+    "enacted": "In calculating profits, losses or gains for income tax, capitals gains tax or corporation tax purposes, no deduction is allowed in respect of public interest business protection tax.",
+    "extent": "E+W+S+N.I.",
+    "phrase": "capitals gains tax",
+    "print": {
+      "pdf_page": 183,
+      "printed_page": 173,
+      "sha256": "06d4af0ed3bb97217a0626c46ef71946028772409f4d787227ec2060a81b0f66",
+      "url": "https://www.legislation.gov.uk/ukpga/2022/3/pdfs/ukpga_20220003_en.pdf"
+    },
+    "window_end_exclusive": "2024-04-30",
+    "window_first": "2022-01-28"
+  },
+  "conditions": {
+    "deemed_direct_payments": "2021-04-06",
+    "first_ated_period": "2013-04-01",
+    "first_levy_year": "2017-04-06",
+    "land_nonresident": "2019-04-06",
+    "land_other_residential": "2020-04-06",
+    "new_schedule_dates_inferred": 0
+  },
+  "controls": {
+    "business_window_change": "key-1b20415320570c65139746ba22304e9d",
+    "first_selected_bank_payroll": "key-c4503b839f8019d8d070957d0327cb00",
+    "land_schedule_changes_reserved": [
+      "key-b518a42a2d76c0ce5cf1fbd3a5639fd5",
+      "key-52f969deba1e22b4486257c3ad3a7c04",
+      "key-2df41548d746cd85955211394b44d7a0",
+      "key-8906bd0400529d9edc02bf35ab3e22d9",
+      "key-51a6ab9ed1944f92b41b6f7bffdd9e42",
+      "key-78a636ccbf2675d2ad075a3e6328413a",
+      "key-7753ed32be874523143d64bb1b1744cd",
+      "key-b6655e89d0e8aff08528358a80c507f7",
+      "key-2a8e48148fca023bb2ff05a1e7c85799",
+      "key-94a0f2377d3125bb29efa25eca108aa0",
+      "key-9c313003cb4e1d6c8ffea2449b34213b",
+      "key-129f97be61480a1a8315e141cf92d9ba",
+      "key-73901b212c1986244b2bc571541855c2",
+      "key-8fab8e4eaa8ece67d29b090724e982f8"
+    ],
+    "levy_error_penalties": "key-60817b510e77afbec76db49d4098c291",
+    "section103_applications": [
+      "key-2f08f6253cc3bb56418d38ee1fcf2bfa",
+      "key-6a6637db5be88cecbcd1dc029bf96f1d",
+      "key-11e301ec75ef61e6a5f12875c5d806a8",
+      "key-a879b7b5a4a9be0ee90ffe1df2b62442",
+      "key-4b0c0d790bc7e6c53b6d258dd9858a54",
+      "key-9a7fe475d68eb5a1cc0cd25f229c7ed2",
+      "key-6216244a3c8ca313040401e830b5cda4",
+      "key-877edd667a0db871157ca6452647b58b",
+      "key-917654619c3d5945deafe3008eb805ed",
+      "key-fa23b611812d8991ae73c264b77db910",
+      "key-ebf790183b2c5c4979c0592c6a8c1a03",
+      "key-83855f0c49dcf34b2349f4f1111343d2"
+    ]
+  },
+  "documents": [
+    {
+      "item": "ukpga/2009/10",
+      "sha256": "711ccc5face5757a8030b6aea0345f1babf5df7e622f17d018cf53b8f00a74e5",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/10/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2009/10",
+      "sha256": "a49217bf86196c6550fc855ae94d61259599d8770e429576b63c5f04de1613b1",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/10/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/2013/29",
+      "sha256": "037d6067cd4609ffc24f5754ed48e02d9dae2b7afd4238b8ec15736c18c64b29",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/29/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2013/29",
+      "sha256": "27ef00f2a50d0d3fea2039ba150475e6b72bb17b06f93882a0147dd943e6de34",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/29/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/2016/24",
+      "sha256": "4178ea28d4c629f3333344b5090ddd1f59d817afa1c5de173584ce0f065dd23f",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/24/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2016/24",
+      "sha256": "217da919fc813065551b67aaf9b68a372f153e9ecd728137f88fbf81041b7e84",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/24/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/2019/1",
+      "sha256": "23e1dfafa53165df3bcdabf26bbccc896af8bd43c8be5cfd336ce3f67029336e",
+      "url": "https://www.legislation.gov.uk/ukpga/2019/1/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2019/1",
+      "sha256": "04a5896395d026620e3834b597df961b5505cafa02b373f68ed89c788959769d",
+      "url": "https://www.legislation.gov.uk/ukpga/2019/1/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/2020/14",
+      "sha256": "9c2fa19c871e3bd2d8960a3a0e3c7503fea52917992f61d9fdb0176d3c0e0a39",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/14/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2020/14",
+      "sha256": "659ef803266484cd423d5552b388461846d81d99066b57f4fd2e9ac079f76ad3",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/14/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/2022/3",
+      "sha256": "0618658b268837a8fffea74e76ca6280e10548bc345d40a218ac7217764f6886",
+      "url": "https://www.legislation.gov.uk/ukpga/2022/3/enacted/data.xml",
+      "version": "enacted"
+    },
+    {
+      "item": "ukpga/2022/3",
+      "sha256": "a00d943578289096115e365633afef03f64c4350a066e1500f99f9435c9ccdd3",
+      "url": "https://www.legislation.gov.uk/ukpga/2022/3/2026-12-11/data.xml",
+      "version": "2026-12-11"
+    },
+    {
+      "item": "ukpga/1978/30/section/4",
+      "sha256": "33c9bd08ccc9653f62f26b7cab8841fe5142e1d9a9dc29e2bb94840e39221b16",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2013-07-17/data.xml",
+      "version": "2013-07-17"
+    },
+    {
+      "item": "ukpga/1978/30/section/4",
+      "sha256": "d097ceda525688b5d1c6105c65986130b0095081eb8785bfe47f10990ecb3dbf",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2016-09-15/data.xml",
+      "version": "2016-09-15"
+    },
+    {
+      "item": "ukpga/1978/30/section/4",
+      "sha256": "37fc3281e3bfdc91ec5f2d4f6866871de5c9a0267cd23316e9777be12ac10545",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2019-02-12/data.xml",
+      "version": "2019-02-12"
+    },
+    {
+      "item": "ukpga/1978/30/section/4",
+      "sha256": "ca6c21b17098bf5e9c276e166fc2626fb1ee53e81789d04457c2e0608a5aa99e",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2020-07-22/data.xml",
+      "version": "2020-07-22"
+    },
+    {
+      "item": "ukpga/1978/30/section/4",
+      "sha256": "22b91a94d820d081d7e0ada68245203d25ef58cfd1ec5ff386f4600f1f84ff4c",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4/2022-02-24/data.xml",
+      "version": "2022-02-24"
+    },
+    {
+      "item": "uksi/2022/1321",
+      "sha256": "c4ee04981d7eab3232f8a7c3bd9cabab7871fdafedd235a59463b4d9104ad0f9",
+      "url": "https://www.legislation.gov.uk/uksi/2022/1321/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "uksi/2010/1878",
+      "sha256": "0485c30998f7fddf579ec6db4e50ccfc9f299d69a79b28e7a5b4c26faceddead",
+      "url": "https://www.legislation.gov.uk/uksi/2010/1878/made/data.xml",
+      "version": "made"
+    },
+    {
+      "item": "uksi/2017/355",
+      "sha256": "f67d3abf8fc72470d8dfa49ee3323043fa0aa57d46e229148b6a144ffd82cea6",
+      "url": "https://www.legislation.gov.uk/uksi/2017/355/made/data.xml",
+      "version": "made"
+    }
+  ],
+  "feeds": {
+    "ukpga/2009/10": {
+      "complete": true,
+      "count": 1102,
+      "pages": [
+        {
+          "effect_entries": 500,
+          "entries": 500,
+          "sha256": "1c9ead0a0f6c2c6085ac33b5887360736a9ef39d283e0a8b540f2d28ba308da9",
+          "start": 1,
+          "updated": "2026-12-12T04:40:18.021234Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/10/data.feed?results-count=500"
+        },
+        {
+          "effect_entries": 500,
+          "entries": 500,
+          "sha256": "abbff52c0c39f975b648a4a2a6dd549fef174f5955f05aecc0fb9736d1edc19d",
+          "start": 501,
+          "updated": "2026-12-12T04:40:19.057458Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/10/data.feed?results-count=500&sort=modified&page=2"
+        },
+        {
+          "effect_entries": 102,
+          "entries": 102,
+          "sha256": "6ba448df9cfa8c6d94195378d75d398c84c383d4930873415fff426e8180adb0",
+          "start": 1001,
+          "updated": "2026-12-12T04:40:20.029445Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2009/10/data.feed?results-count=500&sort=modified&page=3"
+        }
+      ],
+      "sha256": "e2d668f3f4c2b99529b92ff65b304fb64d052fe9e98d5bac78ea5219c0b62321"
+    },
+    "ukpga/2013/29": {
+      "complete": true,
+      "count": 358,
+      "pages": [
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "21b997780901c2cad473263501507c1c9d50dd584bd2a1099c2cd997cb72edd1",
+          "start": 1,
+          "updated": "2026-12-12T15:34:11.331815Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2013/29/data.feed?results-count=100"
+        },
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "36791ae84cc07a8d8e84a3bf1c4ea7850e8d8a090fc4bc7d2f6ba199ce3cfbfd",
+          "start": 101,
+          "updated": "2026-12-12T15:34:16.335935Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2013/29/data.feed?results-count=100&sort=modified&page=2"
+        },
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "6c199ea30c9a8144b5e4d3b75d7f54928dfbcf4014753942cea16588e6e27c7c",
+          "start": 201,
+          "updated": "2026-12-12T15:34:21.350013Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2013/29/data.feed?results-count=100&sort=modified&page=3"
+        },
+        {
+          "effect_entries": 58,
+          "entries": 58,
+          "sha256": "17af04014abbb76c3d847bb87ebef276fe243c97ae921192403171b016e6eb57",
+          "start": 301,
+          "updated": "2026-12-12T15:34:26.600065Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2013/29/data.feed?results-count=100&sort=modified&page=4"
+        }
+      ],
+      "sha256": "d52b50d00f1fd357e3ba9d5dc57ecebae881d6e4140c9d26edb1f17368a1f707"
+    },
+    "ukpga/2016/24": {
+      "complete": true,
+      "count": 210,
+      "pages": [
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "50cd92ab505b0a509e75d4596bc7279186b84129130aa514422fa39544dfb29a",
+          "start": 1,
+          "updated": "2026-12-12T07:43:39.833669Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100"
+        },
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "f737c75e508c5a616256a0eba20d4d35bcd33b2d74e48d27212ed939ce57d061",
+          "start": 101,
+          "updated": "2026-12-12T07:43:49.858169Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100&sort=modified&page=2"
+        },
+        {
+          "effect_entries": 10,
+          "entries": 10,
+          "sha256": "ab5fab0baeb3882b08f79ced997cd3ca5636e93d04b13512888611b2cf95b5ef",
+          "start": 201,
+          "updated": "2026-12-12T07:44:10.897164Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100&sort=modified&page=3"
+        }
+      ],
+      "sha256": "3539309fe38e17da1a8fa225f8e934236b66a0ca1a287b336a57daedd77d23f4"
+    },
+    "ukpga/2019/1": {
+      "complete": true,
+      "count": 137,
+      "pages": [
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "35a0923b605d2016ac566e82a0b67954296a970cfdc6836731df2e2a4e7e5228",
+          "start": 1,
+          "updated": "2026-12-12T05:32:57.947351Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/1/data.feed?results-count=100"
+        },
+        {
+          "effect_entries": 37,
+          "entries": 37,
+          "sha256": "7ebacb21989ec3a03554d47b70fdba0f409123010c7901c151ce35bde1b06d60",
+          "start": 101,
+          "updated": "2026-12-12T05:33:07.9719Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2019/1/data.feed?results-count=100&sort=modified&page=2"
+        }
+      ],
+      "sha256": "f17d27893aa5ce106e5e9580df2dea23586aa7f1129ad65fe89589741576235f"
+    },
+    "ukpga/2020/14": {
+      "complete": true,
+      "count": 60,
+      "pages": [
+        {
+          "effect_entries": 60,
+          "entries": 60,
+          "sha256": "c069e0028fb86164d2b2c57e07bec1e1b4edea7721ccad9761b87b7763115086",
+          "start": 1,
+          "updated": "2026-12-12T04:57:37.803035Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2020/14/data.feed?results-count=100"
+        }
+      ],
+      "sha256": "3541228e139ca66bd4036595b2fe3438a1c6f00d31840b2c1e0c8cdcf00f79ab"
+    },
+    "ukpga/2022/3": {
+      "complete": true,
+      "count": 108,
+      "pages": [
+        {
+          "effect_entries": 100,
+          "entries": 100,
+          "sha256": "7da8d193638cfe43eb4d8549f438372050e06d35f9d63e79c7bc34b411764e11",
+          "start": 1,
+          "updated": "2026-12-12T03:00:17.926568Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2022/3/data.feed?results-count=100"
+        },
+        {
+          "effect_entries": 8,
+          "entries": 8,
+          "sha256": "58ddeec685a450617cb05121e0e046d57c2e7a785bd3e4e6ca8f86142f4c3ca5",
+          "start": 101,
+          "updated": "2026-12-12T03:00:23.153141Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2022/3/data.feed?results-count=100&sort=modified&page=2"
+        }
+      ],
+      "sha256": "5c86a082c647cdf2e09c5d0ab487440abf440ed73ceae5c597f81839aa5ece35"
+    },
+    "uksi/2010/1878": {
+      "complete": true,
+      "count": 0,
+      "pages": [
+        {
+          "effect_entries": 0,
+          "entries": 0,
+          "sha256": "f2ecd4d6e5c50b1f3ecb155bdb3896aab6e3d1a458769a5194e326657e608135",
+          "start": 1,
+          "updated": "2026-12-12T20:52:05.471415Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2010/1878/data.feed?results-count=100"
+        }
+      ],
+      "sha256": "d1da79971605f5e6910a908dc72db8958abde06abeeee58386362d465bfe6147"
+    },
+    "uksi/2017/355": {
+      "complete": true,
+      "count": 0,
+      "pages": [
+        {
+          "effect_entries": 0,
+          "entries": 0,
+          "sha256": "0496b468b72b3082f3ee7be876f4e078f574ec9205fe0c564091b2a90d8a4e52",
+          "start": 1,
+          "updated": "2026-12-12T09:20:04.620281Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2017/355/data.feed?results-count=100"
+        }
+      ],
+      "sha256": "3d81dfdece4bd01c21c0a418e9b2580db07a84b288aeecb317fd5c1317b64b59"
+    },
+    "uksi/2022/1321": {
+      "complete": true,
+      "count": 0,
+      "pages": [
+        {
+          "effect_entries": 0,
+          "entries": 0,
+          "sha256": "31adfa458bdc20ebfeec2af575b1a5b00f46d14e68e7608cd20576ec86ca7baa",
+          "start": 1,
+          "updated": "2026-12-12T20:51:35.425436Z",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2022/1321/data.feed?results-count=100"
+        }
+      ],
+      "sha256": "58c31dd0ffb1760e3ae680bfa97c52d348f36838223c44118de438a03888e073"
+    }
+  },
+  "ledger": {
+    "path": "results/2026-12-11/primary-2009/effects/changes.jsonl.gz",
+    "sha256": "4ce2d804343b4e6f8912b9f204f80ac86885c47a1f9d75450c35125f4fe3bd3b"
+  },
+  "routes": {
+    "apprenticeship": {
+      "authority": "ukpga/2016/24/section/113/18",
+      "day": "2016-09-15",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2016-09-15",
+      "purpose": "levy",
+      "recorded_comment": "Schedule 56 to FA 2009, as amended by this section, is taken to come into force for the purposes of apprenticeship levy on the date on which this Act is passed",
+      "records": [
+        {
+          "effect_id": "key-05e13a2f3634999e23f241214532fe60",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/1",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-05e13a2f3634999e23f241214532fe60"
+        },
+        {
+          "effect_id": "key-b622c9a8b095d16d83874ad9f438d9c0",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/2",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b622c9a8b095d16d83874ad9f438d9c0"
+        },
+        {
+          "effect_id": "key-51c12f1b3def96f66485f8f258996674",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/3",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-51c12f1b3def96f66485f8f258996674"
+        },
+        {
+          "effect_id": "key-da7d51d490a4b2f7796313d62353eddf",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/4",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-da7d51d490a4b2f7796313d62353eddf"
+        },
+        {
+          "effect_id": "key-065d4caf1cdcf82c953976b2396c3fea",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/5",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-065d4caf1cdcf82c953976b2396c3fea"
+        },
+        {
+          "effect_id": "key-a4b3254da5225ad14f69736081ddac01",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/6",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a4b3254da5225ad14f69736081ddac01"
+        },
+        {
+          "effect_id": "key-3a0bf0f2d44598337022a4f3c7d9eb9e",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/7",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-3a0bf0f2d44598337022a4f3c7d9eb9e"
+        },
+        {
+          "effect_id": "key-886eb5ea08c61cf29fa441e4a0349bd9",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/8",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-886eb5ea08c61cf29fa441e4a0349bd9"
+        },
+        {
+          "effect_id": "key-c360bf289589c64fba9b8d7c4f0c8180",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/9",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-c360bf289589c64fba9b8d7c4f0c8180"
+        },
+        {
+          "effect_id": "key-f3a41a5d20f9b59bab26356b004c07bc",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/10",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f3a41a5d20f9b59bab26356b004c07bc"
+        },
+        {
+          "effect_id": "key-4415f2a644856d13f2f4147a82eea78e",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/11",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-4415f2a644856d13f2f4147a82eea78e"
+        },
+        {
+          "effect_id": "key-eddf7872300c777d778e8e8e2b255d9a",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/12",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-eddf7872300c777d778e8e8e2b255d9a"
+        },
+        {
+          "effect_id": "key-d4ec9487c0545ccade0ad989d183e038",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/13",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d4ec9487c0545ccade0ad989d183e038"
+        },
+        {
+          "effect_id": "key-58580eee9385e599cfb83ee5487635b9",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/14",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-58580eee9385e599cfb83ee5487635b9"
+        },
+        {
+          "effect_id": "key-5355a78ed26c4faf60e381653bc565e4",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/15",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5355a78ed26c4faf60e381653bc565e4"
+        },
+        {
+          "effect_id": "key-3750db9189e7601fb54a62ee0827bf48",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/16",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-3750db9189e7601fb54a62ee0827bf48"
+        },
+        {
+          "effect_id": "key-5a19f8ec17c671fccdd8d6f751a1382c",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/17",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5a19f8ec17c671fccdd8d6f751a1382c"
+        },
+        {
+          "effect_id": "key-73bf8f800ccf83a91a907eb9e76aa5ea",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/18",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-73bf8f800ccf83a91a907eb9e76aa5ea"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "d35322d0eb6f6240bb3d638b1c345a42b57588b84f06cf87d45b1035af26e05b"
+    },
+    "atedPayments": {
+      "authority": "ukpga/2013/29/schedule/34/paragraph/12",
+      "day": "2013-07-17",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2013-07-17",
+      "purpose": "ated",
+      "recorded_comment": "for the purposes of annual tax on enveloped dwellings",
+      "records": [
+        {
+          "effect_id": "key-8fe4e991f4cf3a35e9e0018ae235fc34",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/1",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-8fe4e991f4cf3a35e9e0018ae235fc34"
+        },
+        {
+          "effect_id": "key-5379728807127a73842616601644d5a4",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/2",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5379728807127a73842616601644d5a4"
+        },
+        {
+          "effect_id": "key-88677718d04ee5026d29d0ee320c6e30",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/3",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-88677718d04ee5026d29d0ee320c6e30"
+        },
+        {
+          "effect_id": "key-53bb54c4f43705fb9b56683306d21ba8",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/4",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-53bb54c4f43705fb9b56683306d21ba8"
+        },
+        {
+          "effect_id": "key-87e7f9e48850ffeeae60c27dde8354e0",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/5",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-87e7f9e48850ffeeae60c27dde8354e0"
+        },
+        {
+          "effect_id": "key-ece1e6d1ff9ff48211f5ee64b52b169f",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/6",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ece1e6d1ff9ff48211f5ee64b52b169f"
+        },
+        {
+          "effect_id": "key-6021d2cb09b4edf254c1f4621a6d439a",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/7",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-6021d2cb09b4edf254c1f4621a6d439a"
+        },
+        {
+          "effect_id": "key-0329bb4a46dd6ff6d5220d76a9ef420d",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/8",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-0329bb4a46dd6ff6d5220d76a9ef420d"
+        },
+        {
+          "effect_id": "key-23c3f51845798a565ac3903d20d5189c",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/9",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-23c3f51845798a565ac3903d20d5189c"
+        },
+        {
+          "effect_id": "key-96288a4106b7ceb99aab6002aee753eb",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/10",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-96288a4106b7ceb99aab6002aee753eb"
+        },
+        {
+          "effect_id": "key-8dd7fef362526863f7e630be34d09cc9",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/11",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-8dd7fef362526863f7e630be34d09cc9"
+        },
+        {
+          "effect_id": "key-b1f882873130e619befebd72f9a5d41f",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/12",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b1f882873130e619befebd72f9a5d41f"
+        },
+        {
+          "effect_id": "key-26aa81d4deaabd85f65c5560045f3c4a",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/13",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-26aa81d4deaabd85f65c5560045f3c4a"
+        },
+        {
+          "effect_id": "key-4a046ebb43a650a15ee8ebdd218b1e07",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/14",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-4a046ebb43a650a15ee8ebdd218b1e07"
+        },
+        {
+          "effect_id": "key-b390467889ebdac5178d9331528f232a",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/15",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b390467889ebdac5178d9331528f232a"
+        },
+        {
+          "effect_id": "key-95a0810289e27393f83fab295b6007a8",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/16",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-95a0810289e27393f83fab295b6007a8"
+        },
+        {
+          "effect_id": "key-46810232f608fd3faed506c307ab8e80",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/17",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-46810232f608fd3faed506c307ab8e80"
+        },
+        {
+          "effect_id": "key-d39aeebc87ad74408ac1da84a331d2fd",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/18",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d39aeebc87ad74408ac1da84a331d2fd"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "b2b382e38098ce654907c6f29a32b4bc5acd28ada3774464e2d55c588769dac6"
+    },
+    "atedReturns": {
+      "authority": "ukpga/2013/29/schedule/34/paragraph/7/2",
+      "day": "2013-07-17",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2013-07-17",
+      "purpose": "ated",
+      "recorded_comment": "for the purposes of annual tax on enveloped dwellings",
+      "records": [
+        {
+          "effect_id": "key-9d3994c330f03a9efad3d716da15d7eb",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/1",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-9d3994c330f03a9efad3d716da15d7eb"
+        },
+        {
+          "effect_id": "key-dd278fb890c4ff8065b49943c6f11459",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/2",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-dd278fb890c4ff8065b49943c6f11459"
+        },
+        {
+          "effect_id": "key-ee9e5bb8a3444aae998fffc62c54dbc5",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/3",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ee9e5bb8a3444aae998fffc62c54dbc5"
+        },
+        {
+          "effect_id": "key-68ef5c1249ec108402ee933ae4afa17c",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/4",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-68ef5c1249ec108402ee933ae4afa17c"
+        },
+        {
+          "effect_id": "key-a75967f043813037707afd39f6ad1f70",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/5",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a75967f043813037707afd39f6ad1f70"
+        },
+        {
+          "effect_id": "key-91a2eb0a3a747e5bc0b3025a536d4576",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/6",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-91a2eb0a3a747e5bc0b3025a536d4576"
+        },
+        {
+          "effect_id": "key-ed45b121a22dc011f6af6112e4cd8b35",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/7",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ed45b121a22dc011f6af6112e4cd8b35"
+        },
+        {
+          "effect_id": "key-cbfded8b8f404de59ec593382a86ab98",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/8",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-cbfded8b8f404de59ec593382a86ab98"
+        },
+        {
+          "effect_id": "key-eb3158234cbef8e2a9e0a17dd6a6ad0b",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/9",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-eb3158234cbef8e2a9e0a17dd6a6ad0b"
+        },
+        {
+          "effect_id": "key-625015336656bf5410ba75449de45bb0",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/10",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-625015336656bf5410ba75449de45bb0"
+        },
+        {
+          "effect_id": "key-5f54ab9659c3408c6b9154f7589c6e8f",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/11",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5f54ab9659c3408c6b9154f7589c6e8f"
+        },
+        {
+          "effect_id": "key-e1c4aaf0c531d0291795b350cf5075db",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/12",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-e1c4aaf0c531d0291795b350cf5075db"
+        },
+        {
+          "effect_id": "key-38a8102eccdfc5f6addd5d7b2d9b2253",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/13",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-38a8102eccdfc5f6addd5d7b2d9b2253"
+        },
+        {
+          "effect_id": "key-f64151150f45fc449bc3926976d86904",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/14",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f64151150f45fc449bc3926976d86904"
+        },
+        {
+          "effect_id": "key-dc8391959a620fdbf6c4535ef9d492e8",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/15",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-dc8391959a620fdbf6c4535ef9d492e8"
+        },
+        {
+          "effect_id": "key-435e5541ffb08f9d752b906554511fea",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/16",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-435e5541ffb08f9d752b906554511fea"
+        },
+        {
+          "effect_id": "key-6c1287a370c760921cdea1aeade0a5c8",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/17",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-6c1287a370c760921cdea1aeade0a5c8"
+        },
+        {
+          "effect_id": "key-57bff218ebdd02cb19649bee4b790f63",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/18",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-57bff218ebdd02cb19649bee4b790f63"
+        },
+        {
+          "effect_id": "key-cbfc1ef758328cb9ee595ed10dfdf507",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/19",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-cbfc1ef758328cb9ee595ed10dfdf507"
+        },
+        {
+          "effect_id": "key-b481e5e905ec9eb7d8aa4d4116052ca9",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/20",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b481e5e905ec9eb7d8aa4d4116052ca9"
+        },
+        {
+          "effect_id": "key-b4fa3560adbef3720a293505bfe1c854",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/21",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b4fa3560adbef3720a293505bfe1c854"
+        },
+        {
+          "effect_id": "key-21a4fd423c61cb3b45286aedb4dc2655",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/22",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-21a4fd423c61cb3b45286aedb4dc2655"
+        },
+        {
+          "effect_id": "key-7a68eebbfdbde2500af0df18ce467f6c",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/23",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-7a68eebbfdbde2500af0df18ce467f6c"
+        },
+        {
+          "effect_id": "key-068942e0de826a639a77db9afa68180f",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/24",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-068942e0de826a639a77db9afa68180f"
+        },
+        {
+          "effect_id": "key-ec413f146e45705e9a134aef525d18da",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/25",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ec413f146e45705e9a134aef525d18da"
+        },
+        {
+          "effect_id": "key-b427ba3eb78a18387670dbe1f8bb8ff4",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/26",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b427ba3eb78a18387670dbe1f8bb8ff4"
+        },
+        {
+          "effect_id": "key-fb20c70f7d25a2d74e3882eeb2db3701",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/27",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-fb20c70f7d25a2d74e3882eeb2db3701"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "71a0cede242630f85955089c20d56c0a8b6b9b3fd89afca566fbf15cc5a57f78"
+    },
+    "intermediary": {
+      "authority": "ukpga/2020/14/schedule/1/paragraph/29",
+      "day": "2021-04-06",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2020-07-22",
+      "purpose": "recovery688AA",
+      "recorded_comment": "in relation to amounts payable to HMRC under regulations made by virtue of section 688AA of 2003 c. 1 (as inserted by paragraph 19 of Sch. 1)",
+      "records": [
+        {
+          "effect_id": "key-ec68c6cdbca55124e4ebec4b225c8cf7",
+          "scope": "purposeOnly",
+          "target": "section/101",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ec68c6cdbca55124e4ebec4b225c8cf7"
+        },
+        {
+          "effect_id": "key-d3c285647c10d1adc8856ffcb2921bea",
+          "scope": "purposeOnly",
+          "target": "section/102",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d3c285647c10d1adc8856ffcb2921bea"
+        },
+        {
+          "effect_id": "key-c9b7ac8f2913e3b9bb9ab00d952236fa",
+          "scope": "purposeOnly",
+          "target": "section/103",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-c9b7ac8f2913e3b9bb9ab00d952236fa"
+        },
+        {
+          "effect_id": "key-22973ea8c2dcd4263e61dc13cd9f2d9a",
+          "scope": "associatedSchedule",
+          "target": "schedule/53",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-22973ea8c2dcd4263e61dc13cd9f2d9a"
+        },
+        {
+          "effect_id": "key-4b0af074604348fa7f6ec3dfe65868fd",
+          "scope": "associatedSchedule",
+          "target": "schedule/54",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-4b0af074604348fa7f6ec3dfe65868fd"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "3d370d087025454cf256ee0d22827e0c102561314e6eb8e7e01b083542812883"
+    },
+    "landInterest": {
+      "authority": "ukpga/2019/1/schedule/2/paragraph/31",
+      "day": "2019-04-06",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2019-02-12",
+      "purpose": "scheduleTwoAmounts",
+      "recorded_comment": "so far as relating to amounts that are payable (or repayable) as a result of a requirement under 2019 c. 1, Sch. 2",
+      "records": [
+        {
+          "effect_id": "key-bbafad406f541717c299dff6e96d44fc",
+          "scope": "purposeOnly",
+          "target": "section/101",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-bbafad406f541717c299dff6e96d44fc"
+        },
+        {
+          "effect_id": "key-48071852bd348a7c3d81155b3928ee53",
+          "scope": "purposeOnly",
+          "target": "section/102",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-48071852bd348a7c3d81155b3928ee53"
+        },
+        {
+          "effect_id": "key-62525cba83967a76cdc1d67bea378303",
+          "scope": "purposeOnly",
+          "target": "section/103",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-62525cba83967a76cdc1d67bea378303"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "20df3d18f0bda0394b05a0a94687ccba654e312613b969708e65d424548d2b2f"
+    },
+    "landPayments": {
+      "authority": "ukpga/2019/1/schedule/2/paragraph/30/5",
+      "day": "2019-02-12",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2019-02-12",
+      "purpose": "scheduleTwoReturns",
+      "recorded_comment": "Schedule 56 to FA 2009, as amended by 2019 c. 1, Sch. 2 para. 30, is taken to have come into force for the purposes of returns under 2019 c. 1, Sch. 2 on the day on which 2019 c. 1 is passed",
+      "records": [
+        {
+          "effect_id": "key-fad5a39ff01edba3e54160bfc370d553",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/1",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-fad5a39ff01edba3e54160bfc370d553"
+        },
+        {
+          "effect_id": "key-4e7c5b72ae83763cae25e2e9466dcd8c",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/2",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-4e7c5b72ae83763cae25e2e9466dcd8c"
+        },
+        {
+          "effect_id": "key-a401bd2568d7f78ae7c92132f2808ebd",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/3",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a401bd2568d7f78ae7c92132f2808ebd"
+        },
+        {
+          "effect_id": "key-a4d030c20f6c63bd076fcfde6653c85a",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/4",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a4d030c20f6c63bd076fcfde6653c85a"
+        },
+        {
+          "effect_id": "key-be2a82b9569e863eaeee74ef3daee166",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/5",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-be2a82b9569e863eaeee74ef3daee166"
+        },
+        {
+          "effect_id": "key-345efa1198ceb3e5a2d2d0196aa079c0",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/6",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-345efa1198ceb3e5a2d2d0196aa079c0"
+        },
+        {
+          "effect_id": "key-7ba5b30c2d5c9389600096105cef21cf",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/7",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-7ba5b30c2d5c9389600096105cef21cf"
+        },
+        {
+          "effect_id": "key-991b075d191794bbd81d0078730adbff",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/8",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-991b075d191794bbd81d0078730adbff"
+        },
+        {
+          "effect_id": "key-ceae578239231a3b615498436ab65110",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/9",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ceae578239231a3b615498436ab65110"
+        },
+        {
+          "effect_id": "key-9fb60d1f10eb00422a1563db130b1321",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/10",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-9fb60d1f10eb00422a1563db130b1321"
+        },
+        {
+          "effect_id": "key-143b8791d9ae7161f6e8214b328208d4",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/11",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-143b8791d9ae7161f6e8214b328208d4"
+        },
+        {
+          "effect_id": "key-3a3b65a031db12930a5819a272e6aa09",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/12",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-3a3b65a031db12930a5819a272e6aa09"
+        },
+        {
+          "effect_id": "key-f8474fc4424122fe93d580baf3457e52",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/13",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f8474fc4424122fe93d580baf3457e52"
+        },
+        {
+          "effect_id": "key-c1e3887635f1b91075a57964f5f3345d",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/14",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-c1e3887635f1b91075a57964f5f3345d"
+        },
+        {
+          "effect_id": "key-35a5ed96306bf7083bedef514eb7a2b3",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/15",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-35a5ed96306bf7083bedef514eb7a2b3"
+        },
+        {
+          "effect_id": "key-5d0c939a536eacea2c6f85ce8389e7f5",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/16",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5d0c939a536eacea2c6f85ce8389e7f5"
+        },
+        {
+          "effect_id": "key-ba58f1a7c5b87b4ee84a91559f0141dd",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/17",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ba58f1a7c5b87b4ee84a91559f0141dd"
+        },
+        {
+          "effect_id": "key-a7544c1d15f024fa678f266ab8422eb4",
+          "scope": "purposeOnly",
+          "target": "schedule/56/paragraph/18",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a7544c1d15f024fa678f266ab8422eb4"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "b829d7f2e880ba4d29436fd6d86d47fb0b9cad4524fd1f74921fc72578632655"
+    },
+    "landReturns": {
+      "authority": "ukpga/2019/1/schedule/2/paragraph/29/3",
+      "day": "2019-02-12",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2019-02-12",
+      "purpose": "scheduleTwoReturns",
+      "recorded_comment": "Schedule 55 to FA 2009, as amended by 2019 c. 1, Sch. 2 para. 29, is taken to have come into force for the purposes of returns under 2019 c. 1, Sch. 2 on the day on which 2019 c. 1 is passed",
+      "records": [
+        {
+          "effect_id": "key-603c4ee83300e613edd39da42b85363f",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/1",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-603c4ee83300e613edd39da42b85363f"
+        },
+        {
+          "effect_id": "key-f91dad0595d163e8bcf4b209644d5453",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/2",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f91dad0595d163e8bcf4b209644d5453"
+        },
+        {
+          "effect_id": "key-cb2857f4f904d8d364755ab71ad97615",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/3",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-cb2857f4f904d8d364755ab71ad97615"
+        },
+        {
+          "effect_id": "key-af2255aef26e671db902f9a56788ddb5",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/4",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-af2255aef26e671db902f9a56788ddb5"
+        },
+        {
+          "effect_id": "key-d579aa9dde01a558e2781c3cf6f08a0c",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/5",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d579aa9dde01a558e2781c3cf6f08a0c"
+        },
+        {
+          "effect_id": "key-938529f7532d8e64be36b258bee73066",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/6",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-938529f7532d8e64be36b258bee73066"
+        },
+        {
+          "effect_id": "key-ffd1f69700d18e830c91e6b442cb3253",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/7",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-ffd1f69700d18e830c91e6b442cb3253"
+        },
+        {
+          "effect_id": "key-b5faf18672103918ed2ee8f80327d3fb",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/8",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b5faf18672103918ed2ee8f80327d3fb"
+        },
+        {
+          "effect_id": "key-a6ee686a36e76ba0b58f4e2baaea8b05",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/9",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a6ee686a36e76ba0b58f4e2baaea8b05"
+        },
+        {
+          "effect_id": "key-21ea2fafe6fa8a598d0d46a20bcb86c0",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/10",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-21ea2fafe6fa8a598d0d46a20bcb86c0"
+        },
+        {
+          "effect_id": "key-71697317ac7e709949a1d6cba01e52a1",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/11",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-71697317ac7e709949a1d6cba01e52a1"
+        },
+        {
+          "effect_id": "key-38eba6ed1e4d4d0a74d4a54360326e88",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/12",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-38eba6ed1e4d4d0a74d4a54360326e88"
+        },
+        {
+          "effect_id": "key-d516db1df21e0e3d57a3d190bf74db45",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/13",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d516db1df21e0e3d57a3d190bf74db45"
+        },
+        {
+          "effect_id": "key-d0537fd3a0a31e10b41e1b06aeb34304",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/14",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-d0537fd3a0a31e10b41e1b06aeb34304"
+        },
+        {
+          "effect_id": "key-f265ac0cc9967dae721c4eec354e16dc",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/15",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f265ac0cc9967dae721c4eec354e16dc"
+        },
+        {
+          "effect_id": "key-636884931c19ca71d42714f056aa8cf2",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/16",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-636884931c19ca71d42714f056aa8cf2"
+        },
+        {
+          "effect_id": "key-68b0af2befffb01d276bce8a3d427637",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/17",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-68b0af2befffb01d276bce8a3d427637"
+        },
+        {
+          "effect_id": "key-b801932ccb01abab05e5926eb6e92d59",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/18",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-b801932ccb01abab05e5926eb6e92d59"
+        },
+        {
+          "effect_id": "key-8e076660c8b244f5adc468b4adb6f731",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/19",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-8e076660c8b244f5adc468b4adb6f731"
+        },
+        {
+          "effect_id": "key-7dd6d25a04ba48143ebddcff48952445",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/20",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-7dd6d25a04ba48143ebddcff48952445"
+        },
+        {
+          "effect_id": "key-1d200a49c8acc228b920efcd1e214ac9",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/21",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-1d200a49c8acc228b920efcd1e214ac9"
+        },
+        {
+          "effect_id": "key-3f0621cb84589a5da8367c5d85e992e8",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/22",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-3f0621cb84589a5da8367c5d85e992e8"
+        },
+        {
+          "effect_id": "key-115d5a803d9d4ddd5072106b84a87507",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/23",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-115d5a803d9d4ddd5072106b84a87507"
+        },
+        {
+          "effect_id": "key-a8b6646e5cebb91402b6a7be6be42be5",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/24",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a8b6646e5cebb91402b6a7be6be42be5"
+        },
+        {
+          "effect_id": "key-a11a41a6327763ef67ad8e2ebfecdc18",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/25",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-a11a41a6327763ef67ad8e2ebfecdc18"
+        },
+        {
+          "effect_id": "key-0dcf711b6710c4f6c2ad97365a417ee3",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/26",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-0dcf711b6710c4f6c2ad97365a417ee3"
+        },
+        {
+          "effect_id": "key-f66edf471ae545210961344b4b7dea8b",
+          "scope": "purposeOnly",
+          "target": "schedule/55/paragraph/27",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-f66edf471ae545210961344b4b7dea8b"
+        }
+      ],
+      "retrospective": false,
+      "words_sha256": "54bc189ef8c19ff5e9daac21eb00eea9849264270144c8b93b7e3f7ff267ea60"
+    },
+    "penaltyInterest": {
+      "authority": "ukpga/2019/1/section/88/6",
+      "day": "2014-05-06",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2019-02-12",
+      "purpose": "specifiedPenalties",
+      "recorded_comment": "for the purposes of (a) penalties under paragraphs 6B to 6D of Schedule 55 to FA 2009, in the case of returns falling within item 4 in the Table in paragraph 1 of that Schedule (real time information for PAYE); (b) penalties under paragraphs 5 to 8 of Schedule 56 to FA 2009, in the case of payments of tax falling within item 2 or 4 of the Table in paragraph 1 of that Schedule (PAYE and CIS amounts); (c) a penalty under section 208 or 226 of FA 2014 (penalties relating to follower notices, accelerated payment notices and partner payment notices), where the penalty relates to income tax payable under PAYE regulations.",
+      "records": [
+        {
+          "effect_id": "key-e53b5bd0a5a93bca2020a3348d5575be",
+          "scope": "purposeOnly",
+          "target": "section/101",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-e53b5bd0a5a93bca2020a3348d5575be"
+        }
+      ],
+      "retrospective": true,
+      "words_sha256": "b2a6cf97cae4ccaf2ea2b8c69eb13902e6644855735f9974562d9445341fd79d"
+    },
+    "protection": {
+      "authority": "ukpga/2022/3/schedule/10/paragraph/29",
+      "day": "2021-04-06",
+      "extent": "E+W+S+N.I.",
+      "passing_day": "2022-02-24",
+      "purpose": "businessProtection",
+      "recorded_comment": "in relation to amounts payable or paid to Her Majesty‘s Revenue and Customs as a result of provision made by this Schedule",
+      "records": [
+        {
+          "effect_id": "key-5901556706718e7b0d57c7838f42e73a",
+          "scope": "purposeOnly",
+          "target": "section/101",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-5901556706718e7b0d57c7838f42e73a"
+        },
+        {
+          "effect_id": "key-3c0894776460fbf65efcccf084b8aca5",
+          "scope": "purposeOnly",
+          "target": "section/102",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-3c0894776460fbf65efcccf084b8aca5"
+        },
+        {
+          "effect_id": "key-45576e36f6418efd551838fd0c1488bf",
+          "scope": "purposeOnly",
+          "target": "section/103",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-45576e36f6418efd551838fd0c1488bf"
+        },
+        {
+          "effect_id": "key-e248684ef58f72664175faeddcf60330",
+          "scope": "associatedSchedule",
+          "target": "schedule/53",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-e248684ef58f72664175faeddcf60330"
+        },
+        {
+          "effect_id": "key-32eb66623415f73f94243d3907f57095",
+          "scope": "associatedSchedule",
+          "target": "schedule/54",
+          "uri": "http://www.legislation.gov.uk/id/effect/key-32eb66623415f73f94243d3907f57095"
+        }
+      ],
+      "retrospective": true,
+      "words_sha256": "f1dd3b191a3045485acd9300d30a8b34e90371697a4ae9644f8c5996e7554f1a"
+    }
+  },
+  "totals": {
+    "all": 122,
+    "associatedSchedule": 4,
+    "purposeOnly": 118,
+    "retroactive": 6,
+    "unique_targets": 50,
+    "whole": 0
+  },
+  "wording": {
+    "address": "ukpga/2009/10/section/103/3/e",
+    "bank_payroll_start": "2010-08-31",
+    "correction_linked_in_xml": false,
+    "dated": "may provide for circumstances in which alteration of a rate of interest is or is not to be take place, and",
+    "enacted": "may provide for circumstances in which alteration of a rate of interest is or is not to be take place, and",
+    "extent": "E+W+S+N.I.",
+    "land_gains_start": "2019-04-06",
+    "phrase": "is or is not to be take place",
+    "print": {
+      "pdf_page": 60,
+      "printed_page": 52,
+      "sha256": "b0524fabbc7d069143fcac8ef47d18626e3b3854949716b04a14e111942fab38",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/10/pdfs/ukpga_20090010_en.pdf"
+    },
+    "whole_start": null
+  }
+}

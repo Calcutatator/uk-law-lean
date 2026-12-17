@@ -1,0 +1,930 @@
+{
+  "as_of": "2026-12-11",
+  "act": "ukpga/2023/29",
+  "in_force_denominator": null,
+  "baseline_open": 13457,
+  "dependencies": {
+    "results/2026-12-11/primary-2023/coverage.json": "54e16206dc217ddf48860f26785321913f7a2ca092148232d62228143f10458e",
+    "results/2026-12-11/primary-2023/lifecycle.jsonl.gz": "144046c57d11dbaa29c23e8cb12907e2790efa2d974f7bb42d080eef2ffb9db0",
+    "results/2026-12-11/territory-extensions/profiles.json.gz": "9080cd275f34b872d4e5570df57465e042108e1786b72922c650b45393cb1b2a",
+    "UKLaw/Legislation/FinancialMarkets2023.lean": "20cfff79e26012af3ff548656cbf40b523ea2db0cc7edcb085d9728b3327b430",
+    "audit/financial_markets_2023.py": "bdd38de26433d2a6194f73b469bba7e4f94051e8a2a9636377a83b25d6eb6f55",
+    "audit/finance_originals.py": "0c3fb9fe4c3f5bf766e0458b3925318f0ca20ee7ce350a8ea921bd62dd157608",
+    "audit/primary_cohort_events.py": "2888ecf4fb31c2a4f0ad94849531e5df829b247ab8caf9ee2a11f966ad7ed215",
+    "audit/additional_followups.py": "d98b417969d4c4bca1de2786996054d5ad774403c4f62b961a29b3ee1e083fb0",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/tax_publications.py": "28b21932988f742f28f83ba748e97c9b687a3864bf2f34be498e637aa38d1aba",
+    "audit/loss_relief_numbering_2010.py": "6ff26300d2a7712025d0a6248a71fd5dcb5cd17f75ef3c1b22a03af59a543cdb",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1"
+  },
+  "orders": {
+    "uksi/2023/1382": {
+      "made": "2023-12-13",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {
+        "6": "The following provisions of the Act come into force on the day after the day on which these Regulations are made—",
+        "6/b": "in Part 1 (amendments to the Markets in Financial Instruments Regulation) of Schedule 2 (transitional amendments), paragraph 4 (suspension of waivers).",
+        "8": "Subject to regulation 14, the following provisions of the Act come into force on 31st December 2023 so far as they are not already in force—",
+        "8/a": "section 57 (central counterparties in financial difficulties);",
+        "8/b": "Schedule 11 (central counterparties).",
+        "9/1": "The following provisions of the Act come into force on 1st January 2024—",
+        "9/1/b": "section 33 (effect of rules etc on international trade obligations);",
+        "9/1/d/ii": "paragraph 2, so far as it is not already in force;",
+        "9/1/d/iii": "paragraph 8 (international trade obligations).",
+        "10": "The following provisions of the Act come into force at 1.00 a.m. on 1st January 2024—",
+        "10/a": "section 9(1) to (5) (rules relating to central counterparties and central securities depositories);",
+        "10/d": "section 48 (exercise of FMI regulatory powers), except—",
+        "10/f": "section 50 (application of FSMA 2000 to FMI functions), except so far as it applies section 138JA(2)(a), (3) and (10) of FSMA 2000 in relation to rules made by the Bank.",
+        "11": "The following provisions of the Act come into force on 1st August 2024—",
+        "11/a": "section 43 (Cost Benefit Analysis Panels), so far as it inserts sections 138IA(2)(a), (3) and (10) and 138JA(2)(a), (3) and (10) of FSMA 2000;",
+        "11/b": "section 50 (application of FSMA 2000 to FMI functions), so far as it applies section 138JA(2)(a), (3) and (10) of FSMA 2000 in relation to rules made by the Bank;",
+        "11/c": "paragraph 7 of Schedule 7 (accountability of the Payment Systems Regulator), so far as it inserts section 104G(1)(a) and (2) of the 2013 Act.",
+        "12": "The following provisions of the Act come into force on 1st January 2025—",
+        "12/a": "section 27 (regulatory principles), so far as the substitution of subsection (1)(c) of section 3B (regulatory principles to be applied by both regulators) into FSMA 2000 requires the FCA and PRA to have regard to the need to contribute towards achieving compliance by the Secretary of State with section 5 of the Environment Act 2021 where each regulator considers the exercise of its functions to be relevant to the making of such a contribution;",
+        "12/b": "section 48 (exercise of FMI regulatory powers), so far as the insertion of section 30E(1)(c) (regulatory principles) into the Bank of England Act 1998 requires the Bank to have regard to the desirability of sustainable growth in the economy of the United Kingdom in a way consistent with contributing towards achieving compliance by the Secretary of State with section 5 of the Environment Act 2021;",
+        "12/d": "paragraph 3 of Schedule 7, so far as it inserts provision into section 53(c) (regulatory principles) of the 2013 Act relating to the need to have due regard to the desirability of sustainable growth in the economy of the United Kingdom in a way consistent with contributing towards achieving compliance by the Secretary of State with section 5 of the Environment Act 2021.",
+        "13": "Section 48 of the Act, so far as it inserts section 30I(2) into the Bank of England Act 1998, comes into force on 1st February 2025.",
+        "14/1": "If, before 31st December 2023, the Bank has commenced a resolution by making any instrument under Chapter 3 of Part 1 of the Banking Act 2009 (special resolution regime) in relation to a CCP—",
+        "14/1/a": "the amendments made by paragraph 162 of Schedule 11 to the Act (central counterparties) do not apply in relation to that resolution of that CCP and any actions relating to that resolution in respect of that CCP’s clearing members, and",
+        "14/1/b": "the Bank or the Treasury may, in connection with that resolution of that CCP, take any further actions permitted under Part 1 of the Banking Act 2009.",
+        "15/2": "Where paragraph (1) applies, section 409B of FSMA 2023 has effect as if for subsection (7) there were substituted—",
+        "16/1": "The provisions of the Act described in regulation 12(a) and (b) do not apply in relation to the making of rules and technical standards, the preparation and issuing of codes, the giving of guidance or the determination of general policy and principles under FSMA 2000, where a proposed draft of the rules, technical standards, codes, guidance, policy or principles has been published before 1st January 2025, whether or not the final version differs from the draft published."
+      }
+    },
+    "uksi/2023/779": {
+      "made": "2023-07-10",
+      "effects": 7,
+      "amendments": [
+        {
+          "id": "key-4a7305f8de97f2195eeb20ec2b679f98",
+          "affected_label": "Sch.",
+          "type": "words omitted",
+          "affecting_act": "uksi/2023/937",
+          "affecting_label": "reg. 2",
+          "days": [
+            "2023-08-26"
+          ]
+        }
+      ],
+      "clauses": {
+        "2": "The following provisions of the Act come into force on the day after the day on which these Regulations are made—",
+        "2/b": "section 1(2), (4), (5) and (6);",
+        "2/c": "section 2(2) and (3) (transitional amendments);",
+        "2/d": "section 3 (power to make further transitional amendments);",
+        "2/e": "section 7 (interpretation of Chapter);",
+        "4": "The following provisions of the Act come into force on 29th August 2023—",
+        "4/b": "section 4 (power to restate and modify saved legislation);",
+        "4/c": "section 5 (power to replace references to EU directives);",
+        "4/d": "section 6 (restatement in rules: exemption from consultation requirements etc.);",
+        "4/e": "section 8 (designated activities);",
+        "4/g": "section 11 (rules relating to investment exchanges and data reporting service providers);",
+        "4/h": "section 13 (testing of FMI technologies or practices);",
+        "4/i": "section 14 (reports on FMI sandboxes);",
+        "4/j": "section 15 (permanent implementation of arrangements tested under an FMI sandbox);",
+        "4/k": "section 16 (regulations);",
+        "4/l": "section 17 (interpretation);",
+        "4/m": "section 18 (critical third parties: designation and powers);",
+        "4/n": "section 19 (critical third parties: related amendments);",
+        "4/o": "section 23 (digital settlement assets: power to make regulations);",
+        "4/p": "section 25 (competitiveness and growth objective);",
+        "4/q": "section 26 (competitiveness and growth objective: reporting requirements);",
+        "4/s": "section 28 (sections 25 and 27: consequential amendments);",
+        "4/t": "section 29 (review of rules);",
+        "4/u": "section 30 (Treasury power in relation to rules);",
+        "4/v": "section 31 (matters to consider when making rules);",
+        "4/w": "section 32 (effect of rules etc. on deference decisions);",
+        "4/x": "section 34 (power to disapply or modify rules);",
+        "4/y": "section 35 (responses to recommendations of the Treasury);",
+        "4/z": "section 36 (public consultation requirements);",
+        "4/aa": "section 37 (engagement with statutory panels);",
+        "4/bb": "section 38 (engagement with Parliamentary Committees);",
+        "4/cc": "section 39 (reporting requirements);",
+        "4/dd": "section 40 (duty to co-operate and consult in exercising functions);",
+        "4/hh": "section 44 (statement of policy on cost benefit analyses);",
+        "4/ii": "section 45 (statement of policy on panel appointments);",
+        "4/kk": "section 47 (panel reports);",
+        "4/mm": "section 53 (consultation on rules);",
+        "4/oo": "section 59 (application of provisions to regulatory functions under this Act);",
+        "4/pp": "section 63 (the Ombudsman scheme);",
+        "4/qq": "section 65 (power to amend enactments in consequence of rules);",
+        "4/rr": "section 66 (ambulatory references);",
+        "4/ss": "section 67 (power to amend or repeal certain provisions of the Financial Services and Markets Act 2000);",
+        "4/tt": "section 68 (power under the Financial Services and Markets Act 2000 to make transitional provisions);",
+        "4/uu": "section 69 (cryptoassets);",
+        "4/vv": "section 73 (credit unions);",
+        "4/ww": "section 75 (Banking Act 2009: miscellaneous amendments);",
+        "4/xx": "section 76 (arrangements for the investigation of complaints);",
+        "4/yy": "section 79 (forest risk commodities: review);",
+        "4/f": "section 9(6) (rules relating to central counterparties and central securities depositories);",
+        "4/r": "section 27 (regulatory principles), so far as it relates to the need to contribute towards achieving compliance by the Secretary of State with section 1 of the Climate Change Act 2008 (UK net zero emissions target);",
+        "4/gg": "section 43 (cost benefit analysis panels), except so far as it inserts section 138IA(2)(a), (3) and (10) and section 138JA(2)(a), (3) and (10) into the Financial Services and Markets Act 2000;",
+        "4/nn": "section 57 (central counterparties in financial difficulties), so far as it relates to the provisions in paragraph (ddd) of this regulation;",
+        "4/zz/i/aa": "paragraph 5 and 6;",
+        "4/zz/i/bb": "paragraph 9;",
+        "4/zz/i/cc": "paragraph 13 to 16;",
+        "4/zz/ii": "Part 2 (amendments to the European Market Infrastructure Regulation);",
+        "4/zz/iii": "Part 3 (amendments to the EU Securitisation Regulation);",
+        "4/zz/iv": "Part 6 (amendments relating to critical third parties);",
+        "4/aaa": "Schedule 3 (new Schedule 6B to the Financial Services and Markets Act 2000);",
+        "4/bbb": "Schedule 4 (FMI sandboxes);",
+        "4/ccc/iii": "paragraph 3, so far as it relates to the need to contribute towards achieving compliance by the secretary of state with section 1 of the Climate Change Act 2008 (UK net zero emissions target);",
+        "4/ccc/iv": "paragraphs 4 to 6;",
+        "4/ccc/v": "paragraph 7, so far as it inserts—",
+        "4/ccc/vi": "paragraphs 9 to 13;",
+        "4/eee": "Schedule 14 (credit unions).",
+        "4/ddd/iii": "paragraph 16 (code of practice);",
+        "4/ddd/iv": "paragraph 20 (resolution liaison panel);",
+        "4/ddd/viii": "paragraph 75 (restriction of partial transfers);",
+        "4/ddd/ix": "paragraph 76 (power to protect certain interests);",
+        "4/ddd/x": "paragraph 78 (regulations for safeguarding certain financial arrangements: write-down instruments);",
+        "4/ddd/xi": "paragraph 85 (deferment);",
+        "4/ddd/xii": "paragraph 87 (compensation scheme);",
+        "4/ddd/xiii": "paragraph 154 (interpretation);",
+        "4/ddd/xiv": "paragraph 165 (modified application of corporate law to CCPs in resolution);",
+        "4/ddd/i": "paragraph 3(9) to (11) (Bank of England statement of policy relating to directions under paragraph 2);",
+        "4/ddd/ii": "paragraph 13(5) to (7) (Bank of England statement of policy relating to directions under paragraph 13);",
+        "4/ddd/v": "paragraph 22(10) to (12) (power to make regulations regarding valuation methodology);",
+        "4/ddd/vi": "paragraph 25(2), (3), (5) and (8) (power to confer functions on independent valuers and make provision about procedure);",
+        "4/ddd/vii": "paragraph 32(3) to (5) (power to make regulations regarding cash call instruments);"
+      }
+    },
+    "uksi/2023/936": {
+      "made": "2023-08-22",
+      "effects": 8,
+      "amendments": [
+        {
+          "id": "key-7a47779aa1471e64e25a8ef6f3f0f46a",
+          "affected_label": "reg. 4(2)(ea)",
+          "type": "inserted",
+          "affecting_act": "uksi/2023/1382",
+          "affecting_label": "reg. 18(a)",
+          "days": [
+            "2023-12-13"
+          ]
+        },
+        {
+          "id": "key-cbcd1ebbafdeb3dd900fd8728d7010cb",
+          "affected_label": "reg. 4(2)(h)",
+          "type": "words substituted",
+          "affecting_act": "uksi/2023/1382",
+          "affecting_label": "reg. 18(b)",
+          "days": [
+            "2023-12-13"
+          ]
+        }
+      ],
+      "clauses": {
+        "2/1/a": "on 6th September 2023, for the purpose of enabling the FCA to give directions, to give guidance and to make rules;",
+        "2/1/b": "on 6th November 2023, for the purpose of the FCA receiving, but not determining, applications for permission to approve financial promotions made during the application period.",
+        "2/2/a": "in section 20 (financial promotion)—",
+        "2/2/b/ii": "paragraphs 2, 3, 4, 6, 7, 8, 9, 10, 11 and 12.",
+        "2/3": "Section 20 of, and Schedule 5 to, the Act come into force on 7th February 2024, so far as not already commenced by paragraphs (1) and (2).",
+        "3/5": "Paragraph (3) does not affect the validity of an approval given before the application is determined or withdrawn (as the case may be).",
+        "4/1": "The amendments made by the provisions of the Act listed in paragraph (2) do not apply where the PRA takes a relevant action in connection with the document entitled “Implementation of the Basel 3.1 standards” published by the PRA on 30th November 2022 (PRA consultation paper 16/22)."
+      }
+    },
+    "uksi/2024/1071": {
+      "made": "2024-10-28",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {
+        "2": "The following provisions of the Act come into force on the day after the day on which these Regulations are made—",
+        "2/e/ii": "paragraph 26.",
+        "3": "The following provisions of the Act come into force on the day after the day on which these Regulations are made for the purposes of making rules or giving directions—",
+        "3/b/vii": "paragraph 17 (suspension or modification of Article 28),",
+        "5": "The following provisions of the Act come into force on 31st December 2024—",
+        "5/d/ii": "paragraph 17, so far as not already in force."
+      }
+    },
+    "uksi/2024/250": {
+      "made": "2024-02-29",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {
+        "3/b": "paragraph 1 of Schedule 7 so far as it relates to paragraph 7 of Schedule 7 and is not already in force in respect of that paragraph.",
+        "4": "The following provisions of the Act come into force on 1st January 2025—",
+        "4/b": "paragraph 1 of Schedule 7, so far as it is not already in force."
+      }
+    },
+    "uksi/2024/620": {
+      "made": "2024-05-09",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2024/891": {
+      "made": "2024-09-02",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2025/1078": {
+      "made": "2025-10-14",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {
+        "3": "The following provisions of the Act come into force on 26th November 2025—",
+        "3/b": "in Part 1 (amendments to the Markets in Financial Instruments Regulation) of Schedule 2 (transitional amendments), paragraph 3 (waivers for equity instruments).",
+        "8": "The following provisions of the Act come into force on 6th July 2026—",
+        "8/b/i": "paragraph 47;",
+        "8/b/ii": "paragraph 48."
+      }
+    },
+    "uksi/2025/572": {
+      "made": "2025-05-13",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2025/873": {
+      "made": "2025-07-14",
+      "effects": 9,
+      "amendments": [
+        {
+          "id": "key-dc0d4255b8fa1aaa0767d84e6e765f9f",
+          "affected_label": "reg. 5(2)(a)",
+          "type": "words inserted",
+          "affecting_act": "uksi/2026/682",
+          "affecting_label": "reg. 3",
+          "days": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "id": "key-c60464482b85765eb5c150caba18d78f",
+          "affected_label": "reg. 6",
+          "type": "substituted",
+          "affecting_act": "uksi/2025/1293",
+          "affecting_label": "reg. 2(2)",
+          "days": [
+            "2025-12-11"
+          ]
+        },
+        {
+          "id": "key-b94d5d3d0670102d9470525c48d66b6e",
+          "affected_label": "reg. 7",
+          "type": "inserted",
+          "affecting_act": "uksi/2025/1293",
+          "affecting_label": "reg. 2(3)",
+          "days": [
+            "2025-12-11"
+          ]
+        }
+      ],
+      "clauses": {}
+    },
+    "uksi/2026/1266": {
+      "made": "2026-12-02",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2026/174": {
+      "made": "2026-02-26",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2026/45": {
+      "made": "2026-01-13",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2026/587": {
+      "made": "2026-06-03",
+      "effects": 0,
+      "amendments": [],
+      "clauses": {}
+    },
+    "uksi/2026/682": {
+      "made": "2026-06-24",
+      "effects": 8,
+      "amendments": [
+        {
+          "id": "key-e121c36017e2dd3afd7197a845627cc3",
+          "affected_label": "reg. 5(3)(b)(ii)",
+          "type": "words substituted",
+          "affecting_act": "uksi/2026/1010",
+          "affecting_label": "reg. 3(a)",
+          "days": [
+            "2026-12-01"
+          ]
+        },
+        {
+          "id": "key-272ec5545226926b064661ba971ba40b",
+          "affected_label": "reg. 5(4)(c)",
+          "type": "words substituted",
+          "affecting_act": "uksi/2026/1010",
+          "affecting_label": "reg. 3(b)",
+          "days": [
+            "2026-12-01"
+          ]
+        }
+      ],
+      "clauses": {}
+    }
+  },
+  "control_text": {
+    "section-85": "85 1 This Act extends to England and Wales, Scotland and Northern Ireland except as provided by subsection (2). 2 The following extend to England and Wales and Scotland only— a section 73; b section 74. 3 The power under section 430(3) of FSMA 2000 may be exercised so as to extend to any of the Channel Islands or the Isle of Man any amendment or repeal made by or under this Act of any part of that Act (with or without modifications).",
+    "section-86": "86 1 The following come into force on the day on which this Act is passed— a this Part; b Part 5 of Schedule 2, and section 2 so far as relating to that Part; c section 20(3), so far as conferring a power to make regulations; d section 24; e section 56 and Schedule 10, so far as conferring power to make regulations; f section 77; g section 78. 2 The following provisions come into force two months after Royal Assent— a section 22; b section 52; c section 54; d section 55; e section 58; f section 60; g section 61; h section 62; i section 72; j section 74. 3 The rest of this Act comes into force on such day as the Treasury may by regulations appoint. 4 Different days may be appointed for different purposes. 5 The Treasury may by regulations make transitional or saving provision in connection with the coming into force of any provision of this Act. 6 The power to make regulations under subsection (5) includes power to make different provision for different purposes. 7 Regulations under this section are to be made by statutory instrument.",
+    "section-33": "33 In FSMA 2000 after section 409A (inserted by section 32) insert— Notification in relation to international trade obligations 409B 1 This section applies where it appears to a regulator that there is a material risk that a relevant action it proposes to take would be incompatible with an international trade obligation. 2 The regulator must give written notice to the Treasury of the proposed action before proceeding to take it. 3 Subsection (2) applies only if a duty to consult applies in respect of the taking of the relevant action. 4 For the purposes of subsection (1) a regulator proposes to take a “relevant action” if— a it proposes to make rules under this Act or any other enactment, or b it proposes to make changes to its general policies and practices so far as relating to its supervisory functions under section 1L (FCA supervisory functions) or (as the case may be) section 2K (PRA supervisory function). 5 For the purposes of subsection (3) a duty to consult applies in respect of a relevant action if— a the duty imposed by section 138I or 138J to publish a draft of proposed rules applies in respect of the action, or b any other duty (whether or not imposed by a provision of this Act) to publish the proposal to take the action in question applies. 6 Section 138M(1) (consultation: exemptions for temporary product intervention rules) is to be ignored for the purposes of subsection (5) in determining whether a duty to consult applies in respect of a relevant action. 7 The requirement imposed by subsection (2) must be carried out before the duty to consult in respect of the relevant action is carried out. 8 The requirement imposed by subsection (2) does not apply to the extent that the regulator takes a relevant action— a by the making of product intervention rules under section 137D if the condition in subsection (9) is met, b in order to comply with a direction given by the Financial Policy Committee of the Bank of England under section 9H of the Bank of England Act 1998 (directions requiring macro-prudential measures), or c in order to act in accordance with a recommendation made by that Committee under section 9Q of that Act (recommendations about the exercise of functions). 9 The condition referred to in subsection (8)(a) is that the FCA considers it necessary not to comply with the requirement imposed by subsection (2) for the purpose of advancing— a the consumer protection objective, or b if an order under section 137D(1)(b) is in force, the integrity objective. 10 Subsection (11) applies in a case where a notice under subsection (2) is not given because of subsection (3) or (8)(a). 11 The regulator must give written notice to the Treasury of the relevant action it has taken as soon as reasonably practicable after taking it if it appears to the regulator that there is a material risk that the action is incompatible with an international trade obligation. 12 In this section “international trade obligation” means an obligation of the United Kingdom that relates to financial services or markets under— a a free trade agreement, as defined by section 5(1) of the Trade Act 2021, or b the agreement establishing the World Trade Organisation signed at Marrakesh on 15 April 1994.",
+    "section-50-7-g": "g after sub-paragraph (1)(i) insert— ia section 138JA(2), (3) (4), (10) and (11) (duties in relation to PRA Cost Benefit Analysis Panel); ib section 138JB (statement of policy in relation to cost benefit analyses); ;",
+    "section-20-5": "5 The amendments made by this section and Schedule 5— a apply to an authorised person whether the person became authorised before or after the coming into force of this section; b do not affect the approval of a communication given before the coming into force of this section.",
+    "schedule-11-paragraph-15": "15 1 This paragraph sets out the special resolution objectives. 2 The Bank must have regard to the special resolution objectives in using, or considering the use of, the stabilisation powers. 3 Objective 1 is to protect and enhance the stability of the UK financial system, including in particular by— a preventing contagion (including contagion to market infrastructures), and b maintaining market discipline. 4 Objective 2 is to protect and enhance public confidence in the stability of the UK financial system. 5 Objective 3 is to maintain the continuity of central counterparty clearing services. 6 Objective 4 is to protect public funds. 7 Objective 5 is to avoid interfering with property rights in contravention of a Convention right (within the meaning of the Human Rights Act 1998). 8 The order in which the objectives are listed in this paragraph is not significant; they are to be balanced as appropriate in each case. 9 In this paragraph, “market infrastructures” include recognised investment exchanges, recognised clearing houses and recognised CSDs, within the meaning of section 285 of FSMA 2000.",
+    "schedule-11-paragraph-16": "16 1 The Treasury must issue a code of practice about the use of the stabilisation powers. 2 The code may, in particular, provide guidance on— a how the special resolution objectives are to be understood and achieved, b the choice between different options, c the information to be provided in the course of a consultation under this Schedule, d how to determine whether Condition 2 in paragraph 17 is met, e how to determine whether the test for the use of stabilisation powers under paragraph 19 is satisfied, f paragraphs 89 and 92, and g compensation, including how the Treasury intend to satisfy the requirement under paragraph 87(3). 3 See also paragraph 29 which requires the inclusion in the code of certain matters about bridge central counterparties. 4 The Treasury may revise and re-issue the code of practice. 5 Before issuing or re-issuing the code of practice the Treasury must consult the Bank, the FCA and the PRA. 6 The Bank must have regard to the code of practice. 7 As soon as is reasonably practicable after issuing or re-issuing the code of practice the Treasury must lay a copy before Parliament.",
+    "schedule-11-paragraph-17": "17 1 A stabilisation power may be exercised in respect of a CCP only if the Bank is satisfied that each of the following conditions is met. 2 Condition 1 is that the CCP is failing or likely to fail. 3 Condition 2 is that— a having regard to timing and other relevant circumstances, it is not reasonably likely that (ignoring the stabilisation powers) action will be taken by or in respect of the CCP that will result in Condition 1 ceasing to be met, or b in the Bank’s assessment, the action that may be taken by or in respect of the CCP for the purpose of ensuring that Condition 1 is no longer met might have an adverse impact on the stability of the UK financial system. 4 Condition 3 is that the exercise of the power is necessary having regard to the public interest in the advancement of one or more of the special resolution objectives. 5 Condition 4 is that one or more of the special resolution objectives would not be met to the same extent by the winding up of the CCP. 6 For the purposes of Condition 1, a CCP is failing or likely to fail if one or more of the following apply— a the CCP is failing or is likely to fail to meet the recognition requirements (within the meaning of section 286 of FSMA 2000); b the value of the assets of the CCP is less than the amount of its liabilities; c the CCP is unable to pay its debts or other liabilities as they fall due; d any of paragraphs (a) to (c) will, in the near future, apply to the CCP; e extraordinary public financial support is required in respect of the CCP and sub-paragraph (9) does not apply to that support. 7 The Bank may treat Condition 1 as met if satisfied that it would be met but for the withdrawal or possible withdrawal of critical clearing services by the CCP. 8 The Bank must treat Conditions 1 and 2(a) as met if satisfied that those conditions would be met but for financial assistance provided by— a the Treasury, or b the Bank (disregarding ordinary market assistance offered by the Bank on its usual terms). 9 This sub-paragraph applies where, in order to remedy a serious disturbance in the economy of the United Kingdom and preserve financial stability, the extraordinary public financial support takes either of the following forms— a a State guarantee to back liquidity facilities provided by the Bank, or b a State guarantee of newly issued liabilities. 10 Before determining that Conditions 2, 3 and 4 are met the Bank must consult— a if the CCP is a PRA-authorised person, the PRA, b the FCA, and c the Treasury.",
+    "schedule-11-paragraph-18": "18 Where the Bank is considering the exercise of a stabilisation power in respect of a CCP which is a member of a group, the Bank must have regard to— a the need to minimise the effect of the exercise of the power on other undertakings in the same group, and b the potential effect of the exercise of the power on the financial stability of countries other than the United Kingdom (particularly those countries in which any member of that group is operating).",
+    "schedule-11-paragraph-19": "19 1 In a financial assistance case, the Bank may exercise a stabilisation power in respect of the CCP concerned in accordance with paragraph 27, 29 or 30 only if satisfied that the condition in sub-paragraph (3) is met. 2 “Financial assistance case” means a case where the Treasury notify the Bank that they have provided financial assistance in respect of a CCP for the purpose of resolving or reducing a serious threat to the stability of the UK financial system. 3 The condition is that— a the Treasury have given a recommendation to the Bank to exercise the stabilisation power on the grounds that it is necessary in order to protect the public interest, and b the Bank considers that the exercise of the stabilisation power is an appropriate way to provide that protection. 4 The condition in this paragraph is in addition to the conditions in paragraph 17.",
+    "schedule-11-paragraph-21": "21 1 Where the Bank has exercised the first stabilisation option (private sector purchaser) in respect of a CCP it may only exercise the relevant resolution powers in relation to the residual CCP. 2 Where the Bank has exercised the third stabilisation option (transfer of ownership) in respect of a CCP it may only exercise the relevant resolution powers in respect of the CCP where the transferee under paragraph 30 is— a the Bank, b a company wholly owned by the Bank or the Treasury, or c a nominee of the Treasury. 3 In this paragraph— “relevant resolution powers” means any of the resolution powers under paragraphs 27 to 38; the “residual CCP” means the CCP all or part of whose business has been transferred in accordance with paragraph 27(2).",
+    "schedule-11-paragraph-22": "22 1 Before the Bank exercises a stabilisation power in respect of a CCP, it must ensure that the assets and liabilities of the CCP are valued. 2 The purpose of a valuation carried out under sub-paragraph (1) is to— a inform the decision as to— i whether the conditions for the exercise of a stabilisation power are satisfied, ii which stabilisation option should be employed, iii the extent to which any liabilities should be cancelled, modified, converted or deferred through the use of a write-down instrument, iv the extent to which any securities should be cancelled, diluted, modified, converted or deferred through the use of a write-down instrument, v what assets, liabilities or securities (if any) are to be transferred by a property transfer instrument, share transfer instrument or write-down instrument, and vi the value of any consideration to be paid to the CCP or the owners of the securities for any assets, liabilities or securities so transferred, and b ensure that the full extent of any losses on the assets of that CCP are appreciated at the time that the Bank exercises a stabilisation power. 3 Unless sub-paragraph (4) applies, the Bank must arrange for the appointment of an independent valuer in accordance with paragraph 24 to carry out a valuation for the purposes of sub-paragraph (1). 4 Where the Bank considers that the urgency of the case makes it appropriate to exercise the stabilisation power before a valuation can be carried out by a person appointed in accordance with sub-paragraph (3), the Bank may carry out a provisional valuation of the assets and liabilities of the CCP for the purposes of sub-paragraph (1). 5 In carrying out a valuation required under sub-paragraph (1), the person carrying out the valuation must— a make prudent assumptions as to possible rates of default and the severity of losses suffered by the CCP, b disregard potential financial assistance which may be provided by the Bank or the Treasury after the Bank has exercised the stabilisation power (except for ordinary market assistance offered by the Bank on its usual terms), c take account of the fact that the Bank and the Treasury may charge interest or fees in respect of any loans or guarantees provided to the CCP after the Bank has exercised the stabilisation power, d apply any relevant methodology specified in regulations made under this paragraph. 6 A provisional valuation carried out under sub-paragraph (4) must in particular make provision in respect of additional losses by the CCP in accordance with any regulations made under this paragraph. 7 A valuation under sub-paragraph (1) must be accompanied by— a a balance sheet of the CCP as at the date of the valuation, b a report on the financial position of the CCP, c an analysis and an estimate of the accounting value of the assets of the CCP, d a list of the outstanding liabilities of the CCP (including any off-balance sheet liabilities), with the creditors subdivided into classes according to the priority their claims would receive in insolvency proceedings, and e an estimate of the amount that each class of creditors and shareholders might be expected to receive if the CCP went into insolvent liquidation. 8 Where appropriate, the information in sub-paragraph (7)(c) may be supplemented by an analysis and estimate of the value of the assets and liabilities of the CCP on a market value basis. 9 Where a provisional valuation is carried out under sub-paragraph (4), the Bank need only comply with sub-paragraph (7) as far as it is reasonable to do so in the circumstances. 10 The Treasury may by regulations make provision for the purposes of a valuation under this paragraph specifying— a the methodology for assessing the value of the assets and liabilities of a CCP; b the methodology for calculating and including a buffer for additional losses in the provisional valuation. 11 Before making regulations under sub-paragraph (10) the Treasury must consult the Bank. 12 Regulations under this paragraph are subject to the negative procedure.",
+    "schedule-11-paragraph-23": "23 1 Where the Bank has carried out a provisional valuation under paragraph 22 before exercising a stabilisation power, the Bank must arrange for the appointment of an independent valuer in accordance with paragraph 24 to carry out a full valuation in accordance with this paragraph as soon as reasonably practicable. 2 The purpose of the valuation carried out under sub-paragraph (1) is to— a ensure the full extent of any losses on the assets of the CCP is recognised in the accounting records of the CCP, and b inform a decision by the Bank as to whether— i additional consideration should be paid by a bridge central counterparty for any property, rights or liabilities transferred by a property transfer instrument, or securities transferred by a share transfer instrument, or ii the Bank should exercise the power under paragraph 26 to increase or reinstate any liability which has been reduced, cancelled or deferred by a write-down instrument. 3 A valuation carried out under sub-paragraph (1) must comply with sub-paragraph (5) of paragraph 22 and be accompanied by the information required in sub-paragraph (7) of that paragraph.",
+    "schedule-11-paragraph-24": "24 1 The Bank must make arrangements for the appointment of a person to act as an independent valuer for the purposes of a valuation to be conducted under paragraph 22 or 23. 2 The Bank may require the CCP to which the valuation relates to reimburse the Bank for costs it incurs in relation to the independent valuer (including remuneration and allowances paid to the valuer and the valuer’s staff). 3 A person may not be appointed as an independent valuer under sub-paragraph (1) unless the Bank is satisfied that the person is independent from the Bank and the CCP to which the valuation relates. 4 An independent valuer is to hold and vacate office in accordance with the terms of the appointment. 5 An independent valuer may be removed from office only on the grounds of incapacity or serious misconduct. 6 In the event of the death of an independent valuer, or an independent valuer being removed from office or resigning, a new independent valuer must be appointed by the Bank in accordance with this paragraph.",
+    "schedule-11-paragraph-154": "154 In this Schedule— “Bank” means the Bank of England; “bridge central counterparty” has the meaning given by paragraph 29(1); “cash call instrument” has the meaning given by paragraph 32; “CCP” means a recognised central counterparty (see paragraph 155); “CCP group company” has the meaning given by paragraph 156; “central counterparty” means a body corporate or an unincorporated association which interposes itself between the counterparties to the contracts traded on one or more financial markets, becoming the buyer to every seller and the seller to every buyer; “clearing member” has the meaning given in Article 2 of EMIR and, unless otherwise provided, includes an interoperable CCP; “clearing” and “clearing services”, in relation to a CCP, have the meaning given by section 313 of FSMA 2000; “critical clearing services” means clearing services the withdrawal of which the Bank considers may threaten the stability of the UK financial system; “director” includes, in relation to a CCP which has no board of directors, a member of the equivalent management body responsible for the management of the CCP concerned; “EMIR” means Regulation (EU) No 648/2012 of the European Parliament and of the Council of 4 July 2012 on OTC derivatives, central counterparties and trade repositories; “employee” includes the holder of an office; “extraordinary public financial support” means financial assistance that is provided by the Treasury or the Bank in order to preserve or restore the viability, liquidity or solvency of a CCP, a CCP group company or a group which includes a CCP, other than— ordinary market assistance offered by the Bank on its usual terms, or a liquidity facility which is provided— to a CCP that is facing temporary liquidity problems but is solvent, and by the Bank on its own initiative and on its own terms; “financial assistance” has the meaning given by paragraph 152; “group” has the meaning given by section 474 of the Companies Act 2006; “instrument of control” has the meaning given by paragraph 38; “interoperable CCP” means a CCP with which an interoperability arrangement (within the meaning of Article 2 of EMIR) has been established; “parent” means a parent undertaking within the meaning given by section 1162 of the Companies Act 2006; “partial property transfer” has the meaning given by paragraph 75(1); “PRA-authorised person” has the meaning given by section 2B(5) of FSMA 2000; “recognition requirements” means the requirements resulting from section 286 of FSMA 2000; “resolution instrument” has the meaning given by paragraph 79; “securities” has the meaning given by paragraph 40; “service contract” has the meaning given by section 227 of the Companies Act 2006; “senior manager”, in relation to a CCP, means a person who— exercises executive functions within that CCP, and is responsible, and directly accountable to the directors, for the day to day management of that CCP; “special resolution objectives” means the objectives set out in paragraph 15; “stabilisation instrument” has the meaning given by paragraph 84; “stabilisation options” means the options described in paragraph 1(3); “stabilisation powers” means the powers described in paragraph 1(4); “subsidiary” means a subsidiary undertaking within the meaning given by section 1162 of the Companies Act 2006. “tear-up instrument” has the meaning given by paragraph 31; “third-country instrument” has the meaning given by paragraph 145; “third-country resolution action” has the meaning given by paragraph 145; “transfer date”— in relation to a share transfer instrument, means the date on or at which a share transfer instrument (or the relevant part of it) takes effect, or in relation to a property transfer instrument, means the date on or at which a property transfer instrument (or the relevant part of it) takes effect; “UK financial system” has the meaning given by section 1I of FSMA 2000; “variation instrument” has the meaning given by paragraph 33; “write-down instrument” has the meaning given by paragraph 34."
+  },
+  "linked_schedule_paragraphs": {
+    "6": 48,
+    "8": 9,
+    "9": 16,
+    "12": 12,
+    "13": 2
+  },
+  "commencement_entries": 1015,
+  "later_changes": [
+    {
+      "id": "key-a2e2ef931938f8fb4046e285e7c9c83e",
+      "affected_label": "s. 17(3)(bb)",
+      "type": "inserted",
+      "affecting_act": "uksi/2026/1215",
+      "affecting_label": "reg. 2(2)(c)",
+      "days": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "id": "key-33745b145c87c1c98ade5b66818bc34e",
+      "affected_label": "s. 17(3)(bza)-(bzc)",
+      "type": "inserted",
+      "affecting_act": "uksi/2026/1215",
+      "affecting_label": "reg. 2(2)(b)",
+      "days": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "id": "key-237d6b2ab019af53a9aea915e27dc085",
+      "affected_label": "s. 17(3)(ec)",
+      "type": "inserted",
+      "affecting_act": "uksi/2026/1215",
+      "affecting_label": "reg. 2(2)(d)",
+      "days": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "id": "key-30633720139fecb8a8052d53c4f0f5ec",
+      "affected_label": "s. 17(3)(za)-(ze)",
+      "type": "inserted",
+      "affecting_act": "uksi/2026/1215",
+      "affecting_label": "reg. 2(2)(a)",
+      "days": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "id": "key-ea0308fd8f5e2c967c6d729a6bd7dd44",
+      "affected_label": "Sch. 11 para. 35(3)(d)",
+      "type": "words omitted",
+      "affecting_act": "uksi/2024/105",
+      "affecting_label": "Sch. 3 para. 26",
+      "days": [
+        "2024-01-30",
+        "2026-01-19"
+      ]
+    },
+    {
+      "id": "key-84d3f7b1b7df56c3abaeb6b9d6cac049",
+      "affected_label": "Pt. 1 Ch. 1 heading",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(2)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-fa416958ca8d78de091d8a7e502e19c8",
+      "affected_label": "s. 1 heading",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(3)(a)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-84bef4363f5c4dcd4ad196868ebddc32",
+      "affected_label": "s. 2(a)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(3)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-ea154ad41eb84682dc6823deb0c2a569",
+      "affected_label": "s. 3",
+      "type": "omitted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(3)(c)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-a146808db7daec2eb53736b3cbe2fb58",
+      "affected_label": "s. 4(3)",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(4)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-3c91dc439c2aebfc5cd7ed076cb9cd1b",
+      "affected_label": "s. 6(2)(a)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(5)(a)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-981c4b29c3b11e705a7993c76c4fb6d7",
+      "affected_label": "s. 6(2)(b)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(5)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-709357654f3af71ab98bc164deb19299",
+      "affected_label": "s. 6(3)(a)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(5)(a)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-ea4c0dc8b387722bca76ceb3ebe70c5d",
+      "affected_label": "s. 6(9)(b)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(5)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-82dc5ebcac065587f4a1fc73101da7c2",
+      "affected_label": "s. 6(9)(c)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(5)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-8d903981425202763356972f08584251",
+      "affected_label": "s. 7(1)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(6)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-7af17d47c8cc0c66431db1539318e93e",
+      "affected_label": "s. 23(13)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(7)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-735b5995d6fc101a0d4632e84d7d8b7c",
+      "affected_label": "s. 24(11)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(8)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-1d64f72d162d2205240629a797d2c093",
+      "affected_label": "s. 80(1)",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(9)(a)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-8562cbf997ecefc08f007ef74738318f",
+      "affected_label": "s. 80(2)",
+      "type": "words omitted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(9)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-afca8e983d0648d9205f7de9a7252438",
+      "affected_label": "Sch. 1 heading",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(10)(a)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-dc5027f95e5e0931ef19ff53db66c28c",
+      "affected_label": "Sch. 1 Pt. 1 heading",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(10)(b)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-d95fb819d1f7188d5f2145988176d820",
+      "affected_label": "Sch. 1 Pt. 5",
+      "type": "words substituted",
+      "affecting_act": "uksi/2023/1424",
+      "affecting_label": "Sch. para. 107(10)(c)",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-29038cf44ea268db07e42caf43ed6bcf",
+      "affected_label": "s. 14(3)",
+      "type": "Appointed day(s)",
+      "affecting_act": "uksi/2023/1398",
+      "affecting_label": "reg. 11",
+      "days": [
+        "2024-01-08"
+      ]
+    },
+    {
+      "id": "key-11d3c2ee03a4857a4c1e0232da111013",
+      "affected_label": "s. 50(12)",
+      "type": "word substituted",
+      "affecting_act": "uksi/2023/1410",
+      "affecting_label": "reg. 5",
+      "days": [
+        "2024-01-01"
+      ]
+    },
+    {
+      "id": "key-a4099cdf425446b1a0e4cb70d0e07aa5",
+      "affected_label": "Sch. 11 para. 151",
+      "type": "applied",
+      "affecting_act": "uksi/2023/1190",
+      "affecting_label": "reg. 9",
+      "days": [
+        "2023-12-31"
+      ]
+    },
+    {
+      "id": "key-6c6d4378f1a5f0a352cff4bd2707ca82",
+      "affected_label": "s. 14(3)",
+      "type": "Appointed day(s)",
+      "affecting_act": "uksi/2025/583",
+      "affecting_label": "reg. 19",
+      "days": [
+        "2025-06-05"
+      ]
+    },
+    {
+      "id": "key-741437abb3f0cc4361e1da0c26c5eaa8",
+      "affected_label": "s. 17(3)(ba)",
+      "type": "inserted",
+      "affecting_act": "uksi/2024/1347",
+      "affecting_label": "reg. 2(2)(a)",
+      "days": [
+        "2024-12-17"
+      ]
+    },
+    {
+      "id": "key-a7ddc4cafb938ebba1ddeb6ce5a355b9",
+      "affected_label": "s. 17(3)(ea)(eb)",
+      "type": "inserted",
+      "affecting_act": "uksi/2024/1347",
+      "affecting_label": "reg. 2(2)(b)",
+      "days": [
+        "2024-12-17"
+      ]
+    },
+    {
+      "id": "key-75b876f833a7611c05165f3cdb2c18f7",
+      "affected_label": "s. 17(3)(j)",
+      "type": "inserted",
+      "affecting_act": "uksi/2024/1347",
+      "affecting_label": "reg. 2(2)(c)",
+      "days": [
+        "2024-12-17"
+      ]
+    },
+    {
+      "id": "key-1e085e893b54fd49e07b4f4225e19b9f",
+      "affected_label": "Sch. 1 Pt. 2",
+      "type": "savings for effects of commencing S.I. 2024/620",
+      "affecting_act": "uksi/2024/1083",
+      "affecting_label": "reg. 3",
+      "days": [
+        "2024-12-31"
+      ]
+    },
+    {
+      "id": "key-026ab96648fe311270c4b2d2f688f16e",
+      "affected_label": "Sch. 1 Pt. 3",
+      "type": "savings for effects of commencing S.I. 2024/620",
+      "affecting_act": "uksi/2024/1083",
+      "affecting_label": "reg. 3",
+      "days": [
+        "2024-12-31"
+      ]
+    },
+    {
+      "id": "key-4ca6662a57fd72531d16eb7d7ac39093",
+      "affected_label": "Sch. 1 Pt. 5",
+      "type": "savings for effects of commencing S.I. 2024/620",
+      "affecting_act": "uksi/2024/1083",
+      "affecting_label": "reg. 3",
+      "days": [
+        "2024-12-31"
+      ]
+    }
+  ],
+  "wording": {
+    "regulation_15_2": {
+      "address": "uksi/2023/1382/regulation/15/2",
+      "phrase": "section 409B of FSMA 2023",
+      "text": "2 Where paragraph (1) applies, section 409B of FSMA 2023 has effect as if for subsection (7) there were substituted— 7 The requirement imposed by subsection (2) must be carried out as soon as reasonably practicable. .",
+      "made": {
+        "url": "https://www.legislation.gov.uk/uksi/2023/1382/made/data.xml",
+        "sha256": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc"
+      },
+      "default": {
+        "url": "https://www.legislation.gov.uk/uksi/2023/1382/data.xml",
+        "sha256": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc"
+      },
+      "fragment": {
+        "url": "https://www.legislation.gov.uk/uksi/2023/1382/regulation/15/data.xml",
+        "sha256": "49de7604836383322103bc7fa25fb7563a899c80ed852455da933df678b23e98"
+      },
+      "default_edition": "made",
+      "print": {
+        "url": "https://www.legislation.gov.uk/uksi/2023/1382/pdfs/uksi_20231382_en.pdf",
+        "sha256": "948d4ff3e9b2b4787a8cb212120b825d7c115fa7ecb32921574750276d94b711",
+        "pdf_page": 7,
+        "phrase": "section 409B of FSMA 2023 has effect as if for subsection (7)",
+        "metadata_date": "2023-12-14"
+      },
+      "target": {
+        "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/409B/2026-12-11/data.xml",
+        "sha256": "bcccfa4c4718c1ee136db6134cc5f68c473d257325d32bd21d31d9c863b4589b"
+      },
+      "target_note": "S. 409B inserted (1.1.2024) by Financial Services and Markets Act 2023 (c. 29), ss. 33, 86(3) (with savings in The Financial Services and Markets Act 2023 (Commencement No. 2 and Transitional Provisions) Regulations 2023 (S.I. 2023/936), reg. 4 (as amended (13.12.2023) by The Financial Services and Markets Act 2023 (Commencement No. 4 and Transitional and Saving Provisions) (Amendment) Regulations 2023 (S.I. 2023/1382), reg. 18(a))); S.I. 2023/1382, reg. 9(1)(b) (with reg. 15)",
+      "context": "1 This paragraph applies where— a a regulator (within the meaning given in section 3A(2) of FSMA 2000) proposes to take a relevant action (within the meaning given in section 409B(4) of FSMA 2000) on or after 1st January 2024; b a duty to consult applies in respect of the relevant action, for the purposes of section 409B(5) of FSMA 2000; and c before 1st January 2024, the regulator— i published a draft of the proposed rules in respect of the relevant action; or ii published the proposal to take the relevant action.",
+      "section_33": {
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/enacted/data.xml",
+        "sha256": "bbf8da392239b8463c3b7899814d5ad78757cee6732e9a169171c3fb37cd42be"
+      },
+      "incoming_effects": 0,
+      "correction_slips": 0
+    },
+    "act_prints": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/pdfs/ukpga_20230029_en.pdf",
+        "sha256": "152ecdb501e51e1f453d86723bd0cd74d52937ffee4582699942be85040f0bc4",
+        "pdf_page": 39,
+        "phrase": "(d) section 138C (evidential provisions);",
+        "metadata_date": "2023-07-10"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/pdfs/ukpga_20230029_en.pdf",
+        "sha256": "152ecdb501e51e1f453d86723bd0cd74d52937ffee4582699942be85040f0bc4",
+        "pdf_page": 84,
+        "phrase": "12A(1) Section 166A applies",
+        "metadata_date": "2023-07-10"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/pdfs/ukpga_20230029_en.pdf",
+        "sha256": "152ecdb501e51e1f453d86723bd0cd74d52937ffee4582699942be85040f0bc4",
+        "pdf_page": 85,
+        "phrase": "In paragraph 33(a), for “(f)” substitute “(fa)”",
+        "metadata_date": "2023-07-10"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/pdfs/ukpga_20230029_en.pdf",
+        "sha256": "152ecdb501e51e1f453d86723bd0cd74d52937ffee4582699942be85040f0bc4",
+        "pdf_page": 140,
+        "phrase": "STS equivalent non-UK securitisations Designation of country",
+        "metadata_date": "2023-07-10"
+      }
+    ],
+    "correction": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/pdfs/ukpgacs_20230029_en_001.pdf",
+      "sha256": "1973ae33d55206ea0f2f6f70029b86b06567898f11ca29874c883839523449c4",
+      "pdf_page": 1,
+      "phrase": "the heading “Article 28A” should be inserted",
+      "metadata_date": "2024-04-11"
+    },
+    "instruction": "3 In section 1— a in the heading, for “retained EU” substitute “assimilated”; b in subsection (2)(a) for “retained direct principal EU” substitute “assimilated direct principal”; c omit subsection (3).",
+    "effect_discrepancies": [
+      {
+        "feed": {
+          "id": "key-ea154ad41eb84682dc6823deb0c2a569",
+          "affected_label": "s. 3",
+          "type": "omitted",
+          "affecting_act": "uksi/2023/1424",
+          "affecting_label": "Sch. para. 107(3)(c)",
+          "days": [
+            "2024-01-01"
+          ]
+        },
+        "annotation": "S. 1(3) omitted (1.1.2024) by virtue of The Retained EU Law (Revocation and Reform) Act 2023 (Consequential Amendment) Regulations 2023 (S.I. 2023/1424), reg. 1(2), Sch. para. 107(3)(c)"
+      },
+      {
+        "feed": {
+          "id": "key-84bef4363f5c4dcd4ad196868ebddc32",
+          "affected_label": "s. 2(a)",
+          "type": "words substituted",
+          "affecting_act": "uksi/2023/1424",
+          "affecting_label": "Sch. para. 107(3)(b)",
+          "days": [
+            "2024-01-01"
+          ]
+        },
+        "annotation": "Words in s. 1(2)(a) substituted (1.1.2024) by The Retained EU Law (Revocation and Reform) Act 2023 (Consequential Amendment) Regulations 2023 (S.I. 2023/1424), reg. 1(2), Sch. para. 107(3)(b)"
+      }
+    ],
+    "section_50_amendment": "5 In section 50(12) of the Financial Services and Markets Act 2023 (application of the Financial Services and Markets Act 2000 to the Bank of England: annual reports), for “(fa)” substitute “(fb)”."
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100": "1e1e5a18860c0cd4a1854662e6d904f90348d61d63c23130bf7ff98c00133973",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=10": "287a94c34e6bab2a7a830db1b9bcf4c134cdef6287ad6af7ece1306a279394a8",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=11": "66657ea612b451100306cb448b90fefda07eaeb6efa95e587130816957edbce2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=2": "d914ac67d7a3157dda5abf413042c29fdae8c322adef07702e2f998c3873a1e7",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=3": "4c1ef26ef0d36968fc0484160f2d938795af42a73be065936dc279f22081f4f0",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=4": "8cc86b0beb70eda11b9c6494696e4f4ab4992533ddf51afb00bf8d56e22f5743",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=5": "f526257e9a23737e47d9fed50db2e89c81d6d38c8a2bd0ab9f48adafebed2eba",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=6": "6770f87a636d667a1f548ede10327fff6cb152fbe125c8f300e204e42e9e7bd6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=7": "e44da8591c024eceebd73adf84719f95ac4a2247fa0e653445bb5b6109e2a6ae",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=8": "cfe7afff8548cae400677f93d61d14504a3529b7ffbabe251dbc1c2c38249646",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2023/29/data.feed?results-count=100&sort=modified&page=9": "e1542befaa573fdb5273664b906d28cf4570f8bc1d56f2adbb95cc6a680a9a78",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/1382/data.feed?results-count=100": "bfe83461bf8f674120f1bcc06c8377481315f44257e70503b9b7713bb9c359af",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/779/data.feed?results-count=100": "0bb030d4ba3adfe2afafab293523815a92d36253e799e1f5ab533e1706c9ce37",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2023/936/data.feed?results-count=100": "106661b62350971c338bf887aea7c30a78b453f89c4a5ad7f8fa6eec78a28882",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/1071/data.feed?results-count=100": "673b9ffa156f0d1ccb80eab78fb7b222c066fd8ca7e3a12004398f424a4783f7",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/250/data.feed?results-count=100": "d5b0884b69d7744866ac24f4baf29e6f2de14dac4738e2ee645ff7dc9326ede4",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/620/data.feed?results-count=100": "82bb90f7a361a1f83ea954684c16cb15df120ebefc93a376702e1d5cdbcfb372",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2024/891/data.feed?results-count=100": "f1e7b681cbc258fba9a9bb3c40fc741d697ff08697e0798c1a99d80529e1685d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/1078/data.feed?results-count=100": "8b50cc097f62a37a349b804c572b7e52c33f66dad5a00979ffe00cd0280256f6",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/572/data.feed?results-count=100": "5926922346297c7de03f7fa0e67c851a60e07a92f0c124a02c9f987c0d8c34c1",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2025/873/data.feed?results-count=100": "198d47d24f52923579297bf28c2e5e0556d84c10b6df4604d119b7416b25c37f",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/1266/data.feed?results-count=100": "b4d3032d2808e0822c9a4dfaaafa0b9b7770b10cf768cc5e248eec702e80b75d",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/174/data.feed?results-count=100": "8959e4fb2d8a2d28b3a0efb360da6e0fb801287aa300c089e13515fd9bee4773",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/45/data.feed?results-count=100": "beff3bb5d5abc4de430d71d9871134a31b5df4b3a5679a514a144d086a814ff5",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/587/data.feed?results-count=100": "65b23d3365b92e8ba6e2303b1032b07880f85931f18a20545eefc3f697736e69",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2026/682/data.feed?results-count=100": "e8f4ef0ff31e30559e048f2e590135d55c7eab534a961ae546f4a1c8c1b61f1f",
+    "https://www.legislation.gov.uk/ukpga/2000/8/section/409B/2026-12-11/data.xml": "bcccfa4c4718c1ee136db6134cc5f68c473d257325d32bd21d31d9c863b4589b",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2023-06-29/data.xml": "2df787a55722b899696c17cb6b1d4803f22dbc9596d8eefe8d66282cfb6688b3",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2023-07-11/data.xml": "0ae45e1e3a8bcf3e56182059e1c290e67dfacc5a804060d9cbd7cf99266e1e1f",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2023-08-29/data.xml": "8712b7b639b6337302cf19579079aa5f522db5ff25961675127d107089a85daf",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2023-12-14/data.xml": "06c2e629460d60ac3c5f1ecca11abce09d997285ad185d3e175226a2d30ea62e",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2023-12-31/data.xml": "859d2b597f641f7e4aecbe0f4aedd0fbf5f9c94d9b4b4beed0cb98ac27babfab",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-01-01/data.xml": "70c766726bcc3a069dc3171327b5f4e6dfff255b197d69ab2891a316e745c925",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-02-07/data.xml": "82d3fef901623a143f52cf88da4881ab3d9ac8d9bc7f3d67f06ca2b076af93af",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-08-01/data.xml": "b58f03adfdfd3dbf612da236b78c42fc72dd77e7fb3417f6526414dbea758508",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-10-29/data.xml": "5a7321d1139597e784f73f96e696b38546e11b15b2665530fb22c897ab55423a",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-12-17/data.xml": "64de9128a211ebb0f389ed49233d3e7b824e24eadee870d8bed93ead2a78c767",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2024-12-31/data.xml": "2c7c2ae55a0a7c19f57efb023de5004a7301a31a2725d427e43838f5c382ba17",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2025-01-01/data.xml": "cc9f40d5b2b167852ce6cf3ed9fd886f4a4a804e8d65a86317d53f5ac78ab714",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2025-02-01/data.xml": "a7cc1bfa519f162becfc6762595e9f2d3101eb06202573be709290bf6c1c718f",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2025-11-26/data.xml": "8a5c548f302a992fda0a95b7672373b290fefcfac7c07e84b291345e6e9c1960",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2026-07-06/data.xml": "60ce42c9ee35358fe72c52f0e7cfe32c0a1d07ec32d5d7cf804884900da198dc",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2026-11-19/data.xml": "1a56f9dcbe973248a5b0d80d796cd70e6ffce974bd42d692af869b41efe33970",
+    "https://www.legislation.gov.uk/ukpga/2023/29/2026-12-11/data.xml": "96e4247a9e17191798358e21b1613f00278c4c9bae24ee7795445179e696e0bf",
+    "https://www.legislation.gov.uk/ukpga/2023/29/enacted/data.xml": "bbf8da392239b8463c3b7899814d5ad78757cee6732e9a169171c3fb37cd42be",
+    "https://www.legislation.gov.uk/uksi/2023/1190/made/data.xml": "804030f465d37af53f5688e0f052efb93f990417e2ac0cbaafb6610b205565a8",
+    "https://www.legislation.gov.uk/uksi/2023/1382/data.xml": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc",
+    "https://www.legislation.gov.uk/uksi/2023/1382/made/data.xml": "9b479edb39c87358f84230003fa1ffc02100af4178405f9b7b6f6eb640d8b8dc",
+    "https://www.legislation.gov.uk/uksi/2023/1382/regulation/15/data.xml": "49de7604836383322103bc7fa25fb7563a899c80ed852455da933df678b23e98",
+    "https://www.legislation.gov.uk/uksi/2023/1398/made/data.xml": "05432c979b1770bd2920b414dc959e8d2c9bf61ecfb521e7aed4de0ae9c2a095",
+    "https://www.legislation.gov.uk/uksi/2023/1410/made/data.xml": "6d2e1072c416cbbb20342a8edb945b193c160f7ac8bc70b52366497f93ea33b6",
+    "https://www.legislation.gov.uk/uksi/2023/1424/made/data.xml": "2ed72968a95c5045df4dae9c643e72ffcef415425067fe7f370943e43e723563",
+    "https://www.legislation.gov.uk/uksi/2023/779/made/data.xml": "c32dcc0c26cec978f2faec8c36c4ddfb380bf86419a8af9a6ba2767ac128e2ee",
+    "https://www.legislation.gov.uk/uksi/2023/936/made/data.xml": "1a8ce102bfa1a91d6cdf1bbe3a94d0bd1d1ae73e7678e06ee8bf07a429537eae",
+    "https://www.legislation.gov.uk/uksi/2023/937/made/data.xml": "209df3873a94d7750441aae1d6877ee91597d41f85bec552560bd8d08c9c20a1",
+    "https://www.legislation.gov.uk/uksi/2024/105/made/data.xml": "50e8f7c584482c37ae1138a2d6b1de0569d179d7009fd63763584397cd16d943",
+    "https://www.legislation.gov.uk/uksi/2024/1071/made/data.xml": "69fd6c4a5cbfc196f1481f4718e4687dec06f0c4ad96943d724139a2ad4601f7",
+    "https://www.legislation.gov.uk/uksi/2024/1083/made/data.xml": "e1162809b07bd63ca431c61448f74657ea013905cc05ab977348328767c7b23a",
+    "https://www.legislation.gov.uk/uksi/2024/1347/made/data.xml": "87e7ff42f161592e573ebaca957b3f69fdd0610ce5d74ca58d5fe256be22e8cc",
+    "https://www.legislation.gov.uk/uksi/2024/250/made/data.xml": "9559bbdbe8434ba82eacf698c91c837cdab7f4add64b74c83b574e1acb39a140",
+    "https://www.legislation.gov.uk/uksi/2024/620/made/data.xml": "a526a90e3422ee86f26f3f2b3a3da6130df43e8b1beb53e98cda314d745be5db",
+    "https://www.legislation.gov.uk/uksi/2024/891/made/data.xml": "03f3a5ecf78a289876241288fa37762a38165be21f54ae5c87f8b2c926686e81",
+    "https://www.legislation.gov.uk/uksi/2025/1078/made/data.xml": "c3c0064e665c2cd43adecb95a303bd61e8f11d1c3cebf8ea722d352d25030abf",
+    "https://www.legislation.gov.uk/uksi/2025/1293/made/data.xml": "d448aa5c186cd3d2839e6d5537218a524be0185db8ceeda082635e38100f3794",
+    "https://www.legislation.gov.uk/uksi/2025/572/made/data.xml": "1de0b509cf43f4e2b5471630f3bf2c900318d400dbe09f9f27f59030c805f26d",
+    "https://www.legislation.gov.uk/uksi/2025/583/made/data.xml": "6a98521855feda2fa5ba5db30223edbe8c71d618f28e912f270bb19bc10e06c3",
+    "https://www.legislation.gov.uk/uksi/2025/873/made/data.xml": "3a6e3de779326fedd633ab7004fe78b720739c71a0ecae53ec36ae0d7716746e",
+    "https://www.legislation.gov.uk/uksi/2026/1010/made/data.xml": "852c35c4427d32b3d80fabe08123ed91b75fd859b6a9777009f49d0e94ed518f",
+    "https://www.legislation.gov.uk/uksi/2026/1215/made/data.xml": "43192ce497074d5234bfe8ed6ab38fb3d929e5d630ac5d5f0279e6d1c025ffdc",
+    "https://www.legislation.gov.uk/uksi/2026/1266/made/data.xml": "90f6d2a12ca55d74918ccfd03d8d7b858b61659457b4617a9dd5b3c71b4c1999",
+    "https://www.legislation.gov.uk/uksi/2026/174/made/data.xml": "a93f65a6beb4bbd550a02cc301de74f63efe1ad12bff627fe85a587c62c3a480",
+    "https://www.legislation.gov.uk/uksi/2026/45/made/data.xml": "2710e28f05d7d03fc4585a0eab7253833192532f1aa4ce115d694c994bbde0df",
+    "https://www.legislation.gov.uk/uksi/2026/587/made/data.xml": "5b73f1345253f8ff86984265b5d797d153f497bea49a7811301d10fcb0d5c210",
+    "https://www.legislation.gov.uk/uksi/2026/682/made/data.xml": "1d67b1658f8d421fa02feeeee181b7c7a791327e2d50e970e65b68350b712faa"
+  },
+  "resolved": 12965,
+  "counts": {
+    "fullyStartedBy": 212,
+    "wholeStarted": 12753
+  },
+  "reserved": {
+    "schedule/1": 120,
+    "schedule/10": 308,
+    "schedule/2": 32,
+    "section/1": 20,
+    "section/2": 8,
+    "section/56": 4
+  },
+  "historical_editions": {
+    "identical": 3231,
+    "sameTokens": 2,
+    "slipDifference": 1,
+    "duplicateLabel": 2,
+    "section50Reconciled": 3,
+    "verifiedInsertion": 14
+  },
+  "annual_later_effect_flags": {
+    "true": 12965
+  },
+  "dates": {
+    "2023-06-29": 16,
+    "2023-07-11": 212,
+    "2023-08-29": 4481,
+    "2023-12-14": 4,
+    "2023-12-31": 7800,
+    "2024-01-01": 120,
+    "2024-02-07": 164,
+    "2024-08-01": 28,
+    "2024-10-29": 20,
+    "2024-12-17": 16,
+    "2024-12-31": 4,
+    "2025-01-01": 12,
+    "2025-02-01": 4,
+    "2025-11-26": 4,
+    "2026-07-06": 40,
+    "2026-11-19": 40
+  },
+  "territories": {
+    "england": 3253,
+    "wales": 3253,
+    "scotland": 3253,
+    "northernIreland": 3206
+  },
+  "proved_classes": 1448,
+  "outputs": {
+    "Checked.lean": "8956039fa0db24c946e20c1b604b39fd0bb0d93db804eaa97b51edb84f676ef0",
+    "REPORT.md": "74797199de3d79f392db3cc4d9b4ece98ee462346e7d3da02ff53b415ee1090f",
+    "resolutions.jsonl.gz": "7f164f225ed8291ede2a15de1fc281a99d6b53cf91ab43f0c0cfe2b9b0b430d6"
+  }
+}

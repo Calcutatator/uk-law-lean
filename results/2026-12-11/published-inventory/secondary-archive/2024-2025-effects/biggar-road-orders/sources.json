@@ -1,0 +1,112 @@
+{
+  "former": {
+    "item": "ssi/2025/399",
+    "url": "https://www.legislation.gov.uk/ssi/2025/399/pdfs/ssi_20250399_en.pdf",
+    "sha256": "69f7aa7bda366b9e952573c323df5c18e2700c23134012f40875360cdbf13ed6",
+    "article_1": "1. This Order may be cited as the A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) Order 2025, comes into force on 31 December 2025 and ceases to have effect on 2 January 2025.",
+    "title": "the A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) Order 2025",
+    "commencement": "2025-12-31",
+    "cessation": "2025-01-02"
+  },
+  "replacement": {
+    "item": "ssi/2025/411",
+    "url": "https://www.legislation.gov.uk/ssi/2025/411/pdfs/ssi_20250411_en.pdf",
+    "sha256": "a8f65da145853c87f9631fe07d52ff9ec01b280dd5e5a2116076c2106c57ded4",
+    "article_1": "1. This Order may be cited as the A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) (No. 2) Order 2025, comes into force on 31 December 2025 and ceases to have effect on 2 January 2026.",
+    "title": "the A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) (No. 2) Order 2025",
+    "commencement": "2025-12-31",
+    "cessation": "2026-01-02"
+  },
+  "revocation_wording": "4. The A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) Order 2025(b) is revoked.",
+  "revocation_page": 2,
+  "publisher_record": {
+    "affected_act": "ssi/2025/399",
+    "affected_label": "Order",
+    "affected_path": null,
+    "affected_refs": [],
+    "affecting_act": "ssi/2025/411",
+    "affecting_label": "art. 4",
+    "affecting_path": "ssi/2025/411/article/4",
+    "affecting_refs": [
+      {
+        "attributes": {
+          "Missing": "true",
+          "Ref": "article-4",
+          "URI": "http://www.legislation.gov.uk/id/ssi/2025/411/article/4",
+          "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation"
+        },
+        "path": "ssi/2025/411/article/4",
+        "tag": "Section",
+        "text": "art. 4",
+        "up_to": ""
+      }
+    ],
+    "attributes": {
+      "AffectedClass": "ScottishStatutoryInstrument",
+      "AffectedNumber": "399",
+      "AffectedProvisions": "Order",
+      "AffectedURI": "http://www.legislation.gov.uk/id/ssi/2025/399",
+      "AffectedYear": "2025",
+      "AffectingClass": "ScottishStatutoryInstrument",
+      "AffectingEffectsExtent": "S",
+      "AffectingNumber": "411",
+      "AffectingProvisions": "art. 4",
+      "AffectingURI": "http://www.legislation.gov.uk/id/ssi/2025/411",
+      "AffectingYear": "2025",
+      "Applied": "false",
+      "Created": "2025-12-23T14:15:49Z",
+      "EffectId": "key-2d6d3bd7d863847dbe1b200a107df865",
+      "Notes": "This amendment not applied to legislation.gov.uk. The The A702 Trunk Road (Biggar) (Temporary Prohibition on Use of Road) Order 2025 (S.S.I. 2025/399) is held on legislation.gov.uk in pdf format only and it is not possible to revise the text",
+      "RequiresApplied": "false",
+      "Row": "5",
+      "Type": "revoked",
+      "URI": "http://www.legislation.gov.uk/id/effect/ssi-2025-411-14xcqhw6-5"
+    },
+    "commencement_authority_refs": [
+      {
+        "attributes": {
+          "Missing": "true",
+          "Ref": "article-1",
+          "URI": "http://www.legislation.gov.uk/id/ssi/2025/411/article/1",
+          "{http://www.legislation.gov.uk/namespaces/error}Ref": "Section missing in legislation"
+        },
+        "path": "ssi/2025/411/article/1",
+        "tag": "Section",
+        "text": "art. 1",
+        "up_to": ""
+      }
+    ],
+    "entry": "http://www.legislation.gov.uk/changes/affected/ssi/2025/399/affecting/ssi/2025/411/key-2d6d3bd7d863847dbe1b200a107df865/modified",
+    "feed": "/changes/affected/ssi/2024-2025/data.feed",
+    "id": "key-2d6d3bd7d863847dbe1b200a107df865",
+    "page": "https://www.legislation.gov.uk/changes/affected/ssi/2024-2025/data.feed?results-count=500&sort=modified&page=2",
+    "page_row": 217,
+    "page_sha256": "b238a2e9f3c1bdb255044fafa19934dc77834b4b9e9a91f2b67f1a6788a8fa53",
+    "registered": true,
+    "removal": {
+      "identity_evidence": "explicitWholeItem",
+      "reading": "wholeRecordNeedsReview",
+      "target": "wholeInstrument"
+    },
+    "savings": [],
+    "stages": [
+      {
+        "additional_scope": true,
+        "attributes": {
+          "Date": "2025-12-31",
+          "Qualification": "wholly in force"
+        },
+        "commencing_refs": [],
+        "commencing_savings": [],
+        "day": "2025-12-31",
+        "invalid_date": false,
+        "prospective": false,
+        "qualification": "whole",
+        "result": "datedQualifiedStage"
+      }
+    ],
+    "type": "revoked"
+  },
+  "effect_ledger_sha256": "78adf2056dbe462224c28ffba57646ad6b9ba8fbae4e5aa07434fdd16143808b",
+  "proof_sha256": "4d388edd4d8a771590859474f0c291cd1b2ac4fbc1c8f7387deb56302102dae8"
+}

@@ -1,0 +1,420 @@
+{
+  "as_of": "2026-12-11",
+  "senedd": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/enacted/data.xml",
+      "sha256": "3aab3ccba91f4fb14b785e709cb415705d61ba595fe6918c86d2a7c87b3b4b4f"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/2026-12-11/data.xml",
+      "sha256": "49ffb391ed6608a70676252f39e70b3c9c508f89da6754ee5b1ae71679af2924"
+    },
+    "assent": "2024-06-24",
+    "statutory_day": "2024-08-24",
+    "authority": {
+      "section/25/2": "The following provisions come into force at the end of the period of two months beginning with the day on which this Act receives Royal Assent—",
+      "section/25/2/c": "section 18 and Schedule 3;"
+    },
+    "mismatches": [
+      {
+        "target": "Sch. 3 para. 2",
+        "published_day": "2024-06-25",
+        "annotation": "Sch. 3 para. 2 in force at 25.6.2024, see s. 25(2)(c)",
+        "effect": "http://www.legislation.gov.uk/id/effect/key-ff181293be430b286b82ab502368de9e"
+      },
+      {
+        "target": "Sch. 3 para. 3",
+        "published_day": "2024-06-25",
+        "annotation": "Sch. 3 para. 3 in force at 25.6.2024, see s. 25(2)(c)",
+        "effect": "http://www.legislation.gov.uk/id/effect/key-85098f0036a795d45a84a43001bb091c"
+      }
+    ]
+  },
+  "budget": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/asp/2024/3/enacted/data.xml",
+      "sha256": "1860dcabd8e3004cfcd3f59226333602376855ffebd0d5a5926d4af29f329682"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/asp/2024/3/2026-12-11/data.xml",
+      "sha256": "4842be59c6e4c140ef21519472648b49edb8cbd8dbef066da7cfcca87ede2d2c"
+    },
+    "assent": "2024-03-28",
+    "statutory_day": "2024-03-29",
+    "authority": {
+      "section/10": "This Act comes into force on the day after Royal Assent."
+    },
+    "mismatches": [
+      {
+        "target": "Sch. 1",
+        "published_day": "2023-03-29",
+        "annotation": "Sch. 1 in force at 29.3.2023, see s. 10",
+        "effect": "http://www.legislation.gov.uk/id/effect/key-a313e3e4d65daf7300c08ae7d5e01e9f"
+      },
+      {
+        "target": "Sch. 2",
+        "published_day": "2023-03-29",
+        "annotation": "Sch. 2 in force at 29.3.2023, see s. 10",
+        "effect": "http://www.legislation.gov.uk/id/effect/key-4f3bee3a858929760d00972819b8fe56"
+      },
+      {
+        "target": "Sch. 3",
+        "published_day": "2023-03-29",
+        "annotation": "Sch. 3 in force at 29.3.2023, see s. 10",
+        "effect": "http://www.legislation.gov.uk/id/effect/key-ded4985ed59fa31112b5d6cdb2ba0dfc"
+      }
+    ]
+  },
+  "senedd_omissions": {
+    "editions": {
+      "en": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/enacted/data.xml",
+          "sha256": "da5342ab816a0496bbbb98c32fed3bb33140dd263bb8fec7542ba4faf201a5ee"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/2026-12-11/data.xml",
+          "sha256": "595c065287b73cd54d8900549696e6a76ac9930180df0499f4f9f0c3334371be"
+        },
+        "original_passage": "In paragraph 2 of Schedule 3 to the Senedd Cymru (Members and Elections) Act 2024 (new Part 3A of the 2013 Act), omit sub-paragraph (4).",
+        "revised_passage": "In paragraph 2 of Schedule 2 to the Senedd Cymru (Members and Elections) Act 2024 (new Part 3A of the 2013 Act), omit sub-paragraph (4).",
+        "print": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/pdfs/asc_20240005_en.pdf",
+          "sha256": "a964c8d1ded10a55b73d7363b09d533abef1994fbcb0109326dc3c3598d01003"
+        }
+      },
+      "cy": {
+        "original": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/enacted/welsh/data.xml",
+          "sha256": "88a42532a31a0f9153c406bdb42f39c5bfdf5d2c292ff000960d0c7a34be78dc"
+        },
+        "dated": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/2026-12-11/welsh/data.xml",
+          "sha256": "4652e53a152a243ec45f2705c03217c49e87cebf32498eee44920c557365e42f"
+        },
+        "original_passage": "Ym mharagraff 2 o Atodlen 3 i Ddeddf Senedd Cymru (Aelodau ac Etholiadau) 2024 (Rhan newydd 3A o Ddeddf 2013), hepgorer is-baragraff (4).",
+        "revised_passage": "Ym mharagraff 2 o Atodlen 2 i Ddeddf Senedd Cymru (Aelodau ac Etholiadau) 2024 (Rhan newydd 3A o Ddeddf 2013), hepgorer is-baragraff (4).",
+        "print": {
+          "url": "https://www.legislation.gov.uk/asc/2024/5/pdfs/asc_20240005_we.pdf",
+          "sha256": "bc3e7ff28396dae197e912c34d1bbe6d4211adec9a531973a95330abcef47f87"
+        }
+      }
+    },
+    "correction": {
+      "url": "https://www.legislation.gov.uk/asc/2024/5/pdfs/asccs_20240005_mi_001.pdf",
+      "sha256": "5a42886aea837f5913f4aaa14572a7aa99b312fb48829d3f579f56ec2d1414a0",
+      "date": "2024-11-12"
+    },
+    "target_enacted": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/enacted/data.xml",
+      "sha256": "3aab3ccba91f4fb14b785e709cb415705d61ba595fe6918c86d2a7c87b3b4b4f"
+    },
+    "target_dated": {
+      "url": "https://www.legislation.gov.uk/asc/2024/4/2026-12-11/data.xml",
+      "sha256": "49ffb391ed6608a70676252f39e70b3c9c508f89da6754ee5b1ae71679af2924"
+    },
+    "reported_schedule": 2,
+    "corrected_schedule": 3,
+    "omissions": [
+      {
+        "type": "omitted",
+        "attributes": {
+          "AffectingURI": "http://www.legislation.gov.uk/id/asc/2024/5",
+          "WelshApplied": "true",
+          "Comments": "bvo; lex error reported - Sch 3 not Sch 2",
+          "Applied": "true",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-6918d740c8cc38d105390d7955e5593c",
+          "AffectingProvisions": "Sch. 1 para. 2",
+          "RequiresWelshApplied": "true",
+          "Type": "omitted",
+          "AffectingYear": "2024",
+          "AffectedProvisions": "Sch. 3 para. 2(4)",
+          "WelshAppliedModified": "2025-01-14T15:31:05.627648Z",
+          "AffectedYear": "2024",
+          "EffectId": "key-6918d740c8cc38d105390d7955e5593c",
+          "AffectedNumber": "4",
+          "Row": "161",
+          "AppliedModified": "2025-01-09T11:38:46.328026Z",
+          "Modified": "2026-11-18T15:13:54Z",
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2024/4",
+          "RequiresApplied": "true",
+          "AffectedClass": "WelshParliamentAct",
+          "AffectingClass": "WelshParliamentAct",
+          "AffectingTerritorialApplication": "W",
+          "AffectingNumber": "5",
+          "AffectingEffectsExtent": "E+W"
+        },
+        "id": "key-6918d740c8cc38d105390d7955e5593c",
+        "affected_act": "asc/2024/4",
+        "affecting_act": "asc/2024/5",
+        "affected_label": "Sch. 3 para. 2(4)",
+        "affecting_label": "Sch. 1 para. 2",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 3",
+            "path": "asc/2024/4/schedule/3",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-3",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/4/schedule/3"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 2(4)",
+            "path": "asc/2024/4/schedule/3/paragraph/2/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-3-paragraph-2-4",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/4/schedule/3/paragraph/2/4"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "Sch. 1",
+            "path": "asc/2024/5/schedule/1",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-1",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/5/schedule/1"
+            }
+          },
+          {
+            "tag": "Section",
+            "text": "para. 2",
+            "path": "asc/2024/5/schedule/1/paragraph/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "schedule-1-paragraph-2",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/5/schedule/1/paragraph/2"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 72(4)",
+            "path": "asc/2024/5/section/72/4",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-72-4",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/5/section/72/4"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "WelshApplied": "true",
+              "Prospective": "true",
+              "Qualification": ""
+            },
+            "day": "",
+            "invalid_date": false,
+            "prospective": true,
+            "qualification": "unspecified",
+            "additional_scope": true,
+            "result": "undatedProspective",
+            "commencing_refs": [],
+            "commencing_savings": []
+          },
+          {
+            "attributes": {
+              "CommencingURI": "http://www.legislation.gov.uk/id/wsi/2024/1337",
+              "CommencingClass": "WelshStatutoryInstrument",
+              "Date": "2025-01-01",
+              "Qualification": "wholly in force",
+              "CommencingYear": "2024",
+              "CommencingNumber": "1337"
+            },
+            "day": "2025-01-01",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [
+              {
+                "tag": "Section",
+                "text": "art. 2(b)",
+                "path": "wsi/2024/1337/article/2/b",
+                "up_to": "",
+                "attributes": {
+                  "Ref": "article-2-b",
+                  "URI": "http://www.legislation.gov.uk/id/wsi/2024/1337/article/2/b"
+                }
+              }
+            ],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "omitted",
+        "attributes": {
+          "AffectedURI": "http://www.legislation.gov.uk/id/asc/2024/4",
+          "Row": "15",
+          "EffectId": "key-f6430f73ab16d9987464789d48141171",
+          "RequiresApplied": "true",
+          "WelshApplied": "true",
+          "RequiresWelshApplied": "true",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-f6430f73ab16d9987464789d48141171",
+          "AffectingYear": "2025",
+          "AppliedModified": "2025-08-12T14:10:08.365441+01:00",
+          "AffectedClass": "WelshParliamentAct",
+          "AffectingEffectsExtent": "E+W",
+          "WelshAppliedModified": "2025-08-19T17:41:09.485554+01:00",
+          "Type": "omitted",
+          "AffectingTerritorialApplication": "W",
+          "AffectingURI": "http://www.legislation.gov.uk/id/wsi/2025/801",
+          "AffectedNumber": "4",
+          "Modified": "2026-03-19T12:49:16Z",
+          "AffectingNumber": "801",
+          "AffectingProvisions": "reg. 4(2)",
+          "AffectingClass": "WelshStatutoryInstrument",
+          "Applied": "true",
+          "AffectedYear": "2024",
+          "AffectedProvisions": "s. 10(10)(h)(ii)"
+        },
+        "id": "key-f6430f73ab16d9987464789d48141171",
+        "affected_act": "asc/2024/4",
+        "affecting_act": "wsi/2025/801",
+        "affected_label": "s. 10(10)(h)(ii)",
+        "affecting_label": "reg. 4(2)",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 10(10)(h)(ii)",
+            "path": "asc/2024/4/section/10/10/h/ii",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-10-10-h-ii",
+              "URI": "http://www.legislation.gov.uk/id/asc/2024/4/section/10/10/h/ii"
+            }
+          }
+        ],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 4(2)",
+            "path": "wsi/2025/801/regulation/4/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-4-2",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/801/regulation/4/2"
+            }
+          }
+        ],
+        "affected_path": "asc/2024/4/section/10/10/h/ii",
+        "affecting_path": "wsi/2025/801/regulation/4/2",
+        "savings": [],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1(2)",
+            "path": "wsi/2025/801/regulation/1/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1-2",
+              "URI": "http://www.legislation.gov.uk/id/wsi/2025/801/regulation/1/2"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "WelshApplied": "true",
+              "Date": "2025-07-04",
+              "Qualification": "with effect in accordance with",
+              "OtherQualification": "reg. 1(3)"
+            },
+            "day": "2025-07-04",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "qualified",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      }
+    ],
+    "part_one_appointment": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2024/1337/made/data.xml",
+        "sha256": "345bf475353f70d934d7033ee8c876af8bc67fb20b3de4d33ba540dbee894ab5"
+      },
+      "passages": {
+        "article/2": "The following provisions of the Act come into force on 1 January 2025—",
+        "article/2/b": "section 2 and Part 1 of Schedule 1 (minor and consequential amendments);"
+      }
+    },
+    "campaign_changes": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/wsi/2025/801/made/data.xml",
+        "sha256": "dc681922c5f184a654090f017d73ebf7fd0da88e0e19741aee803e3c09815070"
+      },
+      "passages": {
+        "regulation/1/2": "These Regulations come into force on 4 July 2025.",
+        "regulation/1/3": "Despite the coming into force of these Regulations under paragraph (2), they do not have effect in relation to an ordinary or an extraordinary general election to Senedd Cymru the poll for which is held on or before 6 April 2026.",
+        "regulation/4/2": "Omit section 10(10)(h)(ii) of the Senedd Cymru (Members and Elections) Act 2024 (amendments to the 2000 Act)."
+      },
+      "start": "2025-07-04",
+      "last_poll_under_earlier_rule": "2026-04-06"
+    }
+  },
+  "hospital_report": {
+    "url": "https://www.health-ni.gov.uk/sites/default/files/2026-11/Report%20on%20Costs%20Arising%20from%20the%20Delayed%20Implementation%20of%20the%20Hospital%20Parking%20Charges%20Act.PDF",
+    "sha256": "d2c0cd7943f696fda08544a4d7cee831806d69d821d47dbaa3cc49c3161d8ad8",
+    "paragraph": "1.2",
+    "start_stated": "2026-05-12",
+    "ban_start": "2024-05-12",
+    "suspension": "2024-05-17"
+  },
+  "procurement_description": {
+    "wording": "Section 53 (contract details notices and publiction of contracts).",
+    "print": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/pdfs/uksi_20240716_en.pdf",
+      "file": "procurement-716.pdf",
+      "sha256": "0545d68c1f01f6350ebcf6ce0200a51afe3fa4a1f94e02c22c6cee35ebacfbdd"
+    },
+    "dated_order": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/716/2026-12-11/data.xml",
+      "sha256": "8c650c2653c7e3676eab12ae4f11a4bade6c17743f994e3c05915ede4e0e515a"
+    },
+    "parent_act": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/54/enacted/data.xml",
+      "sha256": "4db775edd0f0538f43fc8ee4d21c74b250eccba032bd67d4add761f6dfac1fb4"
+    },
+    "order_changes": {
+      "path": "/changes/affected/uksi/2024/716/data.feed",
+      "total_reported": 35,
+      "unique_entries": 35,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2024/716/data.feed?results-count=100",
+          "sha256": "50d03bf89b5be8a0d66ea0ef267e1251e8a00dd0dd58e2c0ac2ca772e08478e8",
+          "start": 1,
+          "entries": 35,
+          "updated": "2026-12-12T01:01:36.183957Z",
+          "effect_entries": 35
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    }
+  },
+  "proof_sha256": "b17fa08d4e1ac287e95f93571a759291912cf57f41d8d60e1a4a56d4e782dc14",
+  "event_model_sha256": "8c4c4d2d62fae6429a017b73af520ed8d4fd95c069e57479d6a0fc4338d63196"
+}

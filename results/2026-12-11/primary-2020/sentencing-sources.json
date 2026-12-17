@@ -1,0 +1,221 @@
+{
+  "as_of": "2026-12-11",
+  "sentencing_2020": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/enacted/data.xml",
+      "sha256": "353d713e577b7e8b2eb612756e0ece0759a3dad08c47f90b3fdaeb39e7d62b58"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/2026-12-11/data.xml",
+      "sha256": "2be2145003f12479d7052d374cad630ab759677ebdc42175e0a9792cf982a5c2"
+    },
+    "instrument": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/1236/made/data.xml",
+      "sha256": "1f306d4fab4c0034b7708d5e58a1ebc3c5edc3cb6a94d4c7647440285254c723"
+    },
+    "instrument_changes": {
+      "path": "/changes/affected/uksi/2020/1236/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2020/1236/data.feed?results-count=100",
+          "sha256": "1412b209bb0e411e34e32313ca5d5b005a02e4a0c679c6f06e688e2f506ad3fc",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-12T05:18:44.412195Z",
+          "effect_entries": 0
+        }
+      ],
+      "entry_identity": "atom_id_and_official_effect_uri"
+    },
+    "general_day": "2020-12-01",
+    "rule": {
+      "authority": {
+        "clause": "uksi/2020/1236/regulation/2",
+        "day": "2020-12-01",
+        "included": [
+          "ukpga/2020/17"
+        ],
+        "excluded": [
+          "ukpga/2020/17/schedule/22",
+          "ukpga/2020/17/schedule/26",
+          "ukpga/2020/17/schedule/28"
+        ],
+        "territories": null,
+        "quality": "whole"
+      },
+      "basis": "generalAppointmentWithStatutoryExceptions",
+      "source": "https://www.legislation.gov.uk/uksi/2020/1236/made/data.xml"
+    },
+    "enabling_preamble": "The Secretary of State, in exercise of the powers conferred by section 416(1) of the Sentencing Act 2020 and section 104 of the Deregulation Act 2015, makes the following Regulations.",
+    "original_passages": {
+      "section/416/1": "This Act comes into force on a date specified by the Secretary of State by regulations (referred to in this Act as “the commencement date”).",
+      "section/416/4/a": "section 417 (commencement of amendments of the Code and certain consequential amendments of other Acts),",
+      "section/416/4/b": "section 418 (commencement of certain amendments of the Armed Forces Act 2006),",
+      "section/416/4/c": "subsection (5), and",
+      "section/416/4/d": "subsection (9) (commencement of repeal postponed until repeal of connected provisions comes into force).",
+      "section/416/5/a": "come into force before that date, or",
+      "section/416/5/b": "bring a provision into force before that date.",
+      "section/416/6": "An amendment, repeal or revocation made by Schedule 24 (consequential amendments) has effect in accordance with Part 7 of that Schedule.",
+      "section/416/7": "An amendment, repeal or revocation made by Schedule 25 (armed forces) or Schedule 28 or 29 (repeals and revocations), so far as it has effect— has effect only where the person is convicted of the offence on or after the commencement date.",
+      "section/416/8": "But subsection (7) does not apply to the repeal by Schedule 28 of the following provisions—",
+      "section/416/9": "The repeal in Schedule 28 relating to the Powers of Criminal Courts (Sentencing) Act 2000, so far as it relates to section 159 of that Act (execution of process between England and Wales and Scotland) as it applies to process issued under Schedule 5 to that Act (breach of attendance centre order), comes into force at the same time as the repeal of that Schedule by section 6(1) of the Criminal Justice and Immigration Act 2008.",
+      "section/417/1": "Schedule 22 comes into force in accordance with regulations made by the Secretary of State, subject to the following.",
+      "section/418/1": "Schedule 26 (further amendments of the Armed Forces Act 2006) comes into force as follows."
+    },
+    "dated_passages": {
+      "section/416/1": "This Act comes into force on 1 December 2020 (referred to in this Act as “the commencement date”).",
+      "section/417/9": "Part 6 of Schedule 22 (which makes amendments in consequence of the United Kingdom's withdrawal from the EU) comes into force on IP completion day ...."
+    },
+    "appointment": {
+      "regulation/1": "These Regulations may be cited as the Sentencing Act 2020 (Commencement No. 1) Regulations 2020 and come into force on 1st December 2020.",
+      "regulation/2": "The date specified for the purposes of section 416(1) of the Sentencing Act 2020 is 1st December 2020.",
+      "regulation/4/1": "In subsection (1) of section 2 (application of Code), for “the commencement date” substitute “1 December 2020”.",
+      "regulation/4/5/a": "in subsection (1), for “a date specified by the Secretary of State by regulations” substitute “1 December 2020”;",
+      "regulation/4/6/b": "in subsection (9) omit “or, if later, on the commencement date”."
+    },
+    "feed_records": 1446,
+    "qualified_feed_targets": [
+      "Sch. 28"
+    ]
+  },
+  "application": {
+    "act_passages": {
+      "section/1/1": "Parts 2 to 13 of this Act together make up a code called the “Sentencing Code”.",
+      "section/2/1": "The Sentencing Code does not apply where a person is convicted of an offence before 1 December 2020.",
+      "section/2/2": "Accordingly, any provision that corresponds to a provision of the Sentencing Code continues on and after that date to have effect as regards dealing with a person—",
+      "section/2/2/a": "for an offence of which the person was convicted before that date, and",
+      "section/2/2/b": "in relation to a sentence passed for an offence of which the person was convicted before that date.",
+      "section/2/3": "Where on or after that date a court is dealing with a person in relation to an offence of which the person was convicted before that date and is required to treat the person as just convicted of the offence, the requirement does not mean that subsection (2) no longer applies.",
+      "section/20/1/d": "paragraph 11(2) of Schedule 16 (committal to Crown Court where offender commits further offence during operational period of suspended sentence order),",
+      "schedule/27/paragraph/1": "The substitution of the Sentencing Code for the provisions repealed by this Act does not affect the continuity of the law."
+    },
+    "pre_consolidation": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/9/2026-12-11/data.xml",
+      "sha256": "335c4f7535fc6d520ffc0c7bd05d8cd8e7ddfec495a5429f059d9c11518f9cc9",
+      "passages": {
+        "section/1/2": "Subsection (3) applies if a person is convicted of an offence on or after the consolidation date.",
+        "section/1/3": "Where— the repealed provision has effect as if the transition time had instead fallen before the trigger event occurred.",
+        "section/1/3/a": "the application to the offence of a repealed provision depends on the time at which a particular trigger event occurred in relation to a particular transition time, and",
+        "section/1/3/b": "the transition time fell after the trigger event occurred,",
+        "section/1/4": "Subsection (3) does not operate so far as it would increase— with which the offence is punishable.",
+        "section/1/4/a": "the maximum term of imprisonment or detention, or",
+        "section/1/4/b": "the maximum fine,",
+        "section/1/5/a": "Schedule 1 (exceptions);",
+        "section/1/5/b": "any provision made by regulations made by the Secretary of State for the purpose of securing that subsection (3) does not affect the application of particular repealed provisions.",
+        "section/5/3/a": "come into force immediately before the consolidation date, and"
+      }
+    },
+    "judgment": {
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Jex-Ors-2021-EWCA-Crim-1708.pdf",
+      "file": "R-v-Jex.pdf",
+      "sha256": "c363b58912c7b1df2e03430127e6597b5afee4dd186a87dd5a3e4222114609ef",
+      "neutral_citation": "[2021] EWCA Crim 1708",
+      "paragraphs": [
+        6,
+        25,
+        26,
+        27,
+        28,
+        36,
+        38,
+        39
+      ],
+      "existing_order_conviction_before_cutoff": true,
+      "new_convictions_after_cutoff": true
+    }
+  },
+  "deferred": {
+    "ip_completion": {
+      "url": "https://www.legislation.gov.uk/ukpga/2020/1/2026-12-11/data.xml",
+      "sha256": "9542a339b8c100e9d02c52e4be6b9f5ea61a57c0ef065b8d86550c6e48d5e019",
+      "definition": {
+        "section/39/1": "In this Act— “devolved authority” means— the Scottish Ministers, the Welsh Ministers, or a Northern Ireland department; “EEA EFTA separation agreement” means (as modified from time to time in accordance with any provision of it) the Agreement on arrangements between Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the United Kingdom of Great Britain and Northern Ireland following the withdrawal of the United Kingdom from the European Union, the EEA Agreement and other agreements applicable between the United Kingdom and the EEA EFTA States by virtue of the United Kingdom's membership of the European Union; “enactment” means an enactment whenever passed or made and includes— an enactment contained in any Order in Council, order, rules, regulations, scheme, warrant, byelaw or other instrument made under an Act of Parliament, an enactment contained in any Order in Council made in exercise of Her Majesty's Prerogative, an enactment contained in, or in an instrument made under, an Act of the Scottish Parliament, an enactment contained in, or in an instrument made under, a Measure or Act of the National Assembly for Wales, an enactment contained in, or in an instrument made under, Northern Ireland legislation, an enactment contained in any instrument made by a member of the Scottish Government, the Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Government, a Northern Ireland Minister, the First Minister in Northern Ireland, the deputy First Minister in Northern Ireland or a Northern Ireland department in exercise of prerogative or other executive functions of Her Majesty which are exercisable by such a person on behalf of Her Majesty, an enactment contained in, or in an instrument made under, a Measure of the Church Assembly or of the General Synod of the Church of England, and any retained direct EU legislation; “IP completion day” means 31 December 2020 at 11.00 p.m (and see subsections (2) to (5)); “Minister of the Crown” has the same meaning as in the Ministers of the Crown Act 1975 and also includes the Commissioners for Her Majesty's Revenue and Customs; “modify” includes amend, repeal or revoke (and related expressions are to be read accordingly); “primary legislation” means— an Act of Parliament, an Act of the Scottish Parliament, a Measure or Act of the National Assembly for Wales, or Northern Ireland legislation; “subordinate legislation” means any Order in Council, order, rules, regulations, scheme, warrant, byelaw or other instrument made under any primary legislation; “Swiss citizens' rights agreement” means (as modified from time to time in accordance with any provision of it) the Agreement signed at Bern on 25 February 2019 between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation on citizens' rights following the withdrawal of the United Kingdom from— the European Union, and the free movement of persons agreement, so far as the Agreement operates for the purposes of the case where “specified date” for the purposes of that Agreement has the meaning given in Article 2(b)(ii) of that Agreement; “Windsor Framework” means the part of the withdrawal agreement known as the Windsor Framework by virtue of Joint Declaration No. 1/2023 of 24 March 2023 made between the EU and the United Kingdom in the Joint Committee established by the withdrawal agreement; “withdrawal agreement” means the agreement between the United Kingdom and the EU under Article 50(2) of the Treaty on European Union which sets out the arrangements for the United Kingdom's withdrawal from the EU as modified in relation to the Windsor Framework (and as otherwise modified from time to time in accordance with any provision of that agreement)."
+      },
+      "day": "2020-12-31",
+      "hour": 23
+    },
+    "pre_start_amendments": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/1520/made/data.xml",
+      "sha256": "79d875b30578311060ca70c8b2c672d8183a1c9c3f887d3bd035cdae6d4d4313",
+      "passages": {
+        "regulation/1/1": "These Regulations may be cited as the Taking Account of Convictions (EU Exit) (Amendment) Regulations 2020 and come into force immediately before IP completion day.",
+        "regulation/5/1": "Part 6 of Schedule 22 to the Sentencing Act 2020 (amendments of the Sentencing Code: EU Exit) is amended as follows.",
+        "regulation/5/3": "In paragraph 87—",
+        "regulation/5/3/a": "the existing provision becomes sub-paragraph (1);",
+        "regulation/5/5": "In paragraph 88—",
+        "regulation/5/5/a": "the existing provision becomes sub-paragraph (1);",
+        "regulation/5/7": "In paragraph 89—",
+        "regulation/5/7/a": "the existing provision becomes sub-paragraph (1);",
+        "regulation/5/10": "In paragraph 92—",
+        "regulation/5/10/a": "the existing provision becomes sub-paragraph (1);"
+      },
+      "feed_label_discrepancies": [
+        {
+          "affected_label": "Sch. 22 para. 87(1)",
+          "affected_path": null,
+          "type": "Sch. 22 para. 87 renumbered as Sch. 2 para. 87(1)",
+          "affecting_label": "reg. 5(3)(a)"
+        },
+        {
+          "affected_label": "Sch. 22 para. 88(1)",
+          "affected_path": null,
+          "type": "Sch. 22 para. 88 renumbered as Sch. 2 para. 88(1)",
+          "affecting_label": "reg. 5(5)(a)"
+        },
+        {
+          "affected_label": "Sch. 22 para. 89(1)",
+          "affected_path": null,
+          "type": "Sch. 22 para. 89 renumbered as Sch. 2 para. 89(1)",
+          "affecting_label": "reg. 5(7)(a)"
+        },
+        {
+          "affected_label": "Sch. 22 para. 92(1)",
+          "affected_path": null,
+          "type": "Sch. 22 para. 92 renumbered as Sch. 2 para. 92(1)",
+          "affecting_label": "reg. 5(10)(a)"
+        }
+      ]
+    },
+    "paragraph_24": {
+      "limited_appointment": {
+        "url": "https://www.legislation.gov.uk/uksi/2022/500/made/data.xml",
+        "sha256": "369a34da3ac7c7a20f0bf79bdfeaccad98306a331754a629806fb74a9c86e7d4",
+        "passages": {
+          "regulation/4": "Paragraph 24 of Schedule 22 to the 2020 Act (amendments to the general limit on magistrates’ court’s power to impose imprisonment or detention in a young offender institution) comes into force on 2nd May 2022 but only for the purposes of offences which are triable either way."
+        },
+        "day": "2022-05-02"
+      },
+      "removal": {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/35/enacted/data.xml",
+        "sha256": "eac15dd8fbbdfbdc68fa998d2af821e352bed0b6d287ec12cdc7f20aa479ce94",
+        "passages": {
+          "schedule/2/paragraph/21/a": "omit paragraph 24;"
+        }
+      },
+      "removal_start": {
+        "url": "https://www.legislation.gov.uk/uksi/2022/816/made/data.xml",
+        "sha256": "fc3d195e481daa2c26b69029321b8443b39c694a3a00bf371dbea3d0858a3383",
+        "passages": {
+          "regulation/3": "The following provisions of the 2022 Act come into force on the day after the day on which these Regulations are made—",
+          "regulation/3/d": "paragraphs 16 to 21 of Schedule 2 (criminal procedure: consequential and related amendments), and section 18 (consequential and related amendments) in so far as it relates to those provisions."
+        },
+        "made": "2022-07-13",
+        "making_day_basis": "metadata_and_printed_preliminaries",
+        "day": "2022-07-14"
+      }
+    }
+  },
+  "proof": {
+    "file": "SentencingCommencementCases.lean",
+    "sha256": "b279f2a262b2f4e48173bd7e60e8c7f1052e3cbec35f6811d03d9c0805f80164"
+  },
+  "model": {
+    "file": "UKLaw/Legislation/SentencingCommencement.lean",
+    "sha256": "341713b5d779cc2e1e5848f954c0acc0b8b8599607f09d149b15035667572e11"
+  }
+}

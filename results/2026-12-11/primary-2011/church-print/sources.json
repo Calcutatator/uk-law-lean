@@ -1,0 +1,42 @@
+{
+  "made": {
+    "ukci/2012/1": {
+      "url": "https://www.legislation.gov.uk/ukci/2012/1/made/data.xml",
+      "sha256": "bff75eea98ffd53f9ec6767c0b0cab43da81d03d076bfd086db7ee315892ad49"
+    },
+    "ukci/2011/2": {
+      "url": "https://www.legislation.gov.uk/ukci/2011/2/made/data.xml",
+      "sha256": "382806db52c1429abfac9b7c7037231392b555ee58a86e347f67e490548831ae"
+    },
+    "ukci/2011/1": {
+      "url": "https://www.legislation.gov.uk/ukci/2011/1/made/data.xml",
+      "sha256": "41f1ffcc868478c716ad7086d88ccebdd9362718866a8982825bf65c35f7841c"
+    }
+  },
+  "listings": {
+    "ukci/2012/1": {
+      "url": "https://www.legislation.gov.uk/ukci/2012/1/resources",
+      "sha256": "ba268937a0bf5e370ae34e188160769a288b28181eb2fe9d40c891546c48e039",
+      "sld_pdf_link": "https://www.legislation.gov.uk/ukci/2012/1/sld/made/data.pdf",
+      "separate_original_print_listed": false
+    },
+    "ukci/2011/2": {
+      "url": "https://www.legislation.gov.uk/ukci/2011/2/resources",
+      "sha256": "75ff0d772294ac6c185c718abc57b30df7008aebed6b73bf34a5ddd5f7319622",
+      "sld_pdf_link": "https://www.legislation.gov.uk/ukci/2011/2/sld/made/data.pdf",
+      "separate_original_print_listed": false
+    }
+  },
+  "ukci/2012/1": {
+    "numbered": "This instrument may be cited as the Mission and Pastoral Measure 2011 (Appointed Day) Instrument 2012.",
+    "unnumbered": "This Instrument may be cited as the Ecclesiastical Fees (Amendment) Measure 2011 (Appointed Day No.1) Instrument 2011.",
+    "definition": "In this Instrument \"the Measure\" means the Mission and Pastoral Measure 2011.",
+    "matches": "ukci/2011/1/section/1"
+  },
+  "ukci/2011/2": {
+    "section_2": "The day appointed for the coming into force of the following provisions of the Care of Cathedrals Measure 2011 is 1st September 2011.",
+    "following_element": "SignedSection",
+    "note_only": "(This note is not part of the Instrument)This Instrument brings into force, on 1st September 2011, the whole of the Care of Cathedrals Measure 2011."
+  },
+  "reader_sha256": "cf01e740514b651fb6cdc4438014d24e27b6c3d24b68368240d7ab8e1e06511e"
+}

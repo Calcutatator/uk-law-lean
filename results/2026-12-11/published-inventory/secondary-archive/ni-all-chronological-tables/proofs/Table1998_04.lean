@@ -1,0 +1,88 @@
+import UKLaw.Interpretation.HistoricalRuleTables
+
+open UKLaw.Interpretation.HistoricalRuleTables
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def table : Option (List Entry) := some [
+  ⟨"31", "Prescrip…", false, []⟩,
+  ⟨"310", "Fish Hea…", true, ["- rev. 200…"]⟩,
+  ⟨"311", "Cycle Tr…", true, ["- rev. 200…"]⟩,
+  ⟨"312", "Social S…", false, []⟩,
+  ⟨"313", "Medicine…", false, []⟩,
+  ⟨"314", "Prescrip…", false, []⟩,
+  ⟨"315", "Plant He…", true, ["- rev. 200…"]⟩,
+  ⟨"316", "Pharmace…", false, []⟩,
+  ⟨"317", "Social S…", true, ["- rev. SI …"]⟩,
+  ⟨"318", "Trunk Ro…", false, []⟩,
+  ⟨"319", "Loading …", true, ["- rev. 200…"]⟩,
+  ⟨"32", "Medicine…", false, []⟩,
+  ⟨"320", "Educatio…", true, ["- rev. 200…"]⟩,
+  ⟨"321", "Educatio…", false, []⟩,
+  ⟨"322", "Seeds (F…", true, ["- rev. 199…"]⟩,
+  ⟨"323", "Health a…", false, []⟩,
+  ⟨"324", "Social S…", false, ["Reg. 4 r…", "Reg. 8 r…", "Regs. 9 …", "Reg. 12 …"]⟩,
+  ⟨"325", "Housing …", true, ["- rev. 200…"]⟩,
+  ⟨"326", "Social S…", false, []⟩,
+  ⟨"327", "Social S…", false, ["Reg. 2 r…"]⟩,
+  ⟨"328", "Smoke Co…", false, []⟩,
+  ⟨"329", "Sulphur …", false, ["Reg. 3 a…"]⟩,
+  ⟨"33", "Meadowva…", false, []⟩,
+  ⟨"330", "Births, …", true, ["- rev. 200…"]⟩,
+  ⟨"331", "Animals …", false, []⟩,
+  ⟨"332", "Social S…", true, ["- rev. 199…"]⟩,
+  ⟨"333", "Teachers…", false, ["Regs. re…", "Regs. mo…", "Pt. F su…", "Pt. I in…", "Reg. B1 …", "Reg. B2A…", "Reg. B3 …", "Reg. B4 …", "Reg. B5 …", "Reg. B7 …", "Reg. C1 …", "Reg. C2 …", "Reg. C2A…", "Regs. C3…", "Reg. C5 …", "Reg. C6 …", "Reg. C7 …", "Reg. C8 …", "Reg. C9 …", "Reg. C10…", "Reg. C11…", "Regs. C1…", "Reg. D1 …", "Reg. D2 …", "Reg. D4 …", "Reg. E1 …", "Reg. E1A…", "Reg. E2 …", "Reg. E3 …", "Reg. E4 …", "Reg. E4A…", "Reg. E5 …", "Reg. E5A…", "Reg. E6 …", "Reg. E7 …", "Reg. E8 …", "Reg. E8A…", "Reg. E9 …", "Reg. E11…", "Reg. E13…", "Reg. E14…", "Reg. E15…", "Reg. 15A…", "Reg. E18…", "Reg. E19…", "Reg. E20…", "Reg. E21…", "Reg. E22…", "Reg. E23…", "Reg. E24…", "Reg. E25…", "Reg. E26…", "Reg. E27…", "Reg. E28…", "Reg. E29…", "Reg. E30…", "Reg. E31…", "Reg. E32…", "Reg. E33…", "Reg. E34…", "Reg. EA1…", "Reg. F1 …", "Reg. F1A…", "Reg. F2 …", "Reg. F3 …", "Reg. F4 …", "Reg. F4A…", "Reg. G1 …", "Reg. G2 …", "Reg. G2.…", "Reg. G3 …", "Reg. G3.…", "Reg. G4 …", "Reg. G5 …", "Reg. G6 …", "Reg. G7 …", "Reg. H1 …", "Reg. H2 …", "Reg. H4A…", "Reg. I02…", "Regs. I3…", "Reg. I4A…", "Reg. I5 …", "Reg. I6 …", "Sch. 1 a…", "Sch. 2 a…", "Sch. 2A …", "Sch. 3 r…", "Schs. 3,…", "Sch. 4 r…", "Sch. 5 a…", "Sch. 5 r…", "Sch. 6 r…", "Sch. 6 a…", "Sch. 8 a…", "Sch. 9 a…", "Sch. 10 …", "Sch. 11 …", "Sch. 12 …"]⟩,
+  ⟨"334", "Route B6…", false, []⟩,
+  ⟨"335", "Church S…", true, ["- rev. 200…"]⟩,
+  ⟨"336", "Cycle Tr…", true, ["- rev. 200…"]⟩,
+  ⟨"337", "Local Go…", false, ["- rev. wit…"]⟩,
+  ⟨"338", "Off-Stre…", true, ["- rev. 200…"]⟩,
+  ⟨"339", "One-Way …", false, []⟩,
+  ⟨"34", "Hill Liv…", false, ["- rev. wit…"]⟩,
+  ⟨"340", "Roads (S…", false, ["Sch. rev…", "Sch. am.…"]⟩,
+  ⟨"341", "Route A2…", false, []⟩,
+  ⟨"342", "Back St.…", false, []⟩,
+  ⟨"343", "Medicine…", false, []⟩,
+  ⟨"344", "Roads (S…", false, []⟩,
+  ⟨"345", "Extracti…", true, ["- rev. 201…"]⟩,
+  ⟨"346", "Police (…", false, []⟩,
+  ⟨"347", "Parking …", true, ["- rev. 200…"]⟩,
+  ⟨"348", "Housing …", true, ["- rev. 200…"]⟩,
+  ⟨"349", "Route C6…", false, []⟩,
+  ⟨"35", "Willowva…", false, []⟩,
+  ⟨"350", "Stanley …", false, []⟩,
+  ⟨"351", "Social S…", true, ["- rev. 201…"]⟩,
+  ⟨"352", "Local Go…", false, []⟩,
+  ⟨"353", "Fertilis…", false, []⟩,
+  ⟨"354", "Medicine…", false, []⟩,
+  ⟨"355", "Bus Lane…", true, ["- rev. 200…"]⟩,
+  ⟨"356", "Route C4…", false, []⟩,
+  ⟨"357", "Route U1…", false, []⟩,
+  ⟨"358", "Pneumoco…", false, []⟩,
+  ⟨"359", "Drinking…", true, ["- rev. 200…"]⟩,
+  ⟨"36", "One-way …", false, []⟩,
+  ⟨"360", "Parking …", true, ["- rev. 200…"]⟩,
+  ⟨"361", "Cycle Tr…", true, ["- rev. 200…"]⟩,
+  ⟨"362", "Woodhous…", false, []⟩,
+  ⟨"363", "Motor Ve…", true, ["- rev. 200…"]⟩,
+  ⟨"364", "Motor Ve…", false, []⟩,
+  ⟨"365", "Diseases…", true, ["- rev. 200…"]⟩,
+  ⟨"366", "Sheep an…", false, ["- rev. wit…"]⟩,
+  ⟨"367", "Sheep an…", false, ["- rev. wit…"]⟩,
+  ⟨"368", "Countrys…", false, []⟩,
+  ⟨"369", "Prohibit…", false, []⟩,
+  ⟨"37", "Route A2…", false, []⟩,
+  ⟨"370", "On-Stree…", true, ["- rev. 200…"]⟩,
+  ⟨"371", "Roads (C…", false, ["Sch. 1 r…"]⟩,
+  ⟨"372", "National…", false, []⟩,
+  ⟨"373", "Feeding …", true, ["- rev. 200…"]⟩,
+  ⟨"374", "Weighing…", false, ["Reg. F1 …", "Reg. F6 …", "Reg. F9 …", "Sch. F a…"]⟩,
+  ⟨"375", "Mines (S…", true, ["- rev. 201…"]⟩
+]
+private def catalogueNumbers : List String := ["310", "312", "315", "316", "317", "318", "320", "321", "322", "323", "324", "325", "326", "327", "328", "329", "330", "331", "332", "333", "337", "34", "345", "346", "348", "351", "352", "353", "358", "359", "363", "364", "365", "366", "367", "368", "372", "373", "374", "375"]
+
+example : strictlyIncreasing ((table.getD []).map Entry.number) = true ∧
+    strictlyIncreasing catalogueNumbers = true := by decide +kernel
+
+example : orderedReadings table catalogueNumbers = [.revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded] := by decide +kernel

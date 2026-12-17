@@ -1,0 +1,215 @@
+{
+  "as_of": "2026-12-11",
+  "act": {
+    "original": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/27/enacted/data.xml",
+      "sha256": "765f271ccd5b01b18e2b28478ca548fb097b888e302130ed05d7beb1676144a8"
+    },
+    "dated": {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/27/2026-12-11/data.xml",
+      "sha256": "9e56010983e9f397a06b7d937981556bb78468ce5839923fa667597b4357697f"
+    },
+    "assent": "2023-06-29",
+    "terms": {
+      "section/1/1": "In the British Nationality Act 1981, after section 50A insert—",
+      "section/1/2": "The provision inserted by subsection (1) is treated as always having had effect.",
+      "section/2/1": "This Act extends to England and Wales, Scotland, Northern Ireland, the Channel Islands, the Isle of Man, and the British overseas territories.",
+      "section/2/2": "This Act may be cited as the British Nationality (Regularisation of Past Practice) Act 2023."
+    },
+    "commencement_effects": [
+      {
+        "type": "coming into force",
+        "attributes": {
+          "Created": "2023-07-20T15:27:41Z",
+          "AffectingNumber": "27",
+          "EffectId": "key-81178c931cfd871fc4299bdf7cdb6413",
+          "Type": "coming into force",
+          "RequiresApplied": "true",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "AffectingYear": "2023",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-81178c931cfd871fc4299bdf7cdb6413",
+          "AffectedExtent": "E+W+S+N.I.",
+          "AffectedYear": "2023",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2023/27",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2023/27",
+          "Applied": "true",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "AffectedProvisions": "s. 1",
+          "Row": "1",
+          "AffectedNumber": "27"
+        },
+        "id": "key-81178c931cfd871fc4299bdf7cdb6413",
+        "affected_act": "ukpga/2023/27",
+        "affecting_act": "ukpga/2023/27",
+        "affected_label": "s. 1",
+        "affecting_label": "",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 1",
+            "path": "ukpga/2023/27/section/1",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-1",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2023/27/section/1"
+            }
+          }
+        ],
+        "affecting_refs": [],
+        "affected_path": "ukpga/2023/27/section/1",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2023-06-29",
+              "Qualification": "wholly in force"
+            },
+            "day": "2023-06-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "recordedWholeByDay",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      },
+      {
+        "type": "coming into force",
+        "attributes": {
+          "AffectedNumber": "27",
+          "AffectedYear": "2023",
+          "Applied": "true",
+          "AffectingYear": "2023",
+          "AffectingClass": "UnitedKingdomPublicGeneralAct",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-b6ad2447721570cf5cbac419c39d8c4c",
+          "AffectedClass": "UnitedKingdomPublicGeneralAct",
+          "EffectId": "key-b6ad2447721570cf5cbac419c39d8c4c",
+          "AffectedURI": "http://www.legislation.gov.uk/id/ukpga/2023/27",
+          "Type": "coming into force",
+          "Created": "2023-07-20T15:27:41Z",
+          "AffectedExtent": "E+W+S+N.I.",
+          "AffectedProvisions": "s. 2",
+          "Row": "2",
+          "AffectingNumber": "27",
+          "RequiresApplied": "true",
+          "AffectingURI": "http://www.legislation.gov.uk/id/ukpga/2023/27"
+        },
+        "id": "key-b6ad2447721570cf5cbac419c39d8c4c",
+        "affected_act": "ukpga/2023/27",
+        "affecting_act": "ukpga/2023/27",
+        "affected_label": "s. 2",
+        "affecting_label": "",
+        "affected_refs": [
+          {
+            "tag": "Section",
+            "text": "s. 2",
+            "path": "ukpga/2023/27/section/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "section-2",
+              "URI": "http://www.legislation.gov.uk/id/ukpga/2023/27/section/2"
+            }
+          }
+        ],
+        "affecting_refs": [],
+        "affected_path": "ukpga/2023/27/section/2",
+        "affecting_path": null,
+        "savings": [],
+        "commencement_authority_refs": [],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2023-06-29",
+              "Qualification": "wholly in force"
+            },
+            "day": "2023-06-29",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": false,
+            "result": "recordedWholeByDay",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      }
+    ]
+  },
+  "inserted_section": {
+    "source": {
+      "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/50B/2026-12-11/data.xml",
+      "sha256": "dc47fc6c10788b2f859449efd3b8729da9062339df212cc8d36c01070e0f33fe"
+    },
+    "terms": {
+      "section/50B/1": "A person exercising a freedom of movement right at any time falling within the remedial period is treated for the purposes of this Act as not subject at that time under the immigration laws to any restriction on the period for which they may remain in the United Kingdom.",
+      "section/50B/2": "In this section— “freedom of movement right” means— a right to reside in Great Britain and Northern Ireland that arises under or by virtue of— section 2(1) or (2) of the European Communities Act 1972, or any other enactment so far as passed or made, or operating, for a purpose mentioned in section 2(2)(a) or (b) of that Act, or a right to reside in any of the Islands that is conferred by reference to, or that otherwise corresponds to or is similar to, a right within paragraph (a); “the remedial period” means— where the freedom of movement right is a right to reside in Great Britain and Northern Ireland, the period beginning with 1 January 1983 and ending with 1 October 2000; where the freedom of movement right is a right to reside in the Bailiwick of Guernsey, the period beginning with 1 August 1993 and ending with 30 September 2004; where the freedom of movement right is a right to reside in the Bailiwick of Jersey, the period beginning with 1 January 1983 and ending with 8 February 2004; where the freedom of movement right is a right to reside in the Isle of Man, the period beginning with 1 October 1994 and ending with 1 October 2000."
+    },
+    "periods": {
+      "greatBritainOrNorthernIreland": [
+        "1983-01-01",
+        "2000-10-01"
+      ],
+      "guernsey": [
+        "1993-08-01",
+        "2004-09-30"
+      ],
+      "jersey": [
+        "1983-01-01",
+        "2004-02-08"
+      ],
+      "isleOfMan": [
+        "1994-10-01",
+        "2000-10-01"
+      ]
+    }
+  },
+  "birth_route": {
+    "source": {
+      "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/1/2026-12-11/data.xml",
+      "sha256": "d47490bad05a3fddf9f5c5b957c142f3630668d6bb2d5dc89f0d6937e0d7940c"
+    },
+    "terms": {
+      "section/1/1": "A person born in the United Kingdom after commencement , or in a qualifying territory on or after the appointed day, shall be a British citizen if at the time of the birth his father or mother is—",
+      "section/1/1/a": "a British citizen; or",
+      "section/1/1/b": "settled in the United Kingdom or that territory."
+    },
+    "start": "1983-01-01",
+    "order": {
+      "url": "https://www.legislation.gov.uk/uksi/1982/933/made/data.xml",
+      "sha256": "79b1cf6af6493003dc7265fff4135329a8cd45a660b30efaa13518432c0a4a12"
+    }
+  },
+  "settlement": {
+    "source": {
+      "url": "https://www.legislation.gov.uk/ukpga/1981/61/section/50/2026-12-11/data.xml",
+      "sha256": "132bc763568c8d563b41c12b7ea5286403bae149ba6e22e2a1ac3ecc550c9113"
+    },
+    "terms": {
+      "section/50/2": "Subject to subsection (3), references in this Act to a person being settled in the United Kingdom or in a British overseas territory are references to his being ordinarily resident in the United Kingdom or, as the case may be, in that territory without being subject under the immigration laws to any restriction on the period for which he may remain.",
+      "section/50/3": "Subject to subsection (4), a person is not to be regarded for the purposes of this Act—",
+      "section/50/3/a": "as having been settled in the United Kingdom at any time when he was entitled to an exemption under section 8(3) or (4)(b) or (c) of the Immigration Act 1971 or, unless the order under section 8(2) of that Act conferring the exemption in question provides otherwise, to an exemption under the said section 8(2), or to any corresponding exemption under the former immigration laws; or",
+      "section/50/4": "A person to whom a child is born in the United Kingdom after commencement is to be regarded for the purposes of section 1(1) as being settled in the United Kingdom at the time of the birth if— but this subsection shall not apply if at the time of the birth the child’s father or mother is a person on whom any immunity from jurisdiction is conferred by or under the Diplomatic Privileges Act 1964.",
+      "section/50/4/a": "he would fall to be so regarded but for his being at that time entitled to an exemption under section 8(3) of the Immigration Act 1971; and",
+      "section/50/4/b": "immediately before he became entitled to that exemption he was settled in the United Kingdom; and",
+      "section/50/4/c": "he was ordinarily resident in the United Kingdom from the time when he became entitled to that exemption to the time of the birth;"
+    }
+  },
+  "roehrig": {
+    "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/240/data.xml",
+    "sha256": "df27434378c6ffd242495fc292c88e1294bfea9126ccb1a96e08cf52529135af",
+    "citation": "[2024] EWCA Civ 240",
+    "decided": "2024-03-12",
+    "birth_in_uk": "2000-10-20",
+    "facts": "The facts are uncontroversial. The appellant was born in the United Kingdom (“UK”) on 20 October 2000. His mother (“AM”) was a French national who entered the UK in June 1995 in exercise of her rights as a ‘worker’ under relevant European Union (“EU”) law and has lived in the UK ever since, subsequently acquiring British citizenship in 2011. (In this judgment I adopt Eyre J’s deliberate reference to the term EU, albeit that EEC, EC or EEA may be more appropriate acronyms dependent upon timescale.) At the time of the appellant’s birth, AM was a “qualified person” (see below) and ordinarily resident in the UK.",
+    "disposition": "appeal dismissed"
+  },
+  "model_sha256": "c3a1f8068dcb984e21b4420f5135bcd3c853c0af14c290bce14a813cb681be94",
+  "proof_sha256": "5cbc2c51f0ad59e5249a5640b3ab49ebc6cbd91b5c28c77d7b7ed472900c7b3d",
+  "parser_sha256": "262676a01e09786a32efc6800b9270338427a38a8fc132fb6de6bc55a1f151d6"
+}

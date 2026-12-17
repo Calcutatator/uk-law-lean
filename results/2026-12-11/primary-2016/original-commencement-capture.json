@@ -1,0 +1,4241 @@
+{
+  "year": 2016,
+  "audit_date": "2026-12-11",
+  "catalogue_sha256": "de27cbdee281880cadfca65a50feb1f6f883dfd0b13670f8fc5a131eebbb7fa1",
+  "acts": {
+    "anaw/2016/1": {
+      "title": "Renting Homes (Wales) Act 2016 / Deddf Rhentu Cartrefi (Cymru) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/1/enacted/data.xml",
+        "sha256": "1868d2a0e7c8d1b04fffa0926f85da8a1882c3a17c4efaece5ccbfcf62052997"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/1/data.feed",
+        "total_reported": 1168,
+        "unique_entries": 1168,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100",
+            "sha256": "65ba8c16eb202c8317388bdf675306e526cad65efacef8b361dc71556d747ec8",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:20:40.947924Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "d8b8a7411ebbba5092907dc0dc6af3bd3122827e06732c1fcd95c623169d5a5c",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:20:45.638391Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "0c355fd174fce0e1b3f21a6138f17f6f919558ec09a15d6e9d3aed5316eb75a7",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:20:51.324864Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "21b6fb68ca293b2b2fbd7019e4c19169efb352e6e74aa55573eafb73c6144c3c",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:20:55.780644Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "829e0ec61fe1e8ab910cfa718db270900014dcdbc719c5ca64cf7d85de3e4094",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:00.73068Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "da6a94de61c385532d3ff84d83b1edf550cb6dd756c7ddeb431822cb7e05ff78",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:05.98325Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "ea72a26b69e330438ac3408023bd3711ca26584e3b6194189f1592b476ed29bc",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:10.87786Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "2107323a9f7be8f89944d8f9cf1cb78841fbb2cd807e5c0acc3a519267deedfa",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:15.862014Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "c1c2ae6fbc634aa529c1e0f4824546ed856fa9db79896030070eb9cf93e9843a",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:20.852453Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "3fe648cfd32f8ff0c4c0129cc198c98461cfae4039e8691f15e5be1a718ec4d4",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:25.978915Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "366f30c4fef9598c9da47e1749766cbd3981cd26601ba5741146911adbafc0a6",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:30.87576Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/1/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "9a364d89e976e0df7dd9228d1c7e5fd55c17268444cc9d1563945c215ca9c97f",
+            "start": 1101,
+            "entries": 68,
+            "updated": "2026-12-12T07:21:35.94678Z",
+            "effect_entries": 68
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/1/2026-12-11/data.xml",
+        "sha256": "53771efcb533e21273a95c2e147063bd6c58327538ea08003789b36ab53fde63"
+      }
+    },
+    "anaw/2016/2": {
+      "title": "Regulation and Inspection of Social Care (Wales) Act 2016 / Deddf Rheoleiddio ac Arolygu Gofal Cymdeithasol (Cymru) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/2/enacted/data.xml",
+        "sha256": "983a68b61475a042198c5d43072b0adf6edd683b11010ca269548a0d5a4dbf23"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/2/data.feed",
+        "total_reported": 844,
+        "unique_entries": 844,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100",
+            "sha256": "f03269fc454c7e5e46c64ec3c84ab90a6d50733aef1ec1ed00dfdf11eddc00c5",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:40.937872Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "9d39e50809475dd6ce2607c657482d866ee1e1417622a59430d4be2c9820cbea",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:45.886871Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "d5ac94dc5c58f71f665140da243d52860b2da6782a1745be6529a124a4cd5a56",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:50.923053Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "eba0dff93c5fbb839c24488c6ba81995b206b4b329e05b9224fcc0151c7e04c6",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:21:55.999103Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "2da1cb90d068cec11d5477145404f36d16b119d84be7b8544b68fc2b406bf588",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:01.114769Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "cf271730a397e9c3cd782f35a5fc48b2731b2f2eb724d38a34eb8f8fc6560ae7",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:11.216156Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "d05445e2d26d06b37282a109921bdecc3d23310cdff3d8c493325023c40b81b4",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:21.097447Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "dda842fc2b08165711100698add3ab2031f1833b414a2229b4ffd74b3192ecf1",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:26.219249Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/2/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "1d231678b4f3350c044017c0ad79ec42623f6b96bbafc79768524a4e8734e34d",
+            "start": 801,
+            "entries": 44,
+            "updated": "2026-12-12T07:22:31.339329Z",
+            "effect_entries": 44
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/2/2026-12-11/data.xml",
+        "sha256": "99845a79cd329ad972b0126f946d0e0f958c6da8026accb0c4f301ebac15ae98"
+      }
+    },
+    "anaw/2016/3": {
+      "title": "Environment (Wales) Act 2016 / Deddf yr Amgylchedd (Cymru) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/3/enacted/data.xml",
+        "sha256": "7d489a42f2eb41701e365a4fc53fac769e07e3bc928ac4e53893128c81a92c7a"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/3/data.feed",
+        "total_reported": 202,
+        "unique_entries": 202,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/3/data.feed?results-count=100",
+            "sha256": "c2c10739bab950865741e5993ecc1bc3086a2936d67e45061f0922cef68eec60",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:36.435475Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/3/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "218b3c4c8a8b61c631f4cfa7f9102907d575e2c82342890e51c7bd10094872ee",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:22:41.288456Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/3/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "060dfdfd985dbf1df160dd68ca71d9a9219a7fe06b198c7f819cef4de160c5c1",
+            "start": 201,
+            "entries": 2,
+            "updated": "2026-12-12T07:22:46.179805Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/3/2026-12-11/data.xml",
+        "sha256": "a2025984fa6f40546fd7b26633facb99973adf1401a957c6227bb3672c240c1a"
+      }
+    },
+    "anaw/2016/4": {
+      "title": "Historic Environment (Wales) Act 2016 (repealed) / Deddf yr Amgylchedd Hanesyddol (Cymru) 2016 (diddymwyd)",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/4/enacted/data.xml",
+        "sha256": "db26b7bb884390dfb3af072691c502a8d41e9c59eeb928c8a03ab40f35be87c4"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/4/data.feed",
+        "total_reported": 62,
+        "unique_entries": 62,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/4/data.feed?results-count=100",
+            "sha256": "d949c0c0f019a1e1007a249fea9aa2dcd280edbf4a8032b31dbc9329c3eb73b5",
+            "start": 1,
+            "entries": 62,
+            "updated": "2026-12-12T07:22:51.20056Z",
+            "effect_entries": 62
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/4/2026-12-11/data.xml",
+        "sha256": "7854d96c9daef0ec24102d173bbfe08ca5a301c49506248cbe9a091a5a1414a5"
+      }
+    },
+    "anaw/2016/5": {
+      "title": "Nurse Staffing Levels (Wales) Act 2016 / Deddf Lefelau Staff Nyrsio (Cymru) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/5/enacted/data.xml",
+        "sha256": "b7575ffbf58701a3d80b419db9fa030fb5f9b7c471eeb444d628d7dee91276c7"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/5/data.feed",
+        "total_reported": 7,
+        "unique_entries": 7,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/5/data.feed?results-count=100",
+            "sha256": "437afec7f65bb80dbe222d448603f5e0b0c9987d7f1fff6a507ccdbd63370e46",
+            "start": 1,
+            "entries": 7,
+            "updated": "2026-12-12T07:23:01.220663Z",
+            "effect_entries": 7
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/5/2026-12-11/data.xml",
+        "sha256": "a815ad999b02daf13d324260ed34a512fb3d025339dd1954b7ed7dc3a28d793d"
+      }
+    },
+    "anaw/2016/6": {
+      "title": "Tax Collection and Management (Wales) Act 2016 / Deddf Casglu a Rheoli Trethi (Cymru) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/6/enacted/data.xml",
+        "sha256": "49b7c4810277612c8dad91c2a9f13c5bbd78f5f0e9159c319e6beb07c119d8f7"
+      },
+      "effects": {
+        "path": "/changes/affected/anaw/2016/6/data.feed",
+        "total_reported": 769,
+        "unique_entries": 769,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100",
+            "sha256": "40986c485b2117a09066221283314026f689e4964e01f7f2f58f7100065e54e3",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:06.418819Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "bbd1123f5ee16683925d8f96c49e1d6a0e9ba904de0358088800cc1ef424f877",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:11.428023Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "7ac8d0817dd117fb7ef43478e4584def92468603069aedcd8e109c8085dc80af",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:16.334111Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "f8dea449960b28551ebedb21427cb74b37eb117d5f23c198c0957ac9d7aa52f0",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:21.364881Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "65c264bd4fbc45d303645a23d90f60cbb6f0b762c5afdb11a4b9b3bbc1b3bdcd",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:26.350875Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "10ab237382593e25e826120d65d7fd66fae3c07c0a760a81c2eddcbfd78f9b68",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:31.365466Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "358abe0794de8b96525bf69971c18c4c36c64ce11f75ba1fe506a8b20c758c3b",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:36.856775Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/anaw/2016/6/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "c1eb83dd64e69a7851ad8d330fbcb6163871a5beb6773531d193a2139230fd1a",
+            "start": 701,
+            "entries": 69,
+            "updated": "2026-12-12T07:23:44.826692Z",
+            "effect_entries": 69
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/anaw/2016/6/2026-12-11/data.xml",
+        "sha256": "5d815c53995fb0ffa9f0189521420fe35e31b3bea167f7bc35868e395aa4c0a3"
+      }
+    },
+    "asp/2016/1": {
+      "title": "Criminal Justice (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/1/enacted/data.xml",
+        "sha256": "193ac827e5cd442360933b5652dac48e68322a3bcad58e5ff4d69810d59eaa50"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/1/data.feed",
+        "total_reported": 273,
+        "unique_entries": 273,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/1/data.feed?results-count=100",
+            "sha256": "a89540f6d50e53d8e765f496d48c9f38437ea3291188fe63c36a5b132370059b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:46.437468Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/1/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "bf6c6e26eb0a98cdd053e95f2d631631e356854aa1d15aec5985bfc25008dae5",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:23:51.507459Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/1/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "e968fa8cd82ab01afba21dba31c8b9324d9b95395b2bcc1abd22fbab1f5fae63",
+            "start": 201,
+            "entries": 73,
+            "updated": "2026-12-12T07:23:56.426915Z",
+            "effect_entries": 73
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/1/2026-12-11/data.xml",
+        "sha256": "cc1f4112e4c4b333a252dc207db9a58dc783891e8b38ef90c8cae92210272b24"
+      }
+    },
+    "asp/2016/2": {
+      "title": "Inquiries into Fatal Accidents and Sudden Deaths etc. (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/2/enacted/data.xml",
+        "sha256": "07bbcd68a958d0efcb95b087b08bae6cb57d297017b66485682ae61c1634d068"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/2/data.feed",
+        "total_reported": 69,
+        "unique_entries": 69,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/2/data.feed?results-count=100",
+            "sha256": "b8656fed50afc1043922df9da4263fc8319bb64d638548aee49a8908f5b3a0f0",
+            "start": 1,
+            "entries": 69,
+            "updated": "2026-12-12T07:24:01.421381Z",
+            "effect_entries": 69
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/2/2026-12-11/data.xml",
+        "sha256": "fd4dcb0eb863bad044e953917aeac4ea687d8a106bb92d9a2380baf5da39049f"
+      }
+    },
+    "asp/2016/3": {
+      "title": "Smoking Prohibition (Children in Motor Vehicles) (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/3/enacted/data.xml",
+        "sha256": "874b9c6d00e5dc031f582876762caeb03a5e0b48ff259a44ec461cc9d788ae28"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/3/data.feed",
+        "total_reported": 13,
+        "unique_entries": 13,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/3/data.feed?results-count=100",
+            "sha256": "3958fe6ef413bb562f991f209aab2dd1476bf0febe0d09b1a392d3c6e5029fdc",
+            "start": 1,
+            "entries": 13,
+            "updated": "2026-12-12T07:24:06.531136Z",
+            "effect_entries": 13
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/3/2026-12-11/data.xml",
+        "sha256": "017b43f8efde4c2d1a6c3ddbc626988773ca63d78aa86c52226d8f246e5dba0d"
+      }
+    },
+    "asp/2016/4": {
+      "title": "Interests of Members of the Scottish Parliament (Amendment) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/4/enacted/data.xml",
+        "sha256": "49483dff91459b952a20c538a67184ad4caa02228626f224b282c740e8bf9b1e"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/4/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/4/data.feed?results-count=100",
+            "sha256": "48584384bbea115b399da1e7c6c977d0fcd69cf4149af4f850e8c77f82e9363b",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:24:11.728893Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/4/2026-12-11/data.xml",
+        "sha256": "3b4f658e0568e39ab59fabb3ed446fa4a7b604b03c4b0c489c123ec69bad7425"
+      }
+    },
+    "asp/2016/5": {
+      "title": "Apologies (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/5/enacted/data.xml",
+        "sha256": "d5fc7c374273264a92c086f87ebf0349e1e9c8336074029f9143b2e5bf8b5a1f"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/5/data.feed",
+        "total_reported": 10,
+        "unique_entries": 10,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/5/data.feed?results-count=100",
+            "sha256": "c24e4e3571ce27df9aa95e498229e838e6777ccd3cf7be97c068c86ba59f8ae7",
+            "start": 1,
+            "entries": 10,
+            "updated": "2026-12-12T07:24:16.480809Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/5/2026-12-11/data.xml",
+        "sha256": "b0be8babd178291bfffa49d9b825de86394f5d3ec07ee9d8032ac707821b7b8c"
+      }
+    },
+    "asp/2016/6": {
+      "title": "National Galleries of Scotland Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/6/enacted/data.xml",
+        "sha256": "d11238f9a3addc1e3127c297b6da4730f7aa1a776e6d365110ca7998b6bb35e8"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/6/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/6/data.feed?results-count=100",
+            "sha256": "11a8671901334c32c8b42c7d53cce68da606d2b85453380d80bc2f924b79ca54",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:24:21.479431Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/6/2026-12-11/data.xml",
+        "sha256": "70b217f4cb7d7ad86a0bd9f86a08eccd41e94d0804963bdaeae7e8892936ce2c"
+      }
+    },
+    "asp/2016/7": {
+      "title": "Succession (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/7/enacted/data.xml",
+        "sha256": "a3703366208ac43fcbdf1f6a49b66c612d71784a51d25ca7372b20ab37f957c9"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/7/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/7/data.feed?results-count=100",
+            "sha256": "e0f0a92eb855ee5d9f41894d155288d78a00ea5f10f91dc236631f654d759c21",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T07:24:26.493825Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/7/2026-12-11/data.xml",
+        "sha256": "75c00d281af6b0ac984b82a1e65f3411db41a1d571ece6506e348dd2bd8c9a0a"
+      }
+    },
+    "asp/2016/8": {
+      "title": "Education (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/8/enacted/data.xml",
+        "sha256": "3f5aaa2f1bab32d87e4340e216b896e7880a10cfce8d816d53936d70eae567e8"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/8/data.feed",
+        "total_reported": 172,
+        "unique_entries": 172,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/8/data.feed?results-count=100",
+            "sha256": "89beb0dc3c99e11974357badeb097c07c040a3cd7fc355d824064d00f7456cad",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:24:31.498231Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/8/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "b39369b3a4274b32dae2e40a564946d240c75d75646844f4de221986c81b0cee",
+            "start": 101,
+            "entries": 72,
+            "updated": "2026-12-12T07:24:36.555363Z",
+            "effect_entries": 72
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/8/2026-12-11/data.xml",
+        "sha256": "8486f964783d3e481da999b210734cc387d7c55048229756ebd77b385103592a"
+      }
+    },
+    "asp/2016/9": {
+      "title": "Carers (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/9/enacted/data.xml",
+        "sha256": "02e76dd487ea524ab985a52155acec2ff48ac95227ea0e9fd856b767668198bc"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/9/data.feed",
+        "total_reported": 115,
+        "unique_entries": 115,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/9/data.feed?results-count=100",
+            "sha256": "4eab6c402496918439fe07e741f005c1974664736b30ce3dccf9388a99a1f4d5",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:24:41.504171Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/9/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "fa773ccc54906aedac05ed29d95cb28655b2f6583e20471906a9d38f10418495",
+            "start": 101,
+            "entries": 15,
+            "updated": "2026-12-12T07:24:46.521227Z",
+            "effect_entries": 15
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/9/2026-12-11/data.xml",
+        "sha256": "11d188c0661011156c37dcae9625ac1e821279ee8a31237e33dc877675ec6a8b"
+      }
+    },
+    "asp/2016/10": {
+      "title": "Community Justice (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/10/enacted/data.xml",
+        "sha256": "0058511dd4b6ce659b833f0563054e526f826cc55905d8084395778b03e0544b"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/10/data.feed",
+        "total_reported": 71,
+        "unique_entries": 71,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/10/data.feed?results-count=100",
+            "sha256": "d679d7597ba74ec61883768c3268673a3870ca52b226296fcd3fab0e80a1f810",
+            "start": 1,
+            "entries": 71,
+            "updated": "2026-12-12T07:24:51.53954Z",
+            "effect_entries": 71
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/10/2026-12-11/data.xml",
+        "sha256": "c02276e5ec12202f7a0e3bf593cbf8d26f97565f33c6b8cd5dacedef1d477457"
+      }
+    },
+    "asp/2016/11": {
+      "title": "Land and Buildings Transaction Tax (Amendment) (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/11/enacted/data.xml",
+        "sha256": "d27bf9a172da388ad560dbac59ed5d8f334c79c52d1abe45b510431e909bb65a"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/11/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/11/data.feed?results-count=100",
+            "sha256": "da7ae35c6671f3e59c67e0d5cdc6c6c77d528655620640ef15d8278b1a4ca0a8",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:24:56.561391Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/11/2026-12-11/data.xml",
+        "sha256": "f2c9634756ff8d677f437d44a9828211369b25e009fafa3d85b3e6db0f9d5f50"
+      }
+    },
+    "asp/2016/12": {
+      "title": "Budget (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/12/enacted/data.xml",
+        "sha256": "a0a9d78da9af317ead1f68241751d76041a17b7f64ee400684d136725e120ddd"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/12/data.feed",
+        "total_reported": 74,
+        "unique_entries": 74,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/12/data.feed?results-count=100",
+            "sha256": "f39076419cbfcd91ecb4ff9a0cebe82bafa92dd88eb99182e25c81d02ce9760d",
+            "start": 1,
+            "entries": 74,
+            "updated": "2026-12-12T07:25:01.615388Z",
+            "effect_entries": 74
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/12/2026-12-11/data.xml",
+        "sha256": "897ad238ce323d299977cf1540da1b4fbb5216c5701d2c5f19ff0ca4f70d6a40"
+      }
+    },
+    "asp/2016/13": {
+      "title": "Scottish Elections (Dates) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/13/enacted/data.xml",
+        "sha256": "1ae109e7224c8d4a3b34be8bced4893a12c6ea50e31eea77512e5188d3a4ea84"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/13/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/13/data.feed?results-count=100",
+            "sha256": "0222da1a582870d9b885df8e37245706b0cff66d245779d1f9e0ca8ca4570381",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T07:25:06.555003Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/13/2026-12-11/data.xml",
+        "sha256": "f2a70feb5a650c350a40f23cfb792ac0283f03222ddfed7b1157d5a0189e3ea0"
+      }
+    },
+    "asp/2016/14": {
+      "title": "Health (Tobacco, Nicotine etc. and Care) (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/14/enacted/data.xml",
+        "sha256": "e4b55ba61538a159ad803d75e78528c87681aeeabeda637057f9dce9671967a7"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/14/data.feed",
+        "total_reported": 50,
+        "unique_entries": 50,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/14/data.feed?results-count=100",
+            "sha256": "15c8d2e428fc182a20ae51a5db8a425d1e62f1b6d8104f3e52e2331298c80ef1",
+            "start": 1,
+            "entries": 50,
+            "updated": "2026-12-12T07:25:11.567449Z",
+            "effect_entries": 50
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/14/2026-12-11/data.xml",
+        "sha256": "f1f4cc24f0d1c7fdde395fcb6c2d23649ed308d8278381bf500889876faa9eaa"
+      }
+    },
+    "asp/2016/15": {
+      "title": "Higher Education Governance (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/15/enacted/data.xml",
+        "sha256": "357b9f4d46c377fc1dbd95f7a5ecf8c3cb3b36565a433c969b930bd8d81c5582"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/15/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/15/data.feed?results-count=100",
+            "sha256": "fc66e41186fe0fc1ef745676567c2d60292d8223d375b37687ff1db18376e73c",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T07:25:32.649185Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/15/2026-12-11/data.xml",
+        "sha256": "785a45c5be13936774bbdef6ae26d42f26ea59eb5900bf57fd81df03159d063b"
+      }
+    },
+    "asp/2016/16": {
+      "title": "Lobbying (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/16/enacted/data.xml",
+        "sha256": "322e495bedfd07784d21394494de86a7430b3d88eb0b29d205f96e064dff17da"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/16/data.feed",
+        "total_reported": 84,
+        "unique_entries": 84,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/16/data.feed?results-count=100",
+            "sha256": "4088d8f1f1c658f553c396497af448f4b27ac5c3ddbcae1ce91621359d608a37",
+            "start": 1,
+            "entries": 84,
+            "updated": "2026-12-12T07:25:37.643988Z",
+            "effect_entries": 84
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/16/2026-12-11/data.xml",
+        "sha256": "6f489e9f95fd39ca0e52d81f8604e8eb2613a4e45d355df274ebbabc37581e73"
+      }
+    },
+    "asp/2016/17": {
+      "title": "Scottish Fiscal Commission Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/17/enacted/data.xml",
+        "sha256": "d803f1210e26db2808ec8cb8be1aaa6aa7d61182f08b1eb4fe1e4c441103e075"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/17/data.feed",
+        "total_reported": 46,
+        "unique_entries": 46,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/17/data.feed?results-count=100",
+            "sha256": "e83863f8980bbc7c41a1e097f769eba8305fc77733b5afdd81d3ce8d6869b104",
+            "start": 1,
+            "entries": 46,
+            "updated": "2026-12-12T07:25:42.654402Z",
+            "effect_entries": 46
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/17/2026-12-11/data.xml",
+        "sha256": "2bc325c95c1d992f641247ae5960f6d6fc68833c7a7d1effd8bcef947c033b7a"
+      }
+    },
+    "asp/2016/18": {
+      "title": "Land Reform (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/18/enacted/data.xml",
+        "sha256": "64ac43762f22b2c5ea37edb27aeec60b1af2b622a162ac70930a4134a1c7d298"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/18/data.feed",
+        "total_reported": 230,
+        "unique_entries": 230,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/18/data.feed?results-count=100",
+            "sha256": "fbe4c059bff3bde6ff0ef193661ef4ce90cd6a35d7e23631c177fbf7cbccaf8f",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:25:48.238758Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/18/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "042091a31e42e24f61430d21aea0fbba150cad2d8493d968843742f098be8b3a",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:25:57.834121Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/18/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "65dfffa07ddaae2e751d798b031e3e2e1f2444aa7f5642b2661f7d37ad263df2",
+            "start": 201,
+            "entries": 30,
+            "updated": "2026-12-12T07:26:07.668566Z",
+            "effect_entries": 30
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/18/2026-12-11/data.xml",
+        "sha256": "a268eaac07eb0a23ee0c0c8bb33355a94951c49c5eb1ebc6b489801131b29cff"
+      }
+    },
+    "asp/2016/19": {
+      "title": "Private Housing (Tenancies) (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/19/enacted/data.xml",
+        "sha256": "ee705b0877c2aa9e234655d34e5b1cddeaed1a438231e3c620bf053cca2c77aa"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/19/data.feed",
+        "total_reported": 396,
+        "unique_entries": 396,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/19/data.feed?results-count=100",
+            "sha256": "9f908bbb8ee58960b3e64efcc1a083f8f7b4ea525047ecfd189d3b9c1003a86b",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:26:17.858292Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/19/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "82eb2204061b9695b97fc62c895ca6ddc13b632d2984e2611831222a4c7f6ec0",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:26:27.98748Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/19/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "70920cdcd7c243f9e87fb240e188c155560be8043222d9af66b253c9c8bad05d",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:26:37.697622Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/19/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "2c8ea237cdfbdeab2edb8c8e04987a955cefda124d80fa0f644e8642b5af99fa",
+            "start": 301,
+            "entries": 96,
+            "updated": "2026-12-12T07:26:47.745461Z",
+            "effect_entries": 96
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/19/2026-12-11/data.xml",
+        "sha256": "507bbfb49338299f76897593239d690450847b6716fe5ca48bfa15cf7a8dcc65"
+      }
+    },
+    "asp/2016/20": {
+      "title": "Burial and Cremation (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/20/enacted/data.xml",
+        "sha256": "29980b173d91c421c5c2bc0f75fd783c33a6fcbadd0ea4653ed7d0935174d831"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/20/data.feed",
+        "total_reported": 187,
+        "unique_entries": 187,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/20/data.feed?results-count=100",
+            "sha256": "22a17e9bed7f2422e7ba1f99d778ef46e9621dbb6baf8699c4c40fc8a1a8c212",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:26:57.816502Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/20/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "f66b8271ec0b7ff521acdc5e1cdd0128da8c8939c6aaaed71694ff96ed646db9",
+            "start": 101,
+            "entries": 87,
+            "updated": "2026-12-12T07:27:07.770201Z",
+            "effect_entries": 87
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/20/2026-12-11/data.xml",
+        "sha256": "7b3549df7245a9e42a6d8d6b7ca14af384b034527f044efa4cd2f580c496b1f7"
+      }
+    },
+    "asp/2016/21": {
+      "title": "Bankruptcy (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/21/enacted/data.xml",
+        "sha256": "3a5dbab7e32b10f59ad6f85bdb2de66ce7d5f9dfa9f0b2ff26005f41f2f581c4"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/21/data.feed",
+        "total_reported": 629,
+        "unique_entries": 629,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100",
+            "sha256": "b7472d1812f0fab5be8f4ae3876a71649ceafcd0e5c179e17aaddb5696a6cb50",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:27:17.766524Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "6aed23beda1d905f72f142e28fa900e0f41f41c834cb8bfda15fe3b69631ef13",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:27:27.773711Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "117a6afa821c6c8d7bfce56a77e7acafe55603bab8a1bd304f75f9c764215d52",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:27:37.808322Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "4fd91538b78ee971629055c7d1267c7447752336035951bc611fcaee7caa70ac",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:27:47.827188Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "9adff547ba3fdee1f62c8ad4111cda876da9e70f68deea1429526d7c94e7f92f",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:27:57.849365Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "d596f18dc04437c5f22a07f0bf128216afeb49a1faea6facc93ca12ef603c1c7",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:28:07.829392Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/21/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "67116c4dad6f7ed22fd7b2546a041257e904bb9ee409312200125ee261f6ca6a",
+            "start": 601,
+            "entries": 29,
+            "updated": "2026-12-12T07:28:17.858234Z",
+            "effect_entries": 29
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/21/2026-12-11/data.xml",
+        "sha256": "0d737e30aebd86af291d56907c629fe4289ac9b2ce3321713ef91c4ff4ea40fb"
+      }
+    },
+    "asp/2016/22": {
+      "title": "Abusive Behaviour and Sexual Harm (Scotland) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/asp/2016/22/enacted/data.xml",
+        "sha256": "b49450473a192554a4e4fc0b9d761a720e8f9c6a69cc653f9bd8e8d9ef720a69"
+      },
+      "effects": {
+        "path": "/changes/affected/asp/2016/22/data.feed",
+        "total_reported": 64,
+        "unique_entries": 64,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/asp/2016/22/data.feed?results-count=100",
+            "sha256": "46e8e9f725c7eee368eb6c02de7febd9218d744fe6e21881d0219ed979aa2eb3",
+            "start": 1,
+            "entries": 64,
+            "updated": "2026-12-12T07:28:28.418112Z",
+            "effect_entries": 64
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/asp/2016/22/2026-12-11/data.xml",
+        "sha256": "1fc82e18b52cd2bc3844698b4b05747ddbb502f197ba2f72057666e85d44b737"
+      }
+    },
+    "nia/2016/1": {
+      "title": "Pension Schemes Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/1/enacted/data.xml",
+        "sha256": "e6d598a2dcecff18a006ea40053949cfd824b4ef4731567118530d644256c86d"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/1/data.feed",
+        "total_reported": 19,
+        "unique_entries": 19,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/1/data.feed?results-count=100",
+            "sha256": "b19bfa3d88ab3d827b37d47018f732170a4c60836c6445a2b74bc6f13f95498f",
+            "start": 1,
+            "entries": 19,
+            "updated": "2026-12-12T07:28:53.939077Z",
+            "effect_entries": 19
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/1/2026-12-11/data.xml",
+        "sha256": "a248506d666a33ab9e1202931662d901ebf2bf90081a332c5e9279709c6b0771"
+      }
+    },
+    "nia/2016/2": {
+      "title": "Insolvency (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/2/enacted/data.xml",
+        "sha256": "76e3e1947d4fd653ce7653079b506c8b1f4509f61b288458d42c5410b3848e6c"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/2/data.feed",
+        "total_reported": 77,
+        "unique_entries": 77,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/2/data.feed?results-count=100",
+            "sha256": "f6273de579c2e0fb047ed6b8480e167edd443735347a576704f85633b7b68184",
+            "start": 1,
+            "entries": 77,
+            "updated": "2026-12-12T07:29:08.966154Z",
+            "effect_entries": 77
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/2/2026-12-11/data.xml",
+        "sha256": "121b8a6edc8da9a6016f1835f37d88e09b40d6e85e8ebc7bc344f5770bf17460"
+      }
+    },
+    "nia/2016/3": {
+      "title": "Food Hygiene Rating Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/3/enacted/data.xml",
+        "sha256": "d1d222b00808fbd87ce8a3319e12dcd694c2557b1f477199034f19bdb19eca13"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/3/data.feed",
+        "total_reported": 35,
+        "unique_entries": 35,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/3/data.feed?results-count=100",
+            "sha256": "e6765f282901ef4d9cf51350e33d2171226bfa0ba7387cfe99bb6a381b1ba7be",
+            "start": 1,
+            "entries": 35,
+            "updated": "2026-12-12T07:29:18.975131Z",
+            "effect_entries": 35
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/3/2026-12-11/data.xml",
+        "sha256": "b9f287bc6a078921da40bf258c2e417371fc0684074c9a6924608564df9acda5"
+      }
+    },
+    "nia/2016/4": {
+      "title": "Public Services Ombudsman Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/4/enacted/data.xml",
+        "sha256": "f0b503595f79874b79965a2554e684779bab548b2373bab1dd633270e13eccfc"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/4/data.feed",
+        "total_reported": 55,
+        "unique_entries": 55,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/4/data.feed?results-count=100",
+            "sha256": "65f1141d1e705724705b84501b33d2288cecb53c895b759ff21a8497cf7b3b00",
+            "start": 1,
+            "entries": 55,
+            "updated": "2026-12-12T07:29:28.997105Z",
+            "effect_entries": 55
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/4/2026-12-11/data.xml",
+        "sha256": "e7e49e97931507bed1293c1a01fcebb8da20e76a0d6aa00f2a811215e9b97e7d"
+      }
+    },
+    "nia/2016/5": {
+      "title": "Departments Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/5/enacted/data.xml",
+        "sha256": "24593510869b47cff3171a198e61f9832b01969e92d6f18642ccd103595078bd"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/5/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/5/data.feed?results-count=100",
+            "sha256": "46075915805c73fcaaaafeaebbd651abf09707b34e33dc5f16ac9b4744c3bcb4",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T07:29:38.999698Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/5/2026-12-11/data.xml",
+        "sha256": "2cad31243616b5d8f822ce39d1d97d394591e7359357f32c402279c1eec5dc06"
+      }
+    },
+    "nia/2016/6": {
+      "title": "Rates (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/6/enacted/data.xml",
+        "sha256": "72afd0c87d69f8ee557c5a4b84df7f5f110f531e7878314218de32fac4567ceb"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/6/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/6/data.feed?results-count=100",
+            "sha256": "cbfd2a0e59b97a1cb154a0f04491b342c49eed16ac3eaf2c16488ec8991c5a2a",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T07:29:44.021158Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/6/2026-12-11/data.xml",
+        "sha256": "9c1fe8f06ad2aa4fbfc56d41e4508220a03a63f7443296a2970aa34765ee26db"
+      }
+    },
+    "nia/2016/7": {
+      "title": "Water and Sewerage Services Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/7/enacted/data.xml",
+        "sha256": "74761acead20f515a254392a0460aada240bab8ccf426b6aa87216a361d65424"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/7/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/7/data.feed?results-count=100",
+            "sha256": "1573d86b8ab9b488455cf95a730bebd8afdbf5402943fe35274cd9f321b5d05a",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:29:54.019448Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/7/2026-12-11/data.xml",
+        "sha256": "fdc7e40d796f9c9eec7c32dca92d34ac1cdbfc5c425370b685dbc8da131825fa"
+      }
+    },
+    "nia/2016/8": {
+      "title": "Special Educational Needs and Disability Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/8/enacted/data.xml",
+        "sha256": "96fa411695e661d6261dcb9755519633ccfc99d7dbe5debfb847ef45bc7d4661"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/8/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/8/data.feed?results-count=100",
+            "sha256": "69b2acd78133553d484856efcaff69a9211762b7739a131e81f941cbd505e894",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T07:30:04.088344Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/8/2026-12-11/data.xml",
+        "sha256": "958b82bdee253e8ead7688ae8c212ce940259e9d404d9956fa5b9ad21e068110"
+      }
+    },
+    "nia/2016/9": {
+      "title": "Budget Act (Northern Ireland) 2016 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/9/enacted/data.xml",
+        "sha256": "5d238254a386a02482d2b3814acb67a5917ad9af7d8b8c4f05495affd22ef01a"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/9/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/9/data.feed?results-count=100",
+            "sha256": "98c044cb314631b6b8dee50c8ca327490903feb687a8fe9454a9965cd4a7742e",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T07:30:40.1152Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/9/2026-12-11/data.xml",
+        "sha256": "87d7acd92c3f1c0e7e31d5991d14c354bccb3da86535669b228467aa3ea306a0"
+      }
+    },
+    "nia/2016/10": {
+      "title": "Assembly and Executive Reform (Assembly Opposition) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/10/enacted/data.xml",
+        "sha256": "8f2f9e4ba68182d7d1d1772b1c7346a8ce03cbf067ea6744b17b73cccfec4671"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/10/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/10/data.feed?results-count=100",
+            "sha256": "52c2637ea58222137b1bb2b3708dd4c307bbe1b30d7f5dcfa17fa52918b8b892",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:30:55.142453Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/10/2026-12-11/data.xml",
+        "sha256": "7d2f374d6500595aa1f3e04266db83d964857b349eb2c10cefdb7f3596849e59"
+      }
+    },
+    "nia/2016/11": {
+      "title": "Road Traffic (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/11/enacted/data.xml",
+        "sha256": "e4f6f64bd0ad23e1e98ccda0deb9f547d6bc2fe7b946d6299eba737a2ea907e0"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/11/data.feed",
+        "total_reported": 32,
+        "unique_entries": 32,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/11/data.feed?results-count=100",
+            "sha256": "63f716646005ddbabdfe82e1efff6cfe4f367fb222a353a06cd747003f2c06d7",
+            "start": 1,
+            "entries": 32,
+            "updated": "2026-12-12T07:31:20.16109Z",
+            "effect_entries": 32
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/11/2026-12-11/data.xml",
+        "sha256": "eda77b034f183b5fea2568c0474b5fc52788388cfb27a962d21b2318d5b55642"
+      }
+    },
+    "nia/2016/12": {
+      "title": "Health and Social Care (Control of Data Processing) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/12/enacted/data.xml",
+        "sha256": "5236421cc2230ad4dc3298abf9c1f0f3f07b00a0cd786198541c98c6bd05bc0a"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/12/data.feed",
+        "total_reported": 3,
+        "unique_entries": 3,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/12/data.feed?results-count=100",
+            "sha256": "407481eb4209c0cea5e7a859c6d2df0531f73dd55abc60b0530e3fe730526072",
+            "start": 1,
+            "entries": 3,
+            "updated": "2026-12-12T07:31:30.173431Z",
+            "effect_entries": 3
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/12/2026-12-11/data.xml",
+        "sha256": "73c0c34ce41bf601e594e985c931859675bf8a7c778c4106428bcd8b08ef113b"
+      }
+    },
+    "nia/2016/13": {
+      "title": "Environmental Better Regulation Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/13/enacted/data.xml",
+        "sha256": "e6cb4f99a58b4078b8d432757d8cdc163a915dd4324193ec6576fab3d2b9b685"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/13/data.feed",
+        "total_reported": 16,
+        "unique_entries": 16,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/13/data.feed?results-count=100",
+            "sha256": "3995c4ee438c3d2e045998a3d647903b1c6ae7f44467ee6531dbf50788498a3f",
+            "start": 1,
+            "entries": 16,
+            "updated": "2026-12-12T07:31:40.201203Z",
+            "effect_entries": 16
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/13/2026-12-11/data.xml",
+        "sha256": "30526aeb2676db2cadc22d8f87fceae76bf874742907c470d9ec7cc5ee6368e6"
+      }
+    },
+    "nia/2016/14": {
+      "title": "Legal Complaints and Regulation Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/14/enacted/data.xml",
+        "sha256": "56431d0aac317fb56509c8012f630baaa87492b3b36997a66bd9c6c527c84f30"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/14/data.feed",
+        "total_reported": 96,
+        "unique_entries": 96,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/14/data.feed?results-count=100",
+            "sha256": "94a11a4020203c8ed32788891b3c86d585d66e1d7fa1010522f01582e9a3705e",
+            "start": 1,
+            "entries": 96,
+            "updated": "2026-12-12T07:31:50.669389Z",
+            "effect_entries": 96
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/14/2026-12-11/data.xml",
+        "sha256": "a5ed3ff6daf5491106c2f696b01f0f303ca211da7ebe2f5b17d5d59456320fa0"
+      }
+    },
+    "nia/2016/15": {
+      "title": "Employment Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/15/enacted/data.xml",
+        "sha256": "e72ddd37d4c89dff179d8d0f79af9f954e05e83950a75f2d9cde6f2ecb434b86"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/15/data.feed",
+        "total_reported": 83,
+        "unique_entries": 83,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/15/data.feed?results-count=100",
+            "sha256": "569d85207948c1d71d1047290079226586df9d6e2bbbe8ebb2cf1b1b83720b53",
+            "start": 1,
+            "entries": 83,
+            "updated": "2026-12-12T07:32:00.296218Z",
+            "effect_entries": 83
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/15/2026-12-11/data.xml",
+        "sha256": "1b440bdac85f3d389cdce732f10897f6d51ba5b711d2465d2d86e98c573a4f95"
+      }
+    },
+    "nia/2016/16": {
+      "title": "Credit Unions and Co-operative and Community Benefit Societies Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/16/enacted/data.xml",
+        "sha256": "b664a1fbfb42875089465ca4373abac27a1ea7df1ab0d1f65fda15c6283ecba9"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/16/data.feed",
+        "total_reported": 29,
+        "unique_entries": 29,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/16/data.feed?results-count=100",
+            "sha256": "b9c530a37c902a9012689e50890a7f722807352c9a693eb58c0f7b84e6479a00",
+            "start": 1,
+            "entries": 29,
+            "updated": "2026-12-12T07:32:10.29723Z",
+            "effect_entries": 29
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/16/2026-12-11/data.xml",
+        "sha256": "f0db48f99cb4b77c209ba6c6e814510446ad0add54caad1d8b417d92b3dad138"
+      }
+    },
+    "nia/2016/17": {
+      "title": "Housing (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/17/enacted/data.xml",
+        "sha256": "6364d7ca0b9ce3ddc630161b61f76a6ec44f468f4b18b137e86d8e61b4236f23"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/17/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/17/data.feed?results-count=100",
+            "sha256": "dbf9d0bc75fc1992fe0865df0adbf4a6968d741ff5fb870092e0c979988f6c53",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T07:32:20.435907Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/17/2026-12-11/data.xml",
+        "sha256": "74c969bf1a9f725f7c75b00c54c94db3e9cdc18930ac9c21183af97fc34ab8d0"
+      }
+    },
+    "nia/2016/18": {
+      "title": "Mental Capacity Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/18/enacted/data.xml",
+        "sha256": "696908893168ceddcdf82bcb6cbf467bbb718cabe69c7d239ce5d9d108262f59"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/18/data.feed",
+        "total_reported": 223,
+        "unique_entries": 223,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/18/data.feed?results-count=100",
+            "sha256": "7696a4915e0f21d4be9eb6cfa8d9d822b56769b8a93384549532c63ba22a7d97",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:32:25.476802Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/18/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "c6ac5851d150b7b0836d029e72aa40cb48a5051f225374961a7d2ab66942c8fc",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:32:40.588952Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/18/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "d4734dd5a0d5a21cdde49cacb3b127374b09aaf18dbc1b05c4c23a733fde995a",
+            "start": 201,
+            "entries": 23,
+            "updated": "2026-12-12T07:32:50.820852Z",
+            "effect_entries": 23
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/18/2026-12-11/data.xml",
+        "sha256": "5c2aa3529414b57d21ce68c34dfdd230b8afcc00656464ba5d14dd054f71e8b5"
+      }
+    },
+    "nia/2016/19": {
+      "title": "Rural Needs Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/19/enacted/data.xml",
+        "sha256": "83c52bb872047360aa39c4865b5e4133c99f5168edacd5e2e15565be99d668d2"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/19/data.feed",
+        "total_reported": 11,
+        "unique_entries": 11,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/19/data.feed?results-count=100",
+            "sha256": "5d53024c3e2fc22cd45dd1554e4cb06b45d5491c4fabb0409360694cd6a5fd02",
+            "start": 1,
+            "entries": 11,
+            "updated": "2026-12-12T07:33:01.437412Z",
+            "effect_entries": 11
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/19/2026-12-11/data.xml",
+        "sha256": "5a45bbbbcc5e98b549e28d9e0e210dde82b8524a96d6e721147c314468f1fc48"
+      }
+    },
+    "nia/2016/20": {
+      "title": "Shared Education Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/20/enacted/data.xml",
+        "sha256": "80e7173a0fe45727ba82f0dfd60650767a3548a106267549b60f9289db7d1db4"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/20/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/20/data.feed?results-count=100",
+            "sha256": "e572df2be1558d93b0183ae8f2173f78340e02b3ebb02d6807f1e2a178f65d98",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:33:10.772319Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/20/2026-12-11/data.xml",
+        "sha256": "7aa97c049c4cd9df214e8b648f76b34f64b406cf525623d61c05e2c951e3daf4"
+      }
+    },
+    "nia/2016/21": {
+      "title": "Justice Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/21/enacted/data.xml",
+        "sha256": "e937772f3080b1a75050764087d1b9b2b31b8e386c6fe50c275790e778416615"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/21/data.feed",
+        "total_reported": 112,
+        "unique_entries": 112,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/21/data.feed?results-count=100",
+            "sha256": "6ce35c9a461072acaa3e14dc44cfe05a28281e58ed477ef002e426e1e1c9e8d8",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:33:20.86049Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/21/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "dca4cf70c971ae5405163e5cf3d4348b9afbad3ef341f120cbcba3d21d9b310e",
+            "start": 101,
+            "entries": 12,
+            "updated": "2026-12-12T07:33:30.60921Z",
+            "effect_entries": 12
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/21/2026-12-11/data.xml",
+        "sha256": "a68a7f120baf6f866fdbc7875f70cc27a9381a5b617aecb594add0ea72301a52"
+      }
+    },
+    "nia/2016/22": {
+      "title": "Houses in Multiple Occupation Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/22/enacted/data.xml",
+        "sha256": "a421368febbfd84c69f090e26e1dcb26d1dedfaf0431dee4de55b7e67c3dae8d"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/22/data.feed",
+        "total_reported": 149,
+        "unique_entries": 149,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/22/data.feed?results-count=100",
+            "sha256": "a6dc8562889482ef4d8c2229a55ebe426fc543b12508e3406ac9161b49041f40",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:33:40.683082Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/22/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "4d2ad444b161c7bf2b7f9930f05a9d8a2b70aa9b8b4cb765c1a36d773b607d70",
+            "start": 101,
+            "entries": 49,
+            "updated": "2026-12-12T07:33:45.62054Z",
+            "effect_entries": 49
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/22/2026-12-11/data.xml",
+        "sha256": "d084a23f05ef7ceb0374f5604594ebf96c17c86754e40c0820e5e938993d2f42"
+      }
+    },
+    "nia/2016/23": {
+      "title": "Health and Personal Social Services (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/23/enacted/data.xml",
+        "sha256": "d151aad742cd4c329f2492a9d24f6109c21031c133e88bf603e7efe630f4f28c"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/23/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/23/data.feed?results-count=100",
+            "sha256": "6fe7f58c3bc5842cd0ab14468592295326922f6cc0aed61f217996861e15ef2d",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T07:34:00.717701Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/23/2026-12-11/data.xml",
+        "sha256": "4cfb95bed73d33e56a4e7110000db59c87a551b3fceac204140347c51a960199"
+      }
+    },
+    "nia/2016/24": {
+      "title": "Licensing Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/24/enacted/data.xml",
+        "sha256": "2f1d77465c9621011e313f5b530f7295d25b1e53b13286b6bad28d7c8a650750"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/24/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/24/data.feed?results-count=100",
+            "sha256": "b438060088281b27f0c85e040c3bc3fc6d8d133a9f1acb6c0d59706d5a172850",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:34:15.687943Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/24/2026-12-11/data.xml",
+        "sha256": "e1e9a1822fc2506c189217afdc014d95b0ac6074b657256165225a50329aff8f"
+      }
+    },
+    "nia/2016/25": {
+      "title": "Addressing Bullying in Schools Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/25/enacted/data.xml",
+        "sha256": "38ed341995c16359aa99a5f501bdbcf6e26f858741d400f3340f49045f20d232"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/25/data.feed",
+        "total_reported": 4,
+        "unique_entries": 4,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/25/data.feed?results-count=100",
+            "sha256": "688ced5e3aede67f0586f75f113e2de1452db09d3078cb3a9ff9eefedbc24db2",
+            "start": 1,
+            "entries": 4,
+            "updated": "2026-12-12T07:34:30.707345Z",
+            "effect_entries": 4
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/25/2026-12-11/data.xml",
+        "sha256": "23c552149de5a837f94ca9a222af8225f39fe2d07138e569d7f5deb699019049"
+      }
+    },
+    "nia/2016/26": {
+      "title": "Health (Miscellaneous Provisions) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/26/enacted/data.xml",
+        "sha256": "ceae60d1005b7c5dcaf53f23bae5530b9ab0929cca15adbcebf58ccc35d66511"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/26/data.feed",
+        "total_reported": 32,
+        "unique_entries": 32,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/26/data.feed?results-count=100",
+            "sha256": "36fcca91da22a9546b10a98a597b1d0db40b164a8c6ddb16439cec51c3e7a83c",
+            "start": 1,
+            "entries": 32,
+            "updated": "2026-12-12T07:34:45.725338Z",
+            "effect_entries": 32
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/26/2026-12-11/data.xml",
+        "sha256": "b804038fab99aa395c6ee4bf8eb71b3d1b5bb41337651d89984fbf431bdd45db"
+      }
+    },
+    "nia/2016/27": {
+      "title": "Fisheries Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/27/enacted/data.xml",
+        "sha256": "a6caee55ee77cabd564bda43592429bb1df97809decddbe3e715314203be4b46"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/27/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/27/data.feed?results-count=100",
+            "sha256": "b52a8230e68f0d09d67ae3cec3ee0628990e08ac5f2ee971230d021fab962e42",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:35:10.7801Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/27/2026-12-11/data.xml",
+        "sha256": "9efa6b2c143b46c6d868ab0b6d11ae2e3170b44eae95ecf2a070fe8c2fbdd254"
+      }
+    },
+    "nia/2016/28": {
+      "title": "Land Acquisition and Compensation (Amendment) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/28/enacted/data.xml",
+        "sha256": "599bebf58fa16da8599e19e665f66f629334ed15ff2a65e19a398eaba8fdb395"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/28/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/28/data.feed?results-count=100",
+            "sha256": "d5aea521428da5bef7649c703bbdecfc7855fc20eb28add86d2c09865376092e",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:35:25.907569Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/28/2026-12-11/data.xml",
+        "sha256": "3629fdd7ee01f521077deac7b0dba619621420993141013da822082758ed99df"
+      }
+    },
+    "nia/2016/29": {
+      "title": "Assembly Members (Reduction of Numbers) Act (Northern Ireland) 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/29/enacted/data.xml",
+        "sha256": "ecf77486ef55c3a9eec72b221107ce70a27f475d00586f42ef29bca30b23c64e"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/29/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/29/data.feed?results-count=100",
+            "sha256": "a71ed4d1c5246c2e59cf2b09c2a9c17469a969684135ea6deb0bf2448d0a5a88",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:35:35.820568Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/29/2026-12-11/data.xml",
+        "sha256": "36fcce5b86e2a77a63789133cd4d5240fcfbe84dce82c15a5d9fe369452b7687"
+      }
+    },
+    "nia/2016/30": {
+      "title": "Budget (No. 2) Act (Northern Ireland) 2016 (repealed)",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/nia/2016/30/enacted/data.xml",
+        "sha256": "ac484e888667d7740058a6f3e960e0bf5d6673906043dcc19d2c2403747750d6"
+      },
+      "effects": {
+        "path": "/changes/affected/nia/2016/30/data.feed",
+        "total_reported": 1,
+        "unique_entries": 1,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/nia/2016/30/data.feed?results-count=100",
+            "sha256": "eab28220fff85223d0af2be70ca58959ee85a2c4419aa45721de273e547945bb",
+            "start": 1,
+            "entries": 1,
+            "updated": "2026-12-12T07:30:30.12279Z",
+            "effect_entries": 1
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/nia/2016/30/2026-12-11/data.xml",
+        "sha256": "f02af1044b442f1dfd33b63b86b2469673a49ef6d56d2f879041b9b9fb22bdbc"
+      }
+    },
+    "ukcm/2016/1": {
+      "title": "Safeguarding and Clergy Discipline Measure 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2016/1/enacted/data.xml",
+        "sha256": "1a9a6e46829b455aa08a0f7e8e32224d290afd83fc674d1c1f59c57be4317935"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2016/1/data.feed",
+        "total_reported": 22,
+        "unique_entries": 22,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2016/1/data.feed?results-count=100",
+            "sha256": "94767e745d7f014c33d7b262905e1be74b1be780efd0f5340827300c8c6bf36c",
+            "start": 1,
+            "entries": 22,
+            "updated": "2026-12-12T07:35:45.838138Z",
+            "effect_entries": 22
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2016/1/2026-12-11/data.xml",
+        "sha256": "328e7df8b286781fc070cc393578f3a775ab42eb60f307feb1fdad17d1bb5a18"
+      }
+    },
+    "ukcm/2016/2": {
+      "title": "Diocesan Stipends Funds (Amendment) Measure 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukcm/2016/2/enacted/data.xml",
+        "sha256": "8522f63ce6e3c35d736cbd6301fc3137402b13ca9767a7136842948132a13d09"
+      },
+      "effects": {
+        "path": "/changes/affected/ukcm/2016/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukcm/2016/2/data.feed?results-count=100",
+            "sha256": "639e2a236462a9c196444f588ddee5375e73fbfdb1eb43df4a4d48da3242af58",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:35:55.831346Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukcm/2016/2/2026-12-11/data.xml",
+        "sha256": "0013ff96f70a9bf8b74f04b3aefa69a552dd078aa546d2beff52f8efcd014197"
+      }
+    },
+    "ukla/2016/1": {
+      "title": "Transport for London Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2016/1/enacted/data.xml",
+        "sha256": "058295a7bedd22208ce1cf6f2b3444011a504d59b2e8aa991d8a33f7f7979585"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2016/1/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2016/1/data.feed?results-count=100",
+            "sha256": "37fe56391cb47a1b43144054544b960baac6aa2615381b4c71d811bc05360bd5",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:36:08.055954Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2016/1/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "ukla/2016/2": {
+      "title": "Haberdashers' Aske's Charity Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukla/2016/2/enacted/data.xml",
+        "sha256": "4b3a8dcf2ff5e32237c5eec972f2f9f0d4dc7590ae33da9a54cbe32bd2e73c87"
+      },
+      "effects": {
+        "path": "/changes/affected/ukla/2016/2/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukla/2016/2/data.feed?results-count=100",
+            "sha256": "c3e39e7c7cad858ef2878b53c11102a8dcf914063932cb6e8206bc6058a55f77",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:36:15.901399Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukla/2016/2/2026-12-11/data.xml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "ukpga/2016/1": {
+      "title": "Cities and Local Government Devolution Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/1/enacted/data.xml",
+        "sha256": "de9d6be0179f7ef65ee1ab650e76687ab036e55202066ec5713bfcad2621147c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/1/data.feed",
+        "total_reported": 34,
+        "unique_entries": 34,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/1/data.feed?results-count=100",
+            "sha256": "8b70a82020f4d9a4d565b49199ff3a4613b47397104cc22162d898931d8f89f0",
+            "start": 1,
+            "entries": 34,
+            "updated": "2026-12-12T07:36:31.386216Z",
+            "effect_entries": 34
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/1/2026-12-11/data.xml",
+        "sha256": "aa65fc6e3e1618c95f1aade0aadf41cc2358e6196e3cdd1005e22b1b192fd014"
+      }
+    },
+    "ukpga/2016/2": {
+      "title": "Psychoactive Substances Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/2/enacted/data.xml",
+        "sha256": "90686c0a6b386ef585a1c3fd5ecc7f5a9db1bd2452f2e5e921f1d1c24525665e"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/2/data.feed",
+        "total_reported": 136,
+        "unique_entries": 136,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/2/data.feed?results-count=100",
+            "sha256": "3360e45230a2cdc932dfcdbf0db91988639c26f1aaa3c63276c19c140b75ad56",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:36:40.962451Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/2/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3f1eb6356b50ffea515afc8cec7cb6be9990cde22d0c3b3c069e32e50f814d28",
+            "start": 101,
+            "entries": 36,
+            "updated": "2026-12-12T07:36:51.020945Z",
+            "effect_entries": 36
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/2/2026-12-11/data.xml",
+        "sha256": "f1b67b4ab9587da89576d1d90b29c7b1239d4d2416bd21ceb9358c006e0f077b"
+      }
+    },
+    "ukpga/2016/3": {
+      "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/3/enacted/data.xml",
+        "sha256": "9a0e905f71450077095500177d63123deaadd4052de7be12a9f739d5065c9cba"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/3/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/3/data.feed?results-count=100",
+            "sha256": "408058c79d3315c8f0a9c357266332240f878d1920b564524665dd4658aecdc5",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:37:01.02881Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/3/2026-12-11/data.xml",
+        "sha256": "ca19fcbd70605e727012fa3b82973819e614a6201727b76a7ba54a80260a8088"
+      }
+    },
+    "ukpga/2016/4": {
+      "title": "Charities (Protection and Social Investment) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/4/enacted/data.xml",
+        "sha256": "faf49afd1404fa681555d2784cf429ca8396da723bdba4a60d9b6e7f71a57815"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/4/data.feed",
+        "total_reported": 26,
+        "unique_entries": 26,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/4/data.feed?results-count=100",
+            "sha256": "27d229c2b456a385db5f7f11ebe94c7179ba1f0661f2b1e719b37b1b759e3dcf",
+            "start": 1,
+            "entries": 26,
+            "updated": "2026-12-12T07:37:11.906556Z",
+            "effect_entries": 26
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/4/2026-12-11/data.xml",
+        "sha256": "dca7a2c75b3566d9cc983a41777d32b0712cecb7b7079447829ef76602ee1849"
+      }
+    },
+    "ukpga/2016/5": {
+      "title": "Childcare Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/5/enacted/data.xml",
+        "sha256": "d565b227e12c0170790bc668d5ec59a1ac68cc0621c8e89f15e3d3de4920b4d3"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/5/data.feed",
+        "total_reported": 9,
+        "unique_entries": 9,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/5/data.feed?results-count=100",
+            "sha256": "911c7dc60ef8ec67c2f681f2e2dd4ea527e14921bf568f69531adf89ffe83fb0",
+            "start": 1,
+            "entries": 9,
+            "updated": "2026-12-12T07:37:21.022099Z",
+            "effect_entries": 9
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/5/2026-12-11/data.xml",
+        "sha256": "803b42358c44043fb40b96cedbc8c09eae11bfea9ecd140f916c4af06f4d04e3"
+      }
+    },
+    "ukpga/2016/6": {
+      "title": "Education and Adoption Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/6/enacted/data.xml",
+        "sha256": "5e13798bc363a02e3582bd90804bf6272b3158fc33a0d0eba34ce2ff2653972c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/6/data.feed",
+        "total_reported": 20,
+        "unique_entries": 20,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/6/data.feed?results-count=100",
+            "sha256": "e55e746b1e166ad4101c368624fd0e41dcacf1c4303dfaa740f21e2540a6359b",
+            "start": 1,
+            "entries": 20,
+            "updated": "2026-12-12T07:37:31.041711Z",
+            "effect_entries": 20
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/6/2026-12-11/data.xml",
+        "sha256": "7b75f65d38183c71bf8abe1a4c936ce66f17651ab688c304aff84121e97baa6c"
+      }
+    },
+    "ukpga/2016/7": {
+      "title": "Welfare Reform and Work Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/7/enacted/data.xml",
+        "sha256": "8412ed7c15c686a6f9e23540b1934f7640ccc6ae9747e69a72a49aeba61012f4"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/7/data.feed",
+        "total_reported": 52,
+        "unique_entries": 52,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/7/data.feed?results-count=100",
+            "sha256": "08bd654da5573435878e270201fdadd81050da373dde601eb11955f3267dd103",
+            "start": 1,
+            "entries": 52,
+            "updated": "2026-12-12T07:37:41.083584Z",
+            "effect_entries": 52
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/7/2026-12-11/data.xml",
+        "sha256": "228f251adc2f80961b325851e1a0cf9d82d8b37c02dbc124dd9ccd188797f429"
+      }
+    },
+    "ukpga/2016/8": {
+      "title": "Riot Compensation Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/8/enacted/data.xml",
+        "sha256": "d1042f42d44c7e9effa344b932c699a18fbd3febd7989505099d5355ad351d0d"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/8/data.feed",
+        "total_reported": 15,
+        "unique_entries": 15,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/8/data.feed?results-count=100",
+            "sha256": "cfb81495693743be1c3c61f7dcf43bf20202906ff856e8e1cbab5a874f787f1d",
+            "start": 1,
+            "entries": 15,
+            "updated": "2026-12-12T07:37:51.075982Z",
+            "effect_entries": 15
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/8/2026-12-11/data.xml",
+        "sha256": "0fdf313a55892a8a3aa36d4ab4571c8cc96a45a7eb124435076c33893f1fcd89"
+      }
+    },
+    "ukpga/2016/9": {
+      "title": "Access to Medical Treatments (Innovation) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/9/enacted/data.xml",
+        "sha256": "334e2cf5d003b29e9fb9e408beba2c745c5d2d700591caff1f9c690a4b9f9b89"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/9/data.feed",
+        "total_reported": 8,
+        "unique_entries": 8,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/9/data.feed?results-count=100",
+            "sha256": "7b12fa3d2c6e19737d7be0389d8ed18bf7721dd3c96116afb7f573539ce930d3",
+            "start": 1,
+            "entries": 8,
+            "updated": "2026-12-12T07:38:01.140386Z",
+            "effect_entries": 8
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/9/2026-12-11/data.xml",
+        "sha256": "06ea715bd8e0075dde93b436618d76eeceb85f9dda69c329fd01939b958b7279"
+      }
+    },
+    "ukpga/2016/10": {
+      "title": "NHS (Charitable Trusts Etc) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/10/enacted/data.xml",
+        "sha256": "534f7deb384d4c59ed04de1dbd09cda23644e2867100346e912ed9e57c28784f"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/10/data.feed",
+        "total_reported": 25,
+        "unique_entries": 25,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/10/data.feed?results-count=100",
+            "sha256": "598205d27abe8f4e3c6baaa5ec498b96d3beafcc0b669d71a98a4db90aa76b3c",
+            "start": 1,
+            "entries": 25,
+            "updated": "2026-12-12T07:38:11.102172Z",
+            "effect_entries": 25
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/10/2026-12-11/data.xml",
+        "sha256": "e04eafcce338f6c78fa9a1a69149def5bc11c65a7aed69a601cc89418295eacc"
+      }
+    },
+    "ukpga/2016/11": {
+      "title": "Scotland Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/11/enacted/data.xml",
+        "sha256": "8e8387fa0a05cec4a5c020de3194e6f87a2d79846d35dce8392b3d99ec1962f8"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/11/data.feed",
+        "total_reported": 77,
+        "unique_entries": 77,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/11/data.feed?results-count=100",
+            "sha256": "9158927ef5dcedaca29bc45fda126e48c7ec4119ba4ca78933edea8a12fdd1da",
+            "start": 1,
+            "entries": 77,
+            "updated": "2026-12-12T07:38:26.131109Z",
+            "effect_entries": 77
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/11/2026-12-11/data.xml",
+        "sha256": "b5a2093ee12913f367e6f2907c797d1f4c6f4e31deb0674b4d44753042eb7277"
+      }
+    },
+    "ukpga/2016/12": {
+      "title": "Enterprise Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/12/enacted/data.xml",
+        "sha256": "d0fa520efe250f664e21f6145be08daf83cf9ec1ab33b996f2ee8e1ba9ec2804"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/12/data.feed",
+        "total_reported": 78,
+        "unique_entries": 78,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/12/data.feed?results-count=100",
+            "sha256": "e33f714fa1c78cabab2cdd15928d33d571fa783ef683afbd82f066c74914c8c7",
+            "start": 1,
+            "entries": 78,
+            "updated": "2026-12-12T07:38:36.180052Z",
+            "effect_entries": 78
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/12/2026-12-11/data.xml",
+        "sha256": "42b0658cee9a3ed94fb860fbe3cb652abb025d00e03b06575be472d75a6d34f6"
+      }
+    },
+    "ukpga/2016/13": {
+      "title": "Northern Ireland (Stormont Agreement and Implementation Plan) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/13/enacted/data.xml",
+        "sha256": "597080f76be4b2d10ed3cb884c9493510358f9e9b7a6976478ed962a8d2ce3e7"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/13/data.feed",
+        "total_reported": 7,
+        "unique_entries": 7,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/13/data.feed?results-count=100",
+            "sha256": "25f7e8cb71809616bbd8bd1ec6796df0b36221bd66aa45570dfc134444fef8fd",
+            "start": 1,
+            "entries": 7,
+            "updated": "2026-12-12T07:38:46.187326Z",
+            "effect_entries": 7
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/13/2026-12-11/data.xml",
+        "sha256": "403507236656216d762cf25c10f0e9b4d1b6b34b278088e2d668963e8d494a6e"
+      }
+    },
+    "ukpga/2016/14": {
+      "title": "Bank of England and Financial Services Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/14/enacted/data.xml",
+        "sha256": "bd1dd318006b1601bec61608d9d423af101aa26452a221d980bf980da4796ea7"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/14/data.feed",
+        "total_reported": 277,
+        "unique_entries": 277,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/14/data.feed?results-count=100",
+            "sha256": "21e3020803ddc49ec30a766ecd86084a33cffb751faeca8c386c659071046ce4",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:38:56.183744Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/14/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "8eb6982b8108e53b25539393612f0810769a7facc45cf7864c3b8e63cd130a4b",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:39:06.18175Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/14/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "d8dd192c873a085c8e3f408756284a9730f5ed55eb837aadbabf78dc8e788dc5",
+            "start": 201,
+            "entries": 77,
+            "updated": "2026-12-12T07:39:37.44721Z",
+            "effect_entries": 77
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/14/2026-12-11/data.xml",
+        "sha256": "6f9b6bb99d1f5325646e3dcdf2640d5451860214c9e7ef82ead0261db1a34c23"
+      }
+    },
+    "ukpga/2016/15": {
+      "title": "Trade Union Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/15/enacted/data.xml",
+        "sha256": "7c0aeab62442cf5954e842cb99e8f3330c3b501dcf58244a237ad2fa1214e884"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/15/data.feed",
+        "total_reported": 96,
+        "unique_entries": 96,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/15/data.feed?results-count=100",
+            "sha256": "dc8b448c4db0516f0b0e8d263651485a074cd87020b575987d3f761f11a699ba",
+            "start": 1,
+            "entries": 96,
+            "updated": "2026-12-12T07:39:47.303808Z",
+            "effect_entries": 96
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/15/2026-12-11/data.xml",
+        "sha256": "58b96a5fe56b4e346c81251b4b3d5d476d289f5118f7914d21958b5655e61cd8"
+      }
+    },
+    "ukpga/2016/16": {
+      "title": "Driving Instructors (Registration) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/16/enacted/data.xml",
+        "sha256": "94e02d829f3b85ae80738780aee5e9bd00a4894c466b13594510e07a1b55b0f7"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/16/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/16/data.feed?results-count=100",
+            "sha256": "4c78780a4a62db674e004112d4bf4a6299f70ec3ff54124a6f17a33de5cd5129",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:39:57.399673Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/16/2026-12-11/data.xml",
+        "sha256": "dd6a891dbf04feb2737f3be4a733e4ddecdaa0f6d07c3828abb7011a6bedb5dc"
+      }
+    },
+    "ukpga/2016/17": {
+      "title": "Criminal Cases Review Commission (Information) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/17/enacted/data.xml",
+        "sha256": "7244d217ac3972e127c3bdbe5be7b322c0647c1d311792741bf35dac11420284"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/17/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/17/data.feed?results-count=100",
+            "sha256": "7363f08440e737fc761d2bc610c99b48bb552e4d9f98bd54e22f7bf0a94fb12d",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:40:18.372707Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/17/2026-12-11/data.xml",
+        "sha256": "a40e96f46d3a0891f229371c9234ed9511c28de891fa309d3c419a553fc0d7bb"
+      }
+    },
+    "ukpga/2016/18": {
+      "title": "House of Commons Members' Fund Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/18/enacted/data.xml",
+        "sha256": "73955aaec7180e221e6a458da648c25ec513f74c7732f04f495ff9594dda1474"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/18/data.feed",
+        "total_reported": 0,
+        "unique_entries": 0,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/18/data.feed?results-count=100",
+            "sha256": "2eca69688097bd4111c5a432aa20a5b8ba0f54573f1b6a053c856ec202f0d8a2",
+            "start": 1,
+            "entries": 0,
+            "updated": "2026-12-12T07:40:28.355645Z",
+            "effect_entries": 0
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/18/2026-12-11/data.xml",
+        "sha256": "5f664a13054714d720a111de345ae4daee3793dee7066a565c885b0afe632055"
+      }
+    },
+    "ukpga/2016/19": {
+      "title": "Immigration Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/19/enacted/data.xml",
+        "sha256": "84af2e4c208b3eca92b5bbda4b80bab7b8837f8c17142d0ce74a3ecef052bac0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/19/data.feed",
+        "total_reported": 478,
+        "unique_entries": 478,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/19/data.feed?results-count=100",
+            "sha256": "855190b55e6b6bdf7f4bef6998365b4ae76316d75a3ab598064e5d3f8fffa81d",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:40:38.341941Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/19/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "3ab07261f0da51a8a7e9b6ba1a214b7a655e7fc368f83a2c4a27e6d6459b1cc7",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:40:48.375405Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/19/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "da46769ddebe24c1271663546dc04f5b58b9656679aea61a804a3f6778582712",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:41:19.628099Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/19/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "c2978287841fdfbbbfa005b59bb535b67d2533805f1b828465c3b5eb25754096",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:41:29.630238Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/19/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "666c4e8b50b3da0f959622a17deffb579c0bf04c534d4ca612c942e2cdfd8ce6",
+            "start": 401,
+            "entries": 78,
+            "updated": "2026-12-12T07:41:39.673664Z",
+            "effect_entries": 78
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/19/2026-12-11/data.xml",
+        "sha256": "9e10260c1f070da402b010ea00618de5381ccb7f836ccdecf4a5758354ec8fcd"
+      }
+    },
+    "ukpga/2016/20": {
+      "title": "Energy Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/20/enacted/data.xml",
+        "sha256": "0b531a6f5d5048ba4998beca13f3d8907c2d8634cde3836339c81a5864925e6c"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/20/data.feed",
+        "total_reported": 180,
+        "unique_entries": 180,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/20/data.feed?results-count=100",
+            "sha256": "f75bfc9f542fbc5f2ca454154bccef1820f0e2c387a0d106f21ed3a6aa122d35",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:41:50.375844Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/20/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "2343e94f3fe02dd303af8fc4cdfc8724b49b22cd3041581881864945fc21cb80",
+            "start": 101,
+            "entries": 80,
+            "updated": "2026-12-12T07:41:59.833403Z",
+            "effect_entries": 80
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/20/2026-12-11/data.xml",
+        "sha256": "3a6609565a5beacb75ecf6a6699f5f432ec87e8725c787a0ddb2398b036e1656"
+      }
+    },
+    "ukpga/2016/21": {
+      "title": "Armed Forces Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/21/enacted/data.xml",
+        "sha256": "41de40209127d361621ca5ffb20f066e8eb6b3dd5edbac240c5bbfeb1566660e"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/21/data.feed",
+        "total_reported": 19,
+        "unique_entries": 19,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/21/data.feed?results-count=100",
+            "sha256": "e1e0896856167f2e310d2d2272e1f0a644b8c24234e5e1042c8d38a64a6ee09d",
+            "start": 1,
+            "entries": 19,
+            "updated": "2026-12-12T07:42:10.138773Z",
+            "effect_entries": 19
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/21/2026-12-11/data.xml",
+        "sha256": "b36da94dde6c955493cb4833f783b93c743c41ad8aa7faeb56f804fd8a315f0a"
+      }
+    },
+    "ukpga/2016/22": {
+      "title": "Housing and Planning Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/22/enacted/data.xml",
+        "sha256": "03af916bdbcf46410f64cbb6604bdc6cb9802380cfb122f7583d5e3ceb1d01a0"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/22/data.feed",
+        "total_reported": 694,
+        "unique_entries": 694,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100",
+            "sha256": "9df0aeba19451f075f753f7873d0ebd5eb14deb840caa376c9bd1c405c48e30e",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:42:20.192298Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "d5c3190a1e983c2564bd66cac39e62a13ff017b5d18bb6795ea5d995cbd5cdd6",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:42:30.359661Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "f08f5eef906dd941e8110185f4ddb030cf8dec53b9df5cf6fad02a4f7c24b188",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:42:39.765651Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "333199b46edf761a6cb3c27a2bdd312106ae2e8cfcd22051abebe62f0508c7bf",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:42:49.813398Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "381e21b88eca46d7fd093537d1f7f3084a85776df44c5273f1dae06d4796439d",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:42:59.814493Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "e7b5dd31f60504ec9abaa798ae4e11c07343011f563cb1e30837c86963cb7198",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:43:09.805691Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/22/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "aadba8aa017862e13b3236979bd2e0e572e245a80e40314279c1eb155644c7da",
+            "start": 601,
+            "entries": 94,
+            "updated": "2026-12-12T07:43:19.817286Z",
+            "effect_entries": 94
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/22/2026-12-11/data.xml",
+        "sha256": "1077682814931009e9aacd70c45d520c5a1d2293cd80df5d52051a453647259f"
+      }
+    },
+    "ukpga/2016/23": {
+      "title": "Supply and Appropriation (Main Estimates) Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/23/enacted/data.xml",
+        "sha256": "a772fa88c19843b2bff444c618ded227699d533b75e3dfc9967a20bb225834c1"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/23/data.feed",
+        "total_reported": 2,
+        "unique_entries": 2,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/23/data.feed?results-count=100",
+            "sha256": "1bcd28bbcda16b52dc28530484cd88a2770d75006ad5b481a8111ba6efc0b8ec",
+            "start": 1,
+            "entries": 2,
+            "updated": "2026-12-12T07:43:30.117555Z",
+            "effect_entries": 2
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/23/2026-12-11/data.xml",
+        "sha256": "23e28050db77109fbd4069f0d9b8b875e0a8b6cec9e9991af72b79e9348da596"
+      }
+    },
+    "ukpga/2016/24": {
+      "title": "Finance Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/24/enacted/data.xml",
+        "sha256": "4178ea28d4c629f3333344b5090ddd1f59d817afa1c5de173584ce0f065dd23f"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/24/data.feed",
+        "total_reported": 210,
+        "unique_entries": 210,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100",
+            "sha256": "50cd92ab505b0a509e75d4596bc7279186b84129130aa514422fa39544dfb29a",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:43:39.833669Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "f737c75e508c5a616256a0eba20d4d35bcd33b2d74e48d27212ed939ce57d061",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:43:49.858169Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/24/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "ab5fab0baeb3882b08f79ced997cd3ca5636e93d04b13512888611b2cf95b5ef",
+            "start": 201,
+            "entries": 10,
+            "updated": "2026-12-12T07:44:10.897164Z",
+            "effect_entries": 10
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/24/2026-12-11/data.xml",
+        "sha256": "217da919fc813065551b67aaf9b68a372f153e9ecd728137f88fbf81041b7e84"
+      }
+    },
+    "ukpga/2016/25": {
+      "title": "Investigatory Powers Act 2016",
+      "source": "https://www.legislation.gov.uk/primary/2016/data.feed?results-count=200",
+      "catalogue_page_sha256": "b5ac8b1fa82df7c49d12c5dcd222f14d33d941b045af22884f1491698525d476",
+      "original": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/enacted/data.xml",
+        "sha256": "63cc4ff596c47b686655fc7b85b765c4a2684808cc1893015dec583d573fe96a"
+      },
+      "effects": {
+        "path": "/changes/affected/ukpga/2016/25/data.feed",
+        "total_reported": 1131,
+        "unique_entries": 1131,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100",
+            "sha256": "78ccfcebefcd90ffd323150aa00bb791f8129c2cca94891e7938dc3fb15c75cd",
+            "start": 1,
+            "entries": 100,
+            "updated": "2026-12-12T07:44:21.074984Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=2",
+            "sha256": "6abf47d0fa46793441fb48a7a34600ee2865f48fd6171ec8248f1a12f8282195",
+            "start": 101,
+            "entries": 100,
+            "updated": "2026-12-12T07:44:30.917707Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=3",
+            "sha256": "adbc059715739de74fb8bba5f6475be605d380238a0aa19cd23479f860db39c7",
+            "start": 201,
+            "entries": 100,
+            "updated": "2026-12-12T07:44:40.933507Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=4",
+            "sha256": "535698ed34269d085d36dd779367555f1a3dbe7803ab06956454c47e1d45120a",
+            "start": 301,
+            "entries": 100,
+            "updated": "2026-12-12T07:44:50.946634Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=5",
+            "sha256": "bd0aa1af107a35947e13ac3d49db8c687f7224e6c51defc4f6a170a4f7d79c64",
+            "start": 401,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:00.99882Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=6",
+            "sha256": "ef89bac8f25dfdd944dc9564e974bcc32124229bb78244697b1f1b87e32b8a18",
+            "start": 501,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:10.972681Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=7",
+            "sha256": "433cf158d1393a3831933586d179d6661650fab5b6021b45e36707df110a3811",
+            "start": 601,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:20.970109Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=8",
+            "sha256": "7d1f18894f84925aaed338b4a486ceada2d4fbd7f25d7059beccaedf8846a006",
+            "start": 701,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:30.987608Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=9",
+            "sha256": "b7b4ba3fe23887eee231a6e92cee2af14048534722159871452d29fe73294a7b",
+            "start": 801,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:41.065353Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=10",
+            "sha256": "4998625a8ddd9f9f6dca57f1e0531155474965264c9d3ae5ca8516ed0fd08e7c",
+            "start": 901,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:46.043275Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=11",
+            "sha256": "455067c77cdafdbe662f7c7f5f1a9a3ef1f0a6b89464480222b1b9a4d2a32103",
+            "start": 1001,
+            "entries": 100,
+            "updated": "2026-12-12T07:45:51.073401Z",
+            "effect_entries": 100
+          },
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2016/25/data.feed?results-count=100&sort=modified&page=12",
+            "sha256": "96a34641d978359985d686987afa6a192fe398476868e39971bfa94b26db197c",
+            "start": 1101,
+            "entries": 31,
+            "updated": "2026-12-12T07:45:56.079062Z",
+            "effect_entries": 31
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "dated": {
+        "url": "https://www.legislation.gov.uk/ukpga/2016/25/2026-12-11/data.xml",
+        "sha256": "89d7b2a8a0712b39a847f1d66a69eb067fdc082edf2be92800a127adc928fa27"
+      }
+    }
+  },
+  "orders": {
+    "nisr/2016/203": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/203/made/data.xml",
+      "sha256": "06fa7ed68f67fa4a16369237e8bc195934f5424909da3c20dc99404ec98994ce"
+    },
+    "nisr/2016/212": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/212/made/data.xml",
+      "sha256": "25bfda668aef8824fe3d822cca87e816bb51dc39cd2bcb69d5f8dfef51308917"
+    },
+    "nisr/2016/248": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/248/made/data.xml",
+      "sha256": "06d7e0523dbe1e7b611e95fd30fdaaa00b93e914aed14a9b96a55f5fa6a308f3"
+    },
+    "nisr/2016/327": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/327/made/data.xml",
+      "sha256": "0db39d59ea6ba496b7afd63b49b8b21e0e0bff70bed1a19d733d503bf0951b76"
+    },
+    "nisr/2016/328": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/328/made/data.xml",
+      "sha256": "c869062b76cee3416662862aa3c49e78e676d2887621b4b3488218dc4c851d68"
+    },
+    "nisr/2016/331": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/331/made/data.xml",
+      "sha256": "f8ea00dcf2827236af4773defe4a1cbb2f8e8afb74751dd27056673bf7e36760"
+    },
+    "nisr/2016/332": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/332/made/data.xml",
+      "sha256": "aae0d9853b3a99d31b1fc3f029b76067888474a2b7e3d4c9b3794f8f700b91b8"
+    },
+    "nisr/2016/388": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/388/made/data.xml",
+      "sha256": "c6ec8e6c9836b9b91d4378e9e937b2fe0f3ffe081d8c4507371689f950c03f2c"
+    },
+    "nisr/2016/399": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/399/made/data.xml",
+      "sha256": "67dd0130f3189fa80135ea2bdb780ab6b684333140d9085b6db4ba0b61f8e104"
+    },
+    "nisr/2016/89": {
+      "url": "https://www.legislation.gov.uk/nisr/2016/89/made/data.xml",
+      "sha256": "0dc7c6391ac746b30d2402d825d232683646900c01773da0b7ecb257dc0a788a"
+    },
+    "nisr/2017/199": {
+      "url": "https://www.legislation.gov.uk/nisr/2017/199/made/data.xml",
+      "sha256": "670369af6cdb1d16152ea15cf1a3a60d07fc39895caca2139a7d139684e6efec"
+    },
+    "nisr/2017/217": {
+      "url": "https://www.legislation.gov.uk/nisr/2017/217/made/data.xml",
+      "sha256": "26226dc0949f14fc40752cacbf7396b23a0797f007f7c195ae079b80d215a03a"
+    },
+    "nisr/2017/78": {
+      "url": "https://www.legislation.gov.uk/nisr/2017/78/made/data.xml",
+      "sha256": "53db8c5cfeb03a431060e3c44b93789cc081e2cb5f6b5687e285046420e80071"
+    },
+    "nisr/2017/91": {
+      "url": "https://www.legislation.gov.uk/nisr/2017/91/made/data.xml",
+      "sha256": "e177b04b7f8e879f2318c64777ebbc6f2d6dcfc5701a7a8907b636e7337c1be4"
+    },
+    "nisr/2018/115": {
+      "url": "https://www.legislation.gov.uk/nisr/2018/115/made/data.xml",
+      "sha256": "0f6cc9387923f90a748869635393335ac748d76ab1723471960eea1b179226e0"
+    },
+    "nisr/2018/43": {
+      "url": "https://www.legislation.gov.uk/nisr/2018/43/made/data.xml",
+      "sha256": "3800738166aa38937a79d92d982472465427919eb09692ce668cd09f9f417e19"
+    },
+    "nisr/2018/79": {
+      "url": "https://www.legislation.gov.uk/nisr/2018/79/made/data.xml",
+      "sha256": "4a19b162bd1231d5485e36e80fca9e20479855ae47fd5b0553db0dbc16d89da1"
+    },
+    "nisr/2018/99": {
+      "url": "https://www.legislation.gov.uk/nisr/2018/99/made/data.xml",
+      "sha256": "bd3ca34e032f447a5d43ed064da5e1dee1a98c7ca14a876e34baeaaa394700dc"
+    },
+    "nisr/2019/163": {
+      "url": "https://www.legislation.gov.uk/nisr/2019/163/made/data.xml",
+      "sha256": "17d249b16fe71015cbecf7ddb618b91ea50d42c98cd0454888ca4646e001705c"
+    },
+    "nisr/2019/190": {
+      "url": "https://www.legislation.gov.uk/nisr/2019/190/made/data.xml",
+      "sha256": "06ef9c881c784a0a6a53db9edf95265ac0650e78fbaa21f6a96cdba1510eea8e"
+    },
+    "nisr/2019/39": {
+      "url": "https://www.legislation.gov.uk/nisr/2019/39/made/data.xml",
+      "sha256": "65fe1987bb523ff023471aa972df56e461a9da5b9c13686b65bc4281c905ae9e"
+    },
+    "nisr/2020/1": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/1/made/data.xml",
+      "sha256": "eb92401d9a8cadc34bec8deb313d77c29ee94f2ffb1f5fa20c4ce066df8eff05"
+    },
+    "nisr/2020/236": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/236/made/data.xml",
+      "sha256": "e95e5fc80b3a5f676c4be38a21a16a3f18ede5303415fec33866d160f70a1970"
+    },
+    "nisr/2020/240": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/240/made/data.xml",
+      "sha256": "2de0fcad9ee3290251f3fa108b23d073e1a5ab4c62de1582b961dbaa5472c3e0"
+    },
+    "nisr/2020/309": {
+      "url": "https://www.legislation.gov.uk/nisr/2020/309/made/data.xml",
+      "sha256": "ead976968abcf77324e0972955b35a410aea5af9fa9a34a7337c1a0e99a92c12"
+    },
+    "nisr/2021/107": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/107/made/data.xml",
+      "sha256": "215c951235b898bd29165889a2ccf799c10a023cff70a68a90b091a05ff5580d"
+    },
+    "nisr/2021/113": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/113/made/data.xml",
+      "sha256": "b891462aa8654271da964fdb7a75ce6917cae24891225c70da1b74689a0edb27"
+    },
+    "nisr/2021/146": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/146/made/data.xml",
+      "sha256": "270b3ff458bf0e84ae6ca0d1edbce12b1cf02d8ed6e94ef34e3aa1194fe7cc1a"
+    },
+    "nisr/2021/253": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/253/made/data.xml",
+      "sha256": "276e4ef2212c88888be6813432fa487e9fe8c7e9394a69c422597fd3d738343f"
+    },
+    "nisr/2021/329": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/329/made/data.xml",
+      "sha256": "a2d7693473744dab1c322ac1eebc859aac8661df3d3de0ae28c4dda31fa4e7ff"
+    },
+    "nisr/2022/10": {
+      "url": "https://www.legislation.gov.uk/nisr/2022/10/made/data.xml",
+      "sha256": "d3a00588926085826ba0dcd1579f6fbe1fdfe3647917ce2a43a9700bc829ddfe"
+    },
+    "nisr/2025/143": {
+      "url": "https://www.legislation.gov.uk/nisr/2025/143/made/data.xml",
+      "sha256": "ae5b6a76db373f004cdad3805c6f3eb9ec53b15531524d4f71d4853e41817409"
+    },
+    "nisr/2026/112": {
+      "url": "https://www.legislation.gov.uk/nisr/2026/112/made/data.xml",
+      "sha256": "1b4e611cdd444b27cdc5cc771eb30cfde4c542a92705a52292e46b486d8a229e"
+    },
+    "nisr/2026/125": {
+      "url": "https://www.legislation.gov.uk/nisr/2026/125/made/data.xml",
+      "sha256": "831517b047539985733388799bf8e02ab884875aabdd7f80cb3e0ac2f183d2aa"
+    },
+    "ssi/2016/192": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/192/made/data.xml",
+      "sha256": "d1182229ec49b08c8eaff258f63ea452100ad87e7cd217f140cedee75eaac879"
+    },
+    "ssi/2016/193": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/193/made/data.xml",
+      "sha256": "b61a015a8714965522e741a76e96a063f9aaf3a041e7f8eb319dfd489584cce7"
+    },
+    "ssi/2016/196": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/196/made/data.xml",
+      "sha256": "748c4e03358768586d78d7f59ea43ba1412f60ed32886fcdf59e48f4bb4f4609"
+    },
+    "ssi/2016/199": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/199/made/data.xml",
+      "sha256": "f00a1c68105287ce194aefac629afdaf494654e00110fe380a619ecd4fbd1ed5"
+    },
+    "ssi/2016/210": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/210/made/data.xml",
+      "sha256": "36eb20c9fb9679f0cec44edc44d681d2a849cf3e5e1f9f8360cee2b58f89359c"
+    },
+    "ssi/2016/250": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/250/made/data.xml",
+      "sha256": "de819234a6942e68cd87293f01114462b014a199c7d046e3a2b90f3846e8033b"
+    },
+    "ssi/2016/256": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/256/made/data.xml",
+      "sha256": "88383a6bb484fb07a757b8cc49bbe15050de4f22c7f86ac3275b465b2168b735"
+    },
+    "ssi/2016/259": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/259/made/data.xml",
+      "sha256": "71d1f1325fec64a60af4af25a4d66ed329152e6038bada0f8262a328bd023a57"
+    },
+    "ssi/2016/262": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/262/made/data.xml",
+      "sha256": "7d48afafffdfa8630f9b8c814c919c00be90aa6a65e567289d092a46ccbe46d7"
+    },
+    "ssi/2016/294": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/294/made/data.xml",
+      "sha256": "5995ca34bbb091882c503360a7e16f9381d975c2eac4cd50d1966bea97342c72"
+    },
+    "ssi/2016/298": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/298/made/data.xml",
+      "sha256": "4cf2d6cc263464ca6a8f2a4a3a8c308f42c9a319b39400810288c8d19e66a79c"
+    },
+    "ssi/2016/326": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/326/made/data.xml",
+      "sha256": "48823df8eaff1ff7da057f42abf4619d202b2992b839587af51675e72c17cd43"
+    },
+    "ssi/2016/365": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/365/made/data.xml",
+      "sha256": "9b95b14962285cab17bd08930463bddb2e6996e39bf4a7184042885d67b56588"
+    },
+    "ssi/2016/370": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/370/made/data.xml",
+      "sha256": "4bfa585d5d169b8dd38e961d38abb6a8f05bff288b261b90b681623cf0c242bc"
+    },
+    "ssi/2016/372": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/372/made/data.xml",
+      "sha256": "4adbb5ea30370937f9582dd97d8e773276bbd610856cb717cc0e927d30ed03da"
+    },
+    "ssi/2016/382": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/382/made/data.xml",
+      "sha256": "5d371cdf2f04cd41b3acaefdf4b0a01eec90fe9065bfe4a9787faafdc4d01f92"
+    },
+    "ssi/2016/386": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/386/made/data.xml",
+      "sha256": "31a3b966c9f11bbd3dc65dee95c4ce936bb6367f22c0f2022b6fe3eb0b629325"
+    },
+    "ssi/2016/417": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/417/made/data.xml",
+      "sha256": "86c89f5c8ff32d56440324b374705c709d8cac77f436bceb51d7f636dda0a1a4"
+    },
+    "ssi/2016/426": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/426/made/data.xml",
+      "sha256": "58b2df3a15a77a0555633088a477b93091c09d6a207a75d9775c4ed07312de10"
+    },
+    "ssi/2016/95": {
+      "url": "https://www.legislation.gov.uk/ssi/2016/95/made/data.xml",
+      "sha256": "bfb0df0bf2050e05f2b5b2284c8ea841333c51248d9a3350a959f774baf613c3"
+    },
+    "ssi/2017/12": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/12/made/data.xml",
+      "sha256": "4f468b03c4104dc15b25ef544df540c6344095ec2a638f292f9f5ad22e9c95b6"
+    },
+    "ssi/2017/152": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/152/made/data.xml",
+      "sha256": "acfa38c3441839b30eab845ceee07b2964097cd60d8ec7ddd2913b07893c682e"
+    },
+    "ssi/2017/155": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/155/made/data.xml",
+      "sha256": "07372ed44d4f16d09b54bd996d31afaed604b12a49b9807028404dc255d5aefa"
+    },
+    "ssi/2017/164": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/164/made/data.xml",
+      "sha256": "7bc6ec4ceed76c38887dc1ee45b50eabdf942b954874e2c3f1da53766c24a7b8"
+    },
+    "ssi/2017/183": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/183/made/data.xml",
+      "sha256": "b73e36d7d2f425e924f89f0ab4cc2e288d439f2164238f67b47a94e9861bd67d"
+    },
+    "ssi/2017/20": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/20/made/data.xml",
+      "sha256": "5bbc0717b9a9f752488bf767004d674856ffe98d0002ca38fc13d6d805663670"
+    },
+    "ssi/2017/201": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/201/made/data.xml",
+      "sha256": "a6a274225e782c22ae97746d82217205d0ac9064d80bbffcd28e1f4cca0e80de"
+    },
+    "ssi/2017/293": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/293/made/data.xml",
+      "sha256": "f2f3a7200d3f4edab6539811e7205da9a2a189e79dbd38d684b547215e768468"
+    },
+    "ssi/2017/294": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/294/made/data.xml",
+      "sha256": "f250fbdd5fa908908ac81ac9152bef72b03418dccaf6d65b46493ffaf596b29f"
+    },
+    "ssi/2017/299": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/299/made/data.xml",
+      "sha256": "fd1e8045b7e3b2fd8ba4a061ec98bfc7382a4ff062a8473bdf1b1da1ee2ecb30"
+    },
+    "ssi/2017/33": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/33/made/data.xml",
+      "sha256": "1bb3b35f20519564fb73dadc0ea8bd7be76c3be387c10ad6eda9b13844da7998"
+    },
+    "ssi/2017/345": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/345/made/data.xml",
+      "sha256": "03f659281f5f93f2abd6a80cb3a8ae68e4383bf04d8f3f46f8a3133be46da749"
+    },
+    "ssi/2017/346": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/346/made/data.xml",
+      "sha256": "717d346110ca66e0658a9108cee2da94de3b0e02206c38764f9802f60da6a8f9"
+    },
+    "ssi/2017/354": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/354/made/data.xml",
+      "sha256": "4a082743675965424d293d62391f83eced39b4fe675b1bf02947b1c1a1a803b2"
+    },
+    "ssi/2017/93": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/93/made/data.xml",
+      "sha256": "006888fe38260d626f06aee091c728f673d8e981cc3b73beb9af5344f00485a0"
+    },
+    "ssi/2017/94": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/94/made/data.xml",
+      "sha256": "bc649fa8d07ef5120a596114821b40a22ea654fefd79548c10c6a5dbd2a51d92"
+    },
+    "ssi/2017/99": {
+      "url": "https://www.legislation.gov.uk/ssi/2017/99/made/data.xml",
+      "sha256": "eba43126eb803e12b4587834d4b6f376454f1e617b9c998864aa56cbeea904fb"
+    },
+    "ssi/2018/138": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/138/made/data.xml",
+      "sha256": "2bb2d700464feabc486f68200703b821e217194ad9765365be361271d8e37667"
+    },
+    "ssi/2018/157": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/157/made/data.xml",
+      "sha256": "3f148639fd521385a01177744e5987093a1ce6a104d35c031c9484666ba7645d"
+    },
+    "ssi/2018/25": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/25/made/data.xml",
+      "sha256": "ce2e88c0d2c354333a0339b1d66ef00e8a7f114d31c9e1827b795d91b8de5e01"
+    },
+    "ssi/2018/26": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/26/made/data.xml",
+      "sha256": "ac7b8c8f39af9e8fd6a1da5a207f03ae764a3aceff7daa2ecf3c4df2ada70a8f"
+    },
+    "ssi/2018/36": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/36/made/data.xml",
+      "sha256": "c3be33ebc9786deca6e599a321c69d41c617215f20ed37ae9714a20a8668f7c9"
+    },
+    "ssi/2018/380": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/380/made/data.xml",
+      "sha256": "efc5764a868f5a8380c90e4708d4274b014981bfe26d808b6d2bec70676596b6"
+    },
+    "ssi/2018/56": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/56/made/data.xml",
+      "sha256": "5d36bb0a4ef5cdf463d31cd9b626bc946ba6c3f2236fd73547831b9b2f5c4377"
+    },
+    "ssi/2018/73": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/73/made/data.xml",
+      "sha256": "24527bb3f97dd31eecb6c9c2476bcd3c4bacced0192fbc09993581da39aa0024"
+    },
+    "ssi/2018/99": {
+      "url": "https://www.legislation.gov.uk/ssi/2018/99/made/data.xml",
+      "sha256": "4bafff21091ea8900204ba1b6d979aff8bcbfbbaf0761153a0c0fc9ef7b7294e"
+    },
+    "ssi/2019/363": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/363/made/data.xml",
+      "sha256": "4e052db6169bc35be244408ffa75326eda133870f1fd5bf8830ca49daabdb845"
+    },
+    "ssi/2019/420": {
+      "url": "https://www.legislation.gov.uk/ssi/2019/420/made/data.xml",
+      "sha256": "c263a0f6f349dd5f0009a95b4bd440e4b2557a3fa47676687714393775feb36f"
+    },
+    "ssi/2020/20": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/20/made/data.xml",
+      "sha256": "1d9b82cd798d5de64e59e141f9368ac8a580c501f7941cd4fe30ef68783b36e7"
+    },
+    "ssi/2020/383": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/383/made/data.xml",
+      "sha256": "c37189bb359b4abfb4edfeb29dfc1ab21732a8b14ee4dc966727e1d38a1a80d4"
+    },
+    "ssi/2020/428": {
+      "url": "https://www.legislation.gov.uk/ssi/2020/428/made/data.xml",
+      "sha256": "0a3ba830bad9f8d5e107527397e41c591364c6777ab7a677d5f05350bfe8afb0"
+    },
+    "ssi/2021/126": {
+      "url": "https://www.legislation.gov.uk/ssi/2021/126/made/data.xml",
+      "sha256": "ba3ef967565b292fd5227134c67678ebbc488fd806e76642ae936e40679f1956"
+    },
+    "ssi/2022/43": {
+      "url": "https://www.legislation.gov.uk/ssi/2022/43/made/data.xml",
+      "sha256": "4b34be68532b287c0ff97e6d4f5d920fbc536898adf7f9b575ec253012b7f283"
+    },
+    "ssi/2023/139": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/139/made/data.xml",
+      "sha256": "b5a36bcff2be51bae2c39647e673ad81aaa67d226cdb4db469e60c995fc4afbc"
+    },
+    "ssi/2023/145": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/145/made/data.xml",
+      "sha256": "5bf90552163f4e29323a455ed820b3188c9c50e5cdf293bfef93c8faf38a6887"
+    },
+    "ssi/2023/49": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/49/made/data.xml",
+      "sha256": "9a20455c61fae6a878ecac55c388e49277425ce69d6698b86fdb96162eca7b4f"
+    },
+    "ssi/2023/51": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/51/made/data.xml",
+      "sha256": "92b2d4f14d8342456530c01dff2b1e1271a4e8bf21cc81a6191b691bbe35b950"
+    },
+    "ssi/2023/74": {
+      "url": "https://www.legislation.gov.uk/ssi/2023/74/made/data.xml",
+      "sha256": "f3cd8b5dccaaeb9e80e08b11a8f0a597a855ebfa42315dc822b60291fb8c9ffa"
+    },
+    "ssi/2024/1": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/1/made/data.xml",
+      "sha256": "2a9c73f2f5b6d02528205eb7b2fe1cd88b12bcaa9ce4d6eccf767c5b7158caec"
+    },
+    "ssi/2024/335": {
+      "url": "https://www.legislation.gov.uk/ssi/2024/335/made/data.xml",
+      "sha256": "f2b3f7cd4c001104d5ba0addfa35508bb66cef56633dcaf29db136b22221907f"
+    },
+    "uksi/2016/1005": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1005/made/data.xml",
+      "sha256": "f53797d3e9c58a8af18340a19524e8333cc81b7e16598b8154859f7ddf1ef926"
+    },
+    "uksi/2016/1010": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1010/made/data.xml",
+      "sha256": "ae8275931a2a8311b9b029eb408ec625a68b51862fb90cf64219b76ded904418"
+    },
+    "uksi/2016/1037": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1037/made/data.xml",
+      "sha256": "654706da927ebc2b9191bd19ff4d6d934f159a7d444baf1511ca6cbbd58ed7a3"
+    },
+    "uksi/2016/1051": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1051/made/data.xml",
+      "sha256": "23a4a67372209293e940d07412a0ab4e3d8379a2c591d2562a5e9b3c36c69922"
+    },
+    "uksi/2016/1055": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1055/made/data.xml",
+      "sha256": "babe4167368f1fa5f82c427496f92db230391171c3cb310199c2c026c31871ea"
+    },
+    "uksi/2016/1133": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1133/made/data.xml",
+      "sha256": "0bd6f44760a4a0ebc3828d207414b17b827ec0b38c235a8f7677e9ac86b54949"
+    },
+    "uksi/2016/1161": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1161/made/data.xml",
+      "sha256": "5a531c62398e8e6bec473cb7c62f253cef48a5822513e8ac294ab367898dfa69"
+    },
+    "uksi/2016/1170": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1170/made/data.xml",
+      "sha256": "511b4346024f9ef9646a8b279e83f20e88103d30b1f1acfcee723f2f9ba3d03a"
+    },
+    "uksi/2016/1171": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1171/made/data.xml",
+      "sha256": "1ece9e778121ff6579c5e0328433acec41ec5e871ae92285f5999c5c82586ac6"
+    },
+    "uksi/2016/1178": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1178/made/data.xml",
+      "sha256": "c2804cb8e0978daa669a03c36dd704b92352623727fa0c6aa17536cf5cd9a624"
+    },
+    "uksi/2016/1198": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1198/made/data.xml",
+      "sha256": "b038c0b64a1badefbb534dea615a7e959620b873dd6c0a4118768ed52c4de652"
+    },
+    "uksi/2016/1213": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1213/made/data.xml",
+      "sha256": "8490d7195a3ab9a712bd667b9e5daaf11dce6e291d6de643c6329c03c8e65e08"
+    },
+    "uksi/2016/1233": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1233/made/data.xml",
+      "sha256": "f22b4478976f4347d7c81e97214fd80ffb6888a0245ea152a887a69348fbddad"
+    },
+    "uksi/2016/1249": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1249/made/data.xml",
+      "sha256": "799dfee23cad28d685500773032f4c6f4fa97127cd0f6a88ad8ff6504538acb6"
+    },
+    "uksi/2016/1258": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/1258/made/data.xml",
+      "sha256": "2718ec78b35e38b00cd5b4a4fc462be3340fdaa461ef7174fa7821d2062c4aba"
+    },
+    "uksi/2016/394": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/394/made/data.xml",
+      "sha256": "0d2a55491339b0ff9c75007011f287e6b8aae30038fb38ddd3f5f3e2892527d1"
+    },
+    "uksi/2016/466": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/466/made/data.xml",
+      "sha256": "b568cd1f7443a1bbe8b8f51364958857db6d7275f055efcb0c4e8765b5850069"
+    },
+    "uksi/2016/552": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/552/made/data.xml",
+      "sha256": "e4fbba9b9910d0979ab2d4551ef6b2b7edea71e27fd47f2900de3a0971961cbc"
+    },
+    "uksi/2016/553": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/553/made/data.xml",
+      "sha256": "87b8bc1a50cf472af2e28d58cc03bffea93e2853a1e656009a3bf72fb5b452d0"
+    },
+    "uksi/2016/569": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/569/made/data.xml",
+      "sha256": "d76a5df948d29b9ab1b18577e013311bfc9f5bca492926f24bc08a592ed7d8e1"
+    },
+    "uksi/2016/579": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/579/made/data.xml",
+      "sha256": "244e1925aa976253ea1f4a11bce657d79f616d933e6447adb9e3b737018f9cb2"
+    },
+    "uksi/2016/602": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/602/made/data.xml",
+      "sha256": "3df218280484f463175a0bea44d737978fa03a51679255afb1543cb306a39ba7"
+    },
+    "uksi/2016/603": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/603/made/data.xml",
+      "sha256": "c1750dfdf82880f14672c216b1aad9613658d2e7ae5379cc31bff5d2820b0d7a"
+    },
+    "uksi/2016/609": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/609/made/data.xml",
+      "sha256": "4a319247895b02aba5c8e5c60866adb7f2f8f9374305c4ec3a62e349569c65df"
+    },
+    "uksi/2016/610": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/610/made/data.xml",
+      "sha256": "25052a944ebc038176b6330c653cebc0723b6f9e5b6a48aa4ee249d7996ed10e"
+    },
+    "uksi/2016/627": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/627/made/data.xml",
+      "sha256": "4def9b8a5b57c5c7e79d24e242f50f09f95db3677b9831f345af5d9deab4edb7"
+    },
+    "uksi/2016/695": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/695/made/data.xml",
+      "sha256": "e3d97c0062de0b1b8a468ec6c990feeb51a62d2b9cd4f6b1f4c69bf132b2e8d4"
+    },
+    "uksi/2016/733": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/733/made/data.xml",
+      "sha256": "8bf66dbbb70c3836ee559be303d2d3765255669567df2281967553ed75d3e8b9"
+    },
+    "uksi/2016/759": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/759/made/data.xml",
+      "sha256": "8b051b5faf48010f1548d93a36dbf03a273fecd0327a75ae0c469276791a5381"
+    },
+    "uksi/2016/815": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/815/made/data.xml",
+      "sha256": "46b0d8fef1ebbfc717fab385b7a3c5645f45c4a2888b394ad5da813918043b4e"
+    },
+    "uksi/2016/866": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/866/made/data.xml",
+      "sha256": "0fd63638eb7e5529f98415bb0ad2db5ba5a236ce8257796271e691bf71882d34"
+    },
+    "uksi/2016/910": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/910/made/data.xml",
+      "sha256": "604b8a3b3c07ffbc42b135f04664e8d099cf603fec534334f9470cdf48a0ee56"
+    },
+    "uksi/2016/920": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/920/made/data.xml",
+      "sha256": "15a0150d7125992fdde3b1cf97c9da70b47d69369d0bfac91ce7e3c99e2e91f6"
+    },
+    "uksi/2016/938": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/938/made/data.xml",
+      "sha256": "39983fad7905f20876f2b6de75a390fa66178b213a10be94b477dca8d1e29b9e"
+    },
+    "uksi/2016/956": {
+      "url": "https://www.legislation.gov.uk/uksi/2016/956/made/data.xml",
+      "sha256": "f245373036b22d6306e35f9a0758a32fc4a5900303d6ff90119f73ba31ab3acd"
+    },
+    "uksi/2017/1052": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/1052/made/data.xml",
+      "sha256": "11ac3d6be0275d56db81f41d010d7231de20e8c62174938c373b8455b6c092c8"
+    },
+    "uksi/2017/111": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/111/made/data.xml",
+      "sha256": "45fca34b5584303664deb15ebe2ee0aa0265357b4f6ff907ffc73284628f920e"
+    },
+    "uksi/2017/1131": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/1131/made/data.xml",
+      "sha256": "5c2d12f87ba1129906351dec3f112e496c18292cf677cf72a56361f0c61d0a8c"
+    },
+    "uksi/2017/1157": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/1157/made/data.xml",
+      "sha256": "a5e8cdc20eeee5f1799d3e85ec95f42d14f196cada88d0326d2a123e8806ea1b"
+    },
+    "uksi/2017/1210": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/1210/made/data.xml",
+      "sha256": "f0535ab7bf57668f15ebf92daacaffa4e7cbfbc8372dd3e0602701fc7acee390"
+    },
+    "uksi/2017/1241": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/1241/made/data.xml",
+      "sha256": "c6cbe68d632cc09139edccab62bd9595f654332a067293df6dd436f555e7f8af"
+    },
+    "uksi/2017/137": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/137/made/data.xml",
+      "sha256": "2d80218f1e64ba47e1024eec57a9828bb722263a9c669cfc8ce70b868e1bc49d"
+    },
+    "uksi/2017/139": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/139/made/data.xml",
+      "sha256": "a3ee89bcfa4b1f96d91a9322b301e43a813dc534fd1f27e1a27bc80e15448b19"
+    },
+    "uksi/2017/259": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/259/made/data.xml",
+      "sha256": "fe9f8f9afe1dde8f70c96d48927e130e76abc27d6976bda924ab16b861159ce5"
+    },
+    "uksi/2017/261": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/261/made/data.xml",
+      "sha256": "3049ed0e3f3ba42cba562a4bcc02a85e1e766376a7b69cacbb12179ea7525caa"
+    },
+    "uksi/2017/277": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/277/made/data.xml",
+      "sha256": "44c325779a4ff09e95c685e468a78a80ed4e347be892d0c592c9206308c03365"
+    },
+    "uksi/2017/281": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/281/made/data.xml",
+      "sha256": "690e5f439090472605f7d6e5104edd2585ef326ae732a7b9bd761fb3d9b98425"
+    },
+    "uksi/2017/300": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/300/made/data.xml",
+      "sha256": "51e3a7da9132804ea158213a901a8a406a8bd6ca6d294e5f3b39d384c3fd83df"
+    },
+    "uksi/2017/346": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/346/made/data.xml",
+      "sha256": "d75ef08b940e3dafe3428c90be237dec45c8cb023acd958682b49efab13cd27b"
+    },
+    "uksi/2017/355": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/355/made/data.xml",
+      "sha256": "f67d3abf8fc72470d8dfa49ee3323043fa0aa57d46e229148b6a144ffd82cea6"
+    },
+    "uksi/2017/379": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/379/made/data.xml",
+      "sha256": "bf9ffb7f01439f22df05959c2eed48f019fe37cae1096ef0469c2dc527c76c68"
+    },
+    "uksi/2017/380": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/380/made/data.xml",
+      "sha256": "a46d8a2e7537ddb512798d8149bb68e6148d0850c6f205fde0c72c626aa23520"
+    },
+    "uksi/2017/43": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/43/made/data.xml",
+      "sha256": "0bb8124c6160f394766f5da013d41b29918001b77a935443c482ecc791894fb7"
+    },
+    "uksi/2017/455": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/455/made/data.xml",
+      "sha256": "31be396df74e9c49f36c1c154544eab096d97fe618bb981bf8407f3cc1a56cf0"
+    },
+    "uksi/2017/473": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/473/made/data.xml",
+      "sha256": "444cc01941dad0c3092c30e89963b1bc635e97104c25e2c0afa30a25cb0f0b71"
+    },
+    "uksi/2017/6": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/6/made/data.xml",
+      "sha256": "41d2acb3a852bf08c8ed3649c44f2d7068f1ac1a8ecd6496ce5763e1d51bfcb0"
+    },
+    "uksi/2017/608": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/608/made/data.xml",
+      "sha256": "c3833c6b3b91afbffe2d3e9c1c9434fde982b06ec9fb3c0a4598b13938907c9b"
+    },
+    "uksi/2017/70": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/70/made/data.xml",
+      "sha256": "20d196c356512dad7ae9e250e4c139178aab00d26706c85a3e384948f5c5374a"
+    },
+    "uksi/2017/75": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/75/made/data.xml",
+      "sha256": "7f9a9a08691470528a07acfe04ad1d2a862f100caeaa65f27763480d33757c80"
+    },
+    "uksi/2017/785": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/785/made/data.xml",
+      "sha256": "79ee7e8014b6ef63f3f791e3a9423c17513aa1323005629f1f410c01af71a0f4"
+    },
+    "uksi/2017/799": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/799/made/data.xml",
+      "sha256": "0768b504852a62d785aeea4ec28414ece02453bfe49b25f2f65acac2b5d2489b"
+    },
+    "uksi/2017/802": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/802/made/data.xml",
+      "sha256": "2d5a31dc7adc995ee8f64cf8b0ce65e84d3be2975c1aa26cba1ad63516d3d6ac"
+    },
+    "uksi/2017/842": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/842/made/data.xml",
+      "sha256": "1ac1a0d6c6afb808bf132b38e40071c220a02f2a7928d637989d46f4af405549"
+    },
+    "uksi/2017/859": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/859/made/data.xml",
+      "sha256": "a37033c8b1cbfc7530ec7d04ad38c21b3fb9d9f6ba9f3798070a120bb8a289e6"
+    },
+    "uksi/2017/929": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/929/made/data.xml",
+      "sha256": "4f40cebb379b8900092ad6dabf41c97b17190564521b19f668ce3d37fa532e71"
+    },
+    "uksi/2017/942": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/942/made/data.xml",
+      "sha256": "6aedb0f5b8ec1ba81e89cf3119e75dc3b484b719f18fcb08a613a294dbef129b"
+    },
+    "uksi/2017/970": {
+      "url": "https://www.legislation.gov.uk/uksi/2017/970/made/data.xml",
+      "sha256": "ec91724ce4a59ce0cd9a788513f6a4087a704d3909265664777364c20010cc0f"
+    },
+    "uksi/2018/1246": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/1246/made/data.xml",
+      "sha256": "2da2852b84e7c1b711d4578f5f7f76209df07c2834a70431c23bd65a1ade4c93"
+    },
+    "uksi/2018/1364": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/1364/made/data.xml",
+      "sha256": "f9e89fd77ef6f700c9858195c467bc02551c03bdf4d6a02d10bae6ad71c24e7a"
+    },
+    "uksi/2018/1379": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/1379/made/data.xml",
+      "sha256": "79592e7192e0f6486583553b0f3581cc8a852cc3be9b32487e5c6f4b40e6eba6"
+    },
+    "uksi/2018/163": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/163/made/data.xml",
+      "sha256": "cdab836489862d1794ea587da7ad79a44e5830538d305c0af7cc7ef333f43aeb"
+    },
+    "uksi/2018/251": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/251/made/data.xml",
+      "sha256": "89fabd2f72549ddcc765f1822af11004b2b5bd218b48cf2437a49bf804cbea7c"
+    },
+    "uksi/2018/300": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/300/made/data.xml",
+      "sha256": "65d5a2cefcd51ff4d10449071862d9c276c0882e20722ed46a2438b8ed3a2512"
+    },
+    "uksi/2018/341": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/341/made/data.xml",
+      "sha256": "9251b282b7065c99dc498b38e7b8bf21ac61b6b9ac583e3e131bb479b5af06be"
+    },
+    "uksi/2018/393": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/393/made/data.xml",
+      "sha256": "918884166ad343a92d0c10c6a60289d91fea5175b4e66808323e20208f34003f"
+    },
+    "uksi/2018/438": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/438/made/data.xml",
+      "sha256": "ba003944e52203d62b329d7bf1aedd719b25272b679948d0c05f24d864548f8e"
+    },
+    "uksi/2018/47": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/47/made/data.xml",
+      "sha256": "107080ba28e4633e3fe25fea950858b22abba25fe17bfdc0502a4f865a4306e6"
+    },
+    "uksi/2018/652": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/652/made/data.xml",
+      "sha256": "8422e1a4f3044c7845a9cf6bb798a43482d8e37da7d33df70269ccf115223309"
+    },
+    "uksi/2018/805": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/805/made/data.xml",
+      "sha256": "d58530606922a45cb5e6ea35162f53350e4e339c332f79716315fcf07a35830b"
+    },
+    "uksi/2018/817": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/817/made/data.xml",
+      "sha256": "195786e0e46f2e1c52680f2a38872cc8dde309a8eebb26ec07600a1a592abd1e"
+    },
+    "uksi/2018/873": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/873/made/data.xml",
+      "sha256": "e335e2730419a3d6ab7f3f5cdc0bcbdccefaa8c25d71eaa65488273c4dbb6dd9"
+    },
+    "uksi/2018/876": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/876/made/data.xml",
+      "sha256": "ecf1c786dae32cca53c7c8ab6c2ad518f48da87196fb180f14598fae057235a8"
+    },
+    "uksi/2018/940": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/940/made/data.xml",
+      "sha256": "80e18d11bef071eb2bfd049846ba092dafe92ace687b463199e3a1cfc7cd886a"
+    },
+    "uksi/2018/990": {
+      "url": "https://www.legislation.gov.uk/uksi/2018/990/made/data.xml",
+      "sha256": "9dbc1f96b70c844a09b82c495cbfbb0b2db11eae1841e9ad4317e50a702a1cd2"
+    },
+    "uksi/2019/1136": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1136/made/data.xml",
+      "sha256": "007f4f1545d50d20efc3c87e9cb448aa0afb4acb5af728aaf582ebe147bc10d1"
+    },
+    "uksi/2019/1359": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/1359/made/data.xml",
+      "sha256": "bbb61d8df38328ebdc29742ba95211c14dd2c2f0886f298b03ab6ab27a27e2b6"
+    },
+    "uksi/2019/174": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/174/made/data.xml",
+      "sha256": "459e36716e6cd0242852e7d703707a880201a1eb21e7bfea706123aaa21fb398"
+    },
+    "uksi/2019/427": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/427/made/data.xml",
+      "sha256": "166e6b57d04de552a7dd122864882e488b0c223cb5437eafc15f613565d9c569"
+    },
+    "uksi/2019/961": {
+      "url": "https://www.legislation.gov.uk/uksi/2019/961/made/data.xml",
+      "sha256": "da75c05507674f5a8094562a572c32af49873a0a6781157076d5ceb9fc1b3a67"
+    },
+    "uksi/2020/766": {
+      "url": "https://www.legislation.gov.uk/uksi/2020/766/made/data.xml",
+      "sha256": "e8f061f06c1f7a545ca9216272283de5d66771f6e45a5f34df5dff2f52060f74"
+    },
+    "uksi/2021/1373": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/1373/made/data.xml",
+      "sha256": "1d0fb01050f1354e614f74a9f2bbe4741d694449ea3b2fc1557e990136ab652b"
+    },
+    "uksi/2021/712": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/712/made/data.xml",
+      "sha256": "667ae281f4640867b315ac1f97a57acf76ff855dc77b2675079836bd9705c3fd"
+    },
+    "uksi/2021/939": {
+      "url": "https://www.legislation.gov.uk/uksi/2021/939/made/data.xml",
+      "sha256": "986fdcaea36f3e9492653aff8a2af9fb6dda9a399a5d059dc889823719b64ef2"
+    },
+    "uksi/2022/1228": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/1228/made/data.xml",
+      "sha256": "23aa216a5a0fe78d8178acc9b6860b2a191b146603752142fc82c245496ee53f"
+    },
+    "uksi/2022/863": {
+      "url": "https://www.legislation.gov.uk/uksi/2022/863/made/data.xml",
+      "sha256": "23e9bbcef2730b6b0f8b1a2c75a058feb23991682aa2a8af88b18c71c141e6a6"
+    },
+    "uksi/2023/1193": {
+      "url": "https://www.legislation.gov.uk/uksi/2023/1193/made/data.xml",
+      "sha256": "42bc418affa2e9fadf7e8cf2db7f85bfe5a736353593a355c001cab48212b76d"
+    },
+    "uksi/2024/1032": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/1032/made/data.xml",
+      "sha256": "7123f27aa46b3541cbb8092049c7765bf4ef5ad28116c1474ca8834eebba938b"
+    },
+    "uksi/2024/562": {
+      "url": "https://www.legislation.gov.uk/uksi/2024/562/made/data.xml",
+      "sha256": "5a50a8cc75182bf9004beac78a191850bcad17cbfe3be4d0d494289c1aa01ffb"
+    },
+    "wsi/2016/467": {
+      "url": "https://www.legislation.gov.uk/wsi/2016/467/made/data.xml",
+      "sha256": "23eb88fecc8e5e91270c1f2e3ba4bb773de597173542beffa15bdf9e7227429a"
+    },
+    "wsi/2016/713": {
+      "url": "https://www.legislation.gov.uk/wsi/2016/713/made/data.xml",
+      "sha256": "755ba26c98ac8e4ed546da9ebbbd10c5b3122e603654578cd9e488fb98205873"
+    },
+    "wsi/2016/813": {
+      "url": "https://www.legislation.gov.uk/wsi/2016/813/made/data.xml",
+      "sha256": "88dfaac5c9da6defaa15dcbc14a354d325910321e3f455c5186c56da549a6418"
+    },
+    "wsi/2016/829": {
+      "url": "https://www.legislation.gov.uk/wsi/2016/829/made/data.xml",
+      "sha256": "b7756646716bd1c431a5e1fae8dc94f518bd9fd67a3b49b0a06106f237efaaca"
+    },
+    "wsi/2017/1326": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/1326/made/data.xml",
+      "sha256": "509a76454b62ffa20fbac9dcb6d9aaf95c302ec887c0cb9d19ab558a03cb9b79"
+    },
+    "wsi/2017/152": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/152/made/data.xml",
+      "sha256": "5793c88aa0e543753e7fd5707cfb970fe86012f4a225783be262daab30752f2d"
+    },
+    "wsi/2017/309": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/309/made/data.xml",
+      "sha256": "f871f7a99fb19d41c66c54cfc67c7a62b6181cbad4ec66925661241720f2106e"
+    },
+    "wsi/2017/504": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/504/made/data.xml",
+      "sha256": "80f5b44585bf7669bb5791ae3bc9531fb35214d9eba6881658a0e1741304992e"
+    },
+    "wsi/2017/633": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/633/made/data.xml",
+      "sha256": "8370f9de2574fb701c4e9c6a669e95701c58616ce715c9fb458e58c708f2bef3"
+    },
+    "wsi/2017/714": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/714/made/data.xml",
+      "sha256": "a8c876e7e317a25db7846680dd8b7c91c05569c59e1ea5af6f50c4a8d411eb9a"
+    },
+    "wsi/2017/846": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/846/made/data.xml",
+      "sha256": "bcf2fc1615aab632c7ec0d9f48a21fb3329fa1d9a3cf0b27f94fecdc3439791a"
+    },
+    "wsi/2017/954": {
+      "url": "https://www.legislation.gov.uk/wsi/2017/954/made/data.xml",
+      "sha256": "74536056d137e61119e0d85764ff6699c7ad5c1540020a415879d2390570e596"
+    },
+    "wsi/2018/33": {
+      "url": "https://www.legislation.gov.uk/wsi/2018/33/made/data.xml",
+      "sha256": "58b90da5be181cb8d4462e4cdf378b1c373455bd9c46516858e14d148e644587"
+    },
+    "wsi/2019/864": {
+      "url": "https://www.legislation.gov.uk/wsi/2019/864/made/data.xml",
+      "sha256": "052010dc3f8d0227a10b6c135a4f2effdb85c139bf598753891921f3c2f20893"
+    },
+    "wsi/2021/1059": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/1059/made/data.xml",
+      "sha256": "ef26553772ab451c5186e8296e9fd0800d8892a939dfddafe81519d15d0b129f"
+    },
+    "wsi/2021/181": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/181/made/data.xml",
+      "sha256": "042940dff85a873c1f3b1dba5b17919d266cc930e178504ed5494cc0a0c215fc"
+    },
+    "wsi/2021/61": {
+      "url": "https://www.legislation.gov.uk/wsi/2021/61/made/data.xml",
+      "sha256": "19890701610fe015d8c418e842211a6d664096ec0885d44ad546c595e64b01dd"
+    },
+    "wsi/2022/906": {
+      "url": "https://www.legislation.gov.uk/wsi/2022/906/made/data.xml",
+      "sha256": "cb3300e1ddebed051e600da3b8f8c772c74431fe33fb1d0d55c08cbc905a3d74"
+    },
+    "wsi/2023/1096": {
+      "url": "https://www.legislation.gov.uk/wsi/2023/1096/made/data.xml",
+      "sha256": "816726f47b4b874e916f83ff9d6b4895bda43bf82b13343a5006aa50c5f07435"
+    },
+    "wsi/2025/380": {
+      "url": "https://www.legislation.gov.uk/wsi/2025/380/made/data.xml",
+      "sha256": "b99354782f2cd1305d18d48a4155a4b8bfb8e364f72d22e90e34c83eae61091a"
+    }
+  }
+}

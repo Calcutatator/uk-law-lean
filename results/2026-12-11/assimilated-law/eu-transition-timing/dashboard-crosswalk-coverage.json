@@ -1,0 +1,346 @@
+{
+  "dashboard_sha256": "1962e4ef3289e1f53fe4fb286317148198ede9e445f6ca8dc2e762cd2c3aac65",
+  "office_ledger_sha256": "e6a5fcca37c456912b2bf8ea50fa10c208e1c0684b96031aea8ca0608daa25a9",
+  "crosswalk_sha256": "642995833b3b11da931bedd34d47ac4de5d5c73ef0a829d84c0dadeecaba7236",
+  "dashboard_rows": 6921,
+  "linked_rows": 2598,
+  "linked_items": 2591,
+  "identity_readings": {
+    "noEUItemLocated": 4248,
+    "byTitle": 1802,
+    "byPrintedNumber": 796,
+    "needsIdentity": 75
+  },
+  "linked_uk_labels": {
+    "Amended": 274,
+    "Repealed": 965,
+    "Expired": 38,
+    "Replaced": 21,
+    "Unchanged": 1300
+  },
+  "uk_route_reviews": [
+    {
+      "row": 658,
+      "item": "eudn/2018/17",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 694,
+      "item": "eudn/2018/840",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 743,
+      "item": "eur/2019/1871",
+      "status": "Unchanged",
+      "timing": "recordedApplicationAfterTransition"
+    },
+    {
+      "row": 908,
+      "item": "eur/2006/968",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 986,
+      "item": "eur/2020/2190",
+      "status": "Unchanged",
+      "timing": "recordedEntryAfterTransition"
+    },
+    {
+      "row": 987,
+      "item": "eur/2020/2209",
+      "status": "Unchanged",
+      "timing": "recordedApplicationAfterTransition"
+    },
+    {
+      "row": 988,
+      "item": "eur/1992/2078",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1119,
+      "item": "eur/2004/817",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1259,
+      "item": "eur/2009/1204",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1262,
+      "item": "eur/2007/1264",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1357,
+      "item": "eur/2011/672",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1373,
+      "item": "eur/2008/1182",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1374,
+      "item": "eur/2004/1244",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1375,
+      "item": "eur/2012/160",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1376,
+      "item": "eur/2013/165",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1378,
+      "item": "eur/2011/172",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1379,
+      "item": "eur/2011/197",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1393,
+      "item": "eur/2015/1851",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1396,
+      "item": "eur/2016/1619",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1419,
+      "item": "eur/2012/430",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1420,
+      "item": "eur/2012/500",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1421,
+      "item": "eur/1999/1257",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1422,
+      "item": "eur/2014/501",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1423,
+      "item": "eur/2014/947",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1424,
+      "item": "eur/2014/948",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1474,
+      "item": "eur/2011/544",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1578,
+      "item": "eur/2020/2174",
+      "status": "Unchanged",
+      "timing": "recordedEntryAfterTransition"
+    },
+    {
+      "row": 1644,
+      "item": "eur/2005/1698",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 1655,
+      "item": "eur/2006/1974",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 2076,
+      "item": "eur/2006/1975",
+      "status": "Amended",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 2194,
+      "item": "eudn/2007/719",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 2951,
+      "item": "eur/2004/552",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 2966,
+      "item": "eur/2014/970",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 3148,
+      "item": "eur/2020/2173",
+      "status": "Unchanged",
+      "timing": "recordedEntryAfterTransition"
+    },
+    {
+      "row": 3775,
+      "item": "eur/2007/653",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 4954,
+      "item": "eudn/2020/2182",
+      "status": "Unchanged",
+      "timing": "recordedEntryAfterTransition"
+    },
+    {
+      "row": 4959,
+      "item": "eur/2020/1182",
+      "status": "Unchanged",
+      "timing": "recordedApplicationAfterTransition"
+    },
+    {
+      "row": 5163,
+      "item": "eudn/2009/251",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 6322,
+      "item": "eudn/2018/2047",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    },
+    {
+      "row": 6485,
+      "item": "eur/2016/301",
+      "status": "Unchanged",
+      "timing": "recordedLastDayBeforeTransition"
+    }
+  ],
+  "proof_batches": [
+    {
+      "file": "EUDashboardRows01.lean",
+      "checks": 192,
+      "sha256": "0d317e3e135263b6e5f37f5e7fe0432f782f8aedd8c272e37ed418930efed556"
+    },
+    {
+      "file": "EUDashboardRows02.lean",
+      "checks": 192,
+      "sha256": "be8cff1fbb2b1759f11f811ea7c6700a75caab5d0e12f8923883c9d9db06e74d"
+    },
+    {
+      "file": "EUDashboardRows03.lean",
+      "checks": 192,
+      "sha256": "7e87b5cec7c8cb9fa8cbb81dbe0bd2211c6d7c2b84ab1570565935f9511e94b1"
+    },
+    {
+      "file": "EUDashboardRows04.lean",
+      "checks": 192,
+      "sha256": "9785a8edb41c822f53f91eeb63b3766cf714c25d6f1e6b07797166091f9e2e3f"
+    },
+    {
+      "file": "EUDashboardRows05.lean",
+      "checks": 192,
+      "sha256": "7789a2566a5397addd1530227deda206e732c908f8f12d2490c4fb85bef8bb8b"
+    },
+    {
+      "file": "EUDashboardRows06.lean",
+      "checks": 192,
+      "sha256": "abc04c7a0efde1d3046e1e005f4f2fea618fb129296233fc3f2ffd1f82991fdf"
+    },
+    {
+      "file": "EUDashboardRows07.lean",
+      "checks": 192,
+      "sha256": "948475cb184135de1836e865b40defa91213475d3d7295a137c74ff5f37926b9"
+    },
+    {
+      "file": "EUDashboardRows08.lean",
+      "checks": 192,
+      "sha256": "9146d6b20ea92d76904402250a457d9956d2d53805d9542389e0a50cc01e78c2"
+    },
+    {
+      "file": "EUDashboardRows09.lean",
+      "checks": 192,
+      "sha256": "c4728f1c40ea352bbc32ac3bae6868aaa3e1bcb140b806c06009a51fa023963a"
+    },
+    {
+      "file": "EUDashboardRows10.lean",
+      "checks": 192,
+      "sha256": "7e82b7cb9920186ec667b12bc4054b2e909de3278f003a5f0e4267b31f86d937"
+    },
+    {
+      "file": "EUDashboardRows11.lean",
+      "checks": 192,
+      "sha256": "079b09d785ebd8b8b29736318abf7082745c7f0d1c264449f317b45037e32eae"
+    },
+    {
+      "file": "EUDashboardRows12.lean",
+      "checks": 192,
+      "sha256": "d64b6e86d8892d17ceb86f145718aa3041c62f857f0b7b9f4597d3c902da4110"
+    },
+    {
+      "file": "EUDashboardRows13.lean",
+      "checks": 192,
+      "sha256": "3a288425415469327a632005aa4bf59082fefa8e8f333009e9a50286ba848352"
+    },
+    {
+      "file": "EUDashboardRows14.lean",
+      "checks": 192,
+      "sha256": "b92f5c6e8c28a52046ba39b64dd6f32a3c608c0a13494f293e30b90782f7782e"
+    },
+    {
+      "file": "EUDashboardRows15.lean",
+      "checks": 9,
+      "sha256": "6c7fffc0d5d40673ef5151389ebb113f71062098d02a63bd9e78b4f842446702"
+    }
+  ],
+  "original_cases_sha256": "371926bc516630ed8408b3fbf2fa44ab96e1e3e44eeda169106defbdfd8bda43",
+  "original_case_proof": {
+    "file": "DashboardOriginals.lean",
+    "checks": 11,
+    "sha256": "770382baa24f13d28b8b404ca24fdeb803e9b5b62b330c07d81e6ccc7f4ff0ce"
+  }
+}

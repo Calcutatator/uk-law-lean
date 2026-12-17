@@ -1,0 +1,599 @@
+{
+  "catalogue_ledger_sha256": "0543ac4833c303f8786a5aeeeb5031868bd3a38fc12e997a4070b7ff04ceb00f",
+  "target_registrations": 3047,
+  "target_prints": 3047,
+  "recovered_registrations": 14,
+  "recovered_prints": 14,
+  "target_prints_with_recorded_failure": 0,
+  "page_evidence": {
+    "embedded_layer": 41
+  },
+  "alphanumeric_layer_threshold": 80,
+  "ocr_dpi": 300,
+  "legal_text_reviewed": false,
+  "force_assessed": false,
+  "receipts": [
+    {
+      "act": "nisro/1947/211",
+      "title": "The Building and Improvement Grants (Voluntary Schools) (Emergency) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-211--nisro_19470211_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/211/pdfs/nisro_19470211_en.pdf",
+      "print_sha256": "76874db6e1aa0f490cb3101bcc4ec049a7c81245b14c7a19fd6cb0aec04fe8c3",
+      "bytes": 141766,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "8fd5b5e2883d0029b6e2e2fd451bd71af66ae339fc2183aee18c0921cb916f56",
+            "alphanumeric_characters": 1695
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "1e52575cce26e926b1ea2b0fff3564754a98cd0a038ab65f14e7efb97a2ade66",
+            "alphanumeric_characters": 1990
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "66446abc4113eb28a0da68b04023d09d45d1c68aec9708119ba43c21014d8d3a",
+            "alphanumeric_characters": 1450
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/210",
+      "title": "The Safeguarding of Employment (Exemption) Order (Northern Ireland) 1947",
+      "key": "nisro-1947-210--nisro_19470210_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/210/pdfs/nisro_19470210_en.pdf",
+      "print_sha256": "caa22be162f872a6d828a38896742c198e7542db39e66d99af47e50be0c0e3ef",
+      "bytes": 80884,
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "efaeb17b5a191207b2971e9560170b101eb37662d6d5f8d4186b43d6c78574a0",
+            "alphanumeric_characters": 1142
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "97aa64f417a1bcd438f7e6d882cab057ed7088d9ff27a75918dd5991a6b51077",
+            "alphanumeric_characters": 1230
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/209",
+      "title": "The Fire Services (Standard Fire Provisions) (Western Fire Authority) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-209--nisro_19470209_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/209/pdfs/nisro_19470209_en.pdf",
+      "print_sha256": "c54fd78ce461a2658b2f4acbfbd34fa131b4d5a0d76a62f226d48c2e3fd42a2b",
+      "bytes": 198967,
+      "page_count": 4,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "177f763a4273b268ec4d68d3ab9f746a682159e04b35a36e747e3b37fc7e5f51",
+            "alphanumeric_characters": 2600
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "4fe7f2fefc170a9358d10bea3678398b49c0ad44fa599cefc732fbbc4014ece3",
+            "alphanumeric_characters": 1871
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "66a58bbdde4629fd7656d6dcc62d78dd1af3788619e004ada9bcabb619a15b5c",
+            "alphanumeric_characters": 1468
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 4,
+          "layer": {
+            "filename": "layer-004.txt",
+            "sha256": "2a89cd803dc24be4e1a418aa1b6a155984a994bded6b36ea6e1b3d6138be8239",
+            "alphanumeric_characters": 1859
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/208",
+      "title": "The Fire Services (Standard Fire Provisions) (Southern Fire Authority) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-208--nisro_19470208_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/208/pdfs/nisro_19470208_en.pdf",
+      "print_sha256": "5fb0526f036640ed4eb942c2ee3eed649637308335a4aa6e9211192a4b303497",
+      "bytes": 229792,
+      "page_count": 5,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "c421960812ce462a432188de5fc68b322fe76daee73d7df00076a96202ab98b1",
+            "alphanumeric_characters": 1951
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "64c4cff6f208c5049d83ba508dde8906e10f3b90603d94422f4d83500a05cc58",
+            "alphanumeric_characters": 1721
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "cda159294ddd5b02f0c99dfaade79416dda3d1d981a8efaf308a7bb1a9751ea0",
+            "alphanumeric_characters": 1222
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 4,
+          "layer": {
+            "filename": "layer-004.txt",
+            "sha256": "4f91fd611d51b7728717a2ab0c663dfdff06c978405fa5047f3178d5a9efa35b",
+            "alphanumeric_characters": 1030
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 5,
+          "layer": {
+            "filename": "layer-005.txt",
+            "sha256": "177f763a4273b268ec4d68d3ab9f746a682159e04b35a36e747e3b37fc7e5f51",
+            "alphanumeric_characters": 2600
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/207",
+      "title": "The Fire Services (Standard Fire Provisions) (Northern Fire Authority) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-207--nisro_19470207_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/207/pdfs/nisro_19470207_en.pdf",
+      "print_sha256": "ec44485de876aea7304d5e0a5c8ce2e7c9cff8a8fd8378c4fa605311430d59ba",
+      "bytes": 229352,
+      "page_count": 5,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "4bef9a4c13f945c9fc771b274cdc29bbacf3bab10af5f1086274834a4577ae99",
+            "alphanumeric_characters": 1937
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "c507c2b8858cb44641745b39bfff78bf9f2655edaa20b1af04b79527cf0219db",
+            "alphanumeric_characters": 1727
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "8ffeb6eb0c0eb647214ac7b86f1230eaf0b18dd56664c0f3c4ebd8a5b8211571",
+            "alphanumeric_characters": 1303
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 4,
+          "layer": {
+            "filename": "layer-004.txt",
+            "sha256": "e7405c326e685aef11d074e13bf98158b00d8d627be344870c2998123c1f0a3a",
+            "alphanumeric_characters": 1620
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 5,
+          "layer": {
+            "filename": "layer-005.txt",
+            "sha256": "c421960812ce462a432188de5fc68b322fe76daee73d7df00076a96202ab98b1",
+            "alphanumeric_characters": 1951
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/206",
+      "title": "The Fire Services (Appointed Day) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-206--nisro_19470206_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/206/pdfs/nisro_19470206_en.pdf",
+      "print_sha256": "f6025686a648e113e60e49be075563c79ae203a25f4809816a6b15be077d1743",
+      "bytes": 84474,
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "4a4e691fa2d0fbe345d186eb14c7df2a5681ae92adbd4f6c6c09c2a659ea4ab7",
+            "alphanumeric_characters": 1189
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "003be81188de241d04c06ad65a56af518fdd13b80fddf9e430c4d274a97e1d10",
+            "alphanumeric_characters": 1565
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/205",
+      "title": "The Fire Services (Transfer of Functions) (Western Fire Authority) Order (Northern Ireland) 1947",
+      "key": "nisro-1947-205--nisro_19470205_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/205/pdfs/nisro_19470205_en.pdf",
+      "print_sha256": "631cf4e4fc07079015b856dbcb5727328d6ab0b85593af1decb5d0cbda120988",
+      "bytes": 128941,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "b2523c01ee27290f693ad4577cba6806dc6628218aa60d6ab26123d0d91776ed",
+            "alphanumeric_characters": 1515
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "baf41c55c4ccb6c2a24a19dd172d6fa697dafb713c8a0852ae9610664c0157c1",
+            "alphanumeric_characters": 1756
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "d39e5e13e8e305f9daaa0dd42fe0d7356dead221e06a7da1dce6dc1ba20d4667",
+            "alphanumeric_characters": 1262
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/204",
+      "title": "The Fire Services (Transfer of Functions) (Southern Fire Authority) Order (Northern Ireland) 1947",
+      "key": "nisro-1947-204--nisro_19470204_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/204/pdfs/nisro_19470204_en.pdf",
+      "print_sha256": "09fcf3cedb65abcbf12c0feb5bde8e875ddc8ac2e85e9e11dbb13741a6603dcc",
+      "bytes": 133463,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "9b04eb0a05201e7c190c60e72238de9b8af317e93e55dda49e3c1d4e16e1cc19",
+            "alphanumeric_characters": 1567
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "308575ab47e522f14023a6938627bfa353f2266de78f40633a58b3ad79a2f6d4",
+            "alphanumeric_characters": 1811
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "b2523c01ee27290f693ad4577cba6806dc6628218aa60d6ab26123d0d91776ed",
+            "alphanumeric_characters": 1515
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/203",
+      "title": "The Fire Services (Transfer of Functions) (Northern Fire Authority) Order (Northern Ireland) 1947",
+      "key": "nisro-1947-203--nisro_19470203_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/203/pdfs/nisro_19470203_en.pdf",
+      "print_sha256": "3b4c94a16fb28dba5f43ebe0a8c77df0ad92461b6b49d09b25b79eb7a19507df",
+      "bytes": 128819,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "0cf0e5d8861c097b7380fc99396ea848db7fcae6d67cf0a689a0adfe278f12f4",
+            "alphanumeric_characters": 1297
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "d776cc59da8335bdb361969002027379fa2427f8074fb01ecbe9f85da814d834",
+            "alphanumeric_characters": 1840
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "9b04eb0a05201e7c190c60e72238de9b8af317e93e55dda49e3c1d4e16e1cc19",
+            "alphanumeric_characters": 1567
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/202",
+      "title": "The Fire Services (Transfer of Functions) (Belfast Fire Authority) Order (Northern Ireland) 1947",
+      "key": "nisro-1947-202--nisro_19470202_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/202/pdfs/nisro_19470202_en.pdf",
+      "print_sha256": "839db731d0a6a571177df21f5eea15ea5dd48e79190847e4abb295fd453b8f46",
+      "bytes": 135109,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "65e6e8bfddcfe465cd14d2ed0d1a365a637f7486bd2b9cffe3a1cca1eb91ecff",
+            "alphanumeric_characters": 1648
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "d530c14c03bacc0d37d4048ee675f8f1d4a30107827910e26376c6778dd624d3",
+            "alphanumeric_characters": 1952
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "0cf0e5d8861c097b7380fc99396ea848db7fcae6d67cf0a689a0adfe278f12f4",
+            "alphanumeric_characters": 1297
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/201",
+      "title": "The Intoxicating Liquor (Finance) (Amendment) Rules (Northern Ireland) 1947",
+      "key": "nisro-1947-201--nisro_19470201_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/201/pdfs/nisro_19470201_en.pdf",
+      "print_sha256": "67142368c3b40be9583b8732c9eab67a889ad920b8c2d68769d9fbd3e8953abb",
+      "bytes": 98363,
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "9d806f93babd5657b9fc65481a88cfc469dfa934f1735c4ebebd08e066df021e",
+            "alphanumeric_characters": 1565
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "ff674057f89dc264bf899d977178c0d49511e351b03579585202affb36638424",
+            "alphanumeric_characters": 1837
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/200",
+      "title": "The Fishery Development Loans (Fees) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-200--nisro_19470200_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/200/pdfs/nisro_19470200_en.pdf",
+      "print_sha256": "483300e5c5f20277e8737862f6765cdd1e9c36fef07655d64fb95fc5a3382574",
+      "bytes": 46327,
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "81ed61fd10753f8c57cd6870824d9d411a4ffb9a1e970c6efb5e0ecdb669a266",
+            "alphanumeric_characters": 1334
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/199",
+      "title": "The Birth Certificate (Shortened Form) Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-199--nisro_19470199_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/199/pdfs/nisro_19470199_en.pdf",
+      "print_sha256": "88830c0f21c0dcc636d3e637696d7ce080fcc56957110e38614e3be151f167d3",
+      "bytes": 124575,
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "e56a7140c4396002095035325e10019c56ce3034582483d565af5b907062017a",
+            "alphanumeric_characters": 1737
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "caeef49b9dcfd0a2158e84089008e785d73187f86017865d816b6d24c1ef1f08",
+            "alphanumeric_characters": 1613
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 3,
+          "layer": {
+            "filename": "layer-003.txt",
+            "sha256": "0233fec40c4eb0b6bde75fc135b6a379ded143bac164f2fead9e089aef69554a",
+            "alphanumeric_characters": 807
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    },
+    {
+      "act": "nisro/1947/197",
+      "title": "The County Sanitary Officers Regulations (Northern Ireland) 1947",
+      "key": "nisro-1947-197--nisro_19470197_en",
+      "print_url": "https://www.legislation.gov.uk/nisro/1947/197/pdfs/nisro_19470197_en.pdf",
+      "print_sha256": "cbcc22c594dfadfd989bce86bcf32d7abc1622cdbd08a9ea63575e8e9dde1a7b",
+      "bytes": 104732,
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "layer": {
+            "filename": "layer-001.txt",
+            "sha256": "8a95c14115d0da4f47284405cfe745ab60ab183f7f227df29f8a2c4145dece76",
+            "alphanumeric_characters": 1723
+          },
+          "text_evidence": "embedded_layer"
+        },
+        {
+          "page": 2,
+          "layer": {
+            "filename": "layer-002.txt",
+            "sha256": "0dbca943542ba661de5a03b5d628e454b5fce67c8ab7538ade4d7a2a43d72065",
+            "alphanumeric_characters": 1851
+          },
+          "text_evidence": "embedded_layer"
+        }
+      ],
+      "tools": {
+        "poppler": "pdftotext version 26.10.0",
+        "tesseract": "tesseract 5.5.3"
+      }
+    }
+  ],
+  "lean_proofs": {
+    "PageEvidence0001.lean": "343503c6e7b0859e63f667fbac4a0582b51fafbf95e5e6563af7420cdb3a4148"
+  }
+}

@@ -1,0 +1,88 @@
+import UKLaw.Interpretation.HistoricalRuleTables
+
+open UKLaw.Interpretation.HistoricalRuleTables
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def table : Option (List Entry) := some [
+  ⟨"149", "Unemploy…", true, ["- rev. 193…"]⟩,
+  ⟨"15", "Animals …", false, []⟩,
+  ⟨"150", "Unemploy…", true, ["- spent"]⟩,
+  ⟨"151", "Unemploy…", true, ["- rev. 193…"]⟩,
+  ⟨"152", "Economy …", true, ["- spent"]⟩,
+  ⟨"16", "Fisherie…", true, ["- rev. 197…"]⟩,
+  ⟨"17", "Local", true, []⟩,
+  ⟨"18", "Local", true, []⟩,
+  ⟨"19", "Parliame…", true, ["- rev. 194…"]⟩,
+  ⟨"2", "Gas: Rat…", true, ["- expired"]⟩,
+  ⟨"20", "Pension …", true, ["- rev. 193…"]⟩,
+  ⟨"21", "Workmen'…", false, ["Am. - 19…"]⟩,
+  ⟨"22", "Building…", true, ["- 1948 No.…"]⟩,
+  ⟨"23", "Marketin…", true, ["- rev. 196…"]⟩,
+  ⟨"24", "Cinemato…", true, ["- rev. 196…"]⟩,
+  ⟨"25", "Salaries…", true, ["- rev. 193…"]⟩,
+  ⟨"26", "Reserve …", true, ["- rev. 194…"]⟩,
+  ⟨"27", "Local", true, []⟩,
+  ⟨"28", "Measurin…", true, ["- rev. 196…"]⟩,
+  ⟨"29", "Heavy Mo…", true, ["- spent"]⟩,
+  ⟨"3", "Local", true, []⟩,
+  ⟨"30", "Measurin…", true, ["- rev. 195…"]⟩,
+  ⟨"31", "Local", true, []⟩,
+  ⟨"32", "Local", true, []⟩,
+  ⟨"33", "Local", true, []⟩,
+  ⟨"34", "Local", true, []⟩,
+  ⟨"35", "Roads Im…", true, ["- spent"]⟩,
+  ⟨"36", "Local", true, []⟩,
+  ⟨"37", "Criminal…", true, ["- spent"]⟩,
+  ⟨"38", "Local", true, []⟩,
+  ⟨"39", "Swine Fe…", true, ["- rev. 193…"]⟩,
+  ⟨"4", "Local", true, []⟩,
+  ⟨"40", "Agricult…", true, ["- rev. 193…"]⟩,
+  ⟨"41", "Local", true, []⟩,
+  ⟨"42", "Local", true, []⟩,
+  ⟨"43", "Ulster S…", true, ["- rev. 196…"]⟩,
+  ⟨"44", "Royal Ul…", true, ["- rev. 194…"]⟩,
+  ⟨"45", "Royal Ul…", true, ["- rev. 194…"]⟩,
+  ⟨"46", "Dangerou…", true, ["- rev. 193…"]⟩,
+  ⟨"47", "Colorado…", true, ["- rev. 193…"]⟩,
+  ⟨"48", "Peat Mos…", true, ["- rev. 197…"]⟩,
+  ⟨"49", "Local", true, []⟩,
+  ⟨"5", "Measurin…", true, ["- rev. 196…"]⟩,
+  ⟨"50", "King's S…", true, ["- expired"]⟩,
+  ⟨"51", "Local", true, []⟩,
+  ⟨"52", "Secondar…", true, ["- rev. 193…"]⟩,
+  ⟨"53", "Secondar…", true, ["- rev. 193…"]⟩,
+  ⟨"54", "Public S…", true, ["- rev. 195…"]⟩,
+  ⟨"55", "Local Go…", true, ["- spent"]⟩,
+  ⟨"56", "Local", true, []⟩,
+  ⟨"57", "Local", true, []⟩,
+  ⟨"58", "Foreign …", true, ["- rev. 193…"]⟩,
+  ⟨"59", "Foreign …", true, ["- rev. 193…"]⟩,
+  ⟨"6", "Potatoes…", true, ["- rev. 196…"]⟩,
+  ⟨"60", "Dangerou…", true, ["- rev. 193…"]⟩,
+  ⟨"61", "No Detai…", true, []⟩,
+  ⟨"62", "No Detai…", true, []⟩,
+  ⟨"63", "No Detai…", true, []⟩,
+  ⟨"64", "No Detai…", true, []⟩,
+  ⟨"65", "No Detai…", true, []⟩,
+  ⟨"66", "No Detai…", true, []⟩,
+  ⟨"67", "No Detai…", true, []⟩,
+  ⟨"68", "Local", true, []⟩,
+  ⟨"69", "Local", true, []⟩,
+  ⟨"7", "Portal I…", true, ["- rev. 193…"]⟩,
+  ⟨"70", "No Detai…", true, []⟩,
+  ⟨"71", "Local", true, []⟩,
+  ⟨"72", "No Detai…", true, []⟩,
+  ⟨"73", "No Detai…", true, []⟩,
+  ⟨"74", "No Detai…", true, []⟩,
+  ⟨"75", "Local", true, []⟩,
+  ⟨"76", "Local", true, []⟩,
+  ⟨"77", "Technica…", true, ["- rev. 193…"]⟩
+]
+private def catalogueNumbers : List String := ["149", "15", "150", "151", "152", "16", "19", "2", "20", "21", "22", "23", "24", "25", "26", "28", "29", "30", "35", "37", "39", "40", "43", "44", "45", "46", "47", "48", "5", "50", "52", "53", "54", "55", "59", "6", "60", "61", "7", "77"]
+
+example : strictlyIncreasing ((table.getD []).map Entry.number) = true ∧
+    strictlyIncreasing catalogueNumbers = true := by decide +kernel
+
+example : orderedReadings table catalogueNumbers = [.revocationRecorded, .noClassifiedEnding, .spent, .revocationRecorded, .spent, .revocationRecorded, .revocationRecorded, .expired, .revocationRecorded, .noClassifiedEnding, .italicWithoutClassifiedEnding, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .spent, .revocationRecorded, .spent, .spent, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .expired, .revocationRecorded, .revocationRecorded, .revocationRecorded, .spent, .revocationRecorded, .revocationRecorded, .revocationRecorded, .italicWithoutClassifiedEnding, .revocationRecorded, .revocationRecorded] := by decide +kernel

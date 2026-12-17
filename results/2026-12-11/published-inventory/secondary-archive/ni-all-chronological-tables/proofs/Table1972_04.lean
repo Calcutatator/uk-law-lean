@@ -1,0 +1,86 @@
+import UKLaw.Interpretation.HistoricalRuleTables
+
+open UKLaw.Interpretation.HistoricalRuleTables
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def table : Option (List Entry) := some [
+  ⟨"277", "Companie…", false, ["Am. with…"]⟩,
+  ⟨"278", "Weights …", false, ["Reg. 3 r…"]⟩,
+  ⟨"279", "Institut…", false, ["- rev. wit…"]⟩,
+  ⟨"28", "Petty Se…", true, ["- rev. 197…"]⟩,
+  ⟨"280", "County C…", false, ["Sch. am.…"]⟩,
+  ⟨"281", "Local", true, []⟩,
+  ⟨"282", "Local", true, []⟩,
+  ⟨"283", "Road Hau…", true, ["- rev. 197…"]⟩,
+  ⟨"284", "Northern…", false, []⟩,
+  ⟨"285", "Local", true, []⟩,
+  ⟨"286", "National…", true, ["- rev. 197…"]⟩,
+  ⟨"287", "Housing …", false, []⟩,
+  ⟨"288", "Housing …", false, []⟩,
+  ⟨"289", "Water Ac…", false, []⟩,
+  ⟨"29", "Roads (T…", true, ["- expired"]⟩,
+  ⟨"290", "Medicine…", true, ["- spent"]⟩,
+  ⟨"291", "National…", true, ["- spent"]⟩,
+  ⟨"292", "Local", true, []⟩,
+  ⟨"293", "Local", true, []⟩,
+  ⟨"294", "Local", true, []⟩,
+  ⟨"295", "Local", true, []⟩,
+  ⟨"296", "Local", true, []⟩,
+  ⟨"297", "Local", true, []⟩,
+  ⟨"298", "Local", true, []⟩,
+  ⟨"299", "Local", true, []⟩,
+  ⟨"3", "Superann…", true, ["- rev. 197…"]⟩,
+  ⟨"30", "Teachers…", true, ["- rev. 197…"]⟩,
+  ⟨"300", "Local", true, []⟩,
+  ⟨"301", "Local", true, []⟩,
+  ⟨"302", "Local", true, []⟩,
+  ⟨"303", "Local", true, []⟩,
+  ⟨"304", "Local", true, []⟩,
+  ⟨"305", "Local", true, []⟩,
+  ⟨"306", "Local", true, []⟩,
+  ⟨"307", "Local", true, []⟩,
+  ⟨"308", "Local", true, []⟩,
+  ⟨"309", "Local", true, []⟩,
+  ⟨"31", "Teachers…", false, ["- rev. wit…"]⟩,
+  ⟨"310", "Local", true, []⟩,
+  ⟨"311", "Local", true, []⟩,
+  ⟨"312", "Local", true, []⟩,
+  ⟨"313", "Local", true, []⟩,
+  ⟨"314", "Local", true, []⟩,
+  ⟨"315", "Nurses R…", false, []⟩,
+  ⟨"316", "Rules of…", true, ["- rev. 198…"]⟩,
+  ⟨"317", "Rules of…", true, ["- rev. 198…"]⟩,
+  ⟨"318", "Labellin…", true, ["- rev. 198…"]⟩,
+  ⟨"319", "Teachers…", true, ["- rev. 197…"]⟩,
+  ⟨"32", "Primary …", true, ["- rev. 197…"]⟩,
+  ⟨"320", "National…", true, ["- rev. 197…"]⟩,
+  ⟨"321", "Family A…", true, ["- rev. 198…"]⟩,
+  ⟨"322", "National…", true, ["- rev. 199…"]⟩,
+  ⟨"323", "Petty Se…", false, []⟩,
+  ⟨"324", "Petty Se…", true, ["- rev. 197…"]⟩,
+  ⟨"325", "Local", true, []⟩,
+  ⟨"326", "Local", true, []⟩,
+  ⟨"327", "Housing …", false, []⟩,
+  ⟨"328", "Housing …", false, []⟩,
+  ⟨"329", "Legal Ai…", false, []⟩,
+  ⟨"33", "Local", true, []⟩,
+  ⟨"330", "Legal Ad…", false, []⟩,
+  ⟨"331", "County C…", true, ["- rev. 197…"]⟩,
+  ⟨"332", "County C…", true, ["- rev. 197…"]⟩,
+  ⟨"333", "County C…", false, []⟩,
+  ⟨"334", "Ulster S…", false, []⟩,
+  ⟨"335", "Welfare …", true, ["- rev. 197…"]⟩,
+  ⟨"336", "Royal Ul…", false, []⟩,
+  ⟨"337", "Legal Ai…", true, ["- rev. 198…"]⟩,
+  ⟨"338", "Pensions…", true, ["- rev. 198…"]⟩,
+  ⟨"339", "Welfare …", false, []⟩,
+  ⟨"34", "County C…", true, ["- rev. 197…"]⟩
+]
+private def catalogueNumbers : List String := ["277", "278", "279", "28", "280", "283", "284", "286", "287", "288", "289", "291", "3", "30", "31", "315", "316", "317", "318", "319", "32", "320", "321", "322", "323", "324", "327", "328", "329", "330", "331", "332", "333", "334", "335", "336", "337", "338", "339", "34"]
+
+example : strictlyIncreasing ((table.getD []).map Entry.number) = true ∧
+    strictlyIncreasing catalogueNumbers = true := by decide +kernel
+
+example : orderedReadings table catalogueNumbers = [.noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .spent, .revocationRecorded, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .noClassifiedEnding, .revocationRecorded, .noClassifiedEnding, .revocationRecorded, .revocationRecorded, .noClassifiedEnding, .revocationRecorded] := by decide +kernel

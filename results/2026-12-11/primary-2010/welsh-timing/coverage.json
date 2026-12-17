@@ -1,0 +1,1471 @@
+{
+  "year": 2010,
+  "as_of": "2026-12-11",
+  "welsh_timing_sha256": "641e139d545befd7a3f3cc98075ceeb96b0f1667838073bf00bfd2c425368b66",
+  "acts": {
+    "mwa/2010/1": {
+      "title": "Children and Families (Wales) Measure 2010",
+      "approval": "2010-02-10",
+      "bindings": [
+        {
+          "clause": "mwa/2010/1/section/75/1",
+          "day": "2010-04-10",
+          "roots": [
+            "section/1",
+            "section/3",
+            "section/74",
+            "section/75",
+            "section/76"
+          ],
+          "basis": "enactedClause"
+        },
+        {
+          "clause": "mwa/2010/1/section/75/2",
+          "day": "2010-02-10",
+          "roots": [
+            "schedule/1/paragraph/19",
+            "schedule/1/paragraph/20"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/1": "afterTwoMonths",
+        "section/3": "afterTwoMonths",
+        "section/74": "afterTwoMonths",
+        "section/75": "afterTwoMonths",
+        "section/76": "afterTwoMonths",
+        "schedule/1/paragraph/19": "approval",
+        "schedule/1/paragraph/20": "approval"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "section/24",
+        "section/25",
+        "section/26",
+        "section/27",
+        "section/28",
+        "section/29",
+        "section/30",
+        "section/31",
+        "section/32",
+        "section/33",
+        "section/34",
+        "section/35",
+        "section/36",
+        "section/37",
+        "section/38",
+        "section/39",
+        "section/40",
+        "section/41",
+        "section/42",
+        "section/43",
+        "section/44",
+        "section/45",
+        "section/46",
+        "section/47",
+        "section/48",
+        "section/49",
+        "section/50",
+        "section/51",
+        "section/52",
+        "section/53",
+        "section/54",
+        "section/55",
+        "section/56",
+        "section/57",
+        "section/58",
+        "section/59",
+        "section/60",
+        "section/61",
+        "section/62",
+        "section/63",
+        "section/64",
+        "section/65",
+        "section/66",
+        "section/67",
+        "section/68",
+        "section/69",
+        "section/70",
+        "section/71",
+        "section/72",
+        "section/73",
+        "section/74",
+        "section/75",
+        "section/76",
+        "schedule/1",
+        "schedule/2",
+        "schedule/1/paragraph/19",
+        "schedule/1/paragraph/20"
+      ],
+      "original_addresses": 796,
+      "addresses_bound": 63,
+      "addresses_withheld": 733,
+      "effect_check": {
+        "dated_entries": {
+          "s. 1": {
+            "id": "key-3030ece51bde5893b14eeb3cca901ee6",
+            "day": "2010-04-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "s. 2": {
+            "id": "key-e6caee96e901177b442f0a07b34e10c6",
+            "day": "2010-04-10",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "s. 3": {
+            "id": "key-c03d66185a1ec0303ecbfc761b11a121",
+            "day": "2010-04-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "s. 72": {
+            "id": "key-2d7dc3b462b8b5eb4054092e215c8396",
+            "day": "2010-02-10",
+            "qualification": "other",
+            "other": "by virtue of s. 75(2)",
+            "authority": null
+          },
+          "s. 74": {
+            "id": "key-fd9349a995d3833cdfccfc3646846645",
+            "day": "2010-04-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "s. 75": {
+            "id": "key-6e77985d5923f6e294058eff021a549e",
+            "day": "2010-04-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "s. 76": {
+            "id": "key-524cffd98450d9f7deb86fe8ab16ad69",
+            "day": "2010-04-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(1)"
+          },
+          "Sch. 1 para. 19": {
+            "id": "key-7f09a129bd2171fd7f4522ea697d0fab",
+            "day": "2010-02-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(2)"
+          },
+          "Sch. 1 para. 20": {
+            "id": "key-5ea36b0e3599ff1a6898caff7da149c8",
+            "day": "2010-02-10",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 75(2)"
+          }
+        },
+        "compared": 7,
+        "withheld": [
+          "s. 2",
+          "s. 72"
+        ]
+      },
+      "orders_required": [
+        "mwa/2010/1/section/75/3"
+      ]
+    },
+    "mwa/2010/2": {
+      "title": "Social Care Charges (Wales) Measure 2010",
+      "approval": "2010-03-17",
+      "bindings": [
+        {
+          "clause": "mwa/2010/2/section/18/2",
+          "day": "2010-05-17",
+          "roots": [
+            "section/17",
+            "section/18",
+            "section/19"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/17": "afterTwoMonths",
+        "section/18": "afterTwoMonths",
+        "section/19": "afterTwoMonths"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19"
+      ],
+      "original_addresses": 186,
+      "addresses_bound": 20,
+      "addresses_withheld": 166,
+      "effect_check": {
+        "dated_entries": {
+          "s. 17": {
+            "id": "key-ff31b2792b26e0dabc9e2c53767d8bd9",
+            "day": "2010-05-17",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(2)"
+          },
+          "s. 18": {
+            "id": "key-e5061ef09763b66ae90134a4a6b7e817",
+            "day": "2010-05-17",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(2)"
+          },
+          "s. 19": {
+            "id": "key-e93b35d794ddb231ab64b4b7866fbb72",
+            "day": "2010-05-17",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(2)"
+          }
+        },
+        "compared": 3,
+        "withheld": []
+      },
+      "orders_required": [
+        "mwa/2010/2/section/18/3"
+      ]
+    },
+    "mwa/2010/3": {
+      "title": "Red Meat Industry (Wales) Measure 2010",
+      "approval": "2010-05-11",
+      "bindings": [
+        {
+          "clause": "mwa/2010/3/section/18/1",
+          "day": "2010-07-11",
+          "roots": [
+            "section/17",
+            "section/18",
+            "section/19"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/17": "afterTwoMonths",
+        "section/18": "afterTwoMonths",
+        "section/19": "afterTwoMonths"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "schedule/1",
+        "schedule/2"
+      ],
+      "original_addresses": 232,
+      "addresses_bound": 12,
+      "addresses_withheld": 220,
+      "effect_check": {
+        "dated_entries": {
+          "s. 17": {
+            "id": "key-0703ed3499152b01aa32650137e619d5",
+            "day": "2010-07-11",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(1)"
+          },
+          "s. 18": {
+            "id": "key-21528ccebeabc793303b8179dac7f9cd",
+            "day": "2010-07-11",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(1)"
+          },
+          "s. 19": {
+            "id": "key-1dea5d146d7d14b6168f81e2e5a87cf3",
+            "day": "2010-07-11",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 18(1)"
+          }
+        },
+        "compared": 3,
+        "withheld": []
+      },
+      "orders_required": [
+        "mwa/2010/3/section/18/2"
+      ]
+    },
+    "mwa/2010/4": {
+      "title": "National Assembly for Wales (Remuneration) Measure 2010",
+      "approval": "2010-07-21",
+      "bindings": [
+        {
+          "clause": "mwa/2010/4/section/20/2",
+          "day": "2010-07-22",
+          "roots": [
+            "section/1",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9",
+            "section/12",
+            "section/17",
+            "section/18",
+            "section/20",
+            "schedule/1",
+            "schedule/2"
+          ],
+          "basis": "enactedClause"
+        },
+        {
+          "clause": "mwa/2010/4/section/20/3",
+          "day": "2010-09-24",
+          "roots": [
+            "section/2",
+            "section/3",
+            "section/10",
+            "section/11",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/19",
+            "schedule/3"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/1": "followingApproval",
+        "section/4": "followingApproval",
+        "section/5": "followingApproval",
+        "section/6": "followingApproval",
+        "section/7": "followingApproval",
+        "section/8": "followingApproval",
+        "section/9": "followingApproval",
+        "section/12": "followingApproval",
+        "section/17": "followingApproval",
+        "section/18": "followingApproval",
+        "section/20": "followingApproval",
+        "schedule/1": "followingApproval",
+        "schedule/2": "followingApproval",
+        "section/2": "followingNotice",
+        "section/3": "followingNotice",
+        "section/10": "followingNotice",
+        "section/11": "followingNotice",
+        "section/13": "followingNotice",
+        "section/14": "followingNotice",
+        "section/15": "followingNotice",
+        "section/16": "followingNotice",
+        "section/19": "followingNotice",
+        "schedule/3": "followingNotice"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "schedule/1",
+        "schedule/2",
+        "schedule/3"
+      ],
+      "original_addresses": 171,
+      "addresses_bound": 171,
+      "addresses_withheld": 0,
+      "effect_check": {
+        "dated_entries": {
+          "s. 1": {
+            "id": "key-cb2524ac6f8c50d0515f0b0777afadc2",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 2": {
+            "id": "key-d6fc2ae929ebfb927612d48ba7f466cf",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 3": {
+            "id": "key-c4f8d2bf97814165bd211204fc03ca2f",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 4": {
+            "id": "key-2f7b1ab69da6b85a0a2201983be28567",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 5": {
+            "id": "key-5323c9db1c9972585f1d07c6c3ad5632",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 6": {
+            "id": "key-7a8134511dcd1df6cabbcefe7f8022ad",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 7": {
+            "id": "key-c7393827c070d04d9675db62c0eda518",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 8": {
+            "id": "key-a5245704fbb2b77d4ad0ffff67e53e85",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 9": {
+            "id": "key-05bd27f8a4c90727d8e7c93581e80c8f",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 10": {
+            "id": "key-ed1f4eeb452805ba42b8ed23ba2640c4",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 11": {
+            "id": "key-78b11576ef4799fcfba7310eb63d7fe7",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 12": {
+            "id": "key-6f2450bf2440b3453a3fa210b13fc033",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 13": {
+            "id": "key-85e8ad1bea731278ddd49e9584c623b3",
+            "day": "2010-09-24",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 14": {
+            "id": "key-b24a670563badd6ada80c686a8d8deab",
+            "day": "2010-09-24",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 15": {
+            "id": "key-635090b5aa2929f2cd76dccaa2df9680",
+            "day": "2010-09-24",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 16": {
+            "id": "key-0d16efe890542a6cfe6f542bd2a7b276",
+            "day": "2010-09-24",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "s. 17": {
+            "id": "key-d468f12f94ba8ebfc4e1916f2f2bf894",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 18": {
+            "id": "key-470270f52c175ddcb9612e2f478d1ad6",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "s. 19": {
+            "id": "key-cea719a24db62d6042eb29328bcab037",
+            "day": "2010-09-24",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20"
+          },
+          "s. 20": {
+            "id": "key-1e0cb73c53737b35a602f0350d54c0ed",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 1 para. 1": {
+            "id": "key-484b16f2fdf4519876d733ad490c1296",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 1 para. 2": {
+            "id": "key-5126938bc488a905b6838b77bc89928b",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 1 para. 3": {
+            "id": "key-80370a95f372ea90bc4fd7deb1f56a68",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 1": {
+            "id": "key-940423cc3d71608f60a7443d1a1feaa5",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 2": {
+            "id": "key-711c032eaeadb05865d86321dddda25e",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 3": {
+            "id": "key-e0dc9385ecdc011dbc31a67cf0e4fbef",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 4": {
+            "id": "key-700a6eef8f4b504fb722f8b4a3d83b9d",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 5": {
+            "id": "key-9c2e030a66f9ebba93d648867f4d08fa",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 2 para. 6": {
+            "id": "key-af9537d3e2aa143c1134c212e978f601",
+            "day": "2010-07-22",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 20(2)"
+          },
+          "Sch. 3 para. 1": {
+            "id": "key-f416e921287df859c6806b7ec864f513",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 2": {
+            "id": "key-14f3b5e3135c7520ef36b7d5fc4fbabb",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 3": {
+            "id": "key-6064fa5bb487a7fa1010cc04f96d576b",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 4": {
+            "id": "key-78853b35320b20ee080a5598f4ddd34f",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 5": {
+            "id": "key-38ea8341ec45da90354bb7b8e3b94cc1",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 6": {
+            "id": "key-3315ffa5bbe70c07ad329eb8211de8b4",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 7": {
+            "id": "key-f485b3e5e412d88a4cd2e39433529fbf",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 8": {
+            "id": "key-89873232a1d66704e9fc452275024d1d",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 9": {
+            "id": "key-8eddb7666ca82b2a21b3df657f1ab83c",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 10": {
+            "id": "key-0aeefa759ac68e1125b3219801c36c6b",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 11": {
+            "id": "key-e768689ee98ac80091e79ae168162333",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 12": {
+            "id": "key-1d9350e070ea06c234898a18db01c2e3",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 13": {
+            "id": "key-d594054f2c9da844247f5418abf0ff8d",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 14": {
+            "id": "key-45e896668f776053c60115ff0ecf3954",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 15": {
+            "id": "key-029013716aa8601a5e2f09b53b5fb54a",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 16": {
+            "id": "key-462a027c94c69413adbcfd6afe10df21",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 17": {
+            "id": "key-285f01c3e798daff3d0a47309d729301",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          },
+          "Sch. 3 para. 18": {
+            "id": "key-6cc6d5592f3348e36f39ad118686a0ec",
+            "day": "2010-09-24",
+            "qualification": "coming into force in accordance with",
+            "other": null,
+            "authority": "s. 20(3)(4)"
+          }
+        },
+        "compared": 47,
+        "withheld": []
+      },
+      "orders_required": []
+    },
+    "mwa/2010/5": {
+      "title": "Carers Strategies (Wales) Measure 2010",
+      "approval": "2010-11-10",
+      "bindings": [],
+      "clocks": {},
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12"
+      ],
+      "original_addresses": 64,
+      "addresses_bound": 0,
+      "addresses_withheld": 64,
+      "effect_check": {
+        "dated_entries": {},
+        "compared": 0,
+        "withheld": []
+      },
+      "orders_required": [
+        "mwa/2010/5/section/11"
+      ]
+    },
+    "mwa/2010/6": {
+      "title": "Playing Fields (Community Involvement in Disposal Decisions) (Wales) Measure 2010",
+      "approval": "2010-12-15",
+      "bindings": [
+        {
+          "clause": "mwa/2010/6/section/5/2",
+          "day": "2010-12-15",
+          "roots": [
+            "section/1",
+            "section/2",
+            "section/3",
+            "section/4",
+            "section/5"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/1": "approval",
+        "section/2": "approval",
+        "section/3": "approval",
+        "section/4": "approval",
+        "section/5": "approval"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5"
+      ],
+      "original_addresses": 34,
+      "addresses_bound": 34,
+      "addresses_withheld": 0,
+      "effect_check": {
+        "dated_entries": {
+          "s. 1": {
+            "id": "key-6ff467f1ff821925257a2650ca4af360",
+            "day": "2010-12-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 5(2)"
+          },
+          "s. 2": {
+            "id": "key-336551588620978093f4effc0a4643ec",
+            "day": "2010-12-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 5(2)"
+          },
+          "s. 3": {
+            "id": "key-809e64ace6f2418fc7efefd3542f804d",
+            "day": "2010-12-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 5(2)"
+          },
+          "s. 4": {
+            "id": "key-6f4a2f961b047098148182c7d92ad9e0",
+            "day": "2010-12-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 5(2)"
+          },
+          "s. 5": {
+            "id": "key-c1b953def5742004d97f938206f714cb",
+            "day": "2010-12-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 5(2)"
+          }
+        },
+        "compared": 5,
+        "withheld": []
+      },
+      "orders_required": []
+    },
+    "mwa/2010/7": {
+      "title": "Mental Health (Wales) Measure 2010",
+      "approval": "2010-12-15",
+      "bindings": [
+        {
+          "clause": "mwa/2010/7/section/55/1",
+          "day": "2011-02-15",
+          "roots": [
+            "section/49",
+            "section/50",
+            "section/51",
+            "section/52",
+            "section/53/2",
+            "section/53/3",
+            "section/53/4",
+            "section/55",
+            "section/56"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/49": "afterTwoMonths",
+        "section/50": "afterTwoMonths",
+        "section/51": "afterTwoMonths",
+        "section/52": "afterTwoMonths",
+        "section/53/2": "afterTwoMonths",
+        "section/53/3": "afterTwoMonths",
+        "section/53/4": "afterTwoMonths",
+        "section/55": "afterTwoMonths",
+        "section/56": "afterTwoMonths"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "section/23",
+        "section/24",
+        "section/25",
+        "section/26",
+        "section/27",
+        "section/28",
+        "section/29",
+        "section/30",
+        "section/31",
+        "section/32",
+        "section/33",
+        "section/34",
+        "section/35",
+        "section/36",
+        "section/37",
+        "section/38",
+        "section/39",
+        "section/40",
+        "section/41",
+        "section/42",
+        "section/43",
+        "section/44",
+        "section/45",
+        "section/46",
+        "section/47",
+        "section/48",
+        "section/49",
+        "section/50",
+        "section/51",
+        "section/52",
+        "section/53",
+        "section/54",
+        "section/55",
+        "section/56",
+        "schedule/1",
+        "schedule/2",
+        "section/53/1",
+        "section/53/2",
+        "section/53/3",
+        "section/53/4"
+      ],
+      "original_addresses": 423,
+      "addresses_bound": 51,
+      "addresses_withheld": 372,
+      "effect_check": {
+        "dated_entries": {
+          "s. 7": {
+            "id": "key-6ade01b3b3b90f4244b7349cb9d5a7cf",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 15": {
+            "id": "key-208e75646a34bc3a839d6d2a35a26821",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 16": {
+            "id": "key-8c3e38b7ab3a3f71219b11bad4cf9524",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 18": {
+            "id": "key-35a11466d3dc737a83f6467d47e81413",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 23": {
+            "id": "key-3d09deef8f99ba59b5c0af0888313864",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 26": {
+            "id": "key-521b383391852afecbcd478c8145f792",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 29": {
+            "id": "key-42ec4737377e7d6bff723fcc0f6dd10f",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 45": {
+            "id": "key-1982a92db6fb2c59d7bbf4142c4d01f3",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 46": {
+            "id": "key-263df0440a021ac26018d8c9067ede35",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 47": {
+            "id": "key-cce53d73a9180e5a6fd39c17120ecb9e",
+            "day": "2011-02-15",
+            "qualification": "for specified purposes",
+            "other": null,
+            "authority": "s. 55(1)(2)(b)"
+          },
+          "s. 49": {
+            "id": "key-1b5a3662def895b03d23943308e37666",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 50": {
+            "id": "key-3b60cc3f05fe2d28444212d1b2b02512",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 51": {
+            "id": "key-c14ffcc2ead8b93078774f2db58873c9",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 52": {
+            "id": "key-740885ef3725984e27a53fc097b2b5cd",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 53(2)-(4)": {
+            "id": "key-f9effa51e5ae2fc305d9a4aa768215b2",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 55": {
+            "id": "key-080b4a57d024c67bd4c34439f38a0f1f",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          },
+          "s. 56": {
+            "id": "key-9a16bc99c59589fd397549ffc385f472",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 55(1)(2)(a)"
+          }
+        },
+        "compared": 7,
+        "withheld": [
+          "s. 15",
+          "s. 16",
+          "s. 18",
+          "s. 23",
+          "s. 26",
+          "s. 29",
+          "s. 45",
+          "s. 46",
+          "s. 47",
+          "s. 7"
+        ]
+      },
+      "orders_required": [
+        "mwa/2010/7/section/55/3"
+      ]
+    },
+    "mwa/2010/8": {
+      "title": "Waste (Wales) Measure 2010",
+      "approval": "2010-12-15",
+      "bindings": [
+        {
+          "clause": "mwa/2010/8/section/21/2",
+          "day": "2011-02-15",
+          "roots": [
+            "section/1",
+            "section/2",
+            "section/4",
+            "section/5",
+            "section/6",
+            "section/7",
+            "section/8",
+            "section/9",
+            "section/10",
+            "section/11",
+            "section/12",
+            "section/13",
+            "section/14",
+            "section/15",
+            "section/16",
+            "section/17",
+            "section/18",
+            "section/19",
+            "section/20",
+            "section/21",
+            "section/22",
+            "schedule"
+          ],
+          "basis": "enactedClause"
+        }
+      ],
+      "clocks": {
+        "section/1": "afterTwoMonths",
+        "section/2": "afterTwoMonths",
+        "section/4": "afterTwoMonths",
+        "section/5": "afterTwoMonths",
+        "section/6": "afterTwoMonths",
+        "section/7": "afterTwoMonths",
+        "section/8": "afterTwoMonths",
+        "section/9": "afterTwoMonths",
+        "section/10": "afterTwoMonths",
+        "section/11": "afterTwoMonths",
+        "section/12": "afterTwoMonths",
+        "section/13": "afterTwoMonths",
+        "section/14": "afterTwoMonths",
+        "section/15": "afterTwoMonths",
+        "section/16": "afterTwoMonths",
+        "section/17": "afterTwoMonths",
+        "section/18": "afterTwoMonths",
+        "section/19": "afterTwoMonths",
+        "section/20": "afterTwoMonths",
+        "section/21": "afterTwoMonths",
+        "section/22": "afterTwoMonths",
+        "schedule": "afterTwoMonths"
+      },
+      "domain": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14",
+        "section/15",
+        "section/16",
+        "section/17",
+        "section/18",
+        "section/19",
+        "section/20",
+        "section/21",
+        "section/22",
+        "schedule"
+      ],
+      "original_addresses": 164,
+      "addresses_bound": 144,
+      "addresses_withheld": 20,
+      "effect_check": {
+        "dated_entries": {
+          "s. 1": {
+            "id": "key-6107a9ace5a90d75bc8e7286b8ec4ebe",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 2": {
+            "id": "key-f295b832253f0c01ba8b26a2b5a7a692",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 4": {
+            "id": "key-19a105067f058ead407885b2aa50e500",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 5": {
+            "id": "key-f1ce904ee940fbbdef6315ad47e74d24",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 6": {
+            "id": "key-9263a2696c52e27614993d1666e7eb6e",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 7": {
+            "id": "key-3ddfc214ad0b72019f2f825d2d90c78a",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 8": {
+            "id": "key-3d0deecc007b4a1793726c05bfd4a409",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 9": {
+            "id": "key-0ba62a2fa0d7578c6465cc666c70fafb",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 10": {
+            "id": "key-5e09d7428314c556cf10c5ee68458e9c",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 11": {
+            "id": "key-afdf6399dc266cc8a79202f18298e7c2",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 12": {
+            "id": "key-831b8c379b9d545103ec85db81fc8f90",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 13": {
+            "id": "key-f2bbf257eb0ad36e02ea18fe65739602",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 14": {
+            "id": "key-cc49083ddbc6288218c6d6947df3b3e3",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 15": {
+            "id": "key-aa7e15ace8ba4c06e64331b553e931fc",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 16": {
+            "id": "key-4f61d57795e7412b36a0d08ca7299d02",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 17": {
+            "id": "key-657333affeba4322cf7109a0c0090edb",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 18": {
+            "id": "key-9937c10225357047bab7d0ba1cb98d0e",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 19": {
+            "id": "key-46f1ea311c679c2143a038578aaea793",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 20": {
+            "id": "key-8d03f3621945bcdd6d52cdd86c367852",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 21": {
+            "id": "key-cefabc376a3a54d5c0dbb6a690b62760",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "s. 22": {
+            "id": "key-582da41def2a1208d6469bbc2142113a",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "Sch. para. 1": {
+            "id": "key-c0243dbca8a3fb80ea71b97de7f4cd84",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          },
+          "Sch. para. 2": {
+            "id": "key-da1ed9d261b1267dc9b10dc18faf0886",
+            "day": "2011-02-15",
+            "qualification": "wholly in force",
+            "other": null,
+            "authority": "s. 21(2)"
+          }
+        },
+        "compared": 23,
+        "withheld": []
+      },
+      "orders_required": [
+        "mwa/2010/8/section/21/1"
+      ]
+    }
+  },
+  "notice": {
+    "url": "https://senedd.wales/media/xkxcrlny/gen-ld8227-e-english.pdf",
+    "sha256": "7547db2241390931ca41a63982ad666c349b244841ea3958cc5682a3174d9282",
+    "laid": "2010-09-23",
+    "commencement": "2010-09-24",
+    "page": 1
+  },
+  "totals": {
+    "original_addresses": 2070,
+    "addresses_bound": 495,
+    "addresses_withheld": 1575,
+    "bindings": 9,
+    "roots": 72,
+    "order_clauses": 6,
+    "compared_effects": 95,
+    "qualified_effects": 12
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100": "f1b176fad5174df962fa83db1f6c3df6bd7a0317ae20a0be5ebc0881b17aaf54",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100&sort=modified&page=2": "c956afc5d4c32e333ff68d1c53f7821b6ede7100366dfecff230c12124b4b919",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/1/data.feed?results-count=100&sort=modified&page=3": "c34ec011e29e27937dfd748befaf3b0842d25ab6877accf14aa9cc4e9529a8d0",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/2/data.feed?results-count=100": "4f73841efb7170bb1a764b987b5f97b786ac7d055646d1ed73b5ff130777f284",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/3/data.feed?results-count=100": "6c942b11d48e5e8a5fa02d823e3460ad3d41e0120a41c2c4abb1fa6f2ae9c5c7",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/4/data.feed?results-count=100": "40dd6c774c117d937b4d555fbe638a93bb03cb078231c0e0f3184baa0f478fd0",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/5/data.feed?results-count=100": "993f5fc99f6c1590815c215a7bc1f9fd4191c16e9fd4d7f1e4b17870678cb951",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/6/data.feed?results-count=100": "efb350cc238c694c621816b551b6616450d6ca0f2344cf7ce8bf84d83f523734",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/7/data.feed?results-count=100": "020f2e26150f7549dbb78786b2082161c2bb3d1951bbb8dc280374e5267373f2",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/7/data.feed?results-count=100&sort=modified&page=2": "1fc5c375fb878552a45ea3eb769927d8bd44760a6534a4313ea54fc0d094eb95",
+    "https://www.legislation.gov.uk/changes/affected/mwa/2010/8/data.feed?results-count=100": "2a4c4578d1a476ae2f80d7edfb527088817e23560bb54acb5ef360c200a63965",
+    "https://www.legislation.gov.uk/mwa/2010/1/enacted/data.xml": "ee247765477772ae5b32cc965f810f0217be82157058e190f111766b6ccdb4c4",
+    "https://www.legislation.gov.uk/mwa/2010/1/enacted/welsh/data.xml": "4e2f1457c4848019edd9db7c3fbd0a40698684eeab722e5d372e00868eb85cfd",
+    "https://www.legislation.gov.uk/mwa/2010/2/enacted/data.xml": "52b8e3c5ae7a5f58b064ec39f0a4d724d34c602844dd145fb36fdad074f8facc",
+    "https://www.legislation.gov.uk/mwa/2010/2/enacted/welsh/data.xml": "4464910eaa769ce8167e253451bb16ca4ade85285cef8832e38b2c5076e5931f",
+    "https://www.legislation.gov.uk/mwa/2010/3/enacted/data.xml": "b6ebb74eeec69bcd04a6d582af9207404e5f4a0a7301c8c431a34cfa778fd732",
+    "https://www.legislation.gov.uk/mwa/2010/3/enacted/welsh/data.xml": "39c28c24450cbe5e5583b088daf725b91887cef93b728670039aa7d4b3b57b30",
+    "https://www.legislation.gov.uk/mwa/2010/4/enacted/data.xml": "230d3bfb09c05cf81dd2c6e6dfd3f1247b6a274616b3963e5f518849a8cc2053",
+    "https://www.legislation.gov.uk/mwa/2010/4/enacted/welsh/data.xml": "ce776b30cb1aac65c3c201b6ad9a18f7da5a647001321082f9f719a5a169c7f4",
+    "https://www.legislation.gov.uk/mwa/2010/5/enacted/data.xml": "13629003feb1621a309c839e7a22db6cc99ab468d9fe9e28405cc898dad26f38",
+    "https://www.legislation.gov.uk/mwa/2010/5/enacted/welsh/data.xml": "41b4c6ca37d405343993fe9bc73ad640de422d8418d1a2e310df103e1c9770e1",
+    "https://www.legislation.gov.uk/mwa/2010/6/enacted/data.xml": "e3a7a0b10346b4de6dffd453ef1e43228a4f25553b15c4b653e51c348fecbcef",
+    "https://www.legislation.gov.uk/mwa/2010/6/enacted/welsh/data.xml": "4559b0b07c7339b06418db159d12ce10c55a060e0a935515305547ec689e1941",
+    "https://www.legislation.gov.uk/mwa/2010/7/enacted/data.xml": "e5c06b5e4f23593afef88b979327672ce1f561c0746af3d029622b96b11e79e2",
+    "https://www.legislation.gov.uk/mwa/2010/7/enacted/welsh/data.xml": "1940d01a317256e2beb7a8c3e3a529fbad10f5d1e5d436de6065bedea44c298e",
+    "https://www.legislation.gov.uk/mwa/2010/8/enacted/data.xml": "039d5c802840044c6bce29eb527869c190ef81984bf67e2c46f63b18a9126594",
+    "https://www.legislation.gov.uk/mwa/2010/8/enacted/welsh/data.xml": "0439a612ce5361aa4c489510fc0537ab8e2053431f0e54aa7383888517177f76"
+  },
+  "dependencies": {
+    "UKLaw/Core.lean": "5416068123d012953216a2bc5d0737e10fe02ff4a3b7e022e3042f5f81ebc297",
+    "UKLaw/Interpretation/Commencement.lean": "27311330770ede4bddd75eeb7026417079b2a80df269e430c0e6b7b5c8322f73",
+    "UKLaw/Interpretation/Periods.lean": "1619accf1abfc7caa9b9e495b15b666339c375bb15569f342b3cfe688c6dbce0",
+    "UKLaw/Interpretation/PrimaryInventory.lean": "abfa29772bfdaa06b74e9b3d5cdb1d7f779dbe2b1c75084180489197b9152821",
+    "UKLaw/Interpretation/Scope.lean": "eec071e2c5d1e9300e9d0820fd068deebeaf779b8d147e2de17a3de9a4599daa",
+    "UKLaw/Legislation/RemunerationBoard2010.lean": "08d2d08c1c52be834d697cfd86ceed5d90cfe6f650f4f5aaab998046416ce75d",
+    "UKLaw/Legislation/WelshTiming2010.lean": "d9a7552a749f63c14c7688960a0035103d41d7b6f85c5f81ee51f99ebb9dcfa6",
+    "UKLaw/SourceDates.lean": "3d66d38579037dcf454801f8e811bbb453b46f87395b17fec448f3f6bfee9829",
+    "audit/bulk.py": "a1a908132d672051252cca98dd83715aae4534f00dd6f9972d055f4b61520c07",
+    "audit/bulk_inputs.py": "1242e569ed02d8a4a42fe029efca6e637df784a46af8bf2ef16d9910efa7518b",
+    "audit/clml.py": "f54baa70dd6b2887eff17e5907c386d7cb49a47eba062aeb0a0ec5051f32ae4f",
+    "audit/clml_bulk.py": "32405651825b1ea2d92849297435cb82db0f58ac91bfed4d1f70018ff90e7925",
+    "audit/collect_effects.py": "1005503db0ceb204afe8428093d9ad1c2b89af4e01889d14a66d54906a614c9f",
+    "audit/commencement_catalogue.py": "2f760d3524774695afb2ab85d07b2e0dc3afae04af5dc64095272d2aa9ade5f2",
+    "audit/originals_2010.py": "3b64b9b1219467118af3d09fa9cf859fa170a771de5debfb11453d5fcc1fa0ff",
+    "audit/primary_cohort.py": "41e52f90d62e9569a28da82998533d1166b1b56c58549aa771b698e423425c0d",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/provision_assessment.py": "95c592670aa86a8b0b5b5e9893af5dbe1045ffa681b1c5783f4468318971a84e",
+    "audit/provision_commencement.py": "699335e997cd69af99ce978403fe1213c927943e5707e8baadd7a8507368c1fc",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/published_inventory.py": "ad0fc65839028cdd722b037ce9459e1efc2a4a8947996cb649deb477c23e0c58",
+    "audit/recovered_appointments.py": "f0dffe2dfe00d957fac7eb94ba8b5524eb13d0d5e8067a4335a143028f884ed8",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/remuneration_board_2010.py": "595c3dcf45b3f42578cbb5505b43196b9d6f4ce60ebd660406a90f3bfc052030",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/welsh_measures.py": "16f011c13aade390c2013ef010001c2888ae32d92a425192b72bc43e9cf3e3fe",
+    "audit/welsh_timing_2010.py": "443c7ac743f2885e452c205af8dbfca13ecd3bf04fdb7712ca02ed5e86eaeab5",
+    "results/2026-12-11/primary-2010/originals/coverage.json": "a7495cf8a802ffc53c1f047df647f3c9943b7c0626678918b6e2b4cdcd9a17d8",
+    "results/2026-12-11/primary-2010/originals/sources.json": "2283a9b820c253a86af36578414482ac4ab7941fc5853711ee82e32497b2d4a2"
+  },
+  "in_force_denominator": null,
+  "proof_sha256": "96f693ed9b95370d89c0ddec50b2fbf31c8efae473fe973f1e76980d812dcfb9"
+}

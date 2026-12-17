@@ -1,0 +1,337 @@
+{
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "resolved": 11661,
+  "prior_open": 12152,
+  "still_open": 491,
+  "unresolved": {
+    "schedule/14": 8,
+    "schedule/20": 8,
+    "section/11": 9,
+    "section/51": 4,
+    "section/72": 8,
+    "section/83": 64,
+    "section/84": 46,
+    "section/85": 26,
+    "section/86": 18,
+    "section/87": 14,
+    "section/88": 26,
+    "section/89": 144,
+    "section/90": 72,
+    "section/91": 44
+  },
+  "appointments": 912,
+  "inserted_addresses": 170,
+  "dated_comparisons": {
+    "confirmedOn6April2014": 34,
+    "earlierBankingInsertions": 5,
+    "healthParagraphsExcluded": 1,
+    "matchingWords": 3327,
+    "nestedLabels": 22,
+    "tableSpacing": 2
+  },
+  "captures": {
+    "https://www.legislation.gov.uk/ukpga/2013/24/enacted/data.xml": "04551daf38cbaa042ea84c92ce05f61c0201290a4f45a818868270f5a10ea3c9",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2026-12-11/data.xml": "54c8de1708281362bae23b6c2a35c28bc45fa981881d2674c12d12146c27cf21",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100": "10f36cee96aac744e47a03db1e615b081b0d972ab5b1902cee1e58b6da92c97b",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=2": "642fbe7ee9f45600b99f9d925fee269a048e39b11bc44115c97be1430f18cd32",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=3": "78632da6d7380dea0ecdb074503d71e3b57035714c021a5f165d1676649fc817",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=4": "a107cd35f7cf58fe3462e80913d33cead841d6b2a131c488aac68084dd2f0ae2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=5": "31e40ca65e827f5e45ad394791a93092a6b523ed46342c7e5f6d8255825863c8",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=6": "5170de036b6d29b1ab816c72402253c47bf66d1dc07cccd19dde7a845fc37317",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=7": "b9c10f49263dd72c838b6c0390b1d8db1f3b55af59d533dbaae51214d1f5754d",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=8": "093eacc566fcc7ff9aeabf69e8829e4ea695f90181d75b3ec7c11f334d84168f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=9": "40f410e630f14de9aafc7897fa5207d10f950f16a9d37c172f9e678944e00355",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=10": "082cdc346b614db5b2b82d2df76635f2dfb87ef9bd26fdc7a4c3f20453df7421",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2013/24/data.feed?results-count=100&sort=modified&page=11": "2f0cb49e62f39896ca413df1bdcc9dabe201ab1175b69e1aef0d9da38510ef00",
+    "https://www.legislation.gov.uk/ukpga/1996/18/2026-12-11/data.xml": "400767e3bbc79dfbd2559b3be19275b0ee4e0f5acb7718fba596095f85f77dac",
+    "https://www.legislation.gov.uk/ukpga/1976/80/2013-10-01/data.xml": "7f6e867de36684cc3a314d0138b1a82de0e749f7423d30d2dd0751947b6d54de",
+    "https://www.legislation.gov.uk/uksi/2013/1455/made/data.xml": "07042179ecf543d6440fe729e8cadfc325db60b8ad87fadf99dc7a88c7242d70",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/1455/data.feed?results-count=100": "e6f5d209b9fb72d140635373a1bfd06c045bba4e68a397c910f4632ecd1f680d",
+    "https://www.legislation.gov.uk/uksi/2013/2227/made/data.xml": "0a958492fc36d6202d5bd1c948cdbeb89387ef2d1d1575397e9dbcdf093194aa",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/2227/data.feed?results-count=100": "906e2028086f64bd0ecc975a3d9cfd3aa5be67b813c4c972ed6dd985d4298cd7",
+    "https://www.legislation.gov.uk/uksi/2013/2979/made/data.xml": "80261d78eeb57c6ee170bf745bd92bbcf8eb323f9552d984fe8916a87dd41ba1",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2013/2979/data.feed?results-count=100": "fac0f439a25c036ce469c24b290c8c5378e27f8f073711ec26f8de2dc030c60a",
+    "https://www.legislation.gov.uk/uksi/2014/253/made/data.xml": "ae20317677a2e9a0b22b9e888043e0d96c219680f59a628e4799ddbb6673f093",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/253/data.feed?results-count=100": "b6872fc8e09c16226eae0a2ecafc49cad3e2d5a63960b1b216fc38a07c2b0dfb",
+    "https://www.legislation.gov.uk/uksi/2014/416/made/data.xml": "8e7cd34e050157e0fd66eda56a3db4495b8ff8eacff2c8bbcbb9a85a962e52cd",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2014/416/data.feed?results-count=100": "1c79211c6b903db53db730407131d15444aceb1cdedff3e17e1939fad6672e43",
+    "https://www.legislation.gov.uk/uksi/2015/641/made/data.xml": "f0f0a884aa2170bc086a7fc0cc27e55144e805f756cd157e78ed23cb49aa0f9b",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2015/641/data.feed?results-count=100": "ae538a48d05fee74ee0582468714a436792865df18ad37e13d5a28f4b8127eeb",
+    "https://www.legislation.gov.uk/uksi/2015/1558/made/data.xml": "c88d4aca618c8d08f8d5cb4dced979237287bd2c222242abf02dfee09c4e701d",
+    "https://www.legislation.gov.uk/uksi/2016/191/made/data.xml": "6d9b1e20dac7ade3e3e5113cd57143eadc005ea73cc88e9dd2721a6b33dd9d62",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2016/191/data.feed?results-count=100": "e887ada3e95785557b654f6c4431e473a062d6294665b49e61e3bf4c1da2fb1b",
+    "https://www.legislation.gov.uk/uksi/2016/593/made/data.xml": "c39ac8487218647f18b00e4c6442ea56497aa890f21f478e914db370e89c0332",
+    "https://www.legislation.gov.uk/changes/affected/uksi/2016/593/data.feed?results-count=100": "09b4dae6ced3dfd76ea14cd1efef6ef9078088c0e6d6d65fa6861172b47a40ad",
+    "https://www.legislation.gov.uk/ukpga/2013/33/enacted/data.xml": "d692bedd4ad87323a6e28ee47c206e63d5280454bb234c61a5ad8ba6f2e6a0c8",
+    "https://www.legislation.gov.uk/uksi/2015/16/made/data.xml": "19f982ab245e025142414039545e0caedd28fc2b3d0a09c894e12859e052a930",
+    "https://www.legislation.gov.uk/ukpga/2016/12/enacted/data.xml": "d0fa520efe250f664e21f6145be08daf83cf9ec1ab33b996f2ee8e1ba9ec2804",
+    "https://www.legislation.gov.uk/uksi/2017/447/made/data.xml": "19e47031d14fc077d0beb4d4079ad8783adef8be8f4f44013470d0cacecc396b",
+    "https://www.legislation.gov.uk/ukpga/2019/4/enacted/data.xml": "4ae5ac5b4fbc429d7e8bcdb79c7a5187bb5a150c94e5de2b1abc77f390a4fdbf",
+    "https://www.legislation.gov.uk/ukpga/2020/27/enacted/data.xml": "947c26d9e2ad42c63889fc5231f308f60f19e8dd3eb452a942b903b26d998fe0",
+    "https://www.legislation.gov.uk/ukpga/2021/12/enacted/data.xml": "9b46c02ed8f220e50b182ff93cc6451c375fbd2665bb1461ca04fbab4df80b42",
+    "https://www.legislation.gov.uk/ukpga/2023/52/enacted/data.xml": "0505bc8bd267c07392cec6e369ca585ea3a88d16c2089e7ee1ed97f65738fa2f",
+    "https://www.legislation.gov.uk/ukpga/2024/13/enacted/data.xml": "9bbe9915bce9f71fee2315a7b46177bea95e84d1818d271a078944e5cca5d4eb",
+    "https://www.legislation.gov.uk/uksi/2014/377/made/data.xml": "b1a0047029f26fb9550121603c2060c3891a45029b436c1f0473fcf8416c8d2e",
+    "https://www.legislation.gov.uk/uksi/2014/823/made/data.xml": "f7a797fc829339af40a7af4eb353cdeb607414765e7c1b9f14efbbb5780794a1",
+    "https://www.legislation.gov.uk/uksi/2014/2458/made/data.xml": "32ab8af061796626ce9d0e3c5d936455935f61511630ed88ffa028a88e8029c8",
+    "https://www.legislation.gov.uk/uksi/2017/842/made/data.xml": "1ac1a0d6c6afb808bf132b38e40071c220a02f2a7928d637989d46f4af405549",
+    "https://www.legislation.gov.uk/uksi/2019/857/made/data.xml": "d7a96b557f297481149b49ff442d305531e51cfa92aa03e082d70149d3686bb6",
+    "https://www.legislation.gov.uk/uksi/2020/1621/made/data.xml": "d1183cf1833a3f1fc7dbf82a77babaa5faccc7144eee9d96e2883be8286f0b3b",
+    "https://www.legislation.gov.uk/ukpga/2020/1/enacted/data.xml": "936b29cfdbc1761029f32545d0894ace21658687514f5201f0a79e6f1e9911c0",
+    "https://www.legislation.gov.uk/uksi/2021/1062/made/data.xml": "b54148b84f06d6b7fcef595044adec0171bf2172a964c1cf396d41292854db08",
+    "https://www.legislation.gov.uk/uksi/2021/748/made/data.xml": "eeaa4dd73ae169f50cf9ade154c25c255cccf3ff4c5a8aae0e222d6092d93684",
+    "https://www.legislation.gov.uk/uksi/2024/1226/made/data.xml": "4482af591a015cc04e5ff34b75bbd77b2a26e82b5dda911eca38314050eed105",
+    "https://www.legislation.gov.uk/uksi/2025/272/made/data.xml": "8e237f493901da6307155f56f5e0bf8a42ae7ade2bd30e66ee93f62447f8bf46",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2013-06-25/data.xml": "e90a176d6c6d2f972d21316863d382190f2f2794db4ad7b35c9e2e12f47bbedf",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2013-10-01/data.xml": "8880cdd127c1f11060f53af3e0342adc352b6a8e433561c02f6c7eccbcd0fcf5",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2013-12-16/data.xml": "d6fa5075fc22a8e5027ece0f434ebf4742207874535efdee17f8cb3c4c8b6d93",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2014-03-06/data.xml": "0d97a1c65aff1f4c340605e24d6dd7361ba1f3b5b8a2acb127d0879ae0991e88",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2014-04-01/data.xml": "651723b052cc7f62e2c6041203170aa24feb6f47d13e17b1b1d65ad002d2f76f",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2014-04-06/data.xml": "d6da515dc39910581e646785173a5670af3561b38699efa53b99d35a6e95bc7d",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2016-04-06/data.xml": "d76caac394a690782a159bee6d4430e3476b26ab0110c38f2a851f446d4f4302",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2016-07-28/data.xml": "ae02244354ad2d38aea151843bae268d7c25c648edf91154a8c2ab6e0ae2d5b7",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2025-01-01/data.xml": "3fb24e67acd52100ded5080da33ba166af47e5b0d8e9334470f1135e6a7ba4b5",
+    "https://www.legislation.gov.uk/ukpga/2013/24/2025-04-06/data.xml": "502c48975051e0b8132aaddb27875339cd5944a9b264e6fd36bfe1ff342c33dd",
+    "https://supremecourt.uk/uploads/uksc_2026_0005_0008_judgment_57cbacc166.pdf": "7169335caaa1b288929851cbf027c9219ad2531a54c4c203006409bda23f4e44"
+  },
+  "dependencies": {
+    "results/2026-12-11/territory-extensions/profiles.json.gz": "9080cd275f34b872d4e5570df57465e042108e1786b72922c650b45393cb1b2a",
+    "audit/enterprise_reform_2013.json": "a24ab5066cdba1c1e4929a343b9ff8c6aeb3d47cc5b3735f7210208f63a3428c",
+    "UKLaw/Legislation/EnterpriseReform2013.lean": "0518c4ea16e14e39d215ae1c3a931eb98551aafdbeb693a0610a4e24879b850a",
+    "UKLaw/Legislation/EnterpriseAppointments2013.lean": "8121ba74997427d21ecac3a330047575879d10770cad9628b1f08561c3b19120",
+    "UKLaw/Interpretation/AppointedCommencement.lean": "68be989113bf31b7b169b87af73191ebcada3914ca353eda81291e7c465cc91a",
+    "audit/enterprise_reform_2013.py": "a4eb47ffcdb99307aec35a534ebd1ed72af2dfeecb7ce7bbb0f519c6e9bcbf92",
+    "audit/enterprise_appointments_2013.py": "2ee413a68dc9b57f5fa2f7d6c59155558aaddaf83cb4ee14ed252b0b10fdf45b",
+    "audit/provision_versions.py": "0f9fe92f062e575a1d13ffc6d4aeadc419e1f9ac9b31e82adff3c69fc89e6176",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/tax_publications.py": "28b21932988f742f28f83ba748e97c9b687a3864bf2f34be498e637aa38d1aba",
+    "audit/social_housing_2013.py": "9d000d8c6c201d5ccf5e2f6429b15549f8a6a9ca9989b9341019bf40feba0b9d",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/territory_profiles.py": "a0aefbfd9a2c669ab3bcad73cbc06f5dc9ce7cd64ad15f16c3577e26d4ab2f4f",
+    "audit/territory_extensions.py": "abefbc525277e6dd347f0cbc526023833336002425d3fea1e61944fa616a0967",
+    "audit/additional_followups.py": "d98b417969d4c4bca1de2786996054d5ad774403c4f62b961a29b3ee1e083fb0",
+    "audit/commencement_followups.py": "f7df446aa5c456f33a52ae2080cefdcabdf7cadf8674737b9c8054c58a198081"
+  },
+  "groups": [
+    {
+      "kind": "fullyStartedBy",
+      "day": "2013-06-25",
+      "prior": "extentUnresolved",
+      "origin": "enacted",
+      "pairs": 120
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2013-06-25",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 18
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2013-10-01",
+      "prior": "extentUnresolved",
+      "origin": "enacted",
+      "pairs": 4
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2013-10-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 52
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2014-03-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 6
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2014-04-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 10021
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2014-04-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 12
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2014-04-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 368
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2015-04-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 8
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2016-04-06",
+      "prior": "extentUnresolved",
+      "origin": "enacted",
+      "pairs": 6
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2016-04-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 331
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2025-01-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 108
+    },
+    {
+      "kind": "fullyStartedBy",
+      "day": "2025-04-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 4
+    },
+    {
+      "kind": "outsidePublishedExtent",
+      "day": "",
+      "prior": "extentUnresolved",
+      "origin": "enacted",
+      "pairs": 6
+    },
+    {
+      "kind": "outsidePublishedExtent",
+      "day": "",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 8
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2013-06-25",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 17
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2013-10-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 2
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2013-12-16",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 4
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2014-04-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 8
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2015-02-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 8
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2016-07-28",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "enacted",
+      "pairs": 24
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2017-04-07",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 4
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2017-08-18",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 72
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2019-04-15",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 6
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2020-12-31",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 244
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2021-06-29",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 4
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2021-09-20",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 48
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2023-10-26",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 8
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2025-01-01",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 104
+    },
+    {
+      "kind": "wholeStarted",
+      "day": "2025-04-06",
+      "prior": "noWholeAuthorityLocated",
+      "origin": "inserted",
+      "pairs": 36
+    }
+  ],
+  "outputs": {
+    "Checked.lean": "dc8daec6179d249636c77401509d381908559494d16d2a085522d328a2c64e0a",
+    "REPORT.md": "35b6ecaace1561320ed9d30a9d570555771502f8328521ee740659908094bec1",
+    "resolutions.jsonl.gz": "722b3581a6bb4fa1de1517247b0d31b273fc6ebddd3831e58b513026920af344"
+  }
+}

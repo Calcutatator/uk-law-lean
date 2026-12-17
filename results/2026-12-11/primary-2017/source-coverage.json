@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-11",
+  "registrations": 48,
+  "whole_originals_verified": 48,
+  "dated_editions_verified": 46,
+  "dated_unavailable": {
+    "ukla/2017/1": {
+      "url": "https://www.legislation.gov.uk/ukla/2017/1/2026-12-11/data.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "ukla/2017/2": {
+      "url": "https://www.legislation.gov.uk/ukla/2017/2/2026-12-11/data.xml",
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  "act_changes_feeds_verified": 48,
+  "act_effect_entries": 5776,
+  "edition_capture_sha256": "60bdd4bc65413955d91d81062615f429fa1189f103a622f65ec022b4b69410d7",
+  "appointment_originals_verified": 99,
+  "source_capture_sha256": "856a37773bef6cd7a0db15352d71f1e9135d47ce9b904435a992efd767370371",
+  "appointment_changes_feeds_verified": 99,
+  "appointment_effect_entries": 29,
+  "welsh_acts_verified": 4,
+  "welsh_editions_verified": 8,
+  "order_changes_sha256": "d364c8aa2672d19b6c1dad57277ff8f9758e7c807794d73d90f94631a959d0ea",
+  "welsh_editions_sha256": "59be369c9a493340437f0b217ebe12d8bfd67019f435ad6210d7f26a35874d7e"
+}

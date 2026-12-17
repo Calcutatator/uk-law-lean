@@ -1,0 +1,898 @@
+{
+  "as_of": "2026-12-11",
+  "repeals": {
+    "ukpga/2011/14": {
+      "day": "2022-03-24",
+      "event_day": "2022-03-24",
+      "second_of_day": 0,
+      "earlier_day": null,
+      "earlier_paths": [],
+      "clause": "ukpga/2022/11/section/1",
+      "commencement": "ukpga/2022/11/section/6/3",
+      "effect_id": "key-ab266656e8b1ca483941ab9724ffca11",
+      "uri": "http://www.legislation.gov.uk/id/effect/ukpga-2022-11-j397c3q4-5",
+      "stages": [
+        [
+          "2022-03-24",
+          "whole",
+          false,
+          [],
+          []
+        ]
+      ],
+      "feed": {
+        "path": "/changes/affected/ukpga/2011/14/data.feed",
+        "total_reported": 6,
+        "unique_entries": 6,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2011/14/data.feed?results-count=100",
+            "sha256": "4cf46679822a1bf2569e572986655db32e65acd3ebee4ba00c0a2d9a0e6e3fb5",
+            "start": 1,
+            "entries": 6,
+            "updated": "2026-12-12T17:24:28.087795Z",
+            "effect_entries": 6
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "intervening": [
+        {
+          "id": "key-ae584c7bf3cfbf5a4e60770a6a4d03e0",
+          "target": "s. 2",
+          "type": "applied",
+          "clause": "ukpga/2019/29/section/1/3",
+          "stages": [
+            [
+              "2019-10-31",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-aa6911a0aa38bb432928e14c0e7010d3",
+          "target": "s. 5",
+          "type": "omitted",
+          "clause": "ukpga/2014/29/section/1/2",
+          "stages": [
+            [
+              "2015-02-17",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-0ccacb18f85f3361a4c207131f1022bb",
+          "target": "s. 1(5)",
+          "type": "excluded",
+          "clause": "ukpga/2015/25/section/5/3",
+          "stages": [
+            [
+              "",
+              "unspecified"
+            ],
+            [
+              "2016-03-04",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-0095b3b0c30866824a9325d2a919591b",
+          "target": "s. 2(7)",
+          "type": "excluded",
+          "clause": "ukpga/2015/25/section/5/3",
+          "stages": [
+            [
+              "",
+              "unspecified"
+            ],
+            [
+              "2016-03-04",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-a6086a8965a267cef6e46f6069dd14f0",
+          "target": "s. 3(1)",
+          "type": "words substituted",
+          "clause": "ukpga/2013/6/section/14/1",
+          "stages": [
+            [
+              "",
+              "unspecified"
+            ],
+            [
+              "2014-04-06",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "edition": {
+        "url": "https://www.legislation.gov.uk/ukpga/2011/14/2026-12-11/data.xml",
+        "sha256": "d96a7a842d08f1eda913ff82e6a92e805608fe65287de6b77c741f3469fab525",
+        "annotation": "Act repealed (24.3.2022) by Dissolution and Calling of Parliament Act 2022 (c. 11), ss. 1, 6(3) (with s. 5(2))"
+      },
+      "authority": {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/11/enacted/data.xml",
+        "sha256": "e1b731d87a6f66d0cea5fb769f4b5a02c3d56ef3377980b6b0ad6f1961630f1c",
+        "assent": "2022-03-24",
+        "terms": {
+          "section/1": "The Fixed-term Parliaments Act 2011 is repealed.",
+          "section/2/1": "The powers relating to the dissolution of Parliament and the calling of a new Parliament that were exercisable by virtue of Her Majesty’s prerogative immediately before the commencement of the Fixed-term Parliaments Act 2011 are exercisable again, as if the Fixed-term Parliaments Act 2011 had never been enacted.",
+          "section/5/2": "The repeal of the Fixed-term Parliaments Act 2011 by section 1 does not affect the amendments and repeals made by the Schedule to that Act.",
+          "section/6/2": "An amendment, repeal or revocation made by this Act has the same extent as the provision amended, repealed or revoked.",
+          "section/6/3": "This Act comes into force on the day on which it is passed."
+        }
+      },
+      "starts": {
+        "feed": {
+          "path": "/changes/affected/ukpga/2022/11/data.feed",
+          "total_reported": 43,
+          "unique_entries": 43,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2022/11/data.feed?results-count=100",
+              "sha256": "6cfe3e814454b4f6d1597888c6ec40dac12fa1c3ec364d6dd8a402205a68017d",
+              "start": 1,
+              "entries": 43,
+              "updated": "2026-12-11T19:59:56.892325Z",
+              "effect_entries": 43
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        },
+        "effects": [
+          "key-f34bffefc4891cac6358de66df4b7a49",
+          "key-21b95ea030f7b42b6d07dcf703b69a75",
+          "key-a6d44750db284fc2201bd8dc19e405ce",
+          "key-5ff491eaa0848d50a5ab56e14c591994"
+        ]
+      },
+      "interpretation": {
+        "url": "https://www.legislation.gov.uk/ukpga/1978/30/2026-12-11/data.xml",
+        "sha256": "3fb5570ea5b09cad7996d72337d9a71928acbcaffe9045b77998443cb965c4a4",
+        "terms": {
+          "section/4/a": "where provision is made for it to come into force on a particular day, at the beginning of that day;",
+          "section/5": "In any Act, unless the contrary intention appears, words and expressions listed in Schedule 1 to this Act are to be construed according to that Schedule.",
+          "section/9": "Subject to section 3 of the Summer Time Act 1972 (construction of references to points of time during the period of summer time), whenever an expression of time occurs in an Act, the time referred to shall, unless it is otherwise specifically stated, be held to be Greenwich mean time.",
+          "section/15": "Where an Act repeals a repealing enactment, the repeal does not revive any enactment previously repealed unless words are added reviving it.",
+          "section/16/1": "Without prejudice to section 15, where an Act repeals an enactment, the repeal does not, unless the contrary intention appears,— and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the repealing Act had not been passed.",
+          "section/16/1/b": "affect the previous operation of the enactment repealed or anything duly done or suffered under that enactment;",
+          "section/16/1/c": "affect any right, privilege, obligation or liability acquired, accrued or incurred under that enactment;",
+          "section/16/1/d": "affect any penalty, forfeiture or punishment incurred in respect of any offence committed against that enactment;",
+          "section/16/1/e": "affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment;",
+          "section/23/1": "The provisions of this Act, except sections 1 to 3 and 4(b), apply, so far as applicable and unless the contrary intention appears, to subordinate legislation made after the commencement of this Act and, to the extent specified in Part II of Schedule 2, to subordinate legislation made before the commencement of this Act, as they apply to Acts."
+        }
+      },
+      "prior": {
+        "url": "https://www.legislation.gov.uk/ukpga/2011/14/2022-03-23/data.xml",
+        "sha256": "1ad9035bc6246cb10008ab0c0a23f8e6915ecce1da1da00943f6f3a5133af39e"
+      },
+      "savings": [
+        "ukpga/2022/11/section/5/2",
+        "ukpga/1978/30/section/15",
+        "ukpga/1978/30/section/16"
+      ]
+    },
+    "ukpga/2011/12": {
+      "day": "2021-01-01",
+      "event_day": "2020-12-31",
+      "second_of_day": 82800,
+      "earlier_day": "2018-07-04",
+      "earlier_paths": [
+        "section/1",
+        "section/2",
+        "section/3",
+        "section/4",
+        "section/5",
+        "section/6",
+        "section/7",
+        "section/8",
+        "section/9",
+        "section/10",
+        "section/11",
+        "section/12",
+        "section/13",
+        "section/14/1",
+        "section/15/1",
+        "schedule/1",
+        "section/14/a",
+        "section/14/b"
+      ],
+      "clause": "ukpga/2018/16/schedule/9",
+      "commencement": "ukpga/2018/16/section/25/4",
+      "effect_id": "key-0d32e4d0e611b8d27854ccc5b3a37573",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-0d32e4d0e611b8d27854ccc5b3a37573",
+      "stages": [
+        [
+          "",
+          "unspecified",
+          true,
+          [],
+          []
+        ],
+        [
+          "2018-07-04",
+          "qualified",
+          false,
+          [
+            "uksi/2018/808/regulation/3/i"
+          ],
+          [
+            "uksi/2018/808/regulation/8"
+          ]
+        ],
+        [
+          "2020-12-31",
+          "remainder",
+          false,
+          [
+            "uksi/2018/808/regulation/4"
+          ],
+          []
+        ]
+      ],
+      "feed": {
+        "path": "/changes/affected/ukpga/2011/12/data.feed",
+        "total_reported": 28,
+        "unique_entries": 28,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2011/12/data.feed?results-count=100",
+            "sha256": "812f3fc2f30d6058e06a9981c40c58f696fa0b70c28c943fb256c3b260f7dcae",
+            "start": 1,
+            "entries": 28,
+            "updated": "2026-12-12T17:23:17.841325Z",
+            "effect_entries": 28
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "intervening": [],
+      "edition": {
+        "url": "https://www.legislation.gov.uk/ukpga/2011/12/2026-12-11/data.xml",
+        "sha256": "0056dc6df842c18d8f9b642321d764abbec54e7ce08e13e632832c128be5f741",
+        "annotation": "Act repealed (4.7.2018 for the repeal of ss. 1-13, 14(1), 15(1), Sch. 1, 31.12.2020 in so far as not already in force) by European Union (Withdrawal) Act 2018 (c. 16), s. 25(4), Sch. 9 (with s. 19, Sch. 8 para. 37); S.I. 2018/808, regs. 3(i), 4 (with reg. 8)"
+      },
+      "authority": {
+        "url": "https://www.legislation.gov.uk/ukpga/2018/16/enacted/data.xml",
+        "sha256": "3c6f32d69c691209163855a54444d1655e1c3e80cde0e165672994b3c302163c",
+        "assent": "2018-06-26",
+        "terms": {
+          "section/19": "Nothing in this Act shall prevent the United Kingdom from—",
+          "section/23/6": "A Minister of the Crown may by regulations make such transitional, transitory or saving provision as the Minister considers appropriate in connection with the coming into force of any provision of this Act (including its operation in connection with exit day).",
+          "section/23/8": "The enactments mentioned in Schedule 9 (which contains repeals not made elsewhere in this Act) are repealed to the extent specified.",
+          "section/24/2": "Any provision of this Act which amends or repeals an enactment has the same extent as the enactment amended or repealed.",
+          "section/25/1": "The following provisions— come into force on the day on which this Act is passed.",
+          "section/25/1/f": "section 23(1) to (4) and (6),",
+          "section/25/1/i": "this section,",
+          "section/25/4": "The provisions of this Act, so far as they are not brought into force by subsections (1) to (3), come into force on such day as a Minister of the Crown may by regulations appoint; and different days may be appointed for different purposes."
+        }
+      },
+      "repeal_row": [
+        "European Union Act 2011",
+        "The whole Act."
+      ],
+      "starts": {
+        "feed": {
+          "path": "/changes/affected/ukpga/2018/16/data.feed",
+          "total_reported": 644,
+          "unique_entries": 644,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100",
+              "sha256": "917321c6ac3eac4b0ec4a69553f27e9d41e314e01c70e66ec6d931936e360a22",
+              "start": 1,
+              "entries": 100,
+              "updated": "2026-12-12T06:14:55.996664Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=2",
+              "sha256": "9adf721a2d7597cfd1f195062780d3a0302df17322ff68ae79c46bb824cdbfa8",
+              "start": 101,
+              "entries": 100,
+              "updated": "2026-12-12T06:15:06.44608Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=3",
+              "sha256": "3d7ae3bb19561fd44b912e6c51693555f0c810c959ff8c181a16564e048a3efb",
+              "start": 201,
+              "entries": 100,
+              "updated": "2026-12-12T06:15:21.450773Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=4",
+              "sha256": "53d4a1dbace6f86e7385dfcdbd5670399ce93538e80e687a0a87a4f07da7228a",
+              "start": 301,
+              "entries": 100,
+              "updated": "2026-12-12T06:15:26.451843Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=5",
+              "sha256": "5105f4db9c2bee8f51575737787414dfd309c6e36e1f61e9d46e844e40d88301",
+              "start": 401,
+              "entries": 100,
+              "updated": "2026-12-12T06:15:31.469361Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=6",
+              "sha256": "1a3b55d609268810dcc098f390582e2cad37e0a6042009cc2107b2f979ecb710",
+              "start": 501,
+              "entries": 100,
+              "updated": "2026-12-12T06:15:36.504639Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/16/data.feed?results-count=100&sort=modified&page=7",
+              "sha256": "107f1fc3eab908e9990f5dcc7710ad95d9fd5308260f6ca7e756a7be9c518b50",
+              "start": 601,
+              "entries": 44,
+              "updated": "2026-12-12T06:15:41.72614Z",
+              "effect_entries": 44
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        },
+        "effects": [
+          "key-c2484a24a5efbeccedc6548f06c0c604",
+          "key-0aac3bcc29acbe6e3d7b038a28185b98",
+          "key-7803af85603cf132434f73813d6102ff",
+          "key-261f3464ccf0e0df3aa88a6645732275",
+          "key-e89a7203e66c07555c438a5ffaa01760",
+          "key-a9282a0ceb1cd2b0da11e982deae57fe",
+          "key-df90b718f3394b301443c2378a7bcc26",
+          "key-4f86d7f0b8e79890c438b395100bde0f"
+        ]
+      },
+      "interpretation": {
+        "url": "https://www.legislation.gov.uk/ukpga/1978/30/2026-12-11/data.xml",
+        "sha256": "3fb5570ea5b09cad7996d72337d9a71928acbcaffe9045b77998443cb965c4a4",
+        "terms": {
+          "section/4/a": "where provision is made for it to come into force on a particular day, at the beginning of that day;",
+          "section/5": "In any Act, unless the contrary intention appears, words and expressions listed in Schedule 1 to this Act are to be construed according to that Schedule.",
+          "section/9": "Subject to section 3 of the Summer Time Act 1972 (construction of references to points of time during the period of summer time), whenever an expression of time occurs in an Act, the time referred to shall, unless it is otherwise specifically stated, be held to be Greenwich mean time.",
+          "section/15": "Where an Act repeals a repealing enactment, the repeal does not revive any enactment previously repealed unless words are added reviving it.",
+          "section/16/1": "Without prejudice to section 15, where an Act repeals an enactment, the repeal does not, unless the contrary intention appears,— and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed, as if the repealing Act had not been passed.",
+          "section/16/1/b": "affect the previous operation of the enactment repealed or anything duly done or suffered under that enactment;",
+          "section/16/1/c": "affect any right, privilege, obligation or liability acquired, accrued or incurred under that enactment;",
+          "section/16/1/d": "affect any penalty, forfeiture or punishment incurred in respect of any offence committed against that enactment;",
+          "section/16/1/e": "affect any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment;",
+          "section/23/1": "The provisions of this Act, except sections 1 to 3 and 4(b), apply, so far as applicable and unless the contrary intention appears, to subordinate legislation made after the commencement of this Act and, to the extent specified in Part II of Schedule 2, to subordinate legislation made before the commencement of this Act, as they apply to Acts."
+        }
+      },
+      "appointments": {
+        "order": {
+          "url": "https://www.legislation.gov.uk/uksi/2018/808/made/data.xml",
+          "sha256": "f1d9a922e4ac06e006e773b087df0c1b889d74d2377149ee729c15161277479e",
+          "made": "2018-07-03",
+          "terms": {
+            "regulation/2": "In these Regulations— “the Act” means the European Union (Withdrawal) Act 2018; “the 2008 Act” means the European Union (Amendment) Act 2008; “the 2011 Act” means the European Union Act 2011; “the First Appointed Day” means 4 July 2018.",
+            "regulation/3": "The day appointed for the coming into force of the following provisions of the Act is the First Appointed Day—",
+            "regulation/3/i": "section 23(8) (consequential and transitional provision) insofar as it relates to the repeal of the following enactments, and accordingly Schedule 9 (additional repeals) insofar as it relates to the repeal of those enactments—",
+            "regulation/3/i/iii": "sections 1 to 13, 14(1) and 15(1) of, and Schedule 1 to, the European Union Act 2011;",
+            "regulation/4/a": "section 23(8) (consequential and transitional provision) insofar as it relates to the repeal of the European Union Act 2011 (to the extent not already commenced); and",
+            "regulation/4/b": "accordingly Schedule 9 (additional repeals) insofar as it relates to the repeal of that Act (to the extent not already commenced),",
+            "regulation/8": "The repeal of the 2011 Act and of the Acts, or provisions of Acts, approving matters in accordance with the requirements of the 2011 Act have no effect on the validity of anything done or omitted to be done in relation to matters approved by Parliament in accordance with the 2011 Act (whether those matters were approved of by an Act or otherwise approved) or anything done or omitted to be done in relation to matters subject to an exemption under the 2011 Act.",
+            "regulation/4": "The day appointed for the coming into force of— is exit day."
+          }
+        },
+        "amendment": {
+          "url": "https://www.legislation.gov.uk/uksi/2020/74/made/data.xml",
+          "sha256": "c0086e0ecb16754639afe61b34512e4dcecb6d80a86413151fdae5b3b1030004",
+          "made": "2020-01-29",
+          "terms": {
+            "regulation/3/1": "The European Union (Withdrawal) Act 2018 (Commencement and Transitional Provisions) Regulations 2018 are amended as follows."
+          },
+          "substitution": "3 In regulation 4, for “exit day” substitute “IP completion day”."
+        },
+        "later": {
+          "url": "https://www.legislation.gov.uk/uksi/2020/1622/made/data.xml",
+          "sha256": "f9114e66a7de46c732702f95caaae92e8b72254bd8dc7f663bbb375212a12d5f",
+          "made": "2020-12-21",
+          "terms": {
+            "regulation/2": "The day appointed for the coming into force of the following provisions of EU(W)A 2018 is 31st December 2020—",
+            "regulation/2/a/i": "the European Parliamentary Elections Act 2002 to the extent that it is not already repealed; and",
+            "regulation/2/a/ii": "the European Parliament (Representation) Act 2003;",
+            "regulation/2/b": "Schedule 9 (additional repeals) insofar as it relates to the repeal of those Acts.",
+            "regulation/3": "The following provisions of EU(W)A 2018 come into force on IP completion day—",
+            "regulation/3/n": "Schedule 8 (consequential, transitional, transitory and saving provision) to the extent that it is not already in force;",
+            "regulation/3/j/i": "the EU(A)A 2008 to the extent that it is not already repealed;",
+            "regulation/3/o/i": "the EU(A)A 2008 to the extent that it is not already repealed;",
+            "regulation/3/j/ii": "the European Union (Finance) Act 2015 to the extent it is not already repealed;",
+            "regulation/3/o/ii": "the European Union (Finance) Act 2015 to the extent it is not already repealed."
+          }
+        },
+        "revised": {
+          "url": "https://www.legislation.gov.uk/uksi/2018/808/2020-12-31/data.xml",
+          "sha256": "a770773dfa4fc52bcae16206786375575cb3201a716bbcd3fe088fd91886c158",
+          "terms": {
+            "regulation/2": "In these Regulations— “the Act” means the European Union (Withdrawal) Act 2018; “the 2008 Act” means the European Union (Amendment) Act 2008 ; “the 2011 Act” means the European Union Act 2011 ; “the First Appointed Day” means 4 July 2018.",
+            "regulation/3": "The day appointed for the coming into force of the following provisions of the Act is the First Appointed Day—",
+            "regulation/3/i": "section 23(8) (consequential and transitional provision) insofar as it relates to the repeal of the following enactments, and accordingly Schedule 9 (additional repeals) insofar as it relates to the repeal of those enactments—",
+            "regulation/3/i/iii": "sections 1 to 13, 14(1) and 15(1) of, and Schedule 1 to, the European Union Act 2011;",
+            "regulation/4/a": "section 23(8) (consequential and transitional provision) insofar as it relates to the repeal of the European Union Act 2011 (to the extent not already commenced); and",
+            "regulation/4/b": "accordingly Schedule 9 (additional repeals) insofar as it relates to the repeal of that Act (to the extent not already commenced),",
+            "regulation/8": "The repeal of the 2011 Act and of the Acts, or provisions of Acts, approving matters in accordance with the requirements of the 2011 Act have no effect on the validity of anything done or omitted to be done in relation to matters approved by Parliament in accordance with the 2011 Act (whether those matters were approved of by an Act or otherwise approved) or anything done or omitted to be done in relation to matters subject to an exemption under the 2011 Act.",
+            "regulation/4": "The day appointed for the coming into force of— is IP completion day."
+          }
+        },
+        "controls": {
+          "uksi/2018/808": {
+            "path": "/changes/affected/uksi/2018/808/data.feed",
+            "total_reported": 3,
+            "unique_entries": 3,
+            "complete": true,
+            "access_blocked": false,
+            "error": "",
+            "pages": [
+              {
+                "url": "https://www.legislation.gov.uk/changes/affected/uksi/2018/808/data.feed?results-count=100",
+                "sha256": "890d4dbf8ad9f6fe1278c7757a9dbe0184adca92a2c4252a2a444ad7a1021327",
+                "start": 1,
+                "entries": 3,
+                "updated": "2026-12-12T06:39:48.271483Z",
+                "effect_entries": 3
+              }
+            ],
+            "entry_identity": "atom_id_and_official_effect_uri"
+          },
+          "uksi/2020/74": {
+            "path": "/changes/affected/uksi/2020/74/data.feed",
+            "total_reported": 0,
+            "unique_entries": 0,
+            "complete": true,
+            "access_blocked": false,
+            "error": "",
+            "pages": [
+              {
+                "url": "https://www.legislation.gov.uk/changes/affected/uksi/2020/74/data.feed?results-count=100",
+                "sha256": "57336689de947f668fc35c7495a05a476ec711b0f6eb523e854274503b2b7a61",
+                "start": 1,
+                "entries": 0,
+                "updated": "2026-12-12T06:44:00.477974Z",
+                "effect_entries": 0
+              }
+            ],
+            "entry_identity": "atom_id_and_official_effect_uri"
+          },
+          "uksi/2020/1622": {
+            "path": "/changes/affected/uksi/2020/1622/data.feed",
+            "total_reported": 0,
+            "unique_entries": 0,
+            "complete": true,
+            "access_blocked": false,
+            "error": "",
+            "pages": [
+              {
+                "url": "https://www.legislation.gov.uk/changes/affected/uksi/2020/1622/data.feed?results-count=100",
+                "sha256": "693b2e444aa28c92dc6f9391c44890570926303e5b9347f0918eaefe17ce77c6",
+                "start": 1,
+                "entries": 0,
+                "updated": "2026-12-12T05:19:04.569431Z",
+                "effect_entries": 0
+              }
+            ],
+            "entry_identity": "atom_id_and_official_effect_uri"
+          }
+        }
+      },
+      "completion": {
+        "act": {
+          "url": "https://www.legislation.gov.uk/ukpga/2020/1/enacted/data.xml",
+          "sha256": "936b29cfdbc1761029f32545d0894ace21658687514f5201f0a79e6f1e9911c0",
+          "assent": "2020-01-23",
+          "terms": {
+            "section/39/1": "In this Act— “devolved authority” means— the Scottish Ministers, the Welsh Ministers, or a Northern Ireland department; “EEA EFTA separation agreement” means (as modified from time to time in accordance with any provision of it) the Agreement on arrangements between Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the United Kingdom of Great Britain and Northern Ireland following the withdrawal of the United Kingdom from the European Union, the EEA Agreement and other agreements applicable between the United Kingdom and the EEA EFTA States by virtue of the United Kingdom’s membership of the European Union; “enactment” means an enactment whenever passed or made and includes— an enactment contained in any Order in Council, order, rules, regulations, scheme, warrant, byelaw or other instrument made under an Act of Parliament, an enactment contained in any Order in Council made in exercise of Her Majesty’s Prerogative, an enactment contained in, or in an instrument made under, an Act of the Scottish Parliament, an enactment contained in, or in an instrument made under, a Measure or Act of the National Assembly for Wales, an enactment contained in, or in an instrument made under, Northern Ireland legislation, an enactment contained in any instrument made by a member of the Scottish Government, the Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Government, a Northern Ireland Minister, the First Minister in Northern Ireland, the deputy First Minister in Northern Ireland or a Northern Ireland department in exercise of prerogative or other executive functions of Her Majesty which are exercisable by such a person on behalf of Her Majesty, an enactment contained in, or in an instrument made under, a Measure of the Church Assembly or of the General Synod of the Church of England, and any retained direct EU legislation; “IP completion day” means 31 December 2020 at 11.00 p.m (and see subsections (2) to (5)); “Minister of the Crown” has the same meaning as in the Ministers of the Crown Act 1975 and also includes the Commissioners for Her Majesty’s Revenue and Customs; “modify” includes amend, repeal or revoke (and related expressions are to be read accordingly); “primary legislation” means— an Act of Parliament, an Act of the Scottish Parliament, a Measure or Act of the National Assembly for Wales, or Northern Ireland legislation; “subordinate legislation” means any Order in Council, order, rules, regulations, scheme, warrant, byelaw or other instrument made under any primary legislation; “Swiss citizens’ rights agreement” means (as modified from time to time in accordance with any provision of it) the Agreement signed at Bern on 25 February 2019 between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation on citizens’ rights following the withdrawal of the United Kingdom from— the European Union, and the free movement of persons agreement, so far as the Agreement operates for the purposes of the case where “specified date” for the purposes of that Agreement has the meaning given in Article 2(b)(ii) of that Agreement; “withdrawal agreement” means the agreement between the United Kingdom and the EU under Article 50(2) of the Treaty on European Union which sets out the arrangements for the United Kingdom’s withdrawal from the EU (as that agreement is modified from time to time in accordance with any provision of it).",
+            "section/39/2": "In this Act references to before, after or on IP completion day, or to beginning with IP completion day, are to be read as references to before, after or at 11.00 p.m. on 31 December 2020 or (as the case may be) to beginning with 11.00 p.m. on that day.",
+            "section/39/3": "Subsection (4) applies if, by virtue of any change to EU summer-time arrangements, the transition or implementation period provided for by Part 4 of the withdrawal agreement is to end on a day or time which is different from that specified in the definition of “IP completion day” in subsection (1).",
+            "section/39/4/a": "amend the definition of “IP completion day” in subsection (1) to ensure that the day and time specified in the definition are the day and time that the transition or implementation period provided for by Part 4 of the withdrawal agreement is to end, and",
+            "section/42/6": "The following provisions— come into force on the day on which this Act is passed.",
+            "section/42/6/c": "sections 20, 29 and 31 to 40 (including Schedule 4),",
+            "section/42/6/e/v": "paragraphs 8 and 12(a) and (b),"
+          }
+        },
+        "as_of": {
+          "url": "https://www.legislation.gov.uk/ukpga/2020/1/2026-12-11/data.xml",
+          "sha256": "9542a339b8c100e9d02c52e4be6b9f5ea61a57c0ef065b8d86550c6e48d5e019"
+        },
+        "definition_on_day": {
+          "url": "https://www.legislation.gov.uk/ukpga/1978/30/2020-12-31/data.xml",
+          "sha256": "672d5c2ef26e13c58a3ee105ba9ca109040057c0167d646fe6fe0017bd84d5a8"
+        }
+      },
+      "scope": {
+        "enacted": {
+          "url": "https://www.legislation.gov.uk/ukpga/2011/12/enacted/data.xml",
+          "sha256": "07afcc4b7fd21962a658ab3102d589cd4820d5900cbfecf5b16196534cc18e94"
+        },
+        "prior": {
+          "url": "https://www.legislation.gov.uk/ukpga/2011/12/2018-07-03/data.xml",
+          "sha256": "aef63788a08ed4ce034985c41c7e53f40bdbd391342a6add722b6c6f1097458d"
+        },
+        "first_stage": {
+          "url": "https://www.legislation.gov.uk/ukpga/2011/12/2018-07-04/data.xml",
+          "sha256": "261aa0a3d7e9e4f0cc7353d4213dc45df5c064065b6e0289aca923f439bb6077"
+        },
+        "passages_before_and_after": {
+          "schedule/1": [
+            2,
+            0
+          ],
+          "schedule/2": [
+            39,
+            39
+          ],
+          "section/1": [
+            11,
+            0
+          ],
+          "section/10": [
+            13,
+            0
+          ],
+          "section/11": [
+            8,
+            0
+          ],
+          "section/12": [
+            1,
+            0
+          ],
+          "section/13": [
+            3,
+            0
+          ],
+          "section/14/1": [
+            1,
+            0
+          ],
+          "section/14/2": [
+            4,
+            4
+          ],
+          "section/14/3": [
+            5,
+            5
+          ],
+          "section/14/a": [
+            1,
+            0
+          ],
+          "section/14/b": [
+            1,
+            0
+          ],
+          "section/15/1": [
+            1,
+            0
+          ],
+          "section/15/2": [
+            1,
+            1
+          ],
+          "section/16": [
+            3,
+            3
+          ],
+          "section/17": [
+            6,
+            6
+          ],
+          "section/18": [
+            1,
+            1
+          ],
+          "section/19": [
+            2,
+            2
+          ],
+          "section/2": [
+            9,
+            0
+          ],
+          "section/20": [
+            2,
+            2
+          ],
+          "section/21": [
+            5,
+            5
+          ],
+          "section/22": [
+            1,
+            1
+          ],
+          "section/3": [
+            12,
+            0
+          ],
+          "section/4": [
+            25,
+            0
+          ],
+          "section/5": [
+            6,
+            0
+          ],
+          "section/6": [
+            28,
+            0
+          ],
+          "section/7": [
+            19,
+            0
+          ],
+          "section/8": [
+            14,
+            0
+          ],
+          "section/9": [
+            13,
+            0
+          ]
+        },
+        "before": 237,
+        "after": 69
+      },
+      "later_savings": {
+        "url": "https://www.legislation.gov.uk/ukpga/2018/16/2026-12-11/data.xml",
+        "sha256": "ffba524369164a9539c48f21224a3112a86e40782e4c22d22a111e2d13161d5e"
+      },
+      "savings": [
+        "uksi/2018/808/regulation/8",
+        "ukpga/2018/16/section/19",
+        "ukpga/2018/16/schedule/8/paragraph/37",
+        "ukpga/1978/30/section/15",
+        "ukpga/1978/30/section/16"
+      ]
+    },
+    "mwa/2011/3": {
+      "day": "2025-09-10",
+      "event_day": "2025-09-10",
+      "second_of_day": 0,
+      "earlier_day": null,
+      "earlier_paths": [],
+      "clause": "asc/2025/3/schedule/1/paragraph/26",
+      "commencement": "asc/2025/3/section/9/2/d",
+      "effect_id": "key-95def752413f5740527143e22535a0d0",
+      "uri": "http://www.legislation.gov.uk/id/effect/key-95def752413f5740527143e22535a0d0",
+      "stages": [
+        [
+          "2025-09-10",
+          "whole",
+          false,
+          [],
+          []
+        ]
+      ],
+      "feed": {
+        "path": "/changes/affected/mwa/2011/3/data.feed",
+        "total_reported": 33,
+        "unique_entries": 33,
+        "complete": true,
+        "access_blocked": false,
+        "error": "",
+        "pages": [
+          {
+            "url": "https://www.legislation.gov.uk/changes/affected/mwa/2011/3/data.feed?results-count=100",
+            "sha256": "0cbf8f84556991cdf13e3476a2e6161ad4c34a822810dc8b6cf4461c09f70c64",
+            "start": 1,
+            "entries": 33,
+            "updated": "2026-12-12T17:07:45.524604Z",
+            "effect_entries": 33
+          }
+        ],
+        "entry_identity": "atom_id_and_official_effect_uri"
+      },
+      "intervening": [
+        {
+          "id": "key-ed9e438af84e2af4f8cb96450db38fae",
+          "target": "s. 6(1)",
+          "type": "words substituted",
+          "clause": "wsi/2018/195/regulation/44/2/a",
+          "stages": [
+            [
+              "2018-04-02",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-b201178cb5589fe32d1a09927c07f2e9",
+          "target": "s. 6(1)",
+          "type": "word omitted",
+          "clause": "wsi/2018/195/regulation/44/2/b",
+          "stages": [
+            [
+              "2018-04-02",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-3462a49f076bb792444276f7aa561a28",
+          "target": "s. 6(1)",
+          "type": "words inserted",
+          "clause": "wsi/2018/195/regulation/44/2/c",
+          "stages": [
+            [
+              "2018-04-02",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-fbc362b20180a929ba37d88aef0a9290",
+          "target": "s. 6(1)",
+          "type": "words substituted",
+          "clause": "wsi/2018/195/regulation/44/2/d",
+          "stages": [
+            [
+              "2018-04-02",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-8e273b092909f481a7a2600e4ac59306",
+          "target": "s. 6(1A)",
+          "type": "inserted",
+          "clause": "wsi/2018/195/regulation/44/3",
+          "stages": [
+            [
+              "2018-04-02",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-b029b07240a6df711db28db55d664440",
+          "target": "s. 6(1)",
+          "type": "words inserted",
+          "clause": "wsi/2013/2723/article/2/2",
+          "stages": [
+            [
+              "2014-04-30",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-60114330e26272f3dbb306ed7fd74c37",
+          "target": "s. 6(1)",
+          "type": "words substituted",
+          "clause": "wsi/2013/2723/article/2/3/a",
+          "stages": [
+            [
+              "2014-04-30",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "key-bf8844b8f15b3cc9adfe883bf8e624f0",
+          "target": "s. 6(1)",
+          "type": "words inserted",
+          "clause": "wsi/2013/2723/article/2/3/b",
+          "stages": [
+            [
+              "2014-04-30",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "edition": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/data.xml",
+        "sha256": "825290b2213d782abd4fc09fee6eef11c62dfadd1e1330566fdbf6f0a090b37b",
+        "annotation": "Measure repealed (10.9.2025) by Legislation (Procedure, Publication and Repeals) (Wales) Act 2025 (asc 3), s. 9(2)(d), Sch. 1 para. 26"
+      },
+      "authority": {
+        "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/data.xml",
+        "sha256": "5fccb39fa7abb0762c6c98716069dc226990ee9b9353ece91b11a85dd5b63f20",
+        "assent": "2025-07-10",
+        "terms": {
+          "section/4/a": "repeals of certain enactments (including by amending those enactments to disapply them in relation to Wales) that are no longer of practical utility or benefit;",
+          "section/9/2": "The following provisions come into force at the end of the period of two months beginning with the day on which this Act receives Royal Assent—",
+          "section/9/2/b": "section 4;",
+          "section/9/2/d": "Schedule 1;",
+          "section/9/3": "But if paragraph 29(2) of Schedule 8 to the Levelling-up and Regeneration Act 2023 (c. 55) (amendment to section 1(1) of the Planning and Energy Act 2008 (c. 21)) is not in force at the end of the period mentioned in subsection (2), paragraph 22(2)(a)(i) of Schedule 1 comes into force when paragraph 29(2) of Schedule 8 to that Act comes into force.",
+          "section/9/4": "The other provisions of this Act come into force on a day (or days) appointed by the Welsh Ministers in an order made by statutory instrument.",
+          "section/9/5": "An order under subsection (4) may include transitional or saving provision.",
+          "schedule/1/paragraph/26": "The Domestic Fire Safety (Wales) Measure 2011 is repealed."
+        }
+      },
+      "starts": {
+        "feed": {
+          "path": "/changes/affected/asc/2025/3/data.feed",
+          "total_reported": 123,
+          "unique_entries": 123,
+          "complete": true,
+          "access_blocked": false,
+          "error": "",
+          "pages": [
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/asc/2025/3/data.feed?results-count=100",
+              "sha256": "9ab443a1bbefb10796875db62fc1496948f92793221d600b94c80075087c7583",
+              "start": 1,
+              "entries": 100,
+              "updated": "2026-12-11T23:59:44.981404Z",
+              "effect_entries": 100
+            },
+            {
+              "url": "https://www.legislation.gov.uk/changes/affected/asc/2025/3/data.feed?results-count=100&sort=modified&page=2",
+              "sha256": "2cb426c2c937efdcb9aadfa270368d15ff09ab58624ead394e7418be51528ae4",
+              "start": 101,
+              "entries": 23,
+              "updated": "2026-12-11T23:59:49.991452Z",
+              "effect_entries": 23
+            }
+          ],
+          "entry_identity": "atom_id_and_official_effect_uri"
+        },
+        "effects": [
+          "key-931ce186ea6a158c488b9875162ab474",
+          "key-321f834b1617438abe4d4dcc80b10612"
+        ]
+      },
+      "welsh": {
+        "url": "https://www.legislation.gov.uk/asc/2025/3/enacted/welsh/data.xml",
+        "sha256": "44d0a5e284bdcbf4eb52e33c651e7aa97c192b6e91686e9f7fcde71c3c7bb227",
+        "terms": {
+          "section/9/2": "Daw’r darpariaethau a ganlyn i rym ar ddiwedd y cyfnod o ddau fis sy’n dechrau â’r diwrnod y caiff y Ddeddf hon y Cydsyniad Brenhinol—",
+          "section/9/2/b": "adran 4;",
+          "section/9/2/d": "Atodlen 1;",
+          "section/9/3": "Ond os nad yw paragraff 29(2) o Atodlen 8 i Ddeddf Ffyniant Bro ac Adfywio 2023 (p. 55) (diwygio adran 1(1) o Ddeddf Cynllunio ac Ynni 2008 (p. 21)) mewn grym ar ddiwedd y cyfnod a grybwyllir yn is-adran (2), daw paragraff 22(2)(a)(i) o Atodlen 1 i rym pan ddaw paragraff 29(2) o Atodlen 8 i’r Ddeddf honno i rym.",
+          "schedule/1/paragraph/26": "Mae Mesur Diogelwch Tân Domestig (Cymru) 2011 wedi ei ddiddymu."
+        }
+      },
+      "welsh_edition": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/3/2026-12-11/welsh/data.xml",
+        "sha256": "d042af3f3b0203d082f45ff2644ee5298b2dd9d15915fd84458dd34737670deb",
+        "annotation": "Measure wedi ei diddymu (10.9.2025) gan Deddf Deddfwriaeth (Gweithdrefn, Cyhoeddi a Diddymiadau) (Cymru) 2025 (asc 3), a. 9(2)(d), Atod. 1 para. 26"
+      },
+      "interpretation": {
+        "url": "https://www.legislation.gov.uk/anaw/2019/4/2025-09-10/data.xml",
+        "sha256": "f2962217d6a656dbe8bc30274ca5f70ec12e949831742a6e16e5c2f84aa0981e",
+        "terms": {
+          "section/3/1/b": "Acts of Senedd Cymru that receive Royal Assent on or after 1 January 2020;",
+          "section/4/1/b": "the context requires otherwise.",
+          "section/5/2": "The Welsh language text and the English language text have equal status for all purposes.",
+          "section/6/1": "Words and expressions listed in the Table in Schedule 1 are to be interpreted according to that Table where they appear in an Act of Senedd Cymru or a Welsh subordinate instrument.",
+          "section/29": "Where— comes into force on a day provided for in an enactment, the Act, instrument or provision comes into force at the beginning of that day.",
+          "section/33": "Where— the repeal or revocation of A does not revive B or C.",
+          "section/34/2/b": "affect the previous operation of the enactment or anything done or suffered under the enactment.",
+          "section/34/3/a": "any right, privilege, obligation or liability acquired, accrued or incurred under the enactment;",
+          "section/34/3/b": "any penalty, forfeiture or punishment incurred in respect of any offence committed under the enactment;",
+          "section/34/3/c": "any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment,"
+        }
+      },
+      "savings": [
+        "anaw/2019/4/section/33",
+        "anaw/2019/4/section/34"
+      ]
+    }
+  },
+  "proof_sha256": "9df0aa1e57289ca48038b72f139ed51ccf1407fd3b77e76ab38a424820be924f",
+  "report_sha256": "86d41f1a74c1ff2edf6de7110145966ae3671df3a1aea06cce106c74498826bb"
+}

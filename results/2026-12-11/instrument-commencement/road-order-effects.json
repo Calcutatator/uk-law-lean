@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-12-11T15:35:30.035325+01:00",
+  "feeds": [
+    {
+      "path": "/changes/affected/ssi/2015/355/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2015/355/data.feed?results-count=50",
+          "sha256": "eece10d9403fdad110e60cc79ba4bb3309cddf56cfc0cb9527ca7dd217110e0d",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T14:37:45.366853Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    {
+      "path": "/changes/affected/ssi/2024/287/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2024/287/data.feed?results-count=100",
+          "sha256": "f07b7217b5015b78db3bd5f8b46ede4fd068934a387e5db256a6a8d84608fced",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T14:35:40.098581Z",
+          "effect_entries": 0
+        }
+      ]
+    },
+    {
+      "path": "/changes/affected/ssi/2025/297/data.feed",
+      "total_reported": 0,
+      "unique_entries": 0,
+      "complete": true,
+      "access_blocked": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.legislation.gov.uk/changes/affected/ssi/2025/297/data.feed?results-count=100",
+          "sha256": "e6f27c33167788d8eb4337f4e3f464ab7b7cc41bb4ec0fc4d3da6db804009aaf",
+          "start": 1,
+          "entries": 0,
+          "updated": "2026-12-11T14:35:45.107398Z",
+          "effect_entries": 0
+        }
+      ]
+    }
+  ]
+}

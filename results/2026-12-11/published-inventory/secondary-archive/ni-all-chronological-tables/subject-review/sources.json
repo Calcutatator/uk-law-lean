@@ -1,0 +1,365 @@
+{
+  "audit_day": "2026-12-11",
+  "ledger_sha256": "c25a299e0c6bd095af6a0d9fd18fd48ec3d51f364bbd5ebcb3fe695de078dab2",
+  "table_hashes": {
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/78": "f8360f2d9d02ba5ca9562eb48d3951e0aed2957218e78f651ae8a80e9b7511dc",
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/85": "92facfcba4913297b45f23e883c8e035c70d9d4f3dc10ead8aaa75e247184c14",
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/93": "496adf9fcd3528bc9a017e4f496553d64fe11dae3d06b5e71c00fcc483d5c0ed",
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/94": "2134c345b0bb5dc4ca79330940ceef326ce8396d1504187475c87b8ec85bc998",
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/98": "486e3f8bba81326d0441589dbc34a64bb937db5550dac13bbaf8cf2593480bb3",
+    "https://www.legislation.gov.uk/changes/chron-tables/ni/99": "28e8ccfdc86dadd9580c3bdcb98e68883be24a9c3a44c1e74f514de58b34c4cc"
+  },
+  "official_hashes": {
+    "https://www.legislation.gov.uk/nisr/2000/120/made/data.xml": "1c4df5ff6ab264fe6a30f46df47023c15c447739a9771d067d687ad37e45d89d",
+    "https://www.legislation.gov.uk/nisr/2007/247/made/data.xml": "33f122cd02f3e53627d10a88ea27aef3d075162334355080cb95c0d6975848ae",
+    "https://www.legislation.gov.uk/nisr/2015/129/made/data.xml": "a864b518805be12c58a1097a9a372a5e630df8031622c772e5428cf108c68e5f",
+    "https://www.legislation.gov.uk/nisr/2016/228/made/data.xml": "b65babff63f9981961d5afe8f26be04deda4665d6d5a56a54f5e0de6159b27b9",
+    "https://www.legislation.gov.uk/nisr/2016/229/made/data.xml": "f572f9fd21db6a705d62ca31c0124101e07b9510d5ed9c224fd077a7ea3719da",
+    "https://www.legislation.gov.uk/nisr/2020/23/made/data.xml": "cf0ec264726833484ddea6ce1a7480f7fa2e6451c1d3d7cf2ee084e9ae28a1b2",
+    "https://www.legislation.gov.uk/nisr/2020/24/made/data.xml": "dece975d9fda2bffe82745e03d0b06bdd22273d75d3ce512a621707afaf856d7",
+    "https://www.legislation.gov.uk/nisr/2020/328/made/data.xml": "3785c29b51cc04d0de807914579fe1bbfa3ea0f9922ec403543d65836b37b667",
+    "https://www.legislation.gov.uk/nisr/2021/226/made/data.xml": "ac00ec3b527947d6c533c27829d3cfb11c9a5335593ed1d4a1b2ca5968c89590",
+    "https://www.legislation.gov.uk/nisr/2021/227/made/data.xml": "2ea7ea1226c01aa0811131fa80ad0199d0ab4dbf1755c9dc57fd6b029ed01eb7",
+    "https://www.legislation.gov.uk/nisr/2003/34/made/data.xml": "94c8ccf53e0457a04a78a39c375e3ffa493e7ac1fe95764fd7f7ea38b8947ef3",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2000/120/data.feed?results-count=100": "4e95b6c5b3f4044c734297045037d8231bbd48ec815521a01a03bbac2d2a0beb",
+    "https://www.legislation.gov.uk/nisr/2005/92/made/data.xml": "3caaf54ef5ba3b8d4c600bba1731fb8db9db76842f30d1968454c52ad8364ee4",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2020/24/data.feed?results-count=100": "304448de710da1c6e533794040384b594f0b2de0fcf94150975ed744f039fb7e",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2021/227/data.feed?results-count=100": "010783968accafdcaee6d76b656117c165bee0beedd867b36d0307c2a435c89b",
+    "https://www.legislation.gov.uk/changes/affected/nisr/2020/328/data.feed?results-count=100": "d2abe8b16a9d58e8b83d1b9d2ced9ba9e4e50068ad6176c8486ceecc0beff640"
+  },
+  "findings": [
+    {
+      "act": "nisr/2000/120",
+      "original_title": "Control of Substances Hazardous to Health Regulations (Northern Ireland) 2000",
+      "catalogue_title": "Control of Substances Hazardous to Health Regulations (Northern Ireland) 2000 (revoked)",
+      "table": {
+        "year": 2000,
+        "number": "120",
+        "title": "Arable Area Payments (Amdt.) Regs.",
+        "italic": false,
+        "notes": [
+          "- rev. with savings 2005 No. 92"
+        ],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/78",
+        "annotation": "revocation_recorded",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Control of Substances Hazardous to Health Regs.",
+      "checked_reading": ".unverifiedHeading",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2007/247",
+      "original_title": "The Offshore Installations (Safety Case) Regulations (Northern Ireland) 2007",
+      "catalogue_title": "The Offshore Installations (Safety Case) Regulations (Northern Ireland) 2007",
+      "table": {
+        "year": 2007,
+        "number": "247",
+        "title": "Art. 15 am. - 2010 No. 394; SI 2019/811",
+        "italic": false,
+        "notes": [
+          "Offshore Installations (Safety Case) Regs.",
+          "Regs. am. - 2016 No. 406",
+          "Reg. 2 am. - 2016 No. 406; SI 2019/202",
+          "Reg. 4 am. - 2016 No. 406",
+          "Regs. 6, 7 am. - 2016 No. 406",
+          "Reg. 14 am. - 2016 No. 406",
+          "Reg. 27 rev. - 2016 No. 406",
+          "Sch. 1 rev. - 2016 No. 406",
+          "Sch. 2 am. - 2016 No. 406",
+          "Sch. 10 am. - 2016 No. 406"
+        ],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/85",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Offshore Installations (Safety Case) Regs.",
+      "checked_reading": ".titleAmongNotes",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2015/129",
+      "original_title": "The Plant Health (Wood and Bark) (Amendment) Order (Northern Ireland) 2015",
+      "catalogue_title": "The Plant Health (Wood and Bark) (Amendment) Order (Northern Ireland) 2015 (revoked)",
+      "table": {
+        "year": 2015,
+        "number": "129",
+        "title": "Reg. 109 am. - 2023 SI/1267",
+        "italic": false,
+        "notes": [
+          "Plant Health (Wood and Bark) (Amdt.) O.",
+          "- rev. 2019 No. 230"
+        ],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/93",
+        "annotation": "revocation_recorded",
+        "cited_revoking_rules": [
+          {
+            "year": 2019,
+            "number": "230"
+          }
+        ]
+      },
+      "approved_heading": "Plant Health (Wood and Bark) (Amdt.) O.",
+      "checked_reading": ".titleAmongNotes",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2016/228",
+      "original_title": "The Personal Independence Payment (Supplementary Provisions and Consequential Amendments) Regulations (Northern Ireland) 2016",
+      "catalogue_title": "The Personal Independence Payment (Supplementary Provisions and Consequential Amendments) Regulations (Northern Ireland) 2016",
+      "table": {
+        "year": 2016,
+        "number": "228",
+        "title": "Social Security (Disability Living Allowance, Attendance Allowance and Carer's Allowance) (Amdt.) Regs.",
+        "italic": false,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/94",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Personal Independence Payment (Supplementary Provisions and Consequential Amendments) Regs.",
+      "checked_reading": ".unverifiedHeading",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2016/229",
+      "original_title": "The Social Security (Disability Living Allowance, Attendance Allowance and Carer’s Allowance) (Amendment) Regulations (Northern Ireland) 2016",
+      "catalogue_title": "The Social Security (Disability Living Allowance, Attendance Allowance and Carer’s Allowance) (Amendment) Regulations (Northern Ireland) 2016",
+      "table": {
+        "year": 2016,
+        "number": "229",
+        "title": "Social Security (Disability Living Allowance, Attendance Allowance and Carer's Allowance) (Amdt.)",
+        "italic": false,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/94",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Social Security (Disability Living Allowance, Attendance Allowance and Carer's Allowance) (Amdt.)",
+      "checked_reading": ".verifiedHeading .noClassifiedEnding",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2020/23",
+      "original_title": "The Public Health Notifiable Diseases Order (Northern Ireland) 2020",
+      "catalogue_title": "The Public Health Notifiable Diseases Order (Northern Ireland) 2020 (revoked)",
+      "table": {
+        "year": 2020,
+        "number": "23",
+        "title": "Public Health Notifiable Diseases O.",
+        "italic": true,
+        "notes": [
+          "- rev. 2021 No. 160"
+        ],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/98",
+        "annotation": "revocation_recorded",
+        "cited_revoking_rules": [
+          {
+            "year": 2021,
+            "number": "160"
+          }
+        ]
+      },
+      "approved_heading": "Public Health Notifiable Diseases O.",
+      "checked_reading": ".verifiedHeading .revocationRecorded",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2020/24",
+      "original_title": "The Food Information (Amendment) Regulations (Northern Ireland) 2020",
+      "catalogue_title": "The Food Information (Amendment) Regulations (Northern Ireland) 2020",
+      "table": {
+        "year": 2020,
+        "number": "24",
+        "title": "Public Health Notifiable Diseases Regs.",
+        "italic": false,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/98",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Food Information (Amdt.) Regs.",
+      "checked_reading": ".unverifiedHeading",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2020/328",
+      "original_title": "The Horses (Free Access to Competitions) (Amendment) Regulations (Northern Ireland) 2020",
+      "catalogue_title": "The Horses (Free Access to Competitions) (Amendment) Regulations (Northern Ireland) 2020",
+      "table": {
+        "year": 2020,
+        "number": "328",
+        "title": "Withdrawn",
+        "italic": true,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/98",
+        "annotation": "italic_without_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Horses (Free Access to Competitions) (Amdt.) Regs.",
+      "checked_reading": ".unverifiedHeading",
+      "text_evidence": "whole original XML"
+    },
+    {
+      "act": "nisr/2021/226",
+      "original_title": "The Urban Clearways (Amendment) Order (Northern Ireland) 2021",
+      "catalogue_title": "The Urban Clearways (Amendment) Order (Northern Ireland) 2021",
+      "table": {
+        "year": 2021,
+        "number": "226",
+        "title": "Urban Clearways (Amdt.) O. - Local",
+        "italic": false,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/99",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Urban Clearways (Amdt.) O. - Local",
+      "checked_reading": ".verifiedHeading .noClassifiedEnding",
+      "text_evidence": "original XML metadata"
+    },
+    {
+      "act": "nisr/2021/227",
+      "original_title": "The Prohibition of Waiting (Schools) (Amendment) Order (Northern Ireland) 2021",
+      "catalogue_title": "The Prohibition of Waiting (Schools) (Amendment) Order (Northern Ireland) 2021",
+      "table": {
+        "year": 2021,
+        "number": "227",
+        "title": "Urban Clearways (Amdt.) O. - Local",
+        "italic": false,
+        "notes": [],
+        "table_url": "https://www.legislation.gov.uk/changes/chron-tables/ni/99",
+        "annotation": "no_classified_ending",
+        "cited_revoking_rules": []
+      },
+      "approved_heading": "Prohibition of Waiting (Schools) (Amdt.) O. - Local",
+      "checked_reading": ".unverifiedHeading",
+      "text_evidence": "original XML metadata"
+    }
+  ],
+  "operative_controls": {
+    "true_safety_revocation": {
+      "day": "2003-02-28",
+      "authority": {
+        "regulation/1": "These Regulations may be cited as the Control of Substances Hazardous to Health Regulations (Northern Ireland) 2003 and shall come into operation on 28th February 2003.",
+        "regulation/18/1": "The Control of Substances Hazardous to Health Regulations (Northern Ireland) 2000 are hereby revoked.",
+        "regulation/18/2": "Any record or register required to be kept under the Regulations revoked by paragraph (1) shall, notwithstanding that revocation, be kept in the same manner and for the same period as specified in those Regulations as if these Regulations had not been made, except that the Executive may approve the keeping of records at a place or in a form other than at the place where, or in the form in which, records were required to be kept under the Regulations so revoked."
+      },
+      "recorded_effect": {
+        "type": "revoked",
+        "attributes": {
+          "Type": "revoked",
+          "AffectedProvisions": "Regulations",
+          "EffectId": "key-5157ed4b4612586502ffbb8d54084c9b",
+          "AffectedClass": "NorthernIrelandStatutoryRule",
+          "URI": "http://www.legislation.gov.uk/id/effect/key-5157ed4b4612586502ffbb8d54084c9b",
+          "AffectingYear": "2003",
+          "AffectingProvisions": "reg. 18(1)",
+          "AffectedURI": "http://www.legislation.gov.uk/id/nisr/2000/120",
+          "AppliedModified": "2025-03-06T14:02:25.569602Z",
+          "AffectingClass": "NorthernIrelandStatutoryRule",
+          "AffectingNumber": "34",
+          "AffectedYear": "2000",
+          "AffectedNumber": "120",
+          "AffectingEffectsExtent": "N.I.",
+          "RequiresApplied": "true",
+          "Modified": "2026-06-11T13:24:57Z",
+          "Applied": "true",
+          "Row": "57",
+          "AffectingURI": "http://www.legislation.gov.uk/id/nisr/2003/34"
+        },
+        "id": "key-5157ed4b4612586502ffbb8d54084c9b",
+        "affected_act": "nisr/2000/120",
+        "affecting_act": "nisr/2003/34",
+        "affected_label": "Regulations",
+        "affecting_label": "reg. 18(1)",
+        "affected_refs": [],
+        "affecting_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 18(1)",
+            "path": "nisr/2003/34/regulation/18/1",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-18-1",
+              "URI": "http://www.legislation.gov.uk/id/nisr/2003/34/regulation/18/1"
+            }
+          }
+        ],
+        "affected_path": null,
+        "affecting_path": "nisr/2003/34/regulation/18/1",
+        "savings": [
+          {
+            "tag": "Section",
+            "text": "reg. 18(2)",
+            "path": "nisr/2003/34/regulation/18/2",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-18-2",
+              "URI": "http://www.legislation.gov.uk/id/nisr/2003/34/regulation/18/2"
+            }
+          }
+        ],
+        "commencement_authority_refs": [
+          {
+            "tag": "Section",
+            "text": "reg. 1",
+            "path": "nisr/2003/34/regulation/1",
+            "up_to": "",
+            "attributes": {
+              "Ref": "regulation-1",
+              "URI": "http://www.legislation.gov.uk/id/nisr/2003/34/regulation/1"
+            }
+          }
+        ],
+        "stages": [
+          {
+            "attributes": {
+              "Applied": "true",
+              "Date": "2003-02-28",
+              "Qualification": "wholly in force"
+            },
+            "day": "2003-02-28",
+            "invalid_date": false,
+            "prospective": false,
+            "qualification": "whole",
+            "additional_scope": true,
+            "result": "datedQualifiedStage",
+            "commencing_refs": [],
+            "commencing_savings": []
+          }
+        ]
+      }
+    },
+    "unrelated_pension_authority": {
+      "regulation/1/1": "These Regulations may be cited as the Occupational and Personal Pension Schemes (General Levy) Regulations (Northern Ireland) 2005 and shall come into operation on 1st April 2005.",
+      "regulation/12/1/d": "the Occupational and Personal Pension Schemes (Levy) (Amendment) Regulations (Northern Ireland) 2000;"
+    },
+    "schools_start": "2021-08-31",
+    "schools_original": {
+      "url": "https://www.legislation.gov.uk/nisr/2021/227/pdfs/nisr_20210227_en.pdf",
+      "sha256": "402c81cbc6fec3a01d41476df5c68706b11836b206fd39cef62a2ca3ab55e728"
+    },
+    "food": {
+      "day": "2020-04-01",
+      "part_five": "Part 5 FIC Provision in relation to which improvement notices may be served on and from 1 April 2020 Provision of FIC Provisions to be read with the provision of FIC Article 26(3) (requirement for a mandatory indication relating to the country of origin or place of provenance of the primary ingredient in certain cases) Articles 1(3) and 6 of FIC and Articles (2) (3) and (4) of Commission Implementing Regulation (EU) No 2018/775 as regards the rules for indicating the country of origin or place of provenance of the primary ingredient of a food.",
+      "explanatory_note": "EXPLANATORY NOTE (This note is not part of the Regulations) These Regulations amend the Food Information Regulations (Northern Ireland) 2014 ( S.R. 2014 No. 223 ) to make provision to enforce Article 26(3) of Regulation (EU) No 1169/2011 of the European Parliament and of the Council (“Article 26(3)”) as read with certain provisions of Commission Implementing Regulation (EU) No 2018/775 laying down rules for the application of that Article as regards the indication of the country of origin of the primary ingredient (“the Commission Regulation”). Regulation 2 applies certain provisions of the Food Safety (Northern Ireland) Order 1991 ( 1991 N.I. 7 ) with modifications. This includes the application (with modifications) of Article 9(1), enabling an improvement notice to be served requiring compliance with Article 25(3) as read with specified provisions of the Commission Regulation. The provisions, as applied, make the failure to comply with an improvement notice an offence.",
+      "note_reference": [
+        25,
+        3
+      ]
+    },
+    "horse_rules": {
+      "regulation/1/1": "These Regulations may be cited as the Horses (Free Access to Competitions) (Amendment) Regulations (Northern Ireland) 2020 and come into operation on 31st December 2020.",
+      "regulation/2/1": "The Horses (Free Access to Competitions) Regulations (Northern Ireland) 1992 are amended as follows—",
+      "regulation/2/3": "After regulation 5, insert—"
+    },
+    "incoming_effects": {
+      "nisr/2020/24": [],
+      "nisr/2021/227": [],
+      "nisr/2020/328": []
+    }
+  },
+  "model_sha256": "710328ec788d0358db756409c5149167d2edb35e57453b32a39fa36c2743069b",
+  "proof_sha256": "c229aaf0f1cf870fb48c19bfce3113eec8fe8499a69831fa14cee47a2b739430"
+}

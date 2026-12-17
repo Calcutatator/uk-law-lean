@@ -1,0 +1,233 @@
+{
+  "part3_exceptions": {
+    "a": [
+      50,
+      51,
+      52,
+      53,
+      63
+    ],
+    "b": [
+      54,
+      55
+    ],
+    "c": [
+      60,
+      66,
+      68
+    ],
+    "d": [
+      71
+    ]
+  },
+  "published_owner_extent": "E+W+S+N.I.",
+  "target_editions": [
+    {
+      "edition": "enacted",
+      "schedule_extent": null,
+      "paragraph_matches_insertion": false
+    },
+    {
+      "edition": "2021-11-09",
+      "schedule_extent": "E+W+N.I.",
+      "paragraph_matches_insertion": false
+    },
+    {
+      "edition": "2022-01-09",
+      "schedule_extent": "E+W+N.I.",
+      "paragraph_matches_insertion": true
+    },
+    {
+      "edition": "2022-02-28",
+      "schedule_extent": "E+W+N.I.",
+      "paragraph_matches_insertion": true
+    },
+    {
+      "edition": "2026-12-11",
+      "schedule_extent": "E+W+N.I.",
+      "paragraph_matches_insertion": true
+    }
+  ],
+  "effects": {
+    "counts": {
+      "ukpga/2021/30": 984,
+      "ukpga/2008/27": 82,
+      "nisr/2022/54": 0
+    },
+    "starts": {
+      "key-51b53f48a38d35037b75b0520cf3d252": "nisr/2022/54/article/2/1/h",
+      "key-3683defd8f249606e3e220127d590be9": "ukpga/2021/30/section/147/2/f"
+    },
+    "insertion": "key-28b377a60c75895cf79dd4a0117c72cf",
+    "stages": [
+      [
+        "2022-01-09",
+        "for E.W."
+      ],
+      [
+        "2022-02-28",
+        "for N.I."
+      ]
+    ],
+    "ni_words": "key-2c34b23b8118b1e8a2763ba07943ad2e"
+  },
+  "assent": "2021-11-09",
+  "as_of": "2026-12-11",
+  "in_force_denominator": null,
+  "decisions": [
+    {
+      "act": "ukpga/2021/30",
+      "path": "ukpga/2021/30/section/56",
+      "territory": "scotland",
+      "prior": [
+        "noWholeAuthorityLocated"
+      ],
+      "start": [
+        "outsidePublishedExtent"
+      ],
+      "ordinary": [
+        "outsidePublishedExtent"
+      ],
+      "basis": "Environment Act 2021 ss.56 and 146(3)(e), Climate Change Act 2008 s.99(3) and Sch.6",
+      "reported_later_effects": true
+    }
+  ],
+  "prior_by_territory": {
+    "england": [
+      "wholeStarted",
+      "2022-01-09"
+    ],
+    "wales": [
+      "wholeStarted",
+      "2022-01-09"
+    ],
+    "scotland": [
+      "noWholeAuthorityLocated"
+    ],
+    "northernIreland": [
+      "wholeStarted",
+      "2022-02-28"
+    ]
+  },
+  "resolved": 1,
+  "other_scottish_rows_for_review": {
+    "57": {
+      "wholeStarted": 10
+    },
+    "58": {
+      "wholeStarted": 5
+    },
+    "59": {
+      "noWholeAuthorityLocated": 4
+    },
+    "61": {
+      "noWholeAuthorityLocated": 11
+    },
+    "62": {
+      "wholeStarted": 24
+    },
+    "64": {
+      "noWholeAuthorityLocated": 9
+    },
+    "65": {
+      "noWholeAuthorityLocated": 13
+    },
+    "67": {
+      "noWholeAuthorityLocated": 11
+    },
+    "69": {
+      "noWholeAuthorityLocated": 14
+    },
+    "70": {
+      "wholeStarted": 3
+    },
+    "72": {
+      "wholeStarted": 1
+    },
+    "78": {
+      "noWholeAuthorityLocated": 28
+    },
+    "79": {
+      "noWholeAuthorityLocated": 1
+    },
+    "80": {
+      "wholeStarted": 2
+    },
+    "81": {
+      "noWholeAuthorityLocated": 1
+    },
+    "82": {
+      "noWholeAuthorityLocated": 2,
+      "fullyStartedBy": 1
+    },
+    "83": {
+      "noWholeAuthorityLocated": 1
+    },
+    "85": {
+      "noWholeAuthorityLocated": 1
+    },
+    "86": {
+      "wholeStarted": 8
+    },
+    "87": {
+      "noWholeAuthorityLocated": 1
+    },
+    "88": {
+      "wholeStarted": 4
+    },
+    "94": {
+      "wholeStarted": 5
+    },
+    "95": {
+      "noWholeAuthorityLocated": 9
+    },
+    "96": {
+      "noWholeAuthorityLocated": 14
+    },
+    "97": {
+      "wholeStarted": 8
+    }
+  },
+  "sources": {
+    "https://www.legislation.gov.uk/changes/affected/nisr/2022/54/data.feed?results-count=100": "ef99a9421b3abdebf4942e5097299be09b95eefcd2149136be32acc28293fe01",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2008/27/data.feed?results-count=100": "470505d30ad0400d83a404655f5edd16618c05cdd7058aab3f3235ecd93fa955",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100": "833544409d1805fcf93ee68f10260adc2300fc39ec4a12f3b5b86cd54a66afb9",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=10": "2e669c4baf769ed6fab8001f4e221afae62d8768d247921fa69d2aa772d9e406",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=2": "9e5ff5ad39e72226c14df607a8459b90a36590647da66080056ffa8071245432",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=3": "7d170b3d478b1ad1c5b898ceca04c5b5a8bce3da79a6b1507e7b4e485922bef2",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=4": "8d0a76c0ca17095f782c168cc9fb8a259210116ae0f34669959fa7274b77f42f",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=5": "6df7ebc8949813bf921e5e97fd2c7ebcca54b23008a1c535d0078bee398181d6",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=6": "31b122dd51bb0ac9536dc619c48b5eecf7948c4a7e0516fa308b685b8fcf4dd4",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=7": "a482097be3fcb7854876862256926dfb0f0b523880c2570168722ca7e4c14171",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=8": "2e994ac514513b64cb05261a81bab8b7873ba199ccd37303dfb65f2a50cdd2c7",
+    "https://www.legislation.gov.uk/changes/affected/ukpga/2021/30/data.feed?results-count=100&sort=modified&page=9": "a3513e1d2e324604a7e1825d1c42ed3c52b77950a347374cb92b00fbbd548adc",
+    "https://www.legislation.gov.uk/nia/2014/7/enacted/data.xml": "b6ace421951bbdb255276af1b9906f398c8d1936ecac992bda1f5f4922f1945f",
+    "https://www.legislation.gov.uk/nisr/2022/54/made/data.xml": "65de5a35fbe3bc899ee1e38203db8b01630eed56f93b88be1d90856a19d46c6a",
+    "https://www.legislation.gov.uk/ukpga/2008/27/2021-11-09/data.xml": "f30005dfa707d2102d67ae872f9bd30214f7fb1b78ca87693278514b6ffb4fbd",
+    "https://www.legislation.gov.uk/ukpga/2008/27/2022-01-09/data.xml": "b9dfedbe1b4ab1bd2deacb241ca82c4520ab213f69f4395bbfc85873bfc73e11",
+    "https://www.legislation.gov.uk/ukpga/2008/27/2022-02-28/data.xml": "8ce92a87023cba4d3dc252a514ff3c1d5dbf0f2dc08e41cbb440dbfcf6387348",
+    "https://www.legislation.gov.uk/ukpga/2008/27/2026-12-11/data.xml": "f8dfebc5f5c62430a91e79d30dba7ffb6aabc96eeeaeb803a6bebd4ac15dacc3",
+    "https://www.legislation.gov.uk/ukpga/2008/27/enacted/data.xml": "930a944e6d1d1b8d24fbede2bb1905e518c25f4acf326ce2ef868502e99c591f",
+    "https://www.legislation.gov.uk/ukpga/2021/30/2022-01-09/data.xml": "b118d4a74fe5fcb23696e015364b22d8a541e774bec8940e06e4668cc696b2d0",
+    "https://www.legislation.gov.uk/ukpga/2021/30/2022-02-28/data.xml": "e0f380cc2cb77a057e283b700279517fab1a2202c5907cb3fb31990fc5c86d3f",
+    "https://www.legislation.gov.uk/ukpga/2021/30/2026-12-11/data.xml": "24c44554e7df974befd08d78acc1376764dd9c3a7a3f615e499df46b143cc92e",
+    "https://www.legislation.gov.uk/ukpga/2021/30/enacted/data.xml": "57c285fea3444e676c960097360b8250b1a288e15af8553c87395699e2202e6a"
+  },
+  "dependencies": {
+    "results/2026-12-11/primary-2021/lifecycle.jsonl.gz": "3cfc2ff104a34090e9b9d8f57ca8521fa8e83c2f16c94ccb1216e51f8b0f245a",
+    "results/2026-12-11/primary-2021/coverage.json": "1c701d83d357789ee515691bf2f927b86d7b4a245921b3d951407d797c516a42",
+    "audit/environment_extent_2021.py": "f3bfc36409204246633aa4f275d2a61066bc54ab5223978c129601c8e2d46832",
+    "audit/primary_cohort_sources.py": "8804f7073989eebdc0c3712f1180cce6863f09e2d46b15ed8ef6a2e37538557a",
+    "audit/remote_gambling_2014.py": "cf325de607bb620edeee0968c2f259f4b946154a9b6e736ce2e893eb4f57988c",
+    "audit/tax_insertions_2017.py": "dae26e315f39792238bb7e2ab82a8d7bbbe9c54f5329b4d70d019c192ce687f5",
+    "audit/tax_parts.py": "adeb25faab8ef001897043fa285fc3661fe4efe51e9f66fc3046deeb81d5aaed",
+    "audit/sources.py": "0d41b573934e8d33dc1d7f9b0f4284386bcc297d9337f605e7f019d839c0f7b1",
+    "audit/primary_commencement.py": "39c06ed596b795a29aad7cca4523d95e02adaf9f85ae53a0c4a3c9977eee1a81",
+    "UKLaw/Interpretation/PrimaryCommencement.lean": "33d27574c11a7f7f5670ba2f571e9489016458977265c035d005964f6dec7ac8",
+    "UKLaw/Interpretation/ProvisionLifecycle.lean": "8cd3445f55de3f0141e9ffc4fb9d96dbc888522372ee623241c6a20649bd6ff1"
+  },
+  "outputs": {
+    "Checked.lean": "7803cb8f4243d4036defb0ca355de9cab785655e0b3e99e73f3b5340b6da9ba1",
+    "REPORT.md": "384ebcfcaba616159c4c5db2e69be89119f26560f8795197aaed2dc54c709f0f"
+  }
+}

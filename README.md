@@ -1,5 +1,16 @@
 # UK statute book audit
 
+## Start here
+
+This project runs UK legislation through Lean, the proof checker mathematicians use to catch mistakes.
+
+- **See what it found:** [64 wording mistakes in 48 Acts and instruments](results/2026-12-11/wording-register/REPORT.md), such as a deadline of 31 November and an Act that gets its own name wrong.
+- **Look up a provision:** [when it came into force in each of the four nations](results/2026-12-11/territory-orders/index.html).
+- **How much is covered:** [196,967 Acts and instruments screened](#share-of-the-published-statute-book), 79.4% of UK-made legislation. 732,532 of 2,748,440 commencement and territory questions are still open.
+- **Help out:** [CONTRIBUTING.md](CONTRIBUTING.md) explains how to report a mistake in a law, check one of our answers or close open questions. No legal or Lean background is needed for the first two.
+
+## Summary
+
 The December 2026 verification screens UK Acts and instruments, devolved legislation, historical records and EU-origin material in the available bulk datasets. It checks citation inventories, tagged official references and text-rule matches in Lean. The register distinguishes wording defects from publication discrepancies. It includes some provisions whose deadlines have passed. **The project formalizes selected rules in Lean. Full UK law coverage remains open.**
 
 - [11 December verification report](results/2026-12-11/REPORT.md)
